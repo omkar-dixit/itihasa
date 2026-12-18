@@ -851,6 +851,8 @@ try {
       document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') check(); });
       setInterval(check, 30 * 60 * 1000);
     }).catch(() => {});
+    // Ask the worker to finish saving every picture, map and read for offline use.
+    navigator.serviceWorker.ready.then(r => r.active && r.active.postMessage('fill')).catch(() => {});
     let shown = false;
     navigator.serviceWorker.addEventListener('controllerchange', () => {
       if (!had || shown) return;
