@@ -55,3 +55,44 @@ Supporters argue that Modi has given India decisive, clean leadership after the 
 Critics, including opposition parties, many academics and international democracy-ratings bodies, argue that India's institutions, the press, universities, the Election Commission, investigative agencies and parts of the judiciary, have been weakened or bent to the ruling party. They point to the use of anti-terror laws against activists and journalists, rising hate speech and vigilante violence against Muslims, and the centralisation of power in the Prime Minister's Office. Some now call India an "electoral autocracy". Defenders reject that label as biased.
 
 The 2024 and 2026 elections, in which the ruling party lost ground in some places and gained dramatically in others, and in which new parties broke through, have been read by some as proof that Indian democracy remains vigorous and unpredictable.
+
+# Story
+
+title: The south pole of the moon
+narrator: Told by **Deepika Rao**, an imagined propulsion engineer of 31 at the ISRO Telemetry, Tracking and Command Network centre in Bengaluru, on the evening of 23 August 2023, when Chandrayaan-3 attempted to land on the moon. The events and public figures around her are real; Deepika and her family are invented.
+
+## Four years before
+
+The last time, I was in the same room. On the night of 6 September 2019, Chandrayaan-2's lander, Vikram, was descending to the moon. Two kilometres above the surface, the signals stopped. On the big screen, the line of its path kept going, but the dot did not. The room went silent. The chairman, Dr Sivan, walked out of the control room, and the Prime Minister, who had come to watch, put his arms around him while he wept. Later we learned the lander had crashed.
+
+For four years we studied what had gone wrong. The engines had produced more thrust than expected, the software could not correct the errors in time, and the landing zone had been too small. This time, the lander had stronger legs, more fuel, more sensors, and a landing zone of four kilometres by two and a half instead of five hundred metres square. We tested it again and again, dropping models from cranes and helicopters.
+
+## The launch
+
+Chandrayaan-3 launched from Sriharikota on 14 July 2023, on our heaviest rocket, the LVM3. It did not fly straight to the moon. We could not afford a rocket that powerful. Instead, the spacecraft circled the earth in longer and longer loops, then was caught by the moon's gravity and circled lower and lower over weeks. The whole mission cost about six hundred crore rupees. People joked that it was cheaper than a Hollywood film about space.
+
+On 19 August, Russia's Luna-25, aiming for the same region near the moon's south pole, crashed. My mother called me. 'Is our one all right?' she asked. I said yes. I did not tell her how sick I felt.
+
+## Eighteen minutes
+
+At 5.44 in the evening, Vikram began its powered descent from thirty kilometres. We call it the eighteen minutes of terror. It is too far for us to control in real time. The lander had to do everything itself: slow down from nearly six thousand kilometres an hour, turn upright, look at the ground with its cameras and laser, find a safe place free of rocks and craters, and come down.
+
+On the screen, the numbers fell: altitude, velocity. I could not breathe. At one hundred and fifty metres it hovered, looking for a spot. Then it moved sideways and descended again. My colleague beside me, who has worked at ISRO for twenty-five years, was saying a prayer under his breath.
+
+At 6.04, the signal said: touchdown.
+
+## The room
+
+The room exploded. People screamed, hugged, cried. The chairman, Dr Somanath, took the microphone and said, 'India is on the moon.' Somewhere in South Africa, the Prime Minister was waving a flag on a video screen. Across India, millions had been watching on their phones; in schools, in temples, on the streets, people were dancing. My mother called again, crying so much she could not speak.
+
+India had become the fourth country to land softly on the moon, after the Soviet Union, the United States and China, and the first to land near its south pole, where there may be ice in the craters that never see the sun.
+
+## Fourteen days
+
+That night, the rover, Pragyan, rolled down a ramp onto the moon. Its wheels left tracks printed with the lion capital of Ashoka and the ISRO logo. For fourteen days, one lunar day, it drove about a hundred metres, and its instruments found sulphur in the soil. Then the sun set over the landing site, and the lander and rover went to sleep in the lunar night, at minus 200 degrees. We tried to wake them when the sun rose again. They did not answer. They were not designed to survive the night. We knew that. We still tried.
+
+The government named the landing site Shiv Shakti Point, and 23 August became National Space Day.
+
+# Really
+
+Chandrayaan-2's lander Vikram lost contact and crashed during its descent on 7 September 2019 Indian time, after which ISRO chairman K. Sivan was seen weeping and being consoled by Prime Minister Narendra Modi. Chandrayaan-3 was launched on 14 July 2023 on an LVM3 rocket, and its lander touched down near the lunar south pole at about 6.04 pm IST on 23 August 2023, days after Russia's Luna-25 crashed. India became the fourth country to soft-land on the moon and the first near its south pole. The Pragyan rover's wheels imprinted the Ashokan emblem and the ISRO logo; it detected sulphur, and the lander and rover did not respond after the lunar night. The site was named Shiv Shakti Point, and 23 August declared National Space Day. Deepika and her family are invented.

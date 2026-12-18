@@ -49,3 +49,44 @@ In 2004, campaigning on the slogan "India Shining", the NDA expected to win. It 
 # Debate
 
 Historians argue about which of the three Ms, Mandal, Mandir or Markets, mattered most. Some see this as the period when Indian democracy deepened, as lower castes captured power from upper-caste elites through the ballot box. Others see it as the period when Hindu nationalism, born in the 1920s, became a mass political force, and when India's secular consensus began to break down. Economists still debate whether the 1991 reforms were too slow or too fast, and how widely their benefits were shared. Growth lifted hundreds of millions out of poverty in the following decades, but inequality grew too.
+
+# Story
+
+title: The gold on the plane
+narrator: Told by **Suresh Iyer**, an imagined officer in the Reserve Bank of India in Bombay, aged 41, in June and July 1991, during the balance of payments crisis. The events and public figures around him are real; Suresh and his family are invented.
+
+## Two weeks of imports
+
+In the summer of 1991 India was nearly bankrupt. The Gulf War had sent oil prices soaring, and the remittances of Indians working in Kuwait had stopped when they were evacuated. Foreign lenders had lost confidence after two years of unstable coalition governments. In May, Rajiv Gandhi was killed by a suicide bomber at an election rally in Sriperumbudur. By June, our foreign exchange reserves were enough to pay for about two weeks of imports. If India defaulted on its loans, no one would lend to us again. Ships carrying oil would turn back.
+
+I had worked in the Bank's foreign exchange department for fifteen years. I had never seen the senior officers so frightened.
+
+## The first shipment
+
+Even before the election, in May, the caretaker government of Chandra Shekhar had allowed the State Bank to sell twenty tonnes of gold confiscated from smugglers, through a deal with a Swiss bank. That was secret, and it was not enough. After the election, the new Prime Minister, P. V. Narasimha Rao, a quiet, scholarly man of seventy who had been about to retire, appointed an economist as Finance Minister: Manmohan Singh, who had been Governor of our Bank.
+
+In July the decision was made to pledge the Reserve Bank's own gold, our national reserve, with the Bank of England and the Bank of Japan, in return for loans. About forty-seven tonnes. It had to be physically taken to London.
+
+## The convoy
+
+My job was the paperwork. The gold was in the vaults in Bombay, in bars stamped with our seal. It was packed into crates and driven to the airport at night under heavy guard, and loaded on chartered aircraft. One of the vans had a puncture on the way, and for an hour a fortune in gold sat on the side of the road while the guards stood around it with rifles, and I sat in the car behind, sweating.
+
+A journalist found out and reported it. There was an uproar in Parliament. People said it was a national humiliation, as if we had pawned the family jewels. My mother, who keeps her gold bangles for my daughters' weddings, cried when she read it. 'Things must be very bad,' she said, 'if the government is selling its gold.'
+
+## The budget
+
+On 24 July Manmohan Singh stood up in Parliament to present his budget. I listened on the radio in the office, with half the department crowded round. He devalued the rupee. He cut the licences that businesses needed for almost everything, the 'licence raj' that had made us wait years for a telephone or a scooter. He opened industry to foreign companies and cut import duties.
+
+At the end he quoted Victor Hugo: that no power on earth can stop an idea whose time has come. He said that the emergence of India as a major economic power in the world was such an idea.
+
+Some of my colleagues were shocked. They had believed all their lives in the plans, in the public sector, in self-reliance. Old Mr Venkatesh, who had joined the Bank in Nehru's time, said it was the end of everything India had stood for. The left parties called it a sell-out to the IMF and the World Bank.
+
+## Afterwards
+
+The loans came, and the crisis passed. Within a few years we had repaid them, and the gold came back. Foreign companies came. My son, who was eleven in 1991, now writes software for an American bank in Bangalore and earns more than I did at the end of my career. There are mobile phones in the villages. You can buy a car the same day you choose it.
+
+But in December 1992, a year and a half later, a mob tore down the Babri mosque at Ayodhya, and riots broke out in Bombay, and I saw the city burn from my office window. The markets opened, but other things in India were closing. I think about both of those years together. My mother's bangles are with my daughter now.
+
+# Really
+
+In 1991 India's foreign exchange reserves fell to about two weeks of import cover, after the Gulf War, political instability and a loss of confidence by lenders. In May 1991 the government sold about 20 tonnes of confiscated gold, and in July the Reserve Bank pledged about 47 tonnes of gold with the Bank of England and the Bank of Japan, flown to London, to raise loans; the news caused a political outcry. P. V. Narasimha Rao became Prime Minister after Rajiv Gandhi's assassination, and Manmohan Singh's budget of 24 July 1991 launched liberalisation, ending with a quotation from Victor Hugo. The Babri Masjid was demolished on 6 December 1992, followed by riots in Bombay. Suresh and his family are invented.
