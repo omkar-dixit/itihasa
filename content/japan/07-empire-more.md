@@ -31,3 +31,50 @@ On 6 August 1945 an American atomic bomb destroyed Hiroshima, killing about 70,0
 # Debate
 
 Were the atomic bombings necessary? American leaders argued that they ended the war quickly and saved the lives of the hundreds of thousands of soldiers, and many more Japanese, who would have died in an invasion. Critics argue that Japan was close to surrender anyway, especially once the Soviet Union entered the war, that a demonstration or a guarantee for the emperor might have sufficed, and that the bombings were meant partly to impress the Soviets. Historians such as Tsuyoshi Hasegawa argue that the Soviet declaration of war shocked Japan's leaders as much as the bombs.
+
+# Story
+
+title: The morning in Hiroshima
+narrator: Told by **Sachiko Nakamura**, an imagined schoolgirl of 13 in Hiroshima, on 6 August 1945 and after. The events are real, drawn from survivors' accounts; Sachiko and her family are invented.
+
+## The demolition
+
+In the summer of 1945 there were no lessons at our girls' school. We were mobilised. Every day, we went into the city to help clear firebreaks: whole streets of wooden houses were being pulled down, so that when the American bombers came with their firebombs, as they had to Tokyo and Osaka and almost every other city, the fire would not spread. Strangely, they had not bombed Hiroshima yet. People said it was because many Americans had relatives here, emigrants from Hiroshima. People said all kinds of things.
+
+We were always hungry. We ate rice mixed with soybeans and sweet potato leaves. My older brother was in the navy. My father worked at the railway station. My mother and my little sister, Kazuko, five, were at home in Kusunoki-chō.
+
+## 8.15
+
+On the morning of 6 August, it was hot and clear. The air-raid warning had sounded early and been called off. At eight o'clock, my class was in a street near the Aioi bridge, about a kilometre from the centre, sorting roof tiles from the demolished houses. Our teacher, Miss Morita, was counting us. I had gone behind a concrete wall to fetch my water bottle from my bag.
+
+I heard a plane, very high. Someone said, 'B-29.' Someone else said, 'Only one. It must be a reconnaissance plane.' I looked up and saw something shining in the sky, falling, with a little parachute.
+
+Then there was a light. A white light, brighter than anything, brighter than the sun, as if the sun had come down into the street. And heat, and a wind, and I was thrown to the ground, and everything went dark.
+
+## The darkness
+
+When I woke up, it was dark, like evening, with dust and smoke. The concrete wall had fallen partly on top of me, and partly protected me. My arm and the side of my face were burned. I could not hear anything.
+
+I crawled out. The houses were gone. Everywhere, as far as I could see, flattened, and burning. The girls of my class who had been in the street were lying on the ground, burned, their clothes burned off them, their skin hanging from their arms like rags. Some were moving. Miss Morita was not moving.
+
+People were walking out of the city, slowly, in lines, holding their arms out in front of them, because the burned skin hurt if it touched anything. Nobody spoke. They were going towards the river. I went with them.
+
+## The river
+
+The river was full of people. People who had jumped into the water to escape the fire, and the heat, and had drowned, or died there. The water was full of bodies. People begged for water, *mizu, mizu*, all around. Black rain began to fall, thick and oily, and we opened our mouths to drink it, because we were so thirsty.
+
+I walked for hours, along the riverbank, out of the city, to the hills, to my aunt's house in Ushita. My aunt did not recognise me.
+
+## Afterwards
+
+My father came out of the station alive, with cuts from the glass. My mother and Kazuko were never found. Our house was about a kilometre from the hypocentre, as they call it now. Nothing was left. My father went back every day for weeks to look, among the ashes, and found a piece of Kazuko's lunch box, melted.
+
+Three days later, they did it again, to Nagasaki. Six days after that, on 15 August, the emperor spoke on the radio and said that we must endure the unendurable. Some of the adults wept. I did not know what to feel.
+
+That autumn, people who had seemed well began to get sick: their hair fell out, they bled from their gums, purple spots appeared on their skin, and they died. Radiation sickness, the doctors said later. My father died of it in 1951. The burn on my face never healed properly. When I was older, people did not want their sons to marry a *hibakusha*, an exposed person, because they thought we were sick, that our children would be sick.
+
+Every year on 6 August, at 8.15 in the morning, I go to the river and light a paper lantern for Kazuko and my mother and Miss Morita, and float it on the water, with thousands of others. Nobody speaks.
+
+# Really
+
+On 6 August 1945 at 8.15 am, the US B-29 *Enola Gay* dropped an atomic bomb on Hiroshima, aiming at the Aioi bridge; tens of thousands of mobilised students were working outdoors on building demolition for firebreaks, and very many were killed. About 70,000 to 80,000 people died immediately and around 140,000 by the end of 1945. Survivors describe a blinding flash, people walking with burned skin hanging, crowds in the rivers, cries for water, and 'black rain'. Nagasaki was bombed on 9 August, and on 15 August Emperor Hirohito's broadcast spoke of enduring the unendurable. Radiation sickness killed many more, and *hibakusha* faced discrimination. Lantern floating is held every 6 August. Sachiko and her family are invented.

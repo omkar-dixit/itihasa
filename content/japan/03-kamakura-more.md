@@ -47,7 +47,7 @@ In the tenth month of 1274, the Mongols came. Kublai Khan, the Great Khan who ru
 
 My lord rushed to be first in the battle, because the first to attack gets the greatest reward. He rode out with only five of us, and charged straight at the Mongols. We did it the way samurai always fight: ride forward, call out your name and your ancestors, and challenge one of the enemy to single combat.
 
-The Mongols did not understand. They did not care who we were. They shot at us in clouds of arrows, short arrows, poisoned. They beat drums and gongs that frightened the horses. They threw things that exploded in fire and smoke and iron, *teppō*. My lord's horse was shot under him. He was wounded. We would all have died if another samurai, Shiraishi Michiyasu, had not charged in with a hundred horsemen and saved us.
+The Mongols did not understand. They did not care who we were. They shot at us in clouds of arrows, short arrows, poisoned. They beat drums and gongs that frightened the horses. They threw things that exploded in fire and smoke and iron, *tetsuhau*. My lord's horse was shot under him. He was wounded. We would all have died if another samurai, Shiraishi Michiyasu, had not charged in with a hundred horsemen and saved us.
 
 At night, the invaders went back to their ships. In the morning, they were gone. A storm had come, some say, and wrecked many ships, and the rest sailed home.
 
