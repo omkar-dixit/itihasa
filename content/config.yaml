@@ -138,6 +138,24 @@ countries:
     bbox: [-10.6, 49.8, 2, 59]
     start: victorian
     blurb: From Stonehenge and Roman Britain to the Tudors, the industrial revolution, a world empire and Brexit.
+  - id: korea
+    name: Korea
+    short: The Korean peninsula
+    kind: main
+    region: ea
+    at: [127.5, 37.5]
+    bbox: [124, 33.5, 130.5, 42.8]
+    start: joseon
+    blurb: From the Three Kingdoms, Silla and Goryeo to the Joseon dynasty, Japanese rule, war and two Koreas.
+  - id: ethiopia
+    name: Ethiopia
+    short: Aksum and Abyssinia
+    kind: main
+    region: wa
+    at: [39, 10]
+    bbox: [33, 3, 48, 16]
+    start: adwa
+    blurb: From Lucy and the kingdom of Aksum to Lalibela's rock churches, the victory at Adwa and modern Ethiopia.
   - id: france
     name: France
     short: Gaul and France

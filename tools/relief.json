@@ -718,5 +718,94 @@
     "mtn"
    ]
   ]
+ },
+ "korea": {
+  "bbox": [
+   124,
+   33.5,
+   130.5,
+   42.8
+  ],
+  "regionRank": 4,
+  "rankMax": 4,
+  "step": 0.32,
+  "skip": "HOKKAID|HONSH|KY|SHIKOKU|Liaodong|Shandong",
+  "seas": [
+   [
+    "Yellow Sea",
+    [
+     123.8,
+     36
+    ]
+   ],
+   [
+    "Sea of Japan",
+    [
+     131.2,
+     39.5
+    ]
+   ],
+   [
+    "Korea Strait",
+    [
+     128.8,
+     34.2
+    ]
+   ]
+  ],
+  "extra": [
+   [
+    "Taebaek",
+    [
+     128.8,
+     37.4
+    ],
+    "mtn"
+   ]
+  ]
+ },
+ "ethiopia": {
+  "bbox": [
+   33,
+   3,
+   48,
+   16
+  ],
+  "regionRank": 3,
+  "rankMax": 3,
+  "seas": [
+   [
+    "Red Sea",
+    [
+     40.5,
+     16
+    ]
+   ],
+   [
+    "Gulf of Aden",
+    [
+     47,
+     12.3
+    ]
+   ]
+  ],
+  "extra": [
+   [
+    "Lake Tana",
+    [
+     37.3,
+     12.2
+    ]
+   ],
+   [
+    "Danakil",
+    [
+     41,
+     13.3
+    ]
+   ]
+  ],
+  "step": 0.5,
+  "skip": "Sudd"
  }
 }
