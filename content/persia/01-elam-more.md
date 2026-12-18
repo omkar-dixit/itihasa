@@ -29,3 +29,42 @@ In Elam's highlands, around Anshan, Persian-speaking tribes had settled from abo
 # Debate
 
 How Iranian was Elam? Elam is often treated as a footnote to Mesopotamian history, since its records were found mostly in Mesopotamian texts and its language is not related to Persian. Many historians now argue that Elam was the first Iranian state, and that the Persian empire was in many ways a continuation of Elamite civilisation, with Persian rulers and Elamite administration and culture.
+
+# Story
+
+title: The bones of the kings
+narrator: Told by **Amma-hashduk**, an imagined daughter of a temple scribe of the god Inshushinak at Susa, aged 17, around 646 BCE, when the Assyrian king Ashurbanipal sacked the city. The events are drawn from Ashurbanipal's own inscriptions; Amma-hashduk is invented.
+
+## The city of the god
+
+My father writes in two scripts: the old Elamite way, and the Akkadian of the Babylonians, which all the scribes of the world must know. He keeps the records of the temple of Inshushinak, the lord of Susa, whose ziggurat rises over the acropolis covered in glazed bricks of blue and green. In the temple storerooms there are the treasures of a thousand years: statues of the gods covered in gold, the stele of the Babylonian king Hammurabi with his laws, which our king Shutruk-Nahhunte carried off from Sippar five hundred years ago, the victory stone of Naram-Sin of Akkad, and the statues of our kings.
+
+## The wars
+
+My whole life, there has been war with Assyria. Our kings have fought among themselves for the throne, and each one has run to Assyria or Babylon for help. Seven years ago the Assyrians killed our king Teumman at the river Ulai, and cut off his head, and carried it to Nineveh. Merchants say that Ashurbanipal hung it in a tree in his garden and ate and drank under it with his queen.
+
+Now Ashurbanipal has come himself, because our kings sheltered the Babylonian rebels. Our king Humban-haltash fled to the mountains. The Assyrian army marched through the land, burning town after town, and came to Susa.
+
+## The sack
+
+They broke through the walls. They took the city. What they did then, I will tell plainly, because they boast of it themselves.
+
+They opened the treasury and carried away the silver, the gold, the jewels, the furniture, the chariots, the horses with golden harness. They took the statues of our gods, thirty-two of them, and the statues of our kings, the ones in gold and silver and bronze and stone, and loaded them on carts for Assyria. They went into the sacred groves where no stranger was ever allowed, and cut down the trees and burned them.
+
+They broke the ziggurat. Its top, with the shining glazed bricks, was smashed and thrown down. Then, and this is what my father could not bear, they went to the tombs of our kings, the kings of a thousand years, and broke them open, and took out the bones, and carried them away to Assyria, so that their spirits would wander without rest, without offerings, without peace.
+
+## The salt
+
+Last, they sowed salt and the cress plant on our fields, so that nothing would grow, and they drove the people out, men and women, cattle and sheep, and marched them to Assyria. The king's inscription says that he made the land empty of the sound of men, and that wild asses and gazelles now lie there. It says that he reduced the land of Elam to a wasteland in a month and twenty-five days.
+
+## What remained
+
+My father and I were hidden by a farmer in the marshes. When the Assyrians had gone, we came back. The city was full of ashes and broken bricks and the smell of burning. The ziggurat was a hill of rubble.
+
+But they had not taken everything. The great stones were too heavy. Hammurabi's law stone and Naram-Sin's stele lay where they had stood, in the courtyard, covered with dust. Our gods were gone, and the bones of our kings were gone, but these foreign stones were still here, the trophies of our own ancient victories.
+
+My father said: 'Assyria will fall too.' I did not believe him. But in less than forty years, we heard that Nineveh itself had been sacked by the Medes and the Babylonians, and burned, and that Ashurbanipal's palace was a heap of ruins, like our ziggurat. By then the Persians, our neighbours in the hills of Anshan, had begun to call themselves kings, and to rebuild Susa as their own.
+
+# Really
+
+Ashurbanipal's inscriptions describe his sack of Susa around 646 BCE in detail: the looting of the treasury, the removal of 32 statues of kings and statues of gods, the destruction of the ziggurat, the cutting of the sacred groves, the opening of royal tombs and removal of the kings' bones to Assyria, and the sowing of salt and cress on the fields. An Assyrian relief shows the head of King Teumman, killed at the Ulai around 653 BCE, hanging in a tree while Ashurbanipal dines with his queen. The stele of Hammurabi and Naram-Sin's victory stele were found at Susa by French archaeologists in 1901–02. Nineveh fell in 612 BCE. Amma-hashduk is invented.

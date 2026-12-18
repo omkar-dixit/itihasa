@@ -29,3 +29,52 @@ Octavian declared war on Cleopatra. At Actium, off western Greece, in September 
 # Debate
 
 What was Cleopatra like? Almost everything written about her comes from Roman writers, especially Octavian's propagandists, who portrayed her as a seductive, scheming foreign queen who corrupted Antony. Modern historians such as Stacy Schiff see a highly educated and capable ruler fighting to preserve her kingdom's independence against Rome. Her appearance is debated too: her coins show a strong profile with a prominent nose rather than legendary beauty. Whether she had any Egyptian ancestry is unknown, since the identity of her mother and grandmother is uncertain.
+
+# Story
+
+title: The shadow at Syene
+narrator: Told by **Dion**, an imagined young copyist at the Library of Alexandria, aged 18, around 240 BCE, working for the chief librarian Eratosthenes. The events and people around him are real; Dion is invented.
+
+## The books
+
+The Library has more books than anywhere in the world. The kings, the Ptolemies, want to have every book ever written in Greek. Every ship that comes into the harbour of Alexandria is searched, and any book found aboard is taken to the Library and copied, and the copy is given back to the owner. The original, the kings keep. These are called 'the books from the ships'. King Ptolemy borrowed the official copies of the plays of Aeschylus, Sophocles and Euripides from Athens, leaving fifteen talents of silver as a guarantee, and then kept the originals and sent back copies, and let the Athenians keep the silver.
+
+I am a copyist. I sit all day in the scriptorium, writing on papyrus with a reed pen. My handwriting is very neat. That is why the chief librarian, Eratosthenes, chose me as his assistant.
+
+## Beta
+
+Eratosthenes came from Cyrene, and studied in Athens. He is interested in everything: poetry, history, mathematics, astronomy, geography, music. The other scholars call him *Beta*: second-best at everything, first at nothing. They mean it as an insult. He takes it as a compliment.
+
+He is writing a book on geography, with a map of the whole inhabited world, from Iberia to India. And he wants to know how big the earth is.
+
+## The well
+
+One day, among the books from the south, I found a traveller's report, and brought it to him. It said that at Syene, on the Nile, near the first cataract, at noon on the summer solstice, the sun shines straight down to the bottom of a deep well, so that there is no shadow, and the water reflects the sun.
+
+Eratosthenes read it three times. Then he took me into the courtyard and showed me the gnomon, the upright pointer of the sundial. 'Here in Alexandria,' he said, 'at noon on the solstice, there is a shadow. Small, but there. Do you understand what that means?'
+
+I did not.
+
+## The calculation
+
+'The sun is so far away,' he said, 'that its rays come to the earth in straight, parallel lines. If the earth were flat, the shadow would be the same everywhere. But it is not. At Syene, there is no shadow. Here, there is a shadow. So the ground at Alexandria is tilted, compared with Syene. The earth is curved. And if I measure the angle of the shadow here, I know how much of the circle of the earth lies between Alexandria and Syene.'
+
+At noon on the summer solstice, he measured it, with a hollow bowl, a *skaphe*, with a pointer in the middle, and lines marked on the inside. The shadow was one-fiftieth of a full circle.
+
+'Now,' he said, 'how far is Syene from Alexandria?'
+
+That was my job. Syene is almost exactly south of Alexandria. The king's surveyors, the bematists, who walk the land counting their steps, have measured the distance along the road and the river. We looked it up in the royal records. Five thousand stadia.
+
+'Then the circumference of the earth,' he said, 'is fifty times five thousand stadia. Two hundred and fifty thousand stadia.' He paused, and then added a bit, so that it would divide neatly into sixty parts for his map: two hundred and fifty-two thousand stadia.
+
+## Afterwards
+
+Some of the scholars laughed. How could you measure the whole earth with a stick and a well? But Eratosthenes did not care. He also measured the tilt of the earth's axis, and made a list of prime numbers with a method like a sieve, and wrote a chronology of history from the fall of Troy.
+
+When he is old, I am told, he went blind and stopped eating, and died of hunger, because he could no longer read. That is what scholars are like.
+
+But I copied his book on the measurement of the earth. It is in the Library, with my handwriting. One day someone will check his number. I think it will be close.
+
+# Really
+
+Eratosthenes of Cyrene, chief librarian at Alexandria from around 245 BCE, calculated the circumference of the earth by comparing the noon shadow at Alexandria on the summer solstice, about one-fiftieth of a circle, with Syene, where the sun was said to shine straight down a well, and the distance between them, taken as 5,000 stadia, giving 250,000, later 252,000 stadia, a remarkably good estimate. He was nicknamed 'Beta' and devised the 'sieve' for prime numbers. Galen reports that Ptolemy III kept the official Athenian texts of the tragedians, forfeiting the deposit, and that books from ships were confiscated and copied. Tradition says Eratosthenes starved himself after going blind. Dion is invented.
