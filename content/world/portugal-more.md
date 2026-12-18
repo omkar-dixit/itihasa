@@ -33,7 +33,7 @@ Was the Portuguese arrival in 1498 the beginning of European domination of Asia?
 # Story
 
 title: Christians and spices
-narrator: Told by **Lakshmi**, an imagined daughter of a pepper merchant of the Mappila Muslim and Nair trading quarter of Calicut, on the Malabar coast, aged 16, in May to August 1498, when Vasco da Gama arrived. The events and people around her are real, as told mainly by a Portuguese sailor's journal; Lakshmi is invented.
+narrator: Told by **Lakshmi**, an imagined daughter of a pepper merchant in Calicut, on the Malabar coast, aged 16, in May to August 1498, when Vasco da Gama arrived. The events and people around her are real, as told mainly by a Portuguese sailor's journal; Lakshmi is invented.
 
 ## Calicut
 
