@@ -721,6 +721,37 @@ function doneMarks(e) {
   return [e.hasStory ? `<i class="s${d('story') ? ' done' : ''}">Story${d('story') ? ' ✓' : ''}</i>` : '', e.hasDeep ? `<i class="${d('deep') ? 'done' : ''}">Deep${d('deep') ? ' ✓' : ''}</i>` : '', `<i class="${d('quick') ? 'done' : ''}">Quick${d('quick') ? ' ✓' : ''}</i>`].join('');
 }
 function isRead(e) { return ['quick', 'deep', 'story'].some(t => store.get(`done:${e.id}:${t}`, false)); }
+// ---------- dismissing "continue reading" ----------
+// Hiding it lasts until the next time something is opened (saveLast changes the time stamp).
+function contHidden(last) { return !last || store.get('contHide', 0) === last.t; }
+function hideCont() { const last = store.get('last', null); if (last) store.set('contHide', last.t); }
+let swipeBlock = 0;
+document.addEventListener('click', ev => { if (Date.now() < swipeBlock) { ev.stopPropagation(); ev.preventDefault(); } }, true);
+function swipeAway(el, onGone) {
+  let x0 = 0, y0 = 0, dx = 0, on = false, horiz = null, pid = null;
+  el.addEventListener('pointerdown', ev => { if (ev.button) return; x0 = ev.clientX; y0 = ev.clientY; dx = 0; on = true; horiz = null; pid = ev.pointerId; });
+  el.addEventListener('pointermove', ev => {
+    if (!on || ev.pointerId !== pid) return;
+    const mx = ev.clientX - x0, my = ev.clientY - y0;
+    if (horiz === null) {
+      if (Math.hypot(mx, my) < 10) return;
+      horiz = Math.abs(mx) > Math.abs(my) * 1.2;
+      if (!horiz) { on = false; return; }
+      try { el.setPointerCapture(pid); } catch (_) {}
+      el.style.transition = 'none';
+    }
+    dx = mx; el.style.transform = `translateX(${dx}px)`; el.style.opacity = String(Math.max(.15, 1 - Math.abs(dx) / 280));
+  });
+  const end = () => {
+    if (!on) return; on = false;
+    if (!horiz) return;
+    swipeBlock = Date.now() + 400;
+    el.style.transition = 'transform .22s ease, opacity .22s ease';
+    if (Math.abs(dx) > 70) { el.style.transform = `translateX(${dx > 0 ? 110 : -110}%)`; el.style.opacity = '0'; setTimeout(onGone, 220); }
+    else { el.style.transform = ''; el.style.opacity = ''; }
+  };
+  el.addEventListener('pointerup', end); el.addEventListener('pointercancel', end);
+}
 function eraCardHtml(e, label, tab, ch) {
   const im = (e.images || [])[0];
   const th = im ? `<img class="th" src="${esc(im.src)}" alt="" loading="lazy" decoding="async">` : `<span class="seal" style="background:${hue(e.polities[0] || e.title)}">${esc(e.title.replace(/^The /, '')[0])}</span>`;
@@ -741,10 +772,10 @@ function renderLib() {
       : `<p class="sub">Nothing found for “${esc($('#q').value.trim())}”. Try a person, place or battle, like Akbar, Panipat or Plassey.</p>`;
   } else {
     const last = store.get('last', null);
-    if (last && ERA[last.id] && libFilter === 'all') {
+    if (last && ERA[last.id] && libFilter === 'all' && !contHidden(last)) {
       const e = ERA[last.id], c = COUNTRY[e.country], i = c.eras.indexOf(e.id), nx = ERA[c.eras[i + 1]];
       const lbl = `Continue · ${TABNAME[last.tab] || 'Quick read'}${last.tab === 'story' ? `, chapter ${(last.ch || 0) + 1}` : ''}`;
-      h += `<div class="cont">${eraCardHtml(e, lbl, last.tab, last.ch)}${nx ? eraCardHtml(nx, 'Up next') : ''}</div>`;
+      h += `<div class="cont" id="cont"><div class="conthd"><span>Pick up where you left off</span><button class="contx" id="contX" aria-label="Hide continue reading">×</button></div>${eraCardHtml(e, lbl, last.tab, last.ch)}${nx ? eraCardHtml(nx, 'Up next') : ''}</div>`;
     }
     const keep = e => libFilter === 'story' ? e.hasStory : libFilter === 'deep' ? e.hasDeep : libFilter === 'unread' ? !isRead(e) : true;
     const mains = IDX.countries.filter(c => c.kind === 'main');
@@ -764,6 +795,12 @@ function renderLib() {
     if (linked.length) h += `<h2>Connected worlds</h2><p class="sub">Lands whose stories run into India's.</p><div class="cards">${linked.map(e => eraCardHtml(e, `${COUNTRY[e.country].name} · ${fmtSpan(e.span)}`)).join('')}</div>`;
   }
   $('#libList').innerHTML = h;
+  const ct = $('#cont');
+  if (ct) {
+    const gone = () => { hideCont(); ct.style.transition = 'opacity .2s ease, margin .25s ease, max-height .25s ease'; ct.style.maxHeight = ct.offsetHeight + 'px'; requestAnimationFrame(() => { ct.style.opacity = '0'; ct.style.maxHeight = '0px'; ct.style.margin = '0'; }); setTimeout(() => ct.remove(), 260); };
+    swipeAway(ct, gone);
+    $('#contX').onclick = ev => { ev.stopPropagation(); gone(); };
+  }
   $('#libNote').innerHTML = ($('#libNote').dataset.ver ? `<b>${esc($('#libNote').dataset.ver)}</b><br>` : '') + 'Borders come from the open <i>historical-basemaps</i> project (A. Ourednik, GPL-3.0) and Natural Earth, and are approximate: frontiers in the past were often fluid or contested. Modern boundaries in Kashmir and parts of the Himalaya are disputed. Pictures are from Wikimedia Commons; each is credited under its picture. Stories marked "imagined" are historical fiction anchored in real events.';
 }
 function openLib(focus) {
@@ -845,7 +882,9 @@ measureGap();
 
 $('#searchBtn').onclick = () => { if (location.hash === '#library') openLib(true); else { go('library'); setTimeout(() => $('#q').focus(), 350); } };
 $('#yr').addEventListener('input', ev => { state.snap = +ev.target.value; closeSheet(); showWorldYear(); });
-$('#toastNo').onclick = () => { $('#toast').hidden = true; };
+function closeToast() { const t = $('#toast'); if (!t.classList.contains('up')) hideCont(); t.hidden = true; t.style.transform = t.style.opacity = t.style.transition = ''; }
+$('#toastNo').onclick = closeToast;
+swipeAway($('#toast'), closeToast);
 $('#toastGo').onclick = () => { $('#toast').hidden = true; nav('reading'); };
 addEventListener('keydown', ev => {
   if (ev.key === 'Escape') { if ($('#reader').classList.contains('open')) closeReader(); else if ($('#lib').classList.contains('open')) go(state.country || ''); else goBack(); }
@@ -899,7 +938,7 @@ async function boot() {
   if (location.hash.length > 1) route();
   else {
     const last = store.get('last', null);
-    if (last && ERA[last.id]) {
+    if (last && ERA[last.id] && !contHidden(last)) {
       const e = ERA[last.id];
       $('#toastGo').innerHTML = `Continue reading<small>${esc(e.title)} · ${esc(TABNAME[last.tab] || 'Quick read')}${last.tab === 'story' ? `, chapter ${(last.ch || 0) + 1}` : ''}</small>`;
       $('#toast').hidden = false;

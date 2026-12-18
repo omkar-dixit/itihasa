@@ -38,15 +38,13 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 </head>
 <body>
 <style>
-:root{--sea:light-dark(#cfddd5,#1c2a2c);--parch:#f2e7c9;--ink:#3b2d18;--sepia:#6b5636;--wl:#8fb2ad}
+:root{--sea:light-dark(#cfddd5,#1c2a2c);--parch:#f2e7c9;--mink:#3b2d18;--sepia:#6b5636;--wl:#8fb2ad}
 #map{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;background:radial-gradient(130% 100% at 50% 45%,#d8e4dc,#b7cbc3 70%,#a6bdb4)}
 .mapfx{position:fixed;inset:0;pointer-events:none;z-index:1}
 #paper{background:url(img/paper.jpg) repeat;background-size:384px;mix-blend-mode:multiply;opacity:.38}
 #vignette{background:radial-gradient(120% 95% at 50% 45%,transparent 55%,rgba(60,40,10,.22))}
 #topband{inset:0 0 auto 0;height:var(--st);background:#efe3c2;z-index:4;box-shadow:0 1px 0 #5a462833}
 #frame{inset:calc(var(--st) + 4px) calc(var(--sr) + 4px) calc(var(--tabH) + 4px) calc(var(--sl) + 4px);border:1px solid #5a4628;outline:1px solid #5a462866;outline-offset:3px;border-radius:2px}
-:root[data-theme=dark] #map,:root[data-theme=dark] .mapfx.dim,:root[data-theme=dark] #topband{filter:brightness(.72) saturate(.9)}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #map,:root:not([data-theme=light]) .mapfx.dim,:root:not([data-theme=light]) #topband{filter:brightness(.72) saturate(.9)}}
 #map .grat{fill:none;stroke:#5a4628;stroke-opacity:.14;stroke-width:.6px;vector-effect:non-scaling-stroke}
 #map .wl{fill:none;stroke:var(--wl);vector-effect:non-scaling-stroke;stroke-linejoin:round}
 #map .land{fill:var(--parch);stroke:#5a4628;stroke-width:.9px;vector-effect:non-scaling-stroke}
@@ -183,6 +181,7 @@ html.deep .cart{left:calc(var(--sl) + 68px);max-width:min(calc(100vw - var(--sl)
 .list span{display:block;font-size:14px;color:#6b5d48}
 .toast{position:fixed;z-index:7;left:calc(var(--sl) + 10px);right:calc(var(--sr) + 10px);bottom:var(--sheetBottom,220px);max-width:540px;margin:0 auto;display:flex;align-items:center;gap:10px;padding:8px 8px 8px 14px;background:#3b2d18;color:#f4ead0;border-radius:6px;box-shadow:0 10px 30px #0005}
 .toast[hidden]{display:none}
+.toast{touch-action:pan-y}
 .toast.up{z-index:16;bottom:calc(var(--tabH) + 12px)}
 .toast button.go{flex:1;text-align:left;background:none;border:0;color:inherit;min-height:44px;font:600 15px var(--serif)}
 .toast button.go small{display:block;font:italic 500 14px var(--display);color:#e3d6b4}
@@ -313,6 +312,10 @@ html.deep .cart{left:calc(var(--sl) + 68px);max-width:min(calc(100vw - var(--sl)
 .marks i.s{color:var(--ra);border-color:var(--ra)}
 .marks i.done{background:var(--ri);color:var(--rp);border-color:var(--ri)}
 .cont{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin:12px 0}
+.cont{touch-action:pan-y;overflow:hidden}.cont img{-webkit-user-drag:none}
+.conthd{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:-2px 0 -4px}
+.conthd span{font:italic 600 14px var(--display);color:var(--rm)}
+.contx{width:44px;height:36px;margin-right:-8px;background:none;border:0;color:var(--rm);font-size:24px;line-height:1}
 .cont .card{border-color:var(--ra)}
 .res{list-style:none;padding:0;margin:0}
 .res li{border-top:1px solid var(--rl)}
