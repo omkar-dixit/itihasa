@@ -366,7 +366,7 @@ function drawMarks() {
 }
 
 function onMark(c) {
-  if (c.kind === 'main') { go(c.id); return; }
+  if (c.kind === 'main') { pendingSelect = eraNear(c.id, snapNum(snapKey())).id; go(c.id); return; }
   const eras = c.eras.map(id => ERA[id]);
   openSheet(`<h2>${esc(c.name)}</h2><p class="meta">${esc(c.short || '')}</p><p>${esc(c.blurb || '')}</p>
     <ul class="list">${eras.map(e => `<li><button data-era="${esc(e.id)}"><b>${esc(e.title)}</b><span>${esc(fmtSpan(e.span))} · ${esc(e.tagline)}</span></button></li>`).join('')}</ul>`);
@@ -444,7 +444,7 @@ async function selectEra(id, zoomIn = true) {
   chip?.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
   $('#eraCard').innerHTML = `<div><h2>${esc(e.title)}</h2><p>${esc(fmtSpan(e.span))} · ${esc(e.tagline)}</p></div>${readButtons(e)}`;
   setSheetBottom();
-  setCart(e.title, `${COUNTRY[e.country].name} · ${fmtSpan(e.span)}`, (e.mapNote || `Borders c. ${fmtYear(snapNum(e.map))}`).split(' · ')[0], [['World', '']]);
+  setCart(e.title, fmtSpan(e.span), (e.mapNote || `Borders c. ${fmtYear(snapNum(e.map))}`).split(' · ')[0], [['World', ''], [COUNTRY[e.country].name, e.country]]);
   if (zoomIn) fitBox(e.focus || COUNTRY[e.country].bbox, 900);
   await drawPolities(`maps/sa/${e.map}.json`, e.map, { highlight: e.polities });
   await drawStates(!!e.states);
@@ -495,6 +495,8 @@ function drawPins(e) {
 
 async function enterWorld() {
   const was = state.mode;
+  const from = state.era && ERA[state.era];
+  if (from) { const i = IDX.snapshots.indexOf(from.map); if (i >= 0) { state.snap = i; $('#yr').value = i; } }
   state.mode = 'world'; state.country = null; state.era = null;
   $('#worldTime').hidden = false; $('#countryTime').hidden = true;
   gPins.selectAll('*').remove();
@@ -517,6 +519,9 @@ function setSheetBottom() {
 function setCart(t, sub, note = '', crumbs = null) {
   $('#cartT').textContent = t; $('#cartS').textContent = sub; $('#cartN').textContent = note || '';
   const c = crumbs || [];
+  document.documentElement.classList.toggle('deep', c.length > 0);
+  $('#backBtn').hidden = !c.length;
+  $('#backBtn').setAttribute('aria-label', 'Back to the world map');
   $('#crumbs').innerHTML = c.length ? c.map(([l, h]) => `<button data-go="${esc(h)}">${esc(l)}</button>`).join('<i>›</i>') + '<i>›</i>' : '<span>Itihasa</span>';
 }
 function openSheet(html) { $('#sheetBody').innerHTML = html; const s = $('#sheet'); s.scrollTop = 0; s.classList.add('open'); $('#toast').hidden = true; }
@@ -753,7 +758,7 @@ document.addEventListener('click', ev => {
   if (!b || b.disabled) return;
   if (b.dataset.themeSet) { store.set('theme', b.dataset.themeSet); applyTheme(); return; }
   if (b.dataset.nav) { nav(b.dataset.nav); return; }
-  if (b.dataset.go != null && b.closest('#crumbs')) { go(b.dataset.go); return; }
+  if (b.dataset.go != null && b.closest('#crumbs')) { if (state.mode === 'country' && b.dataset.go === state.country) { closeSheet(); fitBox(COUNTRY[state.country].bbox, 700); } else go(b.dataset.go); return; }
   if (b.dataset.f) { libFilter = b.dataset.f; renderLib(); return; }
   if (b.dataset.goto) { ev.preventDefault(); document.getElementById(b.dataset.goto)?.scrollIntoView({ behavior: 'smooth' }); return; }
   if (b.dataset.ch != null && cur) { ev.preventDefault(); cur.ch = +b.dataset.ch; store.set('ch:' + cur.e.id, cur.ch); renderBody(); $('#reader').scrollTop = 0; saveLast(); onReaderScroll(); return; }
@@ -775,12 +780,51 @@ function nav(where) {
   if ($('#reader').classList.contains('open')) { closeReader(); return; }
   go(state.mode === 'country' ? state.country : '');
 }
+function goBack() {
+  if ($('#sheet').classList.contains('open')) { closeSheet(); return; }
+  if (state.mode === 'country') go('');
+}
+$('#backBtn').onclick = goBack;
+
+// iOS Home Screen apps can leave the page shorter than the screen (often after the
+// keyboard has been up), which shows as an empty band under the tab bar. Measure it,
+// fold it into the safe-area padding, and nudge WebKit to re-measure after typing.
+const IOS = /iP(hone|od|ad)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const STANDALONE = navigator.standalone || matchMedia('(display-mode: standalone)').matches;
+let maxH = innerHeight;
+function measureGap() {
+  maxH = Math.max(maxH, innerHeight);
+  let gap = 0;
+  if (IOS && STANDALONE && /iPhone|iPod/.test(navigator.userAgent)) {
+    const portrait = innerHeight > innerWidth;
+    const full = portrait ? Math.max(screen.width, screen.height) : Math.min(screen.width, screen.height);
+    const g = full - innerHeight;
+    if (g > 4 && g < 100) gap = g;
+  }
+  document.documentElement.style.setProperty('--gap', gap + 'px');
+  setSheetBottom();
+}
+function nudgeViewport() {
+  if (!(IOS && STANDALONE)) return;
+  setTimeout(() => {
+    if (innerHeight >= maxH - 4) return;
+    const m = $('#map'), d = m.style.display;
+    m.style.display = 'none'; void m.offsetHeight; m.style.display = d;
+    setTimeout(measureGap, 60);
+  }, 150);
+}
+document.addEventListener('focusout', ev => { if (ev.target.matches('input')) nudgeViewport(); });
+addEventListener('resize', measureGap);
+visualViewport?.addEventListener('resize', measureGap);
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { nudgeViewport(); measureGap(); } });
+measureGap();
+
 $('#searchBtn').onclick = () => { if (location.hash === '#library') openLib(true); else { go('library'); setTimeout(() => $('#q').focus(), 350); } };
 $('#yr').addEventListener('input', ev => { state.snap = +ev.target.value; closeSheet(); showWorldYear(); });
 $('#toastNo').onclick = () => { $('#toast').hidden = true; };
 $('#toastGo').onclick = () => { $('#toast').hidden = true; nav('reading'); };
 addEventListener('keydown', ev => {
-  if (ev.key === 'Escape') { if ($('#reader').classList.contains('open')) closeReader(); else if ($('#lib').classList.contains('open')) go(state.country || ''); else closeSheet(); }
+  if (ev.key === 'Escape') { if ($('#reader').classList.contains('open')) closeReader(); else if ($('#lib').classList.contains('open')) go(state.country || ''); else goBack(); }
   if (state.mode === 'world' && !$('#reader').classList.contains('open') && !$('#lib').classList.contains('open') && (ev.key === 'ArrowLeft' || ev.key === 'ArrowRight') && document.activeElement !== $('#yr')) {
     state.snap = Math.max(0, Math.min(IDX.snapshots.length - 1, state.snap + (ev.key === 'ArrowRight' ? 1 : -1)));
     $('#yr').value = state.snap; showWorldYear();

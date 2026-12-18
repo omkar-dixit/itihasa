@@ -29,7 +29,8 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
-body{margin:0;background:var(--sea);color:var(--ink);font:16px/1.6 var(--serif);overflow:hidden;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
+html{background:light-dark(#f4ead0,#17130d)}
+body{margin:0;background:light-dark(#f4ead0,#17130d);color:var(--ink);font:16px/1.6 var(--serif);overflow:hidden;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
 button{font:inherit;color:inherit;cursor:pointer;-webkit-user-select:none;user-select:none}
 button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -82,7 +83,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 <svg class="compass" viewBox="-50 -50 100 100" aria-hidden="true"><g fill="none" stroke="#5a4628" stroke-width="1.2"><circle r="30"/><circle r="26" stroke-width=".6"/></g><g fill="#5a4628"><path d="M0-46 6-6 0 0-6-6Z"/><path d="M0 46 6 6 0 0-6 6Z" fill="#f4ead0" stroke="#5a4628"/><path d="M46 0 6 6 0 0 6-6Z" fill="#f4ead0" stroke="#5a4628"/><path d="M-46 0-6 6 0 0-6-6Z" fill="#f4ead0" stroke="#5a4628"/></g><text y="-34" x="0" text-anchor="middle" font-family="Cormorant,Georgia,serif" font-weight="700" font-size="12" fill="#3b2d18" dy="-14">N</text></svg>
 
 <style>
-.cart{position:fixed;z-index:5;left:calc(var(--sl) + 12px);top:calc(var(--st) + 10px);max-width:min(70vw,360px);padding:7px 14px 8px;background:#f4ead0f2;color:#3b2d18;border:1px solid #5a4628;box-shadow:inset 0 0 0 3px #f4ead0,inset 0 0 0 4px #5a462880,0 2px 10px #3b2d1822;text-align:left}
+.cart{position:fixed;z-index:5;left:calc(var(--sl) + 12px);top:calc(var(--st) + 10px);max-width:min(calc(100vw - var(--sl) - var(--sr) - 84px),380px);padding:7px 14px 8px;background:#f4ead0f2;color:#3b2d18;border:1px solid #5a4628;box-shadow:inset 0 0 0 3px #f4ead0,inset 0 0 0 4px #5a462880,0 2px 10px #3b2d1822;text-align:left}
 .crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:2px 4px;font:600 13px/1.2 var(--serif);color:#6b5636;margin:0 0 2px}
 .crumbs button{background:none;border:0;padding:4px 2px;margin:-4px 0;min-height:28px;color:#7a2418;font:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#7a241855}
 .crumbs i{font-style:normal;opacity:.6}
@@ -91,13 +92,20 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 .cart small{display:block;font:italic 500 13px/1.2 var(--display);color:#7a6440}
 .topbtn{position:fixed;z-index:5;top:calc(var(--st) + 10px);right:calc(var(--sr) + 12px);width:48px;height:48px;border-radius:4px;border:1px solid #5a4628;background:#f4ead0f2;color:#3b2d18;display:grid;place-items:center;box-shadow:0 2px 10px #3b2d1822}
 .topbtn svg{width:22px;height:22px}
+.backbtn{right:auto;left:calc(var(--sl) + 12px);color:#7a2418}
+.backbtn svg{width:26px;height:26px}
+.backbtn[hidden]{display:none}
+html.deep .cart{left:calc(var(--sl) + 68px);max-width:min(calc(100vw - var(--sl) - var(--sr) - 140px),380px)}
+.crumbs b{font:inherit;color:#3b2d18;text-decoration:none}
 </style>
 <nav class="cart" id="cart" aria-label="Where you are"><div class="crumbs" id="crumbs"></div><b id="cartT">The World</b><span id="cartS"></span><small id="cartN"></small></nav>
+<button class="topbtn backbtn" id="backBtn" hidden aria-label="Back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m14.5 5-7 7 7 7"/></svg></button>
 <button class="topbtn" id="searchBtn" aria-label="Search the library"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button>
 
 <style>
-:root{--tabH:calc(58px + var(--sb))}
-.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:15;height:var(--tabH);padding:0 calc(var(--sr) + 8px) var(--sb) calc(var(--sl) + 8px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:light-dark(#f4ead0,#17130d);border-top:1px solid light-dark(#5a4628,#4a3d2a)}
+:root{--sbx:max(0px,calc(var(--sb) - var(--gap,0px)));--tabH:calc(58px + var(--sbx))}
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:15;height:var(--tabH);padding:0 calc(var(--sr) + 8px) var(--sbx) calc(var(--sl) + 8px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:light-dark(#f4ead0,#17130d);border-top:1px solid light-dark(#5a4628,#4a3d2a)}
+.tabbar::after{content:'';position:absolute;left:0;right:0;top:100%;height:240px;background:inherit;pointer-events:none}
 .tabbar button{background:none;border:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font:600 12px var(--serif);color:light-dark(#6b5636,#a89b84);min-height:48px}
 .tabbar svg{width:24px;height:24px}
 .tabbar button.on{color:light-dark(#7a2418,#e9b39a)}
