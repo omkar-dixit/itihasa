@@ -65,11 +65,9 @@ It was not lost. We were living there. But nobody asked us.
 
 ## Now
 
-Later, a train was built along the river, and then a road up the mountain, in zigzags, and a hotel. Now, thousands of people come every day, from every country, in buses, with cameras. The government says it is a wonder of the world. They took our farms away to make it a park. The tourists stand where my father planted maize.
+I am an old man now. A train runs along the river below, and a road climbs up the mountain in zigzags, and there is a hotel at the top. Every day the tourists come, from every country, with cameras. The government says it is one of the wonders of the world. They took our farms to make it a park. The tourists stand where my father planted maize.
 
-The bones and pots came back from Yale, some of them, after a hundred years, after the government of Peru sued the university. Most historians now think Machu Picchu was not Vilcabamba at all, but a country estate of the Inca emperor Pachacuti, built around 1450, and abandoned after the Spanish came, though they never found it. The professor had found Vilcabamba too, that same summer, at Espíritu Pampa, in the forest, and did not realise it.
-
-He was looking for one city and found another. I was the guide.
+The professors say now that it was not Vilcabamba after all, but a palace of a great Inca king, a place for him to rest and pray. And that the professor found the real Vilcabamba too, that same summer, far away in the forest, and did not know it. He was looking for one city and found another. I was the guide.
 
 # Really
 

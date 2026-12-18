@@ -29,3 +29,42 @@ In the cloud forests of the north-eastern Andes, the Chachapoyas people built Ku
 # Debate
 
 Was Wari really an empire? Some archaeologists argue that the Wari administrative centres, roads and imposed architecture show a centralised imperial state like the later Inca. Others think Wari influence spread more through religion, trade and alliances than direct rule, and that the centres were few and scattered. The question matters for understanding where the Inca learned to govern.
+
+# Story
+
+title: The water cut off
+narrator: Told by **Fanquisñique**, an imagined goldsmith of 30 in the Chimú capital of Chan Chan, on Peru's north coast, around 1470, when the Inca conquered it. The events are drawn from Spanish chronicles and archaeology; Fanquisñique is invented.
+
+## The city of mud
+
+Chan Chan is the largest city in all the lands of the sun, built of mud: adobe bricks, millions of them, dried in the sun, which never rains on. Ten great walled compounds, each as big as a town, with walls three times as high as a man, decorated with friezes of fish and pelicans and waves and nets, all carved in the mud. Each compound belongs to a king. When a king dies, he is buried in his compound, on a burial platform, with his women and his treasures and his servants, and his compound is kept as his forever, with servants to care for his mummy and his possessions. The next king must build a new one.
+
+The king, the Ciquic, Minchançaman, lives in the newest compound. We, the craftsmen, live outside the walls, in the barrios of cane and mud, thousands of us: weavers, potters, woodcarvers, and metalworkers.
+
+## The gold
+
+I make things of gold and silver for the king and the lords. Beakers with faces. Ear spools as big as my palm, inlaid with turquoise and shell. Crowns with feathers of gold. Funeral masks, painted red. Little figures. I hammer the gold into thin sheets and shape it, and join the pieces with tiny tabs and solder, and colour the copper alloys so that they look like pure gold on the surface. My father taught me, and his father taught him. The Chimú are the best goldsmiths in the world.
+
+## The canals
+
+Our kingdom stretches along the coast for hundreds of miles, from the north to the south, valley after valley. Every valley has rivers from the mountains, and canals, which our kings have built, to water the desert. The greatest canal of all, the La Cumbre, runs fifty miles, from the Chicama valley to the fields around Chan Chan, across the hills. Without it, the city could not live.
+
+## The Inca
+
+For years we had heard about the Inca, in the mountains to the south, who were swallowing kingdoms one after another. Their young prince, Topa Inca, son of the great Pachacuti, came north through the highlands with an enormous army, conquering as he went. Our king was proud. He had armies too. The Chimú had ruled the coast for centuries. He would not bow to mountain people who wore llama wool.
+
+The Inca did not attack Chan Chan. They went up into the mountains, above our valleys, where the rivers begin. And they cut the canals. They turned the water away.
+
+The fields dried. The maize withered. The wells in the city sank. The water in the great walk-in wells in the compounds went down step by step. People were thirsty. And then, the Inca sent messengers to say: submit, and the water will come back.
+
+## The surrender
+
+Minchançaman submitted. The Inca came into Chan Chan. They did not destroy it. They did not kill the people. But they took the king away to Cusco, in the mountains, to live at the Inca court, as an honoured prisoner, and they married him to an Inca lady. His son was allowed to rule here, under an Inca governor.
+
+And they took the treasure. Everything in the royal compounds: the gold, the silver, the textiles, the featherwork. And they took us. The best of the craftsmen, the goldsmiths, the weavers, were sent to Cusco to work for the Inca. Hundreds of us, with our families. I am leaving next month.
+
+They say that in Cusco there is a temple of the sun whose walls are covered in sheets of gold, and a garden where everything, the maize, the llamas, the birds, the shepherds, is made of gold and silver. Who do they think made those things? Now it will be us.
+
+# Really
+
+Chan Chan, capital of the Chimú kingdom (about 900–1470), was the largest adobe city in the Americas, with about ten walled royal compounds (*ciudadelas*) decorated with friezes of fish, birds and waves, each containing a burial platform for its king; the kingdom's canals included the La Cumbre canal from the Chicama valley. Chimú metalworkers were renowned. Around 1470 the Inca prince Topa Inca Yupanqui conquered the Chimú; according to later sources, the Inca cut off irrigation water, and King Minchançaman was taken to Cusco, while many Chimú artisans, especially metalworkers, were moved there. Spanish chroniclers describe the gold-covered walls of the Coricancha and its golden garden. Fanquisñique is invented.

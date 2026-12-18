@@ -27,3 +27,46 @@ On the southern coast, in the Paracas peninsula, the Paracas culture, from about
 # Debate
 
 Can a civilisation arise without war? The excavators of Caral argued that it shows that the first complex society in the Americas grew from trade and religion, not warfare and conquest, challenging theories that link the origins of states to violence. Others warn that the absence of evidence for war does not mean there was none, and that monumental building still required considerable organisation and perhaps coercion.
+
+# Story
+
+title: The roar under the temple
+narrator: Told by **Waman**, an imagined pilgrim of 18 from a fishing village on the north coast of Peru, who travels to the temple of Chavín de Huántar in the high Andes, around 500 BCE. The people of Chavín left no writing, so names, words and beliefs here are imagined from archaeology.
+
+## The journey
+
+My village sits on the edge of the sea, where the cold current brings anchovies so thick that the water boils with them. Our elders said that the sea had turned warm two years in a row, the fish had gone, and the rains had come to the desert and washed away our fields. The god was angry. Someone must go to the great temple in the mountains, where the god speaks, and bring offerings, and ask.
+
+I was chosen to carry the offerings with my uncle: dried fish, salt, a necklace of red spondylus shells from the warm sea in the north, which the god loves more than anything, and the finest cotton cloth my mother had woven. We walked for twenty days, up from the desert, through the river valleys, up into the cold, over passes so high that I could not breathe and my head pounded, and down into a deep valley where two rivers meet.
+
+## The temple
+
+The temple of Chavín is made of stone, grey and white and black, cut so square and so fitted that it looks like it grew there. Around the walls, high up, there are heads of stone, sticking out of the wall on tenons, staring down: men, and men becoming jaguars, with fangs, and snot running from their noses, and eyes bulging. The priests told us that these were the priests themselves, changing into the god's creatures when they drink the sacred brew.
+
+There is a sunken square plaza, and a round one, and stairs going up to the temple, and a great gate with a black stone column and a white one.
+
+## The night
+
+We waited outside for three days, fasting. On the third night, the priests came for us. They gave us a drink made from the San Pedro cactus, bitter and green. Then they led us through a narrow door into the temple, into the dark.
+
+Inside, the temple is not a building. It is a maze. Narrow passages of stone, so narrow your shoulders touch both sides, turning left and right and up and down, in complete darkness, except where a little light falls through a shaft from the roof. Cold air flows through holes. And then I heard it: a roar, under my feet, inside the walls, like a jaguar, like thunder, like the sea in a storm, coming from everywhere and nowhere. I fell to my knees. My uncle held my arm. The priests said it was the god's voice. I know now, I think, that it was water, running through channels under the temple, and the priests blowing their conch shells in the passages. But at the time, I knew nothing except terror.
+
+## The Lanzón
+
+We came to a place where two passages cross, and there, in the dim light of a single shaft from above, was the god.
+
+He stands in the stone itself, a great blade of white granite, taller than three men, rising from floor to ceiling, through the roof, like a knife, or like the shaft of a foot plough. On it, the god is carved: a being with a snarling mouth and fangs, with snakes for hair, with claws, his right hand raised and his left hand lowered, looking at us with round eyes, smiling a terrible smile. He is the one who holds up the sky and holds down the earth.
+
+A priest, in a cloak and a gold mask, stood above, at a hole in the ceiling, beside the top of the stone, where he could speak to the god and the god could speak through him. We laid our offerings at its feet. My uncle asked our question: what must our village do to make the sea cold again?
+
+## The answer
+
+The priest's voice came down from the ceiling, through the stone. I will not tell what it said. It is for the village. But it was an answer.
+
+We walked home, twenty days, down to the sea. The next year, the sea grew cold again, and the anchovies came back, as thick as before. The elders said the god had heard. My uncle said that the sea always grows cold again in the end. Both of them were right, I think.
+
+I have the god's face carved on a bone pin I bought from a man at the temple. I keep it under my pillow.
+
+# Really
+
+Chavín de Huántar, at about 3,150 metres where the Mosna and Huachecsa rivers meet, was a major religious centre around 900–200 BCE. Its temple contains narrow stone galleries, ventilation shafts and drainage canals that may have produced roaring sounds, and in the central gallery stands the Lanzón, a 4.5-metre granite monolith carved with a fanged deity with snake hair, one hand raised and one lowered, reached from above through an opening; conch-shell trumpets (*pututus*) were found in a gallery. Tenon heads on the outer walls show humans transforming into fanged creatures with mucus streaming from the nose, linked to the use of San Pedro cactus. Spondylus shells from Ecuador were prized offerings. El Niño events periodically disrupted the coastal fisheries. Waman and his journey are imagined.
