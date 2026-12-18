@@ -33,3 +33,40 @@ In 1180 the Minamoto rose again, led by Minamoto no Yoritomo, who had been spare
 # Debate
 
 Was Heian Japan a 'Chinese' or a 'Japanese' civilisation? In the ninth century, the court stopped sending official embassies to Tang China, in 894. Older historians saw this as the start of a distinctive national culture, *kokufū bunka*, expressed in kana and Japanese styles of painting and architecture. Historians now stress that trade and contact with China continued through merchants and monks, and that Chinese learning remained prestigious, so Heian culture was a blend.
+
+# Story
+
+title: The lady who wrote Genji
+narrator: Told by **Kodayū**, an imagined young lady-in-waiting to Empress Shōshi at the imperial palace in Heian-kyō, aged 17, around 1008–1010. The events and people around her are real, drawn partly from Murasaki Shikibu's diary; Kodayū is invented.
+
+## The empress's ladies
+
+The empress Shōshi is the daughter of the great minister Fujiwara no Michinaga, who rules the court. She is twenty years old. To make her court the most brilliant in the capital, her father has filled it with clever women, writers and poets. The rival court, of the late empress Teishi, had Sei Shōnagon, who wrote *The Pillow Book*, the cleverest and sharpest woman of her day. So Michinaga brought Murasaki.
+
+Her real name is not Murasaki. We do not use our real names at court. She is called Tō Shikibu, from her father's office, and people call her Murasaki after the heroine of her tale. She is a widow, about thirty, with a little daughter. She is quiet, shy, and she pretends that she does not know Chinese, because it is not ladylike for a woman to know Chinese. But she does. She learned it as a child by listening to her brother's lessons, and her father said it was a pity she was not born a boy.
+
+## The tale
+
+She is writing a tale. Everyone at court is reading it, as she writes it, chapter by chapter. It is about a prince, Genji, the Shining Prince, son of an emperor and a lady of low rank, so beautiful and so talented that everyone loves him, and about all the women he loves: the lady Fujitsubo, his father's consort, whom he should not love; the girl Murasaki, whom he brings up and makes his wife; the lady of the evening faces, who dies in a ruined house, killed by a jealous spirit; the lady Rokujō, whose jealous spirit leaves her body without her knowing. It is about love, and about how everything passes, and how beauty is sad because it does not last.
+
+When a new chapter is finished, we copy it out, and it goes around the court, and people argue about it for weeks. Even the emperor has read it. He said that the author must have read the Chronicles of Japan, because she knows so much history. After that, some of the ladies called her 'Lady Chronicles' to mock her, because she knew too much.
+
+## The book
+
+In the autumn of 1008, the empress gave birth to a son, a prince, Michinaga's grandson. Everyone was happy. Michinaga was drunk for days. When the empress returned to the palace, she wanted to bring a gift for the emperor: a beautiful copy of the tale. So all of us in her service made it. We chose the paper, in different colours, and sent it out to the best calligraphers to copy the chapters, and bound them together. Murasaki sat with the empress, sorting the pages. Michinaga came in and grumbled that the empress was spending too much on paper and ink. Then he went into Murasaki's room and stole her draft of some chapters, to give to his second daughter.
+
+## Her diary
+
+Murasaki also keeps a diary. Sometimes she lets me read it. She writes about the court ceremonies, the clothes, the colours of the layers of the ladies' sleeves showing under the screens, the snow on the garden, the drunken men at the banquets. And she writes things that I would not dare to say. About Sei Shōnagon, whom she has never met, she writes that she is dreadfully conceited, that she scatters Chinese characters about, and that people who try so hard to be different will come to a bad end.
+
+About herself, she writes that she is lonely, that she feels out of place at court, that she does not belong anywhere. When she looks at the waterbirds on the lake, playing, she thinks that they seem to be happy, but that they too must be suffering in their own way.
+
+## Afterwards
+
+She is still writing the tale. Genji has died now, and the story has moved to his son and grandson, to a village called Uji, by the river, where the mist rises, and there are two sisters, and a girl who throws herself into the river. It is darker than before. Nobody knows how it will end. Perhaps it does not end.
+
+I asked her once why she writes. She said: because there are things in the world, good and bad, that she cannot keep inside her heart, and wants to pass on to others. And because the histories tell only one part of what happens. The tales tell the rest.
+
+# Really
+
+Murasaki Shikibu, a widow and the daughter of a scholar, served Empress Shōshi, daughter of Fujiwara no Michinaga, from about 1005–06, and wrote *The Tale of Genji*, which circulated at court as she wrote it. Her diary describes the birth of Shōshi's son in 1008, the making of a fine copy of the tale for the emperor, Michinaga taking her drafts, the emperor's remark about the *Chronicles of Japan* that led to the nickname 'Lady Chronicles', her concealment of her Chinese learning, her harsh judgement of Sei Shōnagon and her loneliness, including the image of the waterbirds. The defence of fiction comes from the 'Fireflies' chapter of *Genji*. Kodayū is invented.

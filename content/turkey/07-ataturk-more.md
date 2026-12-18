@@ -41,7 +41,7 @@ My father taught me to read the old way, in the Arabic letters, from the Quran a
 
 ## Sarayburnu
 
-In August 1928, the President, Gazi Mustafa Kemal Pasha, spoke at a festival in the park at Sarayburnu, in Istanbul, at night. He held up a paper, and spoke about the new Turkish letters, which a commission of scholars had prepared. Latin letters, like the Europeans', but changed for Turkish, with ç and ş and ğ and ı and ö and ü, so that every sound has one letter and every letter one sound. He said that our rich and harmonious language would be able to express itself with new Turkish letters, and that we must free ourselves from incomprehensible signs that for centuries had held our minds in an iron vice.
+In August 1928, the President, Gazi Mustafa Kemal Pasha, spoke at a festival in the park at Sarayburnu, in Istanbul, at night. He held up a paper, and spoke about the new Turkish letters, which a commission of scholars had prepared. Latin letters, like the Europeans', but changed for Turkish, with ç and ş and ğ and ı and ö and ü, so that every sound has one letter and every letter one sound. He said that our beautiful language deserved letters that fitted it, and that for centuries the old script had been like a cage around our minds, which we must now break open.
 
 From the first of November, the new letters would be used everywhere: newspapers, books, signs, government papers. From the new year, nothing could be printed in the old letters.
 
