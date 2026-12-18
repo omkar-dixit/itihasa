@@ -25,3 +25,50 @@ At home, dissent was crushed. Criticising the war became a crime. The opposition
 # Debate
 
 Why did Russia not become a democracy after 1991? Some blame the chaos and poverty of the 1990s, which discredited democracy and liberal reform in Russians' eyes. Others point to Russia's long history of autocracy, the weakness of its institutions and civil society, the dependence on oil and gas, or the West's handling of Russia, especially NATO's expansion, which Russian leaders saw as a threat. Others stress the choices of individual leaders, above all Putin.
+
+# Story
+
+title: Three days in August
+narrator: Told by **Natasha Belova**, an imagined schoolteacher of 28 in Moscow, from 19 to 22 August 1991, during the attempted coup against Mikhail Gorbachev. The events and people around her are real; Natasha is invented.
+
+## Swan Lake
+
+On Monday 19 August 1991, I woke up and turned on the television, and there was ballet. *Swan Lake*. On every channel. Just ballet, over and over, and then a man reading an announcement. Mikhail Gorbachev, the President of the Soviet Union, was ill, it said, at his dacha in the Crimea, and unable to perform his duties. A State Committee for the State of Emergency had taken power: the vice-president, Yanayev, the head of the KGB, Kryuchkov, the defence minister, the interior minister, the prime minister. Strikes and demonstrations were banned. Newspapers were closed.
+
+My mother, who remembers Stalin, said: it is starting again.
+
+Out of the window, I saw tanks. Tanks in Moscow, on the boulevards, in the rain, with young soldiers sitting on them, looking lost.
+
+## Gorbachev's Russia
+
+For six years, things had been changing. Gorbachev had brought glasnost, openness: newspapers printed things nobody had dared to print for seventy years, about the purges and the camps and the famine and Chernobyl. People could say what they thought. We read Solzhenitsyn, openly, on the metro. The Berlin Wall fell. Elections were held, real ones, with more than one candidate. In June, Russia elected its own president, Boris Yeltsin, a big, loud man from the Urals who had quarrelled with Gorbachev and the Party.
+
+But the shops were empty. There was no sugar, no soap, no meat. Queues for everything. The Baltic republics wanted independence. People were angry and frightened. The hardliners in the Party, the army and the KGB thought the country was falling apart, and that Gorbachev was to blame. The next day, Gorbachev was going to sign a new treaty, giving the republics more power. That is why they moved now.
+
+## The White House
+
+I went to the White House, the Russian parliament building, by the river, where Yeltsin was. Thousands of people were already there. Then tens of thousands. We built barricades around it: trolleybuses, buses, concrete blocks, iron bars, park benches, anything.
+
+At about noon, Yeltsin came out of the building and climbed onto a tank, a T-72 of the Taman division, whose crew had come over to our side. He stood on it, with a paper in his hand, and read an appeal to the citizens of Russia: that this was a reactionary, anti-constitutional coup, and that he called on everyone to resist, and for a general strike. A photographer took a picture. It went around the world.
+
+## The night
+
+On Tuesday night, everyone said that the attack would come. The KGB's special forces, the Alpha group, would storm the building. We stood around the White House in the rain, a human chain, arm in arm, thousands of us, all night. Priests walked among us. Old women brought sandwiches and tea. A famous cellist, Rostropovich, flew in from Paris and sat inside the building with a Kalashnikov on his knees. Someone had a radio tuned to the BBC and Radio Liberty, and we listened to the news about ourselves.
+
+Just after midnight, in the tunnel on the Garden Ring, a column of armoured vehicles came through, and young men tried to stop them, and threw tarpaulins over their viewing slits, and the vehicles crashed around blindly. Three young men were killed: Dmitry Komar, Vladimir Usov and Ilya Krichevsky. An Afghan war veteran, an architect, a construction worker. One was Jewish; the priest and the rabbi buried them together.
+
+The attack on the White House never came. The commanders of Alpha refused. The soldiers would not fire on the people.
+
+## Wednesday
+
+On Wednesday, it was over. The plotters lost their nerve. Some fled to the Crimea to beg Gorbachev's forgiveness. The interior minister shot himself. On Thursday, Gorbachev flew back to Moscow, pale, in a cardigan. He did not understand, at first, that everything had changed.
+
+That evening, crowds gathered in front of the KGB headquarters on Lubyanka Square, and pulled down the statue of Feliks Dzerzhinsky, the founder of the Cheka, the secret police, with a crane. I watched it swing in the air, an iron man in a long coat, hanging by his neck.
+
+By December, the Soviet Union no longer existed. Gorbachev resigned on Christmas Day. The red flag came down over the Kremlin.
+
+We were so happy. We thought we had won freedom forever. I think about those three nights, and the young men in the tunnel, and I wonder what they would think now.
+
+# Really
+
+On 19 August 1991 hardliners including Vice-President Gennady Yanayev and KGB chief Vladimir Kryuchkov declared a State Committee on the State of Emergency, claiming Gorbachev was ill while he was held at his Crimean dacha, on the eve of a new Union Treaty; state television showed *Swan Lake*, and tanks entered Moscow. Boris Yeltsin, elected Russian president in June, read an appeal from a tank outside the White House, which crowds defended with barricades; Mstislav Rostropovich joined the defenders. In the early hours of 21 August, three young men, Dmitry Komar, Vladimir Usov and Ilya Krichevsky, were killed in a tunnel on the Garden Ring. The Alpha unit refused to storm the building, the coup collapsed, Interior Minister Boris Pugo shot himself, the Dzerzhinsky statue was removed on 22 August, and the USSR dissolved in December 1991. Natasha is invented.

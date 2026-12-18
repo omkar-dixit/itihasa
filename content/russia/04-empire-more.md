@@ -35,3 +35,48 @@ Defeat by Japan in 1904–05 led to revolution. On 'Bloody Sunday', 22 January 1
 # Debate
 
 Was the Russian Empire doomed to revolution? Some historians argue that by 1914 Russia was modernising fast, with booming industry, a growing middle class and a parliament, and that only the strain of the First World War brought it down. Others argue that the autocracy's refusal to share power, the poverty and land hunger of the peasants, the harsh conditions of workers and the grievances of the empire's many nationalities made a violent upheaval very likely, war or no war.
+
+# Story
+
+title: The manifesto
+narrator: Told by **Praskovya**, an imagined serf woman of 35 on an estate in Tula province, south of Moscow, in March 1861, when the manifesto freeing the serfs was read in the village church. The events and people around her are real; Praskovya is invented.
+
+## Souls
+
+We belong to the barin, the landowner, Nikolai Petrovich. Not the land: us. Our village, and two others, with the land around them, and the people on it: four hundred and twelve souls, they say, counting only the men. In Russia, a landowner's wealth is counted in souls. He can sell us, with the land or without it. He can send our sons to the army for twenty-five years. He can have us flogged. He can take our girls into the big house. He decides who marries whom.
+
+We work three days a week in his fields, the *barshchina*, and three days in our own. On the seventh, we rest and go to church. My husband, Fedot, was flogged last year because the barin's steward said he had stolen hay. He had not. Nobody asked.
+
+My grandmother told me that when she was a girl, the old barin lost her brother at cards, to a neighbour.
+
+## The rumours
+
+For years, there were rumours. The tsar wants to free the serfs. The tsar, Alexander, the son of the old tsar Nicholas, who lost the war against the English and the French in the Crimea. People said that he had told the nobles in Moscow that it was better to abolish serfdom from above than to wait until it abolished itself from below. People remembered Pugachev, and the burning manors. In some villages, the peasants refused to work, waiting. Soldiers were sent.
+
+The barin did not talk about it. But he was drinking more, and shouting at the steward.
+
+## The church
+
+The manifesto was signed in St Petersburg on 19 February, but it was not read to us until March, because they were afraid. Soldiers were brought to some towns, in case of riots. On the first Sunday of Lent, in our church, after the liturgy, the priest, Father Ioann, stood in front of the iconostasis with a long paper and began to read it.
+
+It was very long, and the words were difficult, church words and government words, and he read it fast, in a monotone. 'By the grace of God, We, Alexander the Second, Emperor and Autocrat of All the Russias...' Most of us did not understand most of it. But we understood one word, which came again and again. *Volya*. Freedom.
+
+Women were crying. Old men were crossing themselves. Then people started asking questions. What does it mean? Are we free now? Today? Is the land ours?
+
+## The small print
+
+Father Ioann did not know either. It took weeks for the clerk from the district to explain.
+
+We are free, he said. Personally free: the barin cannot sell us or flog us or make us marry. But not yet. For two years, nothing changes; we must still work for him, while the land is divided. Then we will get land, our own plots around our houses, and some fields. But not all the fields we work now. The barin keeps the best. And the land is not a gift. We must pay for it. The government will pay the barin now, and we will pay the government back, every year, for forty-nine years. And we cannot leave the village, because the village, the *mir*, the commune, will be responsible for the payments, all together.
+
+Fedot said: so we are free, but the land is still his, and we must pay for our own fields, and we cannot go anywhere. That is a strange kind of freedom.
+
+## Afterwards
+
+In some villages, the peasants did not believe it. They said that the nobles had hidden the true manifesto, the real one, in which the tsar gave all the land to the peasants, and that the one being read was a forgery. In Bezdna, in Kazan province, thousands gathered around a peasant who claimed to have found the real freedom in the text. The soldiers fired on them. Dozens were killed.
+
+Here, it was quiet. Fedot and I will pay for our fields until 1910. I will not live that long. But my daughter will marry whom she chooses. And nobody will flog my son. That is something. That is a great deal.
+
+# Really
+
+Alexander II, after defeat in the Crimean War, told Moscow nobles in 1856 that it was better to abolish serfdom from above than to wait for it to abolish itself from below. The Emancipation Manifesto, signed on 19 February (3 March new style) 1861, was read in churches in March, in difficult official language. Serfs gained personal freedom, but a two-year transition followed, landowners kept much land, and peasants had to make redemption payments to the state over 49 years, with land held collectively by the village commune (*mir*). Disappointment and rumours of a 'true' manifesto led to unrest; at Bezdna in Kazan province in April 1861 troops fired on peasants, killing dozens or more. Praskovya is invented.

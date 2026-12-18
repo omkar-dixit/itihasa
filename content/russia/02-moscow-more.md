@@ -31,3 +31,44 @@ Muscovy was very different from Western Europe. The grand prince was an autocrat
 # Debate
 
 How much did the Mongols shape Russia? Some historians, and the 'Eurasianist' thinkers of the 1920s, argued that Muscovy inherited much from the Mongols: autocratic rule, the postal relay system, taxation, the census, military organisation and even words such as *dengi*, money. Others argue that Byzantine Orthodoxy and local traditions were more important, and that the 'Tatar yoke' was largely a later myth used to explain Russia's differences from Western Europe.
+
+# Story
+
+title: The three angels
+narrator: Told by **Foma**, an imagined young monk and apprentice icon painter at the Trinity Monastery of St Sergius, north of Moscow, aged 19, in the 1420s, when Andrei Rublev painted the icon of the Trinity. The events and people around him are real, though little is known of Rublev's life; Foma is invented.
+
+## The monastery
+
+The monastery stands in the forest, on a hill, three days' walk north of Moscow. It was founded by the holy Sergius, who came here as a young man, alone, to live in the woods, and built a little wooden church to the Holy Trinity, and lived on bread and water, and the bears came and he fed them. Other monks came to live with him. He taught them to live together, owning nothing, working with their hands, praying.
+
+People came from everywhere to ask his advice. Before the great battle against the Tatars at Kulikovo Field, in 1380, Grand Prince Dmitry came here to ask for his blessing, and Sergius blessed him, and sent two of his monks, Peresvet and Oslyabya, to fight with him. Peresvet rode out alone before the battle and fought the Tatar champion, and they killed each other. Then the Russians won. It was the first time anyone had beaten the Tatars in a great battle. Moscow was burned by the Tatars again two years later. But people still say that Kulikovo was the beginning.
+
+Sergius died in 1392. Then, in 1408, the Tatars came again, under the emir Edigu, and burned the monastery. The abbot, Nikon, built it again, in stone this time, with a church over the tomb of Sergius, whose body was found whole and uncorrupted.
+
+## The painters
+
+To paint the new church, Abbot Nikon called two painters from Moscow, monks of the Andronikov monastery: Daniil Chorny and Andrei Rublev. Daniil is the elder. Andrei is quiet, and grey-haired now, and he does not talk much. Years ago, he worked with the great Greek master Theophanes, who came from Constantinople, on the churches of the Kremlin. Theophanes, they say, painted from memory, without looking at models, wildly, quickly, talking all the time, with figures that burn like fire. Andrei is the opposite. He paints slowly, and his figures are calm.
+
+I grind the colours for them: lapis for blue, from far away, more precious than gold; cinnabar for red; ochre; green earth. Mixed with egg yolk and water. I prepare the boards, with linen glued on and layers of gesso, chalk and glue, polished smooth as ivory. They say that Andrei and Daniil, on feast days, when they were not painting, would sit and look at the icons of the old masters for hours, in silence, filling themselves with joy.
+
+## The icon
+
+The abbot asked Andrei for an icon of the Holy Trinity, for the church, in memory of Sergius. The usual way to paint it is the story of Abraham, from the book of Genesis: three angels come to visit Abraham and Sarah at the oak of Mamre, and the old couple serve them a meal, and Abraham kills a calf, and the servant cooks, and there is a big table with food, and the house, and the tree.
+
+Andrei did not paint it like that. He left out Abraham and Sarah, and the servant, and the calf, and the food. Only the three angels, sitting around a table, with a single cup on it. In the background, very small, a house, a tree, a mountain. The angels are alike, but not the same. Their heads lean towards each other. They are silent. The one on the left sits upright; the other two bow their heads towards him. Their bodies make a circle, and the circle goes round and round, and there is space in front of the table, at the front, an empty place, as if for whoever is looking.
+
+And the blue. The blues of their robes, light and deep, like the sky in May in the north, when the snow is gone.
+
+## What it means
+
+The monks argue about which angel is the Father, which the Son, which the Spirit. Andrei will not say. Abbot Nikon said that Sergius taught that by looking at the Holy Trinity, we should overcome the hateful divisions of this world. In a land where the princes fight each other, and the Tatars burn our towns, and brother betrays brother, Andrei painted three persons who are one, in love, in silence, without fighting.
+
+I asked him once how he did it. He said that he did not do it. He fasted and prayed, and then he painted what he saw.
+
+## Afterwards
+
+Andrei died a few years later, in Moscow, at the Andronikov monastery, of a fever, and was buried there. Hardly anybody wrote anything down about him; he was a monk, and monks are not supposed to be remembered. But the icon is in the church, beside the tomb of Sergius. Pilgrims come and kneel before it. I have seen hard men, soldiers and merchants, stand in front of it and weep without knowing why.
+
+# Really
+
+Sergius of Radonezh founded the Trinity Monastery north of Moscow in the fourteenth century; tradition says he blessed Dmitry Donskoy before Kulikovo in 1380 and sent the monks Peresvet and Oslyabya, and that Peresvet died in single combat with a Tatar champion. The monastery was burned by Edigu in 1408 and rebuilt in stone by Abbot Nikon, who commissioned Andrei Rublev and Daniil Chorny to paint the Trinity Cathedral in the 1420s. Rublev's *Trinity* icon depicts the three angels of Genesis 18 without Abraham and Sarah, around a table with a single cup, in luminous blues; tradition links it to Nikon's wish to honour Sergius. Rublev had worked with Theophanes the Greek, and an early source says he and Daniil spent feast days contemplating icons. He died around 1430 at the Andronikov Monastery. Little is known of his life. Foma is invented.
