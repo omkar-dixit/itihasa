@@ -29,3 +29,42 @@ In 1992 Milan magistrates began the *Mani pulite*, 'clean hands', investigation 
 # Debate
 
 Why has Italy's economy struggled since the 1990s? Economists point to low productivity growth, many small family firms, rigid labour markets, slow courts, bureaucracy, the north-south divide, an ageing population and the loss of the ability to devalue the currency after joining the euro. Others argue that Italy remains one of the world's largest manufacturing economies, with world-leading firms in machinery, fashion and food, and that its problems lie mostly in politics and public administration.
+
+# Story
+
+title: The first vote
+narrator: Told by **Assunta Ferraro**, an imagined farmer's wife of 41 from a village near Salerno, in the south of Italy, on 2 June 1946, the day Italian women voted in a national election for the first time. The events are real; Assunta is invented.
+
+## The certificate
+
+The certificate came in May, with my name on it, my own name, Ferraro Assunta, and my date of birth, and the number of my polling station, in the elementary school. My husband read it to me, because I read slowly. Then I read it again myself. It said I was an *elettrice*, a voter.
+
+My mother never voted. My grandmother never voted. Men in Italy have voted since my father's time, and all men since the war of 1915, but women, never. In the spring there were local elections, and women voted for the first time, in some places. But this was different. This was for all of Italy, and for two things: to choose the people who will write the new constitution, and to choose between the king and the republic.
+
+## The war
+
+The war passed through here three years ago. The Americans and British landed at Salerno in September 1943, on the beaches below our village, and the Germans fought them in the hills for weeks. Our house was hit by a shell. We lived in a cave with the goats. My eldest son, Pasquale, was taken by the Germans to dig trenches, and came back. My nephew did not come back from Russia, where Mussolini sent him.
+
+So when they say the king, I think: the king who let Mussolini come to power in 1922, and signed his racial laws, and his war, and then ran away from Rome in the night in 1943 and left the army without orders. My husband thinks the same. But my mother-in-law loves the king. She has his picture over her bed. And the priest said in his sermon that we should vote for the party that defends the Church, and against the communists, and that the monarchy is the guarantee of order. Here in the south, most people are for the king.
+
+## The queue
+
+On the morning of 2 June it was hot. I put on my black Sunday dress and my good shoes. I did not wear lipstick, because they said in the newspaper that women should not wear lipstick to vote, because they have to lick the envelope to seal the ballot, and the lipstick would leave a mark, and the vote would be spoiled.
+
+At the school there was a long line, and half of it was women. Old women in black with their rosaries. Young women with babies. Peasant women from the hills, who had walked for hours. Some of the men made jokes. We ignored them. Everyone was quiet and serious, as if it was church.
+
+## The booth
+
+Inside, a man at a table checked my certificate and my name on the list and gave me two papers and a pencil. I went behind the curtain. On one paper, there were two symbols: a woman's head with a crown of towers, for the Republic, and the arms of the House of Savoy, for the monarchy. On the other, the symbols of the parties: the shield with the cross for the Christian Democrats, the hammer and sickle for the Communists, the hammer and sickle with a book for the Socialists, and many others.
+
+I stood there for a long time. Then I made my crosses, folded the papers, and put them in the boxes. I will not say how I voted. That is my business. That is the whole point.
+
+## The result
+
+It took days to count. The republic won, by two million votes. In the north, almost everyone voted for the republic. In the south, most voted for the king. Here in our province, the king won. The king, Umberto, who had been king for only a month, said there had been fraud, and then left for Portugal, and did not come back.
+
+Twenty-one women were elected to the assembly that will write the constitution. Twenty-one, out of more than five hundred. My daughter, who is sixteen, says that next time it will be more. She says she will be one of them. I believe her.
+
+# Really
+
+On 2 June 1946 Italians voted in an institutional referendum between monarchy and republic and elected a Constituent Assembly; it was the first national election in which women could vote, after local elections in spring 1946. Newspapers advised women not to wear lipstick, as ballots were sealed by licking. The republic won about 54 per cent to 46, with the north strongly republican and the south, including Campania, largely monarchist. King Umberto II, who had reigned since May, alleged irregularities before leaving for Portugal. Twenty-one women were elected to the 556-member Constituent Assembly. Allied forces had landed at Salerno in September 1943. Assunta is invented.

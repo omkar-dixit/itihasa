@@ -27,3 +27,46 @@ A civil war followed between fascists and partisans, communists, socialists, Cat
 # Debate
 
 Was Italian fascism less brutal than Nazism? A popular myth of the 'good Italian', *italiani brava gente*, contrasted the mild Italian dictatorship with Nazi Germany. Historians have challenged this by documenting fascist violence, the racial laws, the use of poison gas and concentration camps in Libya and Ethiopia, and Italian atrocities in occupied Yugoslavia and Greece. Others note that Italian authorities in occupied France and Yugoslavia often refused to hand over Jews to the Germans.
+
+# Story
+
+title: The racial laws
+narrator: Told by **Lia Segre**, an imagined Jewish schoolgirl of 13 in Turin, from September 1938 to 1945. The events and the public figures are real; Lia and her family are invented.
+
+## Italians
+
+My father fought on the Isonzo in the Great War and was decorated for bravery. My grandfather was a member of the city council of Turin. Our family has lived in Piedmont for four hundred years. When I was small, my father joined the Fascist Party, like most people in his office; he thought Mussolini had brought order. We are Italian. We are also Jewish, though we go to synagogue only on the high holy days. I did not think much about it.
+
+## September 1938
+
+In the summer of 1938 the newspapers began to publish articles about race. A 'Manifesto of Racial Scientists' said that the Italians were Aryans, and that the Jews did not belong to the Italian race. Then, in September, the laws came. Jewish children could not go to state schools. Jewish teachers could not teach. Jews could not work for the state, or the army, or the banks, or the universities. Jews could not marry non-Jews. Foreign Jews must leave Italy.
+
+On the first day of school, I went to say goodbye to my class. My teacher, Signora Bertolini, who had taught me for three years, cried and kissed me, and gave me a book of poems. Some of my friends cried too. One girl, whose father was a Party official, turned her back on me.
+
+## The Jewish school
+
+The Jewish community set up its own school, in the rooms of the synagogue, with the Jewish teachers who had been dismissed from the universities and the state schools. Some of the best teachers in Turin. I had a professor of literature who had taught at the university, and a mathematics teacher who had written books. It was the best education I ever had.
+
+My father lost his job at the bank. He sold insurance for a Christian friend, under the friend's name. A doctor we knew, Rita Levi-Montalcini, who had been dismissed from the university, set up a laboratory in her bedroom, with sewing needles and a microscope, and went on studying chicken embryos. My mother said she was mad. Years later, she won the Nobel Prize.
+
+## War
+
+In 1940 Mussolini declared war. In 1942 the British bombed Turin, and we slept in the cellars. In July 1943 the king dismissed Mussolini, and people danced in the streets and pulled down fascist symbols, and we thought it was over.
+
+It was not over. In September, Italy surrendered to the Allies, and the Germans occupied the north, and put Mussolini back as a puppet. And now the Germans, with the help of the new fascist police, began to arrest Jews and deport them. They had already done it in Rome, in October, more than a thousand people taken from the old ghetto in a single morning.
+
+## Hiding
+
+We went into hiding. A priest in a village in the mountains, near Cuneo, found us a farmhouse, and the peasants of the village knew who we were, and nobody betrayed us. I pretended to be a cousin from Genoa who had been bombed out. I learned to milk cows. My father joined the partisans in the mountains, and my brother too, who was seventeen.
+
+My grandmother would not leave Turin. She said she was too old to hide in a cowshed. In February 1944 she was arrested in her apartment, and sent to the camp at Fossoli, and from there to Auschwitz. We never saw her again. The young chemist Primo Levi, who was from Turin, was on a train from Fossoli at the same time. He came back. She did not.
+
+## Liberation
+
+On 25 April 1945, the partisans rose in Turin and Milan, and the Germans left. My father came down from the mountains with a red scarf and a rifle. Three days later we heard that Mussolini had been shot by partisans and hung by his feet in a square in Milan.
+
+I went back to my old school in the autumn. Signora Bertolini was still there. She had kept my place on the register, she said, all those years, and never crossed my name out.
+
+# Really
+
+In 1938 Fascist Italy published the 'Manifesto of Race' and passed racial laws expelling Jews from state schools, universities, public employment and the armed forces, banning marriages with non-Jews and ordering foreign Jews to leave; Jewish communities set up their own schools. Rita Levi-Montalcini continued research in a home laboratory and later won the Nobel Prize. After the German occupation in September 1943, about 1,000 Jews were seized in Rome on 16 October 1943, and Jews held at Fossoli were deported to Auschwitz, including Primo Levi in February 1944. About 7,500 Jews were deported from Italy; many others were hidden. Partisans rose on 25 April 1945, and Mussolini was shot on 28 April. Lia and her family are invented.
