@@ -1,0 +1,151 @@
+# Pictures for each era, from Wikimedia Commons. file = exact Commons file name.
+vedic:
+  - file: Rigveda_MS2097.jpg
+    caption: A Rigveda manuscript of the early 19th century. The hymns were passed down by memory for many centuries before anyone wrote them down.
+    credit: Public domain
+mahajanapadas:
+  - file: Mahabodhitemple.jpg
+    caption: The Mahabodhi temple at Bodh Gaya, where the Buddha is said to have reached enlightenment. The building has been rebuilt many times since its first temple.
+    credit: Photo Bpilgrim · CC BY-SA 2.5
+maurya:
+  - file: Sarnath_capital.jpg
+    caption: The lion capital from Ashoka's pillar at Sarnath, about 250 BCE, now India's national emblem.
+    credit: Photo Chrisi1964 · CC BY-SA 4.0
+classical:
+  - file: Gandhara_Buddha_(tnm).jpeg
+    caption: A standing Buddha from Gandhara, 1st–2nd century CE, his robe draped like a Greek statue's (Tokyo National Museum).
+    credit: Public domain
+gupta:
+  - file: Ajanta_(63).jpg
+    caption: The horseshoe of rock-cut caves at Ajanta, whose finest halls were carved and painted under the Vakatakas, the Guptas' allies, in the late 5th century.
+    credit: Photo Soman · CC BY 2.5
+  - file: Iron_Pillar,_Delhi,_May_2008.jpg
+    caption: The Gupta-era iron pillar, which has stood for some 1,600 years with very little rust.
+    credit: Photo Mark A. Wilson · Public domain
+regional:
+  - file: Brihadeeswarar_Temple_3522.jpg
+    caption: Rajaraja Chola's Brihadeeswara temple at Thanjavur, completed in 1010.
+    credit: Photo Vengolis · CC BY-SA 4.0
+  - file: Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg
+    caption: The Pallava Shore Temple at Mamallapuram, early 8th century.
+    credit: Photo Swarna1311 · CC BY-SA 4.0
+sultanate:
+  - file: Qutb_Minar_2022.jpg
+    caption: The Qutb Minar in Delhi, begun around 1199 and finished by Iltutmish.
+    credit: Photo Wasir kasab · CC BY 4.0
+vijayanagara:
+  - file: Wide_angle_of_Galigopuram_of_Virupaksha_Temple,_Hampi_(04)_(cropped).jpg
+    caption: The ruins of Hampi, Vijayanagara's capital, with the gateway tower of the Virupaksha temple rising behind.
+    credit: Photo iMahesh · CC BY-SA 4.0
+mughals-rise:
+  - file: The_battle_of_Panipat_and_the_death_of_Sultan_Ibrāhīm,_the_last_of_the_Lōdī_Sultans_of_Delhi.jpg
+    caption: The battle of Panipat in 1526 and the death of Ibrahim Lodi, from an illustrated Baburnama of the late 16th century.
+    credit: Public domain
+    story: true
+  - file: Humayun_and_Babur_(Late_Shah_Jahan_Album)_Babur_detail.jpg
+    caption: Babur, from a Mughal album painting of about 1650.
+    credit: Public domain
+  - file: Jesuits_in_the_'Ibadat-Khanah'.jpg
+    caption: Jesuit priests debating with Muslim scholars before Akbar in the House of Worship, from an Akbarnama painting of about 1605.
+    credit: Public domain
+  - file: Fatehput_Sikiri_Buland_Darwaza_gate_2010.jpg
+    caption: The Buland Darwaza at Fatehpur Sikri, built to celebrate Akbar's conquest of Gujarat.
+    credit: Photo Marcin Białek · CC BY-SA 3.0
+mughal-zenith:
+  - file: Taj_Mahal_(Edited).jpeg
+    caption: The Taj Mahal at Agra, Shah Jahan's tomb for Mumtaz Mahal.
+    credit: Photo Yann, edited by Jim Carter · CC BY-SA 4.0
+    story: true
+  - file: "'Jujhar_Singh_Bundela_Kneels_in_Submission_to_Shah_Jahan',_painted_by_Bichitr,_c._1630,_Chester_Beatty_Library_(cropped2).jpg"
+    caption: Shah Jahan, from a painting by his court artist Bichitr, about 1630 (Chester Beatty Library).
+    credit: Public domain
+  - file: Padshahnama_Manuscript.jpg
+    caption: The jewelled binding of the Padshahnama, the lavishly illustrated official history of Shah Jahan's reign.
+    credit: Royal Collection Trust · CC BY-SA 4.0
+  - file: Delhi_fort.jpg
+    caption: The Red Fort in Delhi, built by Shah Jahan between 1639 and 1648.
+    credit: Photo PerSona77 · CC BY-SA 3.0
+shivaji:
+  - file: Shivaji_British_Museum.jpg
+    caption: Shivaji, in a portrait painted around 1680–87, close to his lifetime (British Museum).
+    credit: Public domain
+    story: true
+  - file: Nagarkhana,_Raigad_Fort,_India.jpg
+    caption: The Nagarkhana gate at Raigad, where Shivaji was crowned in 1674.
+    credit: Photo Nilamgandhre · CC BY-SA 4.0
+  - file: Sinhagad.jpg
+    caption: Sinhagad near Pune, stormed at night by Tanaji Malusare in 1670.
+    credit: Photo Amit mitkar · CC BY-SA 3.0
+peshwas:
+  - file: The_Third_battle_of_Panipat_13_January_1761.jpg
+    caption: The third battle of Panipat, 1761, in a painting made about ten years later.
+    credit: Public domain
+    story: true
+  - file: Front_view_of_Shaniwar_Wada_illuminated.jpg
+    caption: The gateway of Shaniwar Wada, the Peshwas' palace in Pune, built by Bajirao I.
+    credit: Photo DesiBoy101 · CC BY 4.0
+company:
+  - file: Lord_Clive_meeting_with_Mir_Jafar_after_the_Battle_of_Plassey.jpg
+    caption: Robert Clive meets Mir Jafar after Plassey, painted by Francis Hayman around 1760.
+    credit: Public domain
+  - file: TipuSultan1790.jpg
+    caption: Tipu Sultan, painted by a Mysore artist in the 1790s.
+    credit: Public domain
+    story: true
+  - file: Mather-brown-lord-cornwallis-receiving-the-sons-of-tipu-as-hostages-1792.jpg
+    caption: Lord Cornwallis receives Tipu's two young sons as hostages in 1792, as imagined by the painter Mather Brown.
+    credit: Public domain
+  - file: Tipu's_Tiger_front_view_2006AH4173.jpg
+    caption: "Tipu's Tiger: a life-size wooden tiger mauling a European soldier, with a working organ inside (V&A, London)."
+    credit: Victoria and Albert Museum · CC BY-SA 3.0
+revolt-1857:
+  - file: Bahadur_Shah_II_of_India.jpg
+    caption: Bahadur Shah Zafar, the last Mughal emperor, around 1850.
+    credit: Public domain
+    story: true
+raj:
+  - file: Chhatrapati_shivaji_terminus,_esterno_01.jpg
+    caption: Victoria Terminus in Bombay, completed in 1888 and now called Chhatrapati Shivaji Terminus.
+    credit: Photo Sailko · CC BY 3.0
+freedom:
+  - file: GANDHI_ASHRAM_03.jpg
+    caption: Gandhi's Sabarmati Ashram in Ahmedabad, where the Salt March began in 1930.
+    credit: Photo Umar · CC BY-SA 3.0
+    story: true
+  - file: Jallianwala_Bagh_in_Day_light.JPG
+    caption: Jallianwala Bagh in Amritsar, now a memorial garden.
+    credit: Photo Sukanta Pal · CC BY-SA 4.0
+partition:
+  - file: Brit_IndianEmpireReligions3.jpg
+    caption: The religions of the Indian Empire, from the Imperial Gazetteer atlas of 1909. Maps like this lay behind the lines drawn in 1947.
+    credit: J. G. Bartholomew, 1909 · Public domain
+nehru:
+  - file: Constitution_of_India.jpg
+    caption: A page of the original hand-written and hand-illuminated Constitution of India.
+    credit: Calligraphy Prem Behari Narain Raizada, illumination Beohar Rammanohar Sinha · Public domain
+  - file: Bhakra_Dam_Aug_15_2008.JPG
+    caption: The Bhakra dam on the Sutlej, one of Nehru's "temples of modern India".
+    credit: Photo KawalSingh · Public domain
+coalitions:
+  - file: The_Golden_Temple_of_Amrithsar_7.jpg
+    caption: The Harmandir Sahib, the Golden Temple, in Amritsar.
+    credit: Photo Shagil Kannur · CC BY-SA 4.0
+  - file: Babri_Masjid_(cropped).jpg
+    caption: The Babri Masjid at Ayodhya, photographed by Samuel Bourne in the 19th century.
+    credit: Samuel Bourne · Public domain
+timurids:
+  - file: RegistanSquare_Samarkand.jpg
+    caption: The Registan in Samarkand. Its oldest building is the college founded by Timur's grandson Ulugh Beg in 1420.
+    credit: Photo Gustavo Jeronimo, edit MrPanyGoff · CC BY 2.0
+safavids:
+  - file: Naqsh-i_Jahan_Square,_Jan._2018.jpg
+    caption: Naqsh-e Jahan square in Isfahan, laid out by Shah Abbas.
+    credit: Photo Ahmad Jamali Moghaddam · CC BY-SA 4.0
+durrani:
+  - file: Portrait_of_Ahmad-Shah_Durrani._Mughal_miniature._ca._1757,_Bibliothèque_nationale_de_France_(cropped).jpg
+    caption: Ahmad Shah Durrani, in a Mughal miniature of about 1757 (Bibliothèque nationale de France).
+    credit: Public domain
+east-india-company:
+  - file: East_India_House_by_Thomas_Malton_the_Younger.jpg
+    caption: East India House on Leadenhall Street, London, the Company's headquarters, painted by Thomas Malton.
+    credit: Public domain

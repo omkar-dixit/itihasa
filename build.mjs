@@ -9,6 +9,8 @@ const OUT = path.join(ROOT, 'app', 'content');
 fs.mkdirSync(OUT, { recursive: true });
 
 const cfg = yaml.load(fs.readFileSync(path.join(SRC, 'config.yaml'), 'utf8'));
+const IMG = fs.existsSync(path.join(SRC, 'images.yaml')) ? yaml.load(fs.readFileSync(path.join(SRC, 'images.yaml'), 'utf8')) : {};
+const imgSlug = f => f.replace(/\.[^.]+$/, '').replace(/[^\x00-\x7F]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60);
 const words = s => (s || '').split(/\s+/).filter(Boolean).length;
 const problems = [];
 
@@ -81,8 +83,11 @@ for (const { meta, sec, story } of eras) {
       links: (meta.links || []).map(l => ({ to: l.to, label: l.label, text: l.text })),
       quick: sec.quick, quickWords: words(sec.quick),
       hasDeep: !!sec.deep, deepWords: words(sec.deep) + words(sec.debate),
-      hasStory: !!story && story.chapters.length > 0, storyWords, storyTitle: story?.title
+      hasStory: !!story && story.chapters.length > 0, storyWords, storyTitle: story?.title,
+      chapters: story ? story.chapters.map(c => c.title) : [],
+      images: (IMG[meta.id] || []).map(im => ({ src: 'img/' + imgSlug(im.file) + '.jpg', caption: im.caption, credit: im.credit, story: !!im.story }))
     };
+    for (const im of e.images) if (!fs.existsSync(path.join(ROOT, 'app', im.src))) problems.push(`${e.id}: missing picture ${im.src}`);
     for (const p of e.places) if (!Array.isArray(p.at) || p.at.length !== 2) problems.push(`${e.id}: bad place ${p.name}`);
     built.push(e);
     (byCountry[e.country] ||= []).push(e);

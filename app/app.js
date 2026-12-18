@@ -53,25 +53,49 @@ function nm(name, key) {
   const r = IDX.renames || {};
   return (r[key] && r[key][name]) || (r.all && r.all[name]) || name;
 }
-const PIG = ['#d9a54a', '#8fb38a', '#cf8a68', '#93a9d1', '#c7a0c4', '#d8c37a', '#a9bd8e', '#e3a88a', '#9cc3c1', '#c9b18f', '#b9c47e', '#d79aa0'];
-function hue(name) { let h = 7; for (const c of name) h = (h * 31 + c.charCodeAt(0)) | 0; return PIG[Math.abs(h) % PIG.length]; }
+// Consistent colours for the great powers; quiet hashed tones for everyone else.
+const POWER = [
+  [/Mughal/, '#4f7f3a'], [/Maratha/, '#d9771c'], [/Company|British Raj|Bengal \(Company\)|Madras \(Company\)|Circars/, '#b0302a'],
+  [/Sultanate of Delhi/, '#2c6788'], [/Vijayanagara/, '#b0712a'], [/Maurya|Magadha/, '#74498f'], [/Gupta/, '#c0961c'],
+  [/Chola/, '#237a70'], [/Kushan/, '#8a5636'], [/Satavahana|Vakataka/, '#8c6a2a'], [/Indus/, '#a3532e'], [/Vedic/, '#9a6a2c'],
+  [/^India$/, '#d9771c'], [/^Pakistan$/, '#3e7a4c'], [/Bangladesh|East Pakistan/, '#2a8866'], [/Hyderabad|Nizam/, '#8a3c6c'],
+  [/Mysore/, '#55559f'], [/Oudh/, '#3f80a6'], [/Sikh/, '#c99a12'], [/Rajput|Chauhan/, '#bb4b33'], [/Safavid|Persia|^Iran/, '#3a74a3'],
+  [/Afghan|Durrani/, '#7a6634'], [/Timurid/, '#2f8796'], [/Palas/, '#9c4f86'], [/Chalukya|Rashtrakuta/, '#6d7f2a'],
+  [/Ming|Qing|Manchu|^China/, '#b5645c'], [/Tibet/, '#998764'], [/Nepal|Bhutan/, '#8a7a55'], [/Ottoman/, '#9b3d3d'], [/Russian|USSR/, '#7d6c8c'],
+  [/Achaemenid|Parthian|Sasanian/, '#4a77a0'], [/Bahmani|Bijapur|Ahmadnagar|Golkonda|Golconda|Bidar/, '#5c8f7a']
+];
+const QUIET = ['#b59e6c', '#9eab84', '#bf9a84', '#97a5b6', '#b49fb4', '#c6b27c', '#a9b48e', '#c2a08e'];
+function hue(name) {
+  for (const [re, c] of POWER) if (re.test(name)) return c;
+  let h = 7; for (const c of name) h = (h * 31 + c.charCodeAt(0)) | 0; return QUIET[Math.abs(h) % QUIET.length];
+}
+const INK = '#3b2d18';
+const RIVER_NAMES = { Ganges: 'Ganga', Indus: 'Indus', Yamuna: 'Yamuna', Narmada: 'Narmada', Godavari: 'Godavari', Krishna: 'Krishna', Cauvery: 'Kaveri', Brahmaputra: 'Brahmaputra', Sutlej: 'Sutlej', Chambal: 'Chambal', 'Mahana Nadi': 'Mahanadi', Tapi: 'Tapti', Son: 'Son', Jhelum: 'Jhelum', Chenab: 'Chenab', Ravi: 'Ravi', Ghaghara: 'Ghaghara', Tungabhadra: 'Tungabhadra', Helmand: 'Helmand', Gandak: 'Gandak' };
 
 // ---------- map ----------
 const svg = d3.select('#map');
 let W = innerWidth, H = innerHeight, T = d3.zoomIdentity;
 const proj = d3.geoNaturalEarth1();
 const path = d3.geoPath(proj);
+const defs = svg.append('defs');
 const root = svg.append('g');
 const gGrat = root.append('path').attr('class', 'grat');
+const gWl = root.append('g');
 const gLand = root.append('g');
 const gPol = root.append('g');
+const gEdge = root.append('g');
+const gRelief = root.append('g');
+const gLakes = root.append('g');
+const gRiv = root.append('g');
 const gStates = root.append('g');
 const gArcs = root.append('g');
+const gGeo = root.append('g');
+const gRivLbl = root.append('g');
 const gLbl = root.append('g');
 const gMarks = root.append('g');
 const gPins = root.append('g');
 
-const state = { mode: 'world', snap: 28, era: null, country: null, layerKey: null, features: [], labels: [] };
+const state = { mode: 'world', snap: 28, era: null, country: null, layerKey: null, features: [], labels: [], hl: new Set(), landFc: null };
 
 const zoom = d3.zoom().scaleExtent([1, 80]).clickDistance(10)
   .on('zoom', ev => { T = ev.transform; root.attr('transform', T); deco(); })
@@ -85,14 +109,17 @@ function fitProj() {
 }
 function redraw() {
   gGrat.attr('d', path(d3.geoGraticule10()));
-  gLand.selectAll('path').attr('d', path);
+  if (state.landFc) drawLandPaths(state.landFc);
   gPol.selectAll('path').attr('d', d => path(d.f));
+  gEdge.selectAll('path').attr('d', d => path(d.f));
+  defs.selectAll('clipPath path').attr('d', d => path(d.f));
   gStates.selectAll('path').attr('d', path);
   gArcs.selectAll('path').attr('d', path);
+  drawGeography();
   computeLabels(); drawMarks(); drawPins(); deco(); placeLabels();
 }
 
-const OLD_WORLD = [-18, -36, 150, 68];
+const OLD_WORLD = [12, -14, 128, 60];
 function worldTransform() {
   if (W / H >= 1.1) return d3.zoomIdentity;
   return boxTransform(OLD_WORLD, 0);
@@ -107,7 +134,7 @@ function boxTransform(b, extraBottom = 0, extraRight = 0) {
   }
   const xy = pts.map(p => proj(p)).filter(Boolean);
   const x0 = d3.min(xy, d => d[0]), x1 = d3.max(xy, d => d[0]), y0 = d3.min(xy, d => d[1]), y1 = d3.max(xy, d => d[1]);
-  const top = topH(), bottom = timeH() + 6 + extraBottom, availH = Math.max(120, H - top - bottom);
+  const top = topH() + 38, bottom = timeH() + tabH() + 6 + extraBottom, availH = Math.max(120, H - top - bottom);
   const w = W - extraRight;
   const k = Math.max(1, Math.min(80, Math.min((w - 16) / (x1 - x0), availH / (y1 - y0))));
   return d3.zoomIdentity.translate(w / 2 - k * (x0 + x1) / 2, top + availH / 2 - k * (y0 + y1) / 2).scale(k);
@@ -117,26 +144,41 @@ function fitBox(b, dur = 900, extraBottom = 0, extraRight = 0) {
 }
 function readerSide() { return innerWidth >= 900 ? Math.min(640, innerWidth * 0.58) : 0; }
 
+function drawLandPaths(fc) {
+  const d = path(fc);
+  gWl.selectAll('path').data([16, 10, 5.5, 2.5]).join('path').attr('class', 'wl').attr('d', d)
+    .attr('stroke-width', w => w * 2).attr('stroke-opacity', (w, i) => [0.16, 0.24, 0.36, 0.55][i]);
+  gLand.selectAll('path').data([fc]).join('path').attr('class', 'land').attr('d', d);
+}
 async function drawLand(url) {
   const fc = await layer(url);
-  gLand.selectAll('path').data(fc.features).join('path').attr('class', 'land').attr('d', path);
+  state.landFc = fc;
+  drawLandPaths(fc);
 }
 
 async function drawPolities(url, key, opts = {}) {
   const fc = await layer(url);
   state.layerKey = key;
   const hl = new Set(opts.highlight || []);
+  state.hl = hl;
+  const country = state.mode === 'country';
   const hide = new Set((IDX.hide && IDX.hide[key]) || []);
-  state.features = fc.features.map((f, i) => ({ f, i, k: url + '#' + i, name: nm(f.properties.NAME, key), raw: f.properties.NAME, hidden: hide.has(f.properties.NAME) }));
+  state.features = fc.features.map((f, i) => ({ f, i, k: key + '-' + (country ? 'c' : 'w') + i, name: nm(f.properties.NAME, key), raw: f.properties.NAME, hidden: hide.has(f.properties.NAME) }));
+  const fillOp = d => hl.has(d.name) ? 0.4 : country ? (hl.size ? 0.13 : 0.22) : 0.3;
   gPol.selectAll('path').data(state.features, d => d.k).join(
-    en => en.append('path').attr('class', 'pol').style('opacity', 0).call(s => s.transition().duration(450).style('opacity', null)),
+    en => en.append('path').attr('class', 'pol').attr('fill-opacity', 0),
     up => up, ex => ex.remove())
-    .attr('d', d => path(d.f))
-    .attr('fill', d => hue(d.name))
-    .classed('hl', d => hl.has(d.name))
-    .classed('dim', d => hl.size > 0 && !hl.has(d.name))
-    .classed('sel', false)
-    .on('click', (ev, d) => { ev.stopPropagation(); onPolity(d, ev); });
+    .attr('d', d => path(d.f)).attr('fill', d => hue(d.name)).classed('sel', false)
+    .on('click', (ev, d) => { ev.stopPropagation(); onPolity(d, ev); })
+    .transition().duration(600).attr('fill-opacity', fillOp);
+  if (country) {
+    defs.selectAll('clipPath').data(state.features, d => d.k).join(en => { const c = en.append('clipPath').attr('id', d => 'cp-' + d.k); c.append('path'); return c; })
+      .select('path').attr('d', d => path(d.f));
+    gEdge.selectAll('path').data(state.features, d => d.k).join(en => en.append('path').attr('class', 'edge').attr('stroke-opacity', 0))
+      .attr('d', d => path(d.f)).attr('clip-path', d => `url(#cp-${d.k})`).attr('stroke', d => hue(d.name))
+      .attr('stroke-width', d => hl.has(d.name) ? 13 : 7)
+      .transition().duration(600).attr('stroke-opacity', d => hl.has(d.name) ? 0.8 : hl.size ? 0.3 : 0.5);
+  } else { defs.selectAll('clipPath').remove(); gEdge.selectAll('path').remove(); }
   computeLabels(); placeLabels();
 }
 
@@ -148,9 +190,55 @@ async function drawStates(on) {
     .on('click', (ev, d) => { ev.stopPropagation(); onState(d.properties.name, d); });
 }
 
+// rivers, lakes, drawn mountains and geographic names
+let geoData = null;
+async function drawGeography() {
+  const country = state.mode === 'country';
+  const [riv, relief, lakes] = await Promise.all([
+    layer(country ? 'maps/rivers-sa.json' : 'maps/rivers-world.json'),
+    country ? getJSON('maps/relief-sa.json') : null,
+    country ? null : layer('maps/lakes-world.json')
+  ]);
+  geoData = { riv, relief };
+  gRiv.selectAll('path').data(riv.features.filter(f => f.geometry)).join('path').attr('class', 'riv').attr('d', path)
+    .attr('stroke-width', f => { const r = f.properties.scalerank ?? 9; return country ? (r <= 3 ? 2 : r <= 6 ? 1.4 : 0.9) : 1; })
+    .attr('stroke-opacity', country ? 0.9 : 0.55);
+  gLakes.selectAll('path').data(lakes ? lakes.features : []).join('path').attr('class', 'lake').attr('d', path);
+  // river names along their course
+  const rl = [];
+  if (country) for (const f of riv.features) {
+    const label = RIVER_NAMES[f.properties.name];
+    if (!label || !f.geometry) continue;
+    const lines = f.geometry.type === 'LineString' ? [f.geometry.coordinates] : f.geometry.coordinates;
+    let best = null, bl = 0;
+    for (const ln of lines) { const pts = ln.map(c => proj(c)).filter(Boolean); let L = 0; for (let i = 1; i < pts.length; i++) L += Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]); if (L > bl) { bl = L; best = pts; } }
+    if (!best || best.length < 2) continue;
+    if (best[0][0] > best[best.length - 1][0]) best = best.slice().reverse();
+    rl.push({ id: 'rv-' + label.replace(/\W/g, ''), label, d: 'M' + best.map(p => p[0].toFixed(2) + ',' + p[1].toFixed(2)).join('L'), len: bl });
+  }
+  defs.selectAll('path.rvp').data(rl, d => d.id).join('path').attr('class', 'rvp').attr('id', d => d.id).attr('d', d => d.d);
+  gRivLbl.selectAll('text').data(rl, d => d.id).join(en => { const t = en.append('text').attr('class', 'rlbl'); t.append('textPath').attr('startOffset', '50%').attr('text-anchor', 'middle'); return t; })
+    .select('textPath').attr('href', d => '#' + d.id).text(d => d.label);
+  // hills drawn like an old atlas
+  let hd = '', sd = '';
+  if (country && relief) {
+    const kRef = boxTransform(COUNTRY.india.bbox).k;
+    for (const [lon, lat, big] of relief.hills) {
+      const p = proj([lon, lat]); if (!p) continue;
+      const hw = (big ? 5.4 : 4) / kRef, h = hw * (big ? 1.45 : 1.1), [x, y] = p;
+      hd += `M${(x - hw).toFixed(2)},${(y + hw * 0.3).toFixed(2)}Q${x.toFixed(2)},${(y - h).toFixed(2)} ${(x + hw).toFixed(2)},${(y + hw * 0.3).toFixed(2)}`;
+      sd += `M${(x + hw * 0.12).toFixed(2)},${(y - h * 0.3).toFixed(2)}L${(x + hw * 0.6).toFixed(2)},${(y + hw * 0.18).toFixed(2)}`;
+    }
+  }
+  gRelief.selectAll('path').data(hd ? [['hills', hd, 1], ['hshade', sd, 0.8]] : []).join('path').attr('class', d => d[0]).attr('d', d => d[1]).attr('stroke-width', d => d[2]);
+  const gl = country && relief ? relief.labels.map(l => { const p = proj(l.c); return p ? { ...l, x: p[0], y: p[1] } : null; }).filter(Boolean) : [];
+  gGeo.selectAll('text').data(gl, d => d.t).join('text').attr('class', d => 'glbl ' + d.k).attr('x', d => d.x).attr('y', d => d.y).text(d => d.t);
+  deco(); placeLabels();
+}
+
 function computeLabels() {
   state.labels = state.features.filter(d => !d.hidden).map(d => {
-    let best = d.f.geometry, area = 0;
+    let best = d.f.geometry;
     if (d.f.geometry.type === 'MultiPolygon') {
       let max = -1;
       for (const c of d.f.geometry.coordinates) {
@@ -159,57 +247,70 @@ function computeLabels() {
       }
     }
     const b = path.bounds(best);
-    area = (b[1][0] - b[0][0]) * (b[1][1] - b[0][1]);
+    const area = (b[1][0] - b[0][0]) * (b[1][1] - b[0][1]);
     const c = proj(d3.geoCentroid(best));
-    return c && isFinite(area) ? { name: d.name, x: c[0], y: c[1], area } : null;
-  }).filter(Boolean).sort((a, b) => b.area - a.area);
-  gLbl.selectAll('text').data(state.labels, d => d.name + d.x).join('text').attr('class', 'lbl').attr('x', d => d.x).attr('y', d => d.y).text(d => d.name);
+    return c && isFinite(area) ? { name: d.name, x: c[0], y: c[1], area, hl: state.hl.has(d.name) } : null;
+  }).filter(Boolean).sort((a, b) => (b.hl - a.hl) || (b.area - a.area));
+  gLbl.selectAll('text').data(state.labels, d => d.name + d.x).join('text').attr('class', 'lbl').attr('x', d => d.x).attr('y', d => d.y).text(d => d.name)
+    .attr('fill', d => d.hl ? d3.color(hue(d.name)).darker(1.5).formatHex() : INK);
 }
 
+const GEO_FS = { sea: 17, mtn: 10.5, region: 13, coast: 12 };
 function placeLabels() {
-  const k = T.k, boxes = [], minArea = state.mode === 'world' ? 2600 : 1400;
+  const k = T.k, boxes = [], minArea = state.mode === 'world' ? 2600 : 1600;
   const hit = box => boxes.some(b => !(box[2] < b[0] || box[0] > b[2] || box[3] < b[1] || box[1] > b[3]));
-  gPins.selectAll('g.pin').each(function (d) {
-    const [x, y] = T.apply(d.xy);
-    boxes.push([x - 8, y - 8, x + 8, y + 8]);
+  const inView = (x, y) => x > -40 && x < W + 40 && y > 50 && y < H - 60;
+  gGeo.selectAll('text.sea').each(function (d) {
+    const [x, y] = T.apply([d.x, d.y]); const fs = GEO_FS.sea, w = d.t.length * fs * 0.75;
+    const box = [x - w / 2, y - fs, x + w / 2, y + 4]; if (inView(x, y)) boxes.push(box);
+    d3.select(this).style('display', inView(x, y) ? null : 'none');
   });
+  gPins.selectAll('g.pin').each(function (d) { const [x, y] = T.apply(d.xy); boxes.push([x - 9, y - 9, x + 9, y + 9]); });
   gPins.selectAll('g.pin').each(function (d) {
     const [x, y] = T.apply(d.xy);
-    const box = [x + 10, y - 10, x + 12 + d.name.length * 7.4, y + 6];
-    const ok = !hit(box);
-    if (ok) boxes.push(box);
+    const box = [x + 11, y - 10, x + 13 + d.name.length * 7.2, y + 7];
+    const ok = !hit(box); if (ok) boxes.push(box);
     d3.select(this).select('text').style('display', ok ? null : 'none');
   });
   gMarks.selectAll('g.mark').each(function (d) {
     const [x, y] = T.apply(d.xy);
     const main = d.c.kind === 'main', fs = main ? 22 : 16;
-    const w = d.c.name.length * fs * 0.5, top = y - (main ? 16 : 11) - fs;
+    const w = d.c.name.length * fs * 0.55, top = y - (main ? 16 : 11) - fs;
     const box = [x - w / 2, top, x + w / 2, top + fs + 4];
     const ok = main || (k >= 1.6 && !hit(box));
     if (ok) boxes.push(box, [x - 10, y - 10, x + 10, y + 10]);
     d3.select(this).select('text').style('display', ok ? null : 'none');
   });
-  gArcs.selectAll('text').style('display', k >= 2.6 ? null : 'none');
+  gArcs.selectAll('text').style('display', k >= 4.5 ? null : 'none');
   gLbl.selectAll('text').each(function (d) {
     const sa = d.area * k * k;
-    const fs = Math.max(12, Math.min(19, 9 + Math.sqrt(sa) / 22));
+    const fs = Math.max(10.5, Math.min(d.hl ? 19 : 15, (d.hl ? 10 : 8) + Math.sqrt(sa) / 26));
     const [x, y] = T.apply([d.x, d.y]);
-    const w = d.name.length * fs * 0.46, h = fs;
+    const w = d.name.length * fs * 0.8, h = fs;
     const box = [x - w / 2, y - h, x + w / 2, y + 3];
-    const vis = sa > minArea && x > -50 && x < W + 50 && y > 40 && y < H && !hit(box);
+    const vis = (d.hl ? sa > 400 : sa > minArea) && inView(x, y) && !hit(box);
     if (vis) boxes.push(box);
     d.fs = fs;
-    d3.select(this).style('display', vis ? null : 'none').attr('font-size', fs / k).attr('stroke-width', 3 / k);
+    d3.select(this).style('display', vis ? null : 'none').attr('font-size', fs / k).attr('stroke-width', 3.5 / k);
+  });
+  gGeo.selectAll('text:not(.sea)').each(function (d) {
+    const [x, y] = T.apply([d.x, d.y]); const fs = GEO_FS[d.k] || 12;
+    const w = d.t.length * fs * (d.k === 'mtn' ? 0.95 : 0.55); const box = [x - w / 2, y - fs, x + w / 2, y + 3];
+    const ok = inView(x, y) && !hit(box); if (ok) boxes.push(box);
+    d3.select(this).style('display', ok ? null : 'none');
   });
 }
 
 function deco() {
   const k = T.k;
-  gLbl.selectAll('text').attr('font-size', d => (d.fs || 13) / k).attr('stroke-width', 3 / k);
+  gLbl.selectAll('text').attr('font-size', d => (d.fs || 13) / k).attr('stroke-width', 3.5 / k);
+  gGeo.selectAll('text').attr('font-size', d => (GEO_FS[d.k] || 12) / k).attr('stroke-width', 3 / k);
+  gRivLbl.selectAll('text').attr('font-size', 12.5 / k).attr('stroke-width', 3 / k).attr('dy', -3 / k);
   gPins.selectAll('g.pin').attr('transform', d => `translate(${d.xy[0]},${d.xy[1]}) scale(${1 / k})`);
   gMarks.selectAll('g.mark').attr('transform', d => `translate(${d.xy[0]},${d.xy[1]}) scale(${1 / k})`);
   gArcs.selectAll('text').attr('font-size', 14 / k).attr('stroke-width', 3 / k);
 }
+
 
 // ---------- world mode ----------
 function snapKey() { return IDX.snapshots[state.snap]; }
@@ -226,6 +327,7 @@ async function showWorldYear() {
   $('#yearLbl').textContent = fmtYear(y);
   const e = eraNear('india', y);
   $('#yearNote').textContent = `Borders c. ${fmtYear(y)} · India: ${e.title}`;
+  setCart('The World', `as it stood c. ${fmtYear(y)}`, 'Drag the slider to travel in time');
   store.set('snap', state.snap);
   await drawPolities(`maps/world/${key}.json`, key);
   drawArcs(y);
@@ -311,7 +413,7 @@ function onState(name) {
 // ---------- country mode ----------
 function buildRibbon(cid) {
   const c = COUNTRY[cid];
-  let html = `<button class="chip start" data-start="${esc(cid)}"><b>Read from the start</b><span>Every era, in order</span></button>`;
+  let html = '';
   let age = '';
   for (const id of c.eras) {
     const e = ERA[id];
@@ -326,11 +428,8 @@ async function enterCountry(cid, eraId) {
   const first = state.mode !== 'country' || state.country !== cid;
   state.mode = 'country'; state.country = cid;
   $('#worldTime').hidden = true; $('#countryTime').hidden = false;
-  $('#backWorld').hidden = false;
-  $('#crumb').textContent = c.name;
   gArcs.selectAll('*').remove(); drawMarks();
-  if (first) { buildRibbon(cid); await drawLand('maps/land-sa.json'); }
-  setSheetBottom();
+  if (first) { buildRibbon(cid); await drawLand('maps/land-sa.json'); drawGeography(); }
   await selectEra(eraId || store.get('era:' + cid, c.start || c.eras[0]), first);
 }
 
@@ -339,66 +438,94 @@ async function selectEra(id, zoomIn = true) {
   if (!e) return;
   state.era = id;
   store.set('era:' + e.country, id);
+  closeSheet();
   document.querySelectorAll('.chip').forEach(ch => ch.classList.toggle('on', ch.dataset.chip === id));
   const chip = document.querySelector(`.chip[data-chip="${CSS.escape(id)}"]`);
   chip?.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
+  $('#eraCard').innerHTML = `<div><h2>${esc(e.title)}</h2><p>${esc(fmtSpan(e.span))} · ${esc(e.tagline)}</p></div>${readButtons(e)}`;
+  setSheetBottom();
+  setCart(e.title, `${COUNTRY[e.country].name} · ${fmtSpan(e.span)}`, (e.mapNote || `Borders c. ${fmtYear(snapNum(e.map))}`).split(' · ')[0], [['World', '']]);
+  if (zoomIn) fitBox(e.focus || COUNTRY[e.country].bbox, 900);
   await drawPolities(`maps/sa/${e.map}.json`, e.map, { highlight: e.polities });
   await drawStates(!!e.states);
   drawPins(e);
-  $('#eraHint').textContent = e.mapNote || `Borders c. ${fmtYear(snapNum(e.map))} · tap a coloured region or a pin`;
-  showEraSheet(e);
-  if (zoomIn) fitBox(e.focus || COUNTRY[e.country].bbox, 900, sheetH());
+  if (pendingPin != null) { const i = pendingPin; pendingPin = null; setTimeout(() => openPin(i), 950); }
 }
 
-function showEraSheet(e) {
-  openSheet(`<h2>${esc(e.title)}</h2><p class="meta">${esc(fmtSpan(e.span))} · ${esc(e.tagline)}</p>${readButtons(e)}`, true);
-}
-function sheetH() { const s = $('#sheet'); return s.classList.contains('open') ? s.offsetHeight + 8 : 0; }
 function readButtons(e) {
-  return `<div class="btns">
-    <button class="btn main" data-era="${esc(e.id)}" data-tab="quick">Quick read<small>${mins(e.quickWords)} min</small></button>
-    <button class="btn" data-era="${esc(e.id)}" data-tab="deep" ${e.hasDeep ? '' : 'disabled'}>Deep read<small>${e.hasDeep ? mins(e.deepWords) + ' min' : 'coming'}</small></button>
-    <button class="btn" data-era="${esc(e.id)}" data-tab="story" ${e.hasStory ? '' : 'disabled'}>Story<small>${e.hasStory ? mins(e.storyWords) + ' min' : 'coming'}</small></button>
+  return `<div class="reads">
+    <button class="main" data-era="${esc(e.id)}" data-tab="quick">Quick<small>${mins(e.quickWords)} min</small></button>
+    <button data-era="${esc(e.id)}" data-tab="deep" ${e.hasDeep ? '' : 'disabled'}>Deep<small>${e.hasDeep ? mins(e.deepWords) + ' min' : 'coming'}</small></button>
+    <button data-era="${esc(e.id)}" data-tab="story" ${e.hasStory ? '' : 'disabled'}>Story<small>${e.hasStory ? mins(e.storyWords) + ' min' : 'coming'}</small></button>
   </div>`;
 }
 
+const ICON = {
+  battle: { d: 'M-6,-6 L6,6 M6,-6 L-6,6 M-7,-2.6 L-2.6,-7 M7,-2.6 L2.6,-7', stroke: '#8a1e14', fill: 'none', w: 2 },
+  fort: { d: 'M-5,7 V-1.5 H-6.5 V-7 H-3.8 V-4.6 H-1.3 V-7 H1.3 V-4.6 H3.8 V-7 H6.5 V-1.5 H5 V7 Z', stroke: INK, fill: '#5a4628', w: 1.2 },
+  culture: { d: 'M-7,7 H7 M-6,7 V3.6 H6 V7 M-4.6,3.6 C-4.6,-4 4.6,-4 4.6,3.6 M0,-2.4 V-7', stroke: INK, fill: 'none', w: 1.7 },
+  politics: { d: 'M-4,8 V-7.5 M-4,-7 H6 L3.4,-3.8 L6,-0.6 H-4', stroke: INK, fill: '#b0302a', w: 1.6 },
+  city: { d: 'M0,-5.2 A5.2,5.2 0 1 1 -0.01,-5.2 Z M0,-2 A2,2 0 1 0 0.01,-2 Z', stroke: INK, fill: INK, w: 1.4, rule: 'evenodd' }
+};
+const KINDS = { battle: 'Battle', city: 'City', culture: 'Culture', politics: 'Politics', fort: 'Fort' };
+function pinSheet(e, d) {
+  gPins.selectAll('g.pin').classed('on', x => x === d);
+  openSheet(`<h2>${esc(d.name)}</h2><p class="meta"><span class="kind">${esc(KINDS[d.kind] || 'Place')}</span>${esc(d.year != null ? fmtYear(d.year) : '')}</p>${md(d.text)}
+    <div class="btns"><button class="btn main" data-era="${esc(e.id)}" data-tab="deep">Read the era</button>${e.hasStory ? `<button class="btn" data-era="${esc(e.id)}" data-tab="story">The story</button>` : ''}</div>`);
+}
+function openPin(i) {
+  const e = ERA[state.era]; const d = gPins.selectAll('g.pin').data().find(x => x.i === i);
+  if (e && d) pinSheet(e, d);
+}
 function drawPins(e) {
   e = e || (state.mode === 'country' ? ERA[state.era] : null);
   const data = e && state.mode === 'country' ? (e.places || []).map((p, i) => ({ ...p, i, k: e.id + '#' + i, xy: proj(p.at) })).filter(d => d.xy) : [];
   gPins.selectAll('g.pin').data(data, d => d.k).join(en => {
-    const g = en.append('g').attr('class', d => 'pin ' + (d.kind || '')).style('cursor', 'pointer');
+    const g = en.append('g').attr('class', d => 'pin ' + (d.kind || 'city')).style('cursor', 'pointer');
     g.append('circle').attr('class', 'hit').attr('r', 20);
-    g.append('circle').attr('class', 'dot').attr('r', 7).attr('stroke-width', 2);
-    g.append('text').attr('x', 11).attr('y', 5).attr('font-size', 14).attr('stroke-width', 3.5).text(d => d.name);
+    g.append('path').attr('class', 'halo').attr('d', d => (ICON[d.kind] || ICON.city).d).attr('stroke-width', 6);
+    g.append('path').attr('class', 'ico').attr('d', d => (ICON[d.kind] || ICON.city).d)
+      .attr('stroke', d => (ICON[d.kind] || ICON.city).stroke).attr('fill', d => (ICON[d.kind] || ICON.city).fill)
+      .attr('stroke-width', d => (ICON[d.kind] || ICON.city).w).attr('fill-rule', d => (ICON[d.kind] || ICON.city).rule || null);
+    g.append('text').attr('x', 11).attr('y', 5).attr('font-size', 15).attr('stroke-width', 4).text(d => d.name);
     return g;
-  }).on('click', (ev, d) => {
-    ev.stopPropagation();
-    gPins.selectAll('g.pin').classed('on', x => x === d);
-    const kinds = { battle: 'Battle', city: 'City', culture: 'Culture', politics: 'Politics', fort: 'Fort' };
-    openSheet(`<h2>${esc(d.name)}</h2><p class="meta"><span class="kind">${esc(kinds[d.kind] || 'Place')}</span>${esc(d.year != null ? fmtYear(d.year) : '')}</p>${md(d.text)}
-      <div class="btns"><button class="btn main" data-era="${esc(e.id)}" data-tab="deep">Read the era</button>${e.hasStory ? `<button class="btn" data-era="${esc(e.id)}" data-tab="story">The story</button>` : ''}</div>`);
-  });
+  }).on('click', (ev, d) => { ev.stopPropagation(); pinSheet(e, d); });
   deco(); placeLabels();
 }
 
 async function enterWorld() {
   const was = state.mode;
   state.mode = 'world'; state.country = null; state.era = null;
-  $('#worldTime').hidden = false; $('#countryTime').hidden = true; $('#backWorld').hidden = true;
-  $('#crumb').textContent = 'The world through time';
+  $('#worldTime').hidden = false; $('#countryTime').hidden = true;
   gPins.selectAll('*').remove();
+  closeSheet();
   await drawStates(false);
   await drawLand('maps/land-world.json');
-  await showWorldYear();
+  drawGeography();
   setSheetBottom();
+  await showWorldYear();
   if (was !== 'world') svg.transition().duration(900).ease(d3.easeCubicInOut).call(zoom.transform, worldTransform());
 }
 
-// ---------- sheet ----------
-function setSheetBottom() { document.documentElement.style.setProperty('--sheetBottom', (timeH() + 8) + 'px'); }
-function openSheet(html, compact = false) { $('#sheetBody').innerHTML = html; const s = $('#sheet'); s.classList.toggle('compact', compact); s.scrollTop = 0; s.classList.add('open'); }
+// ---------- sheet, title panel, tab bar ----------
+function tabH() { return $('#tabbar').offsetHeight; }
+function setSheetBottom() {
+  const b = timeH() + tabH();
+  document.documentElement.style.setProperty('--sheetBottom', (b + 10) + 'px');
+  document.documentElement.style.setProperty('--compassB', (b + 14) + 'px');
+}
+function setCart(t, sub, note = '', crumbs = null) {
+  $('#cartT').textContent = t; $('#cartS').textContent = sub; $('#cartN').textContent = note || '';
+  const c = crumbs || [];
+  $('#crumbs').innerHTML = c.length ? c.map(([l, h]) => `<button data-go="${esc(h)}">${esc(l)}</button>`).join('<i>›</i>') + '<i>›</i>' : '<span>Itihasa</span>';
+}
+function openSheet(html) { $('#sheetBody').innerHTML = html; const s = $('#sheet'); s.scrollTop = 0; s.classList.add('open'); $('#toast').hidden = true; }
 function closeSheet() { $('#sheet').classList.remove('open'); gPol.selectAll('path').classed('sel', false); gPins.selectAll('g.pin').classed('on', false); }
 $('#sheetX').onclick = closeSheet;
+function updateTabs() {
+  const on = $('#lib').classList.contains('open') ? 'library' : $('#reader').classList.contains('open') ? 'reading' : 'map';
+  document.querySelectorAll('#tabbar button').forEach(b => b.classList.toggle('on', b.dataset.nav === on));
+}
 
 // ---------- reader ----------
 let cur = null, scrollT = 0;
@@ -408,58 +535,96 @@ function applyFs() { $('#rbody').style.setProperty('--fs', fsz[fsi] + 'px'); sto
 $('#fsUp').onclick = () => { fsi = Math.min(fsz.length - 1, fsi + 1); applyFs(); };
 $('#fsDown').onclick = () => { fsi = Math.max(0, fsi - 1); applyFs(); };
 applyFs();
+function applyTheme() {
+  const t = store.get('theme', 'auto');
+  for (const el of [$('#reader'), $('#lib')]) { if (t === 'auto') el.removeAttribute('data-read'); else el.setAttribute('data-read', t); }
+  document.querySelectorAll('#themeRow button').forEach(b => b.classList.toggle('on', b.dataset.themeSet === t));
+}
+applyTheme();
+$('#aaBtn').onclick = ev => { ev.stopPropagation(); $('#aaPop').hidden = !$('#aaPop').hidden; };
+document.addEventListener('click', ev => { if (!ev.target.closest('#aaPop,#aaBtn')) $('#aaPop').hidden = true; });
 
-async function openReader(id, tab) {
+const TABNAME = { quick: 'Quick read', deep: 'Deep read', story: 'Story' };
+async function openReader(id, tab, ch) {
   const e = ERA[id];
   if (!e) return;
-  closeSheet();
+  closeSheet(); $('#toast').hidden = true;
   if (COUNTRY[e.country].kind === 'main' && (state.mode !== 'country' || state.country !== e.country || state.era !== id)) {
     enterCountry(e.country, id);
   }
   const full = await getJSON(`content/${id}.json`).catch(() => ({}));
-  const pref = store.get('depth', 'quick');
-  tab = tab || store.get('tab:' + id, null) || pref;
+  tab = tab || store.get('tab:' + id, null) || 'quick';
   if (tab === 'deep' && !e.hasDeep) tab = 'quick';
   if (tab === 'story' && !e.hasStory) tab = e.hasDeep ? 'deep' : 'quick';
-  cur = { e, full, tab };
+  const chN = (full.story?.chapters || []).length;
+  ch = Math.max(0, Math.min(chN - 1, ch ?? store.get('ch:' + id, 0)));
+  cur = { e, full, tab, ch };
   store.set('tab:' + id, tab);
+  $('#rCrumb').textContent = `${COUNTRY[e.country].name} · ${fmtSpan(e.span)}`;
   $('#rTitle').textContent = e.title;
   $('#tabs').innerHTML = [['quick', 'Quick', e.quickWords, true], ['deep', 'Deep', e.deepWords, e.hasDeep], ['story', 'Story', e.storyWords, e.hasStory]]
     .map(([k, l, w, ok]) => `<button class="tab${k === tab ? ' on' : ''}" data-tab-switch="${k}" ${ok ? '' : 'disabled'}>${l}<small>${ok ? mins(w) + ' min' : 'coming'}</small></button>`).join('');
   renderBody();
   $('#reader').classList.add('open');
+  updateTabs();
   if (readerSide() && COUNTRY[e.country].kind === 'main') setTimeout(() => fitBox(e.focus || COUNTRY[e.country].bbox, 700, 0, readerSide()), 950);
-  const pos = store.get(`pos:${id}:${tab}`, 0);
-  requestAnimationFrame(() => { $('#reader').scrollTop = pos; });
+  const pos = store.get(`pos:${id}:${tab}${tab === 'story' ? ':' + ch : ''}`, 0);
+  requestAnimationFrame(() => { $('#reader').scrollTop = pos; onReaderScroll(); });
+  saveLast();
 }
+function saveLast() { if (cur) store.set('last', { id: cur.e.id, tab: cur.tab, ch: cur.ch, t: Date.now() }); }
+
+function pic(im, hero) {
+  return `<figure class="pic${hero ? ' hero' : ''}"><img src="${esc(im.src)}" alt="${esc(im.caption)}" loading="${hero ? 'eager' : 'lazy'}" decoding="async"><figcaption>${esc(im.caption)}<span>${esc(im.credit)}</span></figcaption></figure>`;
+}
+function leadPara(html) { return html.replace('<p>', '<p class="lead">'); }
 
 function renderBody() {
-  const { e, full, tab } = cur;
+  const { e, full, tab, ch } = cur;
   const c = COUNTRY[e.country];
-  let h = `<figure class="mini" id="mini"><figcaption>Borders c. ${esc(fmtYear(snapNum(e.map)))} · approximate</figcaption></figure>`;
-  h += `<h1>${esc(e.title)}</h1><p class="dates">${esc(c.name)} · ${esc(fmtSpan(e.span))}</p>`;
+  const imgs = e.images || [];
+  const hero = tab === 'story' ? (imgs.find(i => i.story) || imgs[0]) : imgs[0];
+  const rest = imgs.filter(i => i !== hero);
+  const mini = `<figure class="mini" id="mini"><figcaption>Borders c. ${esc(fmtYear(snapNum(e.map)))}</figcaption></figure>`;
+  const later = tab === 'story' && ch > 0;
+  let h = hero && !later ? pic(hero, true) : '';
+  if (!later) h += `<h1>${esc(e.title)}</h1><p class="dates">${esc(c.name)} · ${esc(fmtSpan(e.span))}</p>`;
   if (tab === 'quick') {
-    h += `<p class="tagline">${esc(e.tagline)}</p>` + md(e.quick);
+    h += `<p class="tagline">${esc(e.tagline)}</p>` + leadPara(md(e.quick));
+    h += rest.slice(0, 2).map(im => pic(im)).join('') + mini;
   } else if (tab === 'deep') {
-    h += `<p class="tagline">${esc(e.tagline)}</p>` + md(full.deep);
+    let body = leadPara(md(full.deep));
+    const heads = [];
+    let n = 0;
+    body = body.replace(/<h2>(.*?)<\/h2>/g, (m, t) => { heads.push(t); return `<h2 id="s${n++}">${t}</h2>`; });
+    if (rest.length && heads.length > 1) {
+      const parts = body.split(/(?=<h2 id="s)/);
+      const every = Math.max(1, Math.floor(parts.length / (rest.length + 1)));
+      let r = 0;
+      body = parts.map((p, i) => (i > 0 && i % every === 0 && r < rest.length ? pic(rest[r++]) : '') + p).join('') + rest.slice(r).map(im => pic(im)).join('');
+    } else body += rest.map(im => pic(im)).join('');
+    h += `<p class="tagline">${esc(e.tagline)}</p>`;
+    if (heads.length > 2) h += `<nav class="contents"><b>In this read</b><ol>${heads.map((t, i) => `<li><a href="#" data-goto="s${i}">${t}</a></li>`).join('')}</ol></nav>`;
+    h += mini + body;
     if (full.debate) h += `<div class="note"><b class="h">Where historians disagree</b>${md(full.debate)}</div>`;
   } else {
-    const s = full.story || {};
-    h += `<div class="note imagined"><b class="h">${esc(s.title || 'The story')}</b>${md(s.narrator || '')}<p><i>An imagined telling. The events and people are real; the thoughts, conversations and some small details are invented to bring the period to life. “What really happened” at the end separates the two.</i></p></div>`;
-    const ch = s.chapters || [];
-    h += `<ol class="toc">${ch.map((x, i) => `<li><a href="#" data-goto="ch${i}">${esc(x.title)}</a></li>`).join('')}</ol>`;
-    h += ch.map((x, i) => `<span class="chapno">Chapter ${i + 1}</span><h2 class="chap" id="ch${i}">${esc(x.title)}</h2>${md(x.body)}`).join('<hr>');
-    if (full.really) h += `<div class="note"><b class="h">What really happened</b>${md(full.really)}</div>`;
+    const s = full.story || { chapters: [] };
+    const chs = s.chapters;
+    if (ch === 0) h += `<div class="note imagined"><b class="h">${esc(s.title || 'The story')}</b>${md(s.narrator || '')}<p><i>An imagined telling. The events and people are real; the thoughts, conversations and some small details are invented to bring the period to life. “What really happened”, after the last chapter, separates the two.</i></p></div>`;
+    h += `<nav class="contents"><b>Chapters</b><ol>${chs.map((x, i) => `<li><a href="#" data-ch="${i}"${i === ch ? ' aria-current="true" style="font-weight:700"' : ''}>${esc(x.title)}</a></li>`).join('')}</ol></nav>`;
+    const x = chs[ch];
+    if (x) h += `<span class="chapno">Chapter ${ch + 1} of ${chs.length}</span><h2 class="chap" id="chTop">${esc(x.title)}</h2>${leadPara(md(x.body))}`;
+    if (ch === chs.length - 1 && full.really) h += `<div class="note"><b class="h">What really happened</b>${md(full.really)}</div>`;
+    h += `<div class="chapnav">${ch > 0 ? `<button class="btn" data-ch="${ch - 1}">‹ Chapter ${ch}<small>${esc(chs[ch - 1].title)}</small></button>` : ''}${ch < chs.length - 1 ? `<button class="btn main nx" data-ch="${ch + 1}">Chapter ${ch + 2} ›<small>${esc(chs[ch + 1].title)}</small></button>` : ''}</div>`;
   }
   const links = (e.links || []).map(l => ({ l, t: ERA[l.to] || (COUNTRY[l.to] && ERA[COUNTRY[l.to].eras[0]]) })).filter(x => x.t);
-  if (links.length) {
-    h += `<h2>Connections</h2><div class="links">${links.map(({ l, t }) => `<button class="link" data-era="${esc(t.id)}"><b>${esc(l.label)}</b><span>${esc(l.text)} — <i>${esc(t.title)}</i></span></button>`).join('')}</div>`;
-  }
+  if (links.length) h += `<h2>Connections</h2><div class="links">${links.map(({ l, t }) => `<button class="link" data-era="${esc(t.id)}"><b>${esc(l.label)}</b><span>${esc(l.text)} · <i>${esc(t.title)}</i></span></button>`).join('')}</div>`;
+  if (c.kind === 'main') h += `<div class="btns"><button class="btn onmap" data-onmap="${esc(e.id)}">Show this era on the map</button></div>`;
   const list = c.eras, i = list.indexOf(e.id);
   const prev = ERA[list[i - 1]], next = ERA[list[i + 1]];
-  h += `<div class="pager">${prev ? `<button class="btn" data-era="${esc(prev.id)}" data-tab="${tab}">‹ Previous<small>${esc(prev.title)}</small></button>` : ''}${next ? `<button class="btn nx" data-era="${esc(next.id)}" data-tab="${tab}">Next ›<small>${esc(next.title)}</small></button>` : ''}</div>`;
+  h += `<div class="pager">${prev ? `<button class="btn" data-era="${esc(prev.id)}" data-tab="${tab}">‹ Previous era<small>${esc(prev.title)}</small></button>` : ''}${next ? `<button class="btn nx" data-era="${esc(next.id)}" data-tab="${tab}">Next era ›<small>${esc(next.title)}</small></button>` : ''}</div>`;
   $('#rbody').innerHTML = h;
-  miniMap(e).then(s => { const m = $('#mini'); if (m && cur?.e === e) m.insertAdjacentHTML('afterbegin', s); }).catch(() => {});
+  if ($('#mini')) miniMap(e).then(s => { const m = $('#mini'); if (m && cur?.e === e) m.insertAdjacentHTML('afterbegin', s); }).catch(() => {});
 }
 
 async function miniMap(e) {
@@ -472,93 +637,157 @@ async function miniMap(e) {
   const p = d3.geoMercator().fitExtent([[10, 10], [w - 10, h - 10]], { type: 'MultiPoint', coordinates: pts });
   const gp = d3.geoPath(p);
   const hl = new Set(e.polities || []);
-  let s = `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Map of ${esc(e.title)}"><rect width="${w}" height="${h}" fill="#163066"/>`;
-  s += land.features.map(x => `<path d="${gp(x)}" fill="#eadfc4" stroke="#8a7a55" stroke-width=".6"/>`).join('');
-  s += pol.features.map(x => { const n = nm(x.properties.NAME, e.map); const on = hl.has(n); return `<path d="${gp(x)}" fill="${hue(n)}" fill-opacity="${hl.size && !on ? .5 : 1}" stroke="${on ? '#7a5a10' : '#5b4a2a'}" stroke-width="${on ? 1.6 : .6}" stroke-opacity="${on ? 1 : .5}"/>`; }).join('');
+  let s = `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Map of ${esc(e.title)}"><rect width="${w}" height="${h}" fill="#cfddd5"/>`;
+  s += land.features.map(x => `<path d="${gp(x)}" fill="#f2e7c9" stroke="#5a4628" stroke-width=".8"/>`).join('');
+  s += pol.features.map(x => { const n = nm(x.properties.NAME, e.map); const on = hl.has(n); return `<path d="${gp(x)}" fill="${hue(n)}" fill-opacity="${on ? .5 : hl.size ? .14 : .25}" stroke="${on ? hue(n) : '#5a4628'}" stroke-width="${on ? 2.2 : .7}" stroke-opacity="${on ? .9 : .55}" ${on ? '' : 'stroke-dasharray="1 3"'}/>`; }).join('');
   if (e.states) { const st = await layer('maps/india-states.json'); s += st.features.map(x => `<path d="${gp(x)}" fill="none" stroke="#4a3d22" stroke-opacity=".7" stroke-width=".9" stroke-dasharray="4 3"/>`).join(''); }
   for (const x of pol.features) {
     const n = nm(x.properties.NAME, e.map);
     if (!hl.has(n)) continue;
     const c = p(d3.geoCentroid(x));
-    if (c && c[0] > 0 && c[0] < w && c[1] > 0 && c[1] < h) s += `<text x="${c[0]}" y="${c[1]}" text-anchor="middle" font-family="Cormorant,Georgia,serif" font-style="italic" font-weight="600" font-size="20" fill="#2b2414" stroke="#f6efdc" stroke-width="3" paint-order="stroke">${esc(n)}</text>`;
+    if (c && c[0] > 0 && c[0] < w && c[1] > 0 && c[1] < h) s += `<text x="${c[0]}" y="${c[1]}" text-anchor="middle" font-family="Cormorant,Georgia,serif" font-weight="600" font-size="19" fill="${d3.color(hue(n)).darker(1.6).formatHex()}" stroke="#f6efdc" stroke-width="3" paint-order="stroke" letter-spacing="2">${esc(n.toUpperCase())}</text>`;
   }
   for (const pl of (e.places || []).slice(0, 14)) {
     const c = p(pl.at);
-    if (c) s += `<circle cx="${c[0]}" cy="${c[1]}" r="5" fill="#b23f2a" stroke="#fff6e0" stroke-width="1.5"/>`;
+    if (c) s += `<circle cx="${c[0]}" cy="${c[1]}" r="4.5" fill="#f6eed6" stroke="#3b2d18" stroke-width="1.6"/><circle cx="${c[0]}" cy="${c[1]}" r="1.6" fill="#3b2d18"/>`;
   }
   return s + '</svg>';
 }
 
-$('#reader').addEventListener('scroll', () => {
+function onReaderScroll() {
+  const r = $('#reader'); if (!cur) return;
+  const max = r.scrollHeight - r.clientHeight;
+  const pct = max > 0 ? r.scrollTop / max : 1;
+  $('#prog').style.width = (pct * 100).toFixed(1) + '%';
   clearTimeout(scrollT);
-  scrollT = setTimeout(() => { if (cur) store.set(`pos:${cur.e.id}:${cur.tab}`, $('#reader').scrollTop); }, 250);
-}, { passive: true });
+  scrollT = setTimeout(() => {
+    if (!cur) return;
+    store.set(`pos:${cur.e.id}:${cur.tab}${cur.tab === 'story' ? ':' + cur.ch : ''}`, r.scrollTop);
+    const chs = cur.full.story?.chapters || [];
+    if (pct > 0.9 && (cur.tab !== 'story' || cur.ch === chs.length - 1)) store.set(`done:${cur.e.id}:${cur.tab}`, true);
+    saveLast();
+  }, 250);
+}
+$('#reader').addEventListener('scroll', onReaderScroll, { passive: true });
 
 function closeReader() {
   $('#reader').classList.remove('open');
   const e = cur?.e;
   cur = null;
-  if (e && COUNTRY[e.country].kind === 'main') { if (location.hash.slice(1) !== e.country) go(e.country); }
+  if (e && COUNTRY[e.country].kind === 'main') { if (location.hash.slice(1) !== e.country) go(e.country); else updateTabs(); }
   else go('');
 }
 $('#rBack').onclick = closeReader;
+$('#rMap').onclick = () => { if (cur) { const e = cur.e; if (COUNTRY[e.country].kind === 'main') { pendingSelect = e.id; closeReader(); } else closeReader(); } };
 
 // ---------- library ----------
-function renderLib() {
-  const depth = store.get('depth', 'quick');
-  let h = `<button class="libx" id="libX" aria-label="Close library">×</button><h1>Library</h1><p class="sub">Every era, in order. Pick how deep you want to go, then start anywhere, or read from the beginning like a book.</p>`;
-  h += `<div class="depth">${[['quick', 'Quick reads'], ['deep', 'Deep reads'], ['story', 'Stories']].map(([k, l]) => `<button class="tab${k === depth ? ' on' : ''}" data-depth="${k}">${l}</button>`).join('')}</div>`;
-  for (const c of IDX.countries.filter(c => c.kind === 'main')) {
-    h += `<h2>${esc(c.name)}</h2><div class="btns"><button class="btn main" data-era="${esc(c.eras[0])}" data-tab="${depth}">Read ${esc(c.name)} from the beginning<small>${c.eras.length} eras</small></button></div>`;
-    let age = '';
-    for (const id of c.eras) {
-      const e = ERA[id];
-      if (e.age !== age) { age = e.age; h += `<h3>${esc(age)}</h3>`; }
-      h += `<button class="era" data-era="${esc(id)}"><span class="yr">${esc(fmtSpan(e.span))}</span><b>${esc(e.title)}${e.hasDeep ? '<span class="has">deep</span>' : ''}${e.hasStory ? '<span class="has s">story</span>' : ''}</b><span>${esc(e.tagline)}</span></button>`;
-    }
+let libFilter = 'all', SEARCH = [];
+const fold = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+function buildSearch() {
+  SEARCH = [];
+  for (const e of IDX.eras) {
+    SEARCH.push({ type: 'era', e, head: fold(e.title), text: fold([e.title, e.tagline, e.quick, e.storyTitle, (e.chapters || []).join(' '), e.polities.join(' '), Object.keys(e.regions || {}).join(' '), Object.values(e.regions || {}).join(' '), COUNTRY[e.country].name].join(' ')) });
+    (e.places || []).forEach((p, i) => SEARCH.push({ type: 'place', e, p, i, head: fold(p.name), text: fold(p.name + ' ' + p.text) }));
   }
-  const linked = IDX.countries.filter(c => c.kind !== 'main');
-  if (linked.length) {
-    h += `<h2>Connected worlds</h2><p class="sub">Lands whose stories run into India’s. Fuller histories of each will follow.</p>`;
-    for (const c of linked) for (const id of c.eras) {
-      const e = ERA[id];
-      h += `<button class="era" data-era="${esc(id)}"><span class="yr">${esc(c.name)}</span><b>${esc(e.title)}</b><span>${esc(fmtSpan(e.span))} · ${esc(e.tagline)}</span></button>`;
-    }
-  }
-  h += `<p class="libnote">Borders come from the open <i>historical-basemaps</i> project (A. Ourednik, GPL-3.0) and Natural Earth, and are approximate: frontiers in the past were often fluid, contested or never drawn at all. Modern boundaries in Kashmir and parts of the Himalaya are disputed and shown as drawn by Natural Earth. Stories marked “imagined” are historical fiction anchored in real events.</p>`;
-  $('#libin').innerHTML = h;
 }
-function openLib() { renderLib(); $('#lib').classList.add('open'); }
-function closeLib() { $('#lib').classList.remove('open'); }
+function doneMarks(e) {
+  const d = t => store.get(`done:${e.id}:${t}`, false);
+  return [e.hasStory ? `<i class="s${d('story') ? ' done' : ''}">Story${d('story') ? ' ✓' : ''}</i>` : '', e.hasDeep ? `<i class="${d('deep') ? 'done' : ''}">Deep${d('deep') ? ' ✓' : ''}</i>` : '', `<i class="${d('quick') ? 'done' : ''}">Quick${d('quick') ? ' ✓' : ''}</i>`].join('');
+}
+function isRead(e) { return ['quick', 'deep', 'story'].some(t => store.get(`done:${e.id}:${t}`, false)); }
+function eraCardHtml(e, label, tab, ch) {
+  const im = (e.images || [])[0];
+  const th = im ? `<img class="th" src="${esc(im.src)}" alt="" loading="lazy" decoding="async">` : `<span class="seal" style="background:${hue(e.polities[0] || e.title)}">${esc(e.title.replace(/^The /, '')[0])}</span>`;
+  return `<button class="card" data-era="${esc(e.id)}"${tab ? ` data-tab="${esc(tab)}"` : ''}${ch != null ? ` data-chn="${ch}"` : ''}>${th}<span class="ct"><span class="yr">${esc(label || fmtSpan(e.span))}</span><b>${esc(e.title)}</b><span class="tg">${esc(e.tagline)}</span><span class="marks">${doneMarks(e)}</span></span></button>`;
+}
+function renderLib() {
+  const q = fold($('#q').value.trim());
+  document.querySelectorAll('#filters button').forEach(b => b.classList.toggle('on', b.dataset.f === libFilter));
+  let h = '';
+  if (q) {
+    const terms = q.split(/\s+/).filter(Boolean);
+    const hits = SEARCH.filter(s => terms.every(t => s.text.includes(t)))
+      .map(s => ({ s, score: (terms.every(t => s.head.includes(t)) ? 10 : 0) + (s.type === 'era' ? 2 : 0) }))
+      .sort((a, b) => b.score - a.score).slice(0, 40);
+    h += hits.length ? `<ul class="res">${hits.map(({ s }) => s.type === 'era'
+      ? `<li><button data-era="${esc(s.e.id)}"><em>Era</em><b>${esc(s.e.title)}</b><span>${esc(COUNTRY[s.e.country].name)} · ${esc(fmtSpan(s.e.span))} · ${esc(s.e.tagline)}</span></button></li>`
+      : `<li><button data-place="${esc(s.e.id)}|${s.i}"><em>${esc(KINDS[s.p.kind] || 'Place')}</em><b>${esc(s.p.name)}</b><span>${esc(s.p.year != null ? fmtYear(s.p.year) + ' · ' : '')}${esc(s.e.title)}</span></button></li>`).join('')}</ul>`
+      : `<p class="sub">Nothing found for “${esc($('#q').value.trim())}”. Try a person, place or battle, like Akbar, Panipat or Plassey.</p>`;
+  } else {
+    const last = store.get('last', null);
+    if (last && ERA[last.id] && libFilter === 'all') {
+      const e = ERA[last.id], c = COUNTRY[e.country], i = c.eras.indexOf(e.id), nx = ERA[c.eras[i + 1]];
+      const lbl = `Continue · ${TABNAME[last.tab] || 'Quick read'}${last.tab === 'story' ? `, chapter ${(last.ch || 0) + 1}` : ''}`;
+      h += `<div class="cont">${eraCardHtml(e, lbl, last.tab, last.ch)}${nx ? eraCardHtml(nx, 'Up next') : ''}</div>`;
+    }
+    const keep = e => libFilter === 'story' ? e.hasStory : libFilter === 'deep' ? e.hasDeep : libFilter === 'unread' ? !isRead(e) : true;
+    for (const c of IDX.countries.filter(c => c.kind === 'main')) {
+      h += `<h2>${esc(c.name)}</h2>`;
+      let age = '', group = '';
+      const flush = () => { if (group) h += `<div class="cards">${group}</div>`; group = ''; };
+      for (const id of c.eras) {
+        const e = ERA[id]; if (!keep(e)) continue;
+        if (e.age !== age) { flush(); age = e.age; h += `<h3>${esc(age)}</h3>`; }
+        group += eraCardHtml(e);
+      }
+      flush();
+    }
+    const linked = IDX.countries.filter(c => c.kind !== 'main').flatMap(c => c.eras.map(id => ERA[id])).filter(keep);
+    if (linked.length) h += `<h2>Connected worlds</h2><p class="sub">Lands whose stories run into India's.</p><div class="cards">${linked.map(e => eraCardHtml(e, `${COUNTRY[e.country].name} · ${fmtSpan(e.span)}`)).join('')}</div>`;
+  }
+  $('#libList').innerHTML = h;
+  $('#libNote').innerHTML = 'Borders come from the open <i>historical-basemaps</i> project (A. Ourednik, GPL-3.0) and Natural Earth, and are approximate: frontiers in the past were often fluid or contested. Modern boundaries in Kashmir and parts of the Himalaya are disputed. Pictures are from Wikimedia Commons; each is credited under its picture. Stories marked "imagined" are historical fiction anchored in real events.';
+}
+function openLib(focus) {
+  renderLib(); $('#lib').classList.add('open'); updateTabs();
+  if (focus) setTimeout(() => $('#q').focus(), 320);
+}
+function closeLib() { $('#lib').classList.remove('open'); updateTabs(); }
+let qT;
+$('#q').addEventListener('input', () => { clearTimeout(qT); qT = setTimeout(renderLib, 120); });
 
 // ---------- events ----------
+let pendingTab = null, pendingSelect = null, pendingPin = null, pendingCh = null;
 document.addEventListener('click', ev => {
-  const b = ev.target.closest('[data-era],[data-chip],[data-start],[data-explore],[data-tab-switch],[data-goto],[data-depth],#libX');
-  if (!b) return;
-  if (b.id === 'libX') { closeLib(); if (location.hash === '#library') history.back(); return; }
+  const b = ev.target.closest('[data-era],[data-chip],[data-explore],[data-tab-switch],[data-goto],[data-ch],[data-f],[data-go],[data-nav],[data-place],[data-onmap],[data-theme-set]');
+  if (!b || b.disabled) return;
+  if (b.dataset.themeSet) { store.set('theme', b.dataset.themeSet); applyTheme(); return; }
+  if (b.dataset.nav) { nav(b.dataset.nav); return; }
+  if (b.dataset.go != null && b.closest('#crumbs')) { go(b.dataset.go); return; }
+  if (b.dataset.f) { libFilter = b.dataset.f; renderLib(); return; }
   if (b.dataset.goto) { ev.preventDefault(); document.getElementById(b.dataset.goto)?.scrollIntoView({ behavior: 'smooth' }); return; }
-  if (b.dataset.depth) { store.set('depth', b.dataset.depth); renderLib(); return; }
-  if (b.dataset.tabSwitch) { if (cur) { openReader(cur.e.id, b.dataset.tabSwitch); } return; }
+  if (b.dataset.ch != null && cur) { ev.preventDefault(); cur.ch = +b.dataset.ch; store.set('ch:' + cur.e.id, cur.ch); renderBody(); $('#reader').scrollTop = 0; saveLast(); onReaderScroll(); return; }
+  if (b.dataset.tabSwitch) { if (cur) openReader(cur.e.id, b.dataset.tabSwitch); return; }
+  if (b.dataset.onmap) { pendingSelect = b.dataset.onmap; closeReader(); return; }
+  if (b.dataset.place) { const [id, i] = b.dataset.place.split('|'); const e = ERA[id]; closeLib(); pendingPin = +i; if (state.mode === 'country' && state.country === e.country && state.era === id) { pendingPin = null; go(e.country); setTimeout(() => openPin(+i), 200); } else { pendingSelect = id; go(e.country); } return; }
   if (b.dataset.explore) { closeSheet(); pendingSelect = b.dataset.eraPick; go(b.dataset.explore); return; }
   if (b.dataset.chip) { selectEra(b.dataset.chip); return; }
-  if (b.dataset.start) { const c = COUNTRY[b.dataset.start]; pendingTab = store.get('depth', 'quick'); go(c.eras[0]); return; }
-  if (b.dataset.era) { closeLib(); pendingTab = b.dataset.tab || null; if (location.hash.slice(1) === b.dataset.era) route(); else go(b.dataset.era); }
+  if (b.dataset.era) { closeLib(); pendingTab = b.dataset.tab || null; pendingCh = b.dataset.chn != null ? +b.dataset.chn : null; if (location.hash.slice(1) === b.dataset.era) route(); else go(b.dataset.era); }
 });
-let pendingTab = null, pendingSelect = null;
-
-$('#openLib').onclick = () => go('library');
-$('#backWorld').onclick = () => go('');
-$('#home').onclick = () => go('');
+function nav(where) {
+  if (where === 'library') { go('library'); return; }
+  if (where === 'reading') {
+    const last = store.get('last', null);
+    if (last && ERA[last.id]) { pendingTab = last.tab; pendingCh = last.ch; if (location.hash.slice(1) === last.id) route(); else go(last.id); }
+    else go('library');
+    return;
+  }
+  if ($('#reader').classList.contains('open')) { closeReader(); return; }
+  go(state.mode === 'country' ? state.country : '');
+}
+$('#searchBtn').onclick = () => { if (location.hash === '#library') openLib(true); else { go('library'); setTimeout(() => $('#q').focus(), 350); } };
 $('#yr').addEventListener('input', ev => { state.snap = +ev.target.value; closeSheet(); showWorldYear(); });
+$('#toastNo').onclick = () => { $('#toast').hidden = true; };
+$('#toastGo').onclick = () => { $('#toast').hidden = true; nav('reading'); };
 addEventListener('keydown', ev => {
   if (ev.key === 'Escape') { if ($('#reader').classList.contains('open')) closeReader(); else if ($('#lib').classList.contains('open')) go(state.country || ''); else closeSheet(); }
-  if (state.mode === 'world' && !$('#reader').classList.contains('open') && (ev.key === 'ArrowLeft' || ev.key === 'ArrowRight') && document.activeElement !== $('#yr')) {
+  if (state.mode === 'world' && !$('#reader').classList.contains('open') && !$('#lib').classList.contains('open') && (ev.key === 'ArrowLeft' || ev.key === 'ArrowRight') && document.activeElement !== $('#yr')) {
     state.snap = Math.max(0, Math.min(IDX.snapshots.length - 1, state.snap + (ev.key === 'ArrowRight' ? 1 : -1)));
     $('#yr').value = state.snap; showWorldYear();
   }
 });
 let rz;
-addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { fitProj(); redraw(); setSheetBottom(); if (state.mode === 'country' && state.era) fitBox(ERA[state.era].focus || COUNTRY[state.country].bbox, 0, sheetH()); else if (state.mode === 'world') svg.call(zoom.transform, worldTransform()); }, 150); });
+addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { fitProj(); redraw(); setSheetBottom(); if (state.mode === 'country' && state.era) fitBox(ERA[state.era].focus || COUNTRY[state.country].bbox, 0); else if (state.mode === 'world') svg.call(zoom.transform, worldTransform()); }, 150); });
 
 // ---------- router ----------
 function go(h) { if (location.hash.slice(1) === h) route(); else location.hash = h; }
@@ -566,11 +795,12 @@ async function route() {
   const h = decodeURIComponent(location.hash.slice(1));
   if (h === 'library') { if ($('#reader').classList.contains('open')) { $('#reader').classList.remove('open'); cur = null; } openLib(); return; }
   closeLib();
-  if (ERA[h]) { const t = pendingTab; pendingTab = null; await openReader(h, t); return; }
+  if (ERA[h]) { const t = pendingTab, c = pendingCh; pendingTab = null; pendingCh = null; await openReader(h, t, c); return; }
   if ($('#reader').classList.contains('open')) { $('#reader').classList.remove('open'); cur = null; }
+  updateTabs();
   if (COUNTRY[h] && COUNTRY[h].kind === 'main') {
     const sel = pendingSelect; pendingSelect = null;
-    if (state.mode === 'country' && state.country === h) { if (sel && sel !== state.era) selectEra(sel); }
+    if (state.mode === 'country' && state.country === h) { if (sel && sel !== state.era) selectEra(sel); else if (sel) fitBox(ERA[sel].focus || COUNTRY[h].bbox, 700); }
     else await enterCountry(h, sel);
     return;
   }
@@ -583,20 +813,30 @@ async function boot() {
   IDX = await getJSON('content/index.json');
   IDX.eras.forEach(e => ERA[e.id] = e);
   IDX.countries.forEach(c => COUNTRY[c.id] = c);
+  buildSearch();
   const n = IDX.snapshots.length;
   $('#yr').max = n - 1;
   state.snap = Math.min(n - 1, store.get('snap', IDX.snapshots.indexOf('1783')));
   $('#yr').value = state.snap;
   const ticks = ['bc3000', '1000', '1500', '1800', '2010'];
-  $('#ticks').innerHTML = ticks.map(t => { const i = IDX.snapshots.indexOf(t); return i < 0 ? '' : `<span style="left:${(i / (n - 1)) * 100}%">${esc(t === 'bc1' ? '1 CE' : fmtYear(snapNum(t)))}</span>`; }).join('');
+  $('#ticks').innerHTML = ticks.map(t => { const i = IDX.snapshots.indexOf(t); return i < 0 ? '' : `<span style="left:${(i / (n - 1)) * 100}%">${esc(fmtYear(snapNum(t)))}</span>`; }).join('');
   fitProj();
   gGrat.attr('d', path(d3.geoGraticule10()));
   await drawLand('maps/land-world.json');
-  await showWorldYear();
+  drawGeography();
   setSheetBottom();
+  await showWorldYear();
   svg.call(zoom.transform, worldTransform());
   $('#load').classList.add('done');
   if (location.hash.length > 1) route();
+  else {
+    const last = store.get('last', null);
+    if (last && ERA[last.id]) {
+      const e = ERA[last.id];
+      $('#toastGo').innerHTML = `Continue reading<small>${esc(e.title)} · ${esc(TABNAME[last.tab] || 'Quick read')}${last.tab === 'story' ? `, chapter ${(last.ch || 0) + 1}` : ''}</small>`;
+      $('#toast').hidden = false;
+    }
+  }
 }
 boot().catch(err => { $('#load').textContent = 'The map could not load. ' + err.message; });
 
