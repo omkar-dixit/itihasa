@@ -131,6 +131,8 @@ gRim.append('path').attr('class', 'rim1'); gRim.append('path').attr('class', 'ri
 const state = { mode: 'world', snap: 28, era: null, country: null, layerKey: null, features: [], labels: [], hl: new Set(), landFc: null };
 
 let lastZ = d3.zoomIdentity, vel = [0, 0], lastMove = 0, zoomQuiet = false;
+// How far the globe can be enlarged: enough to read the regions inside a country.
+const G_MAXK = 14, FINE_K = 3.2;
 const zoom = d3.zoom().scaleExtent([1, 80]).clickDistance(10)
   .on('start', ev => { if (G.on) { lastZ = ev.transform; if (ev.sourceEvent) { stopSpin(); vel = [0, 0]; } } })
   .on('zoom', ev => {
@@ -147,8 +149,23 @@ function globeZoom(ev) {
   const t = ev.transform;
   if (zoomQuiet || !ev.sourceEvent) { lastZ = t; return; }
   const ratio = t.k / lastZ.k;
-  if (Math.abs(ratio - 1) > 1e-4) G.k = Math.max(0.8, Math.min(6, G.k * ratio));
-  else {
+  if (Math.abs(ratio - 1) > 1e-4) {
+    // grow or shrink about the point under the fingers, so the place being pinched stays put
+    const pts = d3.pointers(ev.sourceEvent, svg.node());
+    const c = pts.length ? [d3.mean(pts, p => p[0]), d3.mean(pts, p => p[1])] : null;
+    globe.scale(G.base * G.k).rotate(G.rot);
+    const ll = c && globe.invert(c);
+    G.k = Math.max(0.8, Math.min(G_MAXK, G.k * ratio));
+    globe.scale(G.base * G.k);
+    if (ll && isFinite(ll[0]) && isFinite(ll[1]) && d3.geoDistance(ll, globeCentre()) < 1.4) {
+      for (let i = 0; i < 5; i++) {
+        const q = globe(ll); if (!q || Math.hypot(c[0] - q[0], c[1] - q[1]) < 0.5) break;
+        const deg = 180 / (Math.PI * globe.scale());
+        G.rot = [G.rot[0] + (c[0] - q[0]) * deg, Math.max(-80, Math.min(80, G.rot[1] - (c[1] - q[1]) * deg)), 0];
+        globe.rotate(G.rot);
+      }
+    }
+  } else {
     const dx = t.x - lastZ.x, dy = t.y - lastZ.y, deg = 180 / (Math.PI * globe.scale());
     G.rot = [G.rot[0] + dx * deg, Math.max(-80, Math.min(80, G.rot[1] - dy * deg)), 0];
     const now = performance.now(), dt = Math.max(8, now - lastMove); lastMove = now;
@@ -193,7 +210,16 @@ function globeArea() {
 }
 function fitGlobe() {
   const a = globeArea(); G.base = a.r;
-  globe.translate([a.cx, a.cy]).scale(a.r * G.k).rotate(G.rot);
+  globe.translate([a.cx, a.cy]).scale(a.r * G.k).rotate(G.rot).clipExtent([[-40, -40], [W + 40, H + 40]]);
+}
+// Close up, the coarse world coastline looks crude, so the globe swaps to the detailed one.
+function globeLandUrl() { return G.k >= FINE_K ? 'maps/land-50.json' : 'maps/land-world.json'; }
+let landSwap = null;
+function checkGlobeLand() {
+  const want = globeLandUrl();
+  if (want === state.landUrl || landSwap === want) return;
+  landSwap = want;
+  drawLand(want).then(() => { landSwap = null; if (G.on && globeLandUrl() !== want) checkGlobeLand(); });
 }
 function renderGlobe(moving) {
   if (!G.on) return;
@@ -216,7 +242,7 @@ function renderGlobe(moving) {
     .style('display', d => d.vis ? null : 'none');
   deco();
   gLbl.style('display', moving ? 'none' : null);
-  if (!moving) { computeLabels(); placeLabels(); }
+  if (!moving) { computeLabels(); placeLabels(); checkGlobeLand(); }
 }
 function flyGlobe(toRot, toK, dur = 800) {
   stopSpin();
@@ -298,7 +324,7 @@ function drawLandPaths(fc) {
 const meshCache = new Map();
 async function drawLand(url) {
   const fc = await layer(url);
-  state.landFc = fc;
+  state.landFc = fc; state.landUrl = url;
   if (!meshCache.has(url)) { const t = await getJSON(url); meshCache.set(url, topojson.mesh(t, t.objects[Object.keys(t.objects)[0]])); }
   state.coast = meshCache.get(url);
   drawLandPaths(fc);
@@ -596,7 +622,7 @@ async function enterCountry(cid, eraId) {
   const fromGlobe = G.on;
   if (fromGlobe) {
     closeSheet();
-    await flyGlobe([-c.at[0], -c.at[1], 0], 3.4, 850);
+    await flyGlobe([-c.at[0], -c.at[1], 0], Math.max(3.4, G.k), 850);
     await svg.transition().duration(160).style('opacity', 0).end().catch(() => {});
     useGlobe(false); gGrat.attr('d', path(GRAT)); instantFit = true;
   }
@@ -688,7 +714,7 @@ async function enterWorld() {
     if (fromC) { G.rot = [-fromC.at[0], -fromC.at[1], 0]; G.k = 3.4; }
     useGlobe(true);
   }
-  await drawLand('maps/land-world.json');
+  await drawLand(globeLandUrl());
   drawGeography();
   setSheetBottom();
   await showWorldYear();
@@ -1111,7 +1137,7 @@ async function boot() {
   foldTime(store.get('timeFolded', false), false);
   fitProj();
   useGlobe(true);
-  await drawLand('maps/land-world.json');
+  await drawLand(globeLandUrl());
   drawGeography();
   setSheetBottom();
   await showWorldYear();
