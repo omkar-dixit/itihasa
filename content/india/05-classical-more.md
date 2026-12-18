@@ -37,7 +37,7 @@ Was this an age of 'decline' after the Mauryas? Older histories, focused on grea
 # Story
 
 title: Pepper for the Yavanas
-narrator: Told by **Kannan**, an imagined Tamil customs clerk of the Chera king at the port of Muziris on the Kerala coast, aged about 30, around 70 CE. The events and the trade are real; Kannan is invented.
+narrator: Told by **Kannan**, an imagined Tamil customs clerk of the Chera king at the port of Muziris on the Kerala coast, aged about 30, around 150 CE. The events and the trade are real; Kannan is invented.
 
 ## The ships come
 
@@ -67,7 +67,7 @@ We loaded hundreds of tusks of ivory, and sacks and sacks of pepper, and bales o
 
 ## Gold going east
 
-One of the Yavanas, an educated man, told me that one of their writers, a man named Pliny, had complained that India, China and Arabia drain the Roman empire of one hundred million sesterces every year, and that this was the price their women paid for their luxuries.
+One of the Yavanas, an educated man, told me that one of their writers, a man named Pliny, who lived a hundred years ago, had complained that India, China and Arabia drain the Roman empire of one hundred million sesterces every year, and that this was the price their women paid for their luxuries.
 
 'Then why do they keep buying?' I asked him.
 

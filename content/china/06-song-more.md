@@ -33,3 +33,46 @@ In 1234 the Song allied with the Mongols to destroy the Jurchen Jin dynasty in t
 # Debate
 
 Why did Song China not go on to an industrial revolution? Historians have long been fascinated by how close Song China came to many of the developments of early modern Europe. Some point to the destruction of the Mongol conquest; some to the absence of political competition between states; others to a dense population and cheap labour, which made labour-saving machines less valuable, or to the lack of easily accessible coal near the main economic centres in later centuries. Kenneth Pomeranz has argued that the key differences between China and Europe emerged only much later, around 1800.
+
+# Story
+
+title: The examination of 1057
+narrator: Told by **Liu Zhen**, an imagined candidate from Fujian, aged 26, who sits the civil service examinations in Kaifeng in the spring of 1057, the year of the famous examination supervised by Ouyang Xiu. The events and people around him are real; Liu Zhen is invented.
+
+## The capital
+
+I had studied for twenty years for this. My father sold half his rice land to pay my teachers. At five I learned the characters; at ten I could recite the Analects and Mencius; at fifteen I knew the Book of Songs and the Spring and Autumn Annals by heart, with the commentaries. I passed the prefectural examination in Fuzhou, one of a handful out of more than a thousand, and walked and sailed for two months to Kaifeng.
+
+Kaifeng is the biggest city in the world. There are a million people. The shops never close: you can buy noodles, dumplings and hot soup at midnight, and the entertainment quarters are full of storytellers, puppeteers, acrobats and singing girls. Paper money is used everywhere. I spent too much of mine on books.
+
+## The examination hall
+
+The examination is held in a great walled compound of thousands of cells, each a narrow room with a board for a desk and a board for a seat. You are searched at the gate for hidden notes. Then you are locked in for days. You must bring your own food, water, ink and brushes, and a blanket. At night the cold comes through the walls. Some men go mad. Some die.
+
+Our papers are not read by the examiners in our own handwriting. Clerks copy every answer, and our names are covered, so that no examiner can recognise a friend's writing or favour a great family. That is the Song way: the empire should be run by men chosen for their talent, not their birth.
+
+## The chief examiner
+
+This year the chief examiner was the great Ouyang Xiu, the most famous writer in the empire. Everyone knew that he hated the fashionable style of writing, full of strange words and showy obscurity, called the 'Imperial College style'. He wanted clear, plain prose, like the ancients. Men who had spent years learning to write in the fashionable way were in despair.
+
+The essay question was on the theme of 'the utmost of loyalty and generosity in rewards and punishments'. I wrote as plainly as I could. I argued that rewards should be generous even when in doubt, and punishments light when in doubt, because the sage kings were humane. I quoted the Book of Documents. I thought it was quite good.
+
+## The young man from Sichuan
+
+When the results were announced, it was a sensation. Ouyang Xiu had failed almost all the men who wrote in the fashionable style, and passed those who wrote plainly. Some of the failed candidates were so angry that they waited for him in the street and shouted abuse at him, and someone wrote a mock funeral oration for him.
+
+But the talk of the city was a young man from Sichuan named Su Shi, aged twenty. His essay was so good that Ouyang Xiu thought it must have been written by his own student, Zeng Gong, and ranked it second rather than first, so as not to seem to be favouring a friend. In it, Su Shi quoted a story about the ancient sage-king Yao that nobody had ever heard of. Afterwards Ouyang Xiu asked him where it came from. Su Shi said, 'I imagined it. I thought that is what Yao would have done.' Ouyang Xiu laughed and said that this young man would one day be greater than he was.
+
+Su Shi's younger brother, Su Zhe, aged eighteen, passed too, and so did Zeng Gong. Their father, Su Xun, had brought them to the capital himself. People say that this was the greatest examination in the history of the dynasty.
+
+## The palace
+
+I passed too, near the bottom of the list. At the palace examination, the emperor himself, Renzong, read our names. We bowed before him in the great hall, and he gave us green robes and wooden tablets and a banquet in the Jade Forest Garden. I wept when I wrote to my father.
+
+I will be sent to some small county, perhaps in the south, as a sheriff or a magistrate's assistant. I may spend my whole life in small offices. But my sons will be the sons of an official. Su Shi, they say, will be a great minister.
+
+I am not so sure. He is too clever, and he says what he thinks. Men like that in the capital do not always end well.
+
+# Really
+
+The jinshi examination of 1057 at Kaifeng was supervised by Ouyang Xiu, who used it to reject the ornate 'Imperial College style'. Su Shi, Su Zhe and Zeng Gong all passed that year; Ouyang Xiu reportedly ranked Su Shi's essay second because he thought it might be Zeng Gong's, and Su Shi admitted that an anecdote about Yao in it was invented. Answers were recopied by clerks to hide candidates' handwriting. Su Shi became one of China's greatest poets but was later imprisoned and exiled for his criticisms of the government. Liu Zhen is invented.

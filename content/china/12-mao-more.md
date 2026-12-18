@@ -29,3 +29,44 @@ Mao's designated successor, the defence minister Lin Biao, died in 1971 when his
 # Debate
 
 How should Mao be judged? The Communist Party's official verdict, adopted in 1981, is that Mao was a great revolutionary whose achievements were primary and his mistakes secondary, with his contributions '70 per cent good and 30 per cent bad'. Supporters credit him with unifying China, ending foreign domination, raising life expectancy and literacy, and improving the status of women. Historians such as Frank Dikötter and Yang Jisheng have documented the immense human cost of the famine and the campaigns, and argue that Mao bears direct responsibility for tens of millions of deaths.
+
+# Story
+
+title: The communal kitchen
+narrator: Told by **Wang Xiulan**, an imagined girl of 12 in a village in Henan province, between the autumn of 1958 and the spring of 1960, during the Great Leap Forward. The events and policies around her are real; Xiulan, her family and her village are invented.
+
+## Eat as much as you like
+
+In the autumn of 1958, our village became part of a people's commune. Everything belonged to the commune now: the fields, the tools, the oxen, even the pots and pans from our kitchens. The cadres took them away to melt them down for steel. My mother cried over her iron wok, which had been her mother's. We did not need woks anymore, the cadres said, because everyone would eat in the communal kitchen.
+
+At first it was wonderful. The kitchen served rice and steamed bread and pork, and you could eat as much as you liked. The loudspeaker said that communism had come, and that soon we would overtake Britain. The harvest that year was huge, the cadres said, ten times bigger than before. The newspaper said that a commune in our province had grown 3,500 kilos of wheat on a single *mu* of land.
+
+## The furnaces
+
+That winter, everyone made steel. We built a furnace of mud bricks behind the school and fed it day and night with anything that would burn: wood from the hills, doors, furniture, coffins. We melted down nails, hoes, bicycle bells, the iron gate of the old landlord's house. What came out were lumps of black slag that nobody could use. But the cadres wrote down the weight and sent it to the county, and the county sent it to the province, and everyone said the steel target had been reached.
+
+Meanwhile, the sweet potatoes rotted in the fields because there was nobody to harvest them. All the men and the strong women were at the furnaces or digging irrigation ditches.
+
+## The quotas
+
+In the spring the cadres announced that because the harvest had been so huge, the state would take a much bigger share for the cities, and to sell abroad. But the harvest had not been huge. The village chief had said it was, because the chief of the next village had claimed even more, and anyone who reported a small harvest was called a 'rightist' and a 'right opportunist'. In the next commune, a team leader who said there was no more grain was beaten in a struggle meeting until he could not stand.
+
+So the grain was taken. All of it, almost. Then teams of militiamen came to search the houses for hidden grain. They dug up floors and poked into walls with rods. My grandmother had hidden a small bag of beans in the pillow of her bed. They found it.
+
+## The hunger
+
+By the summer of 1959, the communal kitchen served only thin gruel, made with a handful of rice in a big pot of water. Then it served soup of sweet potato leaves. Then nothing. We ate wild grasses, elm bark, the roots of reeds, the husks of corn ground into powder. People swelled up with water under their skin. My little brother's belly grew round and hard, and his legs were thin as sticks. My grandmother stopped eating so that he could have her share. She died in the winter. We were too weak to dig a proper grave.
+
+Nobody was allowed to leave the village to beg. The militia guarded the roads. Nobody was allowed to say that people were starving. A man who wrote to the provincial newspaper to say so was arrested.
+
+## Afterwards
+
+In the spring of 1960, a work team from the province came. They looked at the village, and the graves on the hillside, and the swollen faces, and some of them cried. The communal kitchen was closed. We were given back our private plots, a little grain was sent, and slowly, slowly, things grew again.
+
+Out of the four hundred people in our village, about ninety died. In the whole county, I heard later, it was one in four. My brother lived. He is a doctor now.
+
+For many years, we called it the 'three years of natural disasters'. We were not allowed to call it anything else. My mother never cooked in an iron wok again. She said it made the food taste of blood.
+
+# Really
+
+People's communes were set up across China in 1958, with communal kitchens, and the backyard furnace campaign melted down tools and household metal into mostly useless iron. Officials, fearing accusations of 'right opportunism' after the purge of Peng Dehuai in 1959, reported wildly inflated harvests, the state procured grain on that basis, and militia searched homes for hidden grain. Henan province, especially Xinyang prefecture, suffered some of the worst famine deaths. Officially called the 'Three Years of Natural Disasters', the famine of 1959–61 killed an estimated 30 million or more people. Xiulan and her village are invented, though their experience is drawn from survivors' accounts, such as those collected by Yang Jisheng in *Tombstone*.
