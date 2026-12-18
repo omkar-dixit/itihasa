@@ -45,7 +45,7 @@ There were no jobs in Jamaica. A hurricane in 1944 had wrecked the island, and t
 
 ## The voyage
 
-We sailed on 27 May. There were nearly five hundred of us from the Caribbean, mostly young men, from Jamaica and Trinidad and other islands, and some women. Some of us were ex-servicemen going back. Some had never left home before. There were tailors, carpenters, mechanics, welders, clerks, a boxer, students, a few musicians. A calypsonian, Lord Kitchener, from Trinidad, played his guitar on the deck every evening, and made up a song about London, how it was the place for him.
+We sailed on 27 May. There were hundreds of us from the Caribbean, mostly young men, from Jamaica and Trinidad and other islands, and some women. Some of us were ex-servicemen going back. Some had never left home before. There were tailors, carpenters, mechanics, welders, clerks, a boxer, students, a few musicians. A calypsonian, Lord Kitchener, from Trinidad, played his guitar on the deck every evening, and made up a song about London, how it was the place for him.
 
 We heard on the way that some members of Parliament had complained about us coming, and that the government was worried, and had sent a warship to watch us. We did not believe it. We were British subjects. We had British passports. The new British Nationality Act would make us citizens of the United Kingdom and Colonies. We were coming home, to the mother country.
 

@@ -33,3 +33,48 @@ The assassins had not planned what came next. Caesar's adopted heir, his great-n
 # Debate
 
 Why did the Republic fall? Some historians blame individual ambition, especially that of Caesar. Others stress structural causes: a constitution designed for a city-state could not run a Mediterranean empire; conquest created huge inequality and a class of landless citizens; and armies of professional soldiers loyal to their generals made civil war possible. Some argue that the Senate's refusal to share land and power with the poor and with Rome's allies made violence almost inevitable.
+
+# Story
+
+title: The Ides of March
+narrator: Told by **Philotimus**, an imagined public slave who looks after the meeting hall in Pompey's theatre in Rome, aged about 40, on 15 March 44 BCE. The events and people around him are real; Philotimus is invented.
+
+## The hall
+
+The Senate House in the Forum burned down eight years ago, in the riots after the murder of Clodius, and Caesar is rebuilding it with his own name on it. Until it is finished, the senators meet in other places. Today, the Ides of March, they meet in the hall attached to Pompey's great theatre, on the Campus Martius, where a marble statue of Pompey himself stands at the end of the room. Pompey, whom Caesar defeated, and whose head was cut off in Egypt.
+
+My work is to sweep the hall, set out the senators' benches and the curule chair, and light the lamps. I have done it for years. I have seen great men speak here. I know them all by sight.
+
+## The dictator
+
+Caesar is dictator now, for life. He wears the purple toga and the red boots of the old kings of Alba, and sits on a golden chair in the Senate. His statue stands in the temples among the gods. His face is on the coins, the first living Roman to be so. In three days he leaves for a war against the Parthians, to avenge Crassus, and he will be gone for years. Before he goes, he has appointed all the magistrates for the next years himself. The elections are a formality.
+
+Some people love him. He has given land to his veterans and grain and money and games to the people of Rome. He has pardoned his enemies. He has fixed the calendar, which was three months out of step with the seasons. Others say he is a king in all but name, and Romans have hated kings for five hundred years.
+
+## The morning
+
+The senators arrived early, and waited, and waited. Caesar was late. People said his wife Calpurnia had dreamed of him lying murdered in her arms, and begged him not to go, and the omens at the sacrifices were bad, and he had decided to stay home. Some of the senators looked very worried at that. Decimus Brutus, one of Caesar's closest friends, went to his house to fetch him. I saw some men muttering in corners. Cassius kept looking at the door.
+
+At last, nearly at noon, Caesar came, carried in a litter. People pressed petitions into his hands as he came. He went in and sat in his golden chair. Mark Antony, his consul, was stopped at the door by Trebonius, who kept him talking outside.
+
+## The knives
+
+A senator named Tillius Cimber came up to Caesar to ask him to recall his brother from exile, and the others gathered around him as if to support the request. Caesar waved him off. Then Cimber grabbed his toga with both hands and pulled it down from his neck. That was the signal.
+
+Casca struck first, from behind, a wound in the neck, not deep. Caesar turned and grabbed his arm and shouted at him. Then they were all on him, twenty or more, stabbing. They were so many and so frantic that they wounded each other. Caesar fought for a moment, and then he saw Marcus Brutus among them, the son of his old love Servilia, whom he had treated almost as a son.
+
+Some people say he said in Greek, 'You too, child?' I did not hear it. I was behind a pillar, and there was too much shouting. What I saw was this: he pulled his toga over his head, and with his left hand drew the folds down over his legs, so that he would fall decently, covered. And he fell at the foot of Pompey's statue, which was spattered with his blood.
+
+Twenty-three wounds. The doctor said later that only one was fatal, the second, in the chest.
+
+## Afterwards
+
+Brutus turned to the senators to make a speech, about liberty, about the Republic restored. But the senators had already fled, all of them, in terror, falling over each other at the doors. The assassins went out into the streets waving their daggers and shouting 'Liberty!', but the streets were empty. People had locked their doors.
+
+The body lay there for hours, alone, in the empty hall. I stayed with it. I did not know what else to do. In the evening, three of his slaves came with a litter and carried him home, with one arm hanging down over the side.
+
+I have swept the floor. The blood will not come out of the base of the statue. Tomorrow there will be no Senate meeting. Tomorrow nobody knows what there will be.
+
+# Really
+
+Julius Caesar, dictator for life, was murdered on the Ides of March, 15 March 44 BCE, in the meeting hall of Pompey's theatre complex, while the Curia was being rebuilt, three days before he was due to leave for a Parthian war. Suetonius and Plutarch describe Calpurnia's dream and bad omens, Decimus Brutus fetching him, Trebonius detaining Antony, Tillius Cimber pulling at his toga, Casca's first blow, the cry 'You too, child?' that Suetonius reports some said, Caesar covering himself with his toga, his fall at the foot of Pompey's statue, the 23 wounds of which the physician Antistius said only one was fatal, the senators' flight, and three slaves carrying his body home with an arm hanging down. Philotimus is invented.

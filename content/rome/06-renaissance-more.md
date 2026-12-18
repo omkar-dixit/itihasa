@@ -29,3 +29,42 @@ In 1494 the French king Charles VIII invaded Italy to claim Naples, beginning th
 # Debate
 
 Was the Renaissance a sharp break with the Middle Ages? The Swiss historian Jacob Burckhardt, in 1860, described it as the birth of the modern individual and the modern world. Later historians, such as Charles Homer Haskins, pointed to earlier 'renaissances' in the twelfth century and under Charlemagne, and stressed continuities with medieval religion and society. Others have studied how the Renaissance was shaped by contacts with the Islamic world and Byzantium, and how few people, mostly wealthy men, took part in it.
+
+# Story
+
+title: The giant walks
+narrator: Told by **Piero di Neri**, an imagined labourer of the Florence cathedral works, aged 25, in May 1504, when Michelangelo's *David* was moved from the workshop to the Piazza della Signoria. The events and people around him are real; Piero is invented.
+
+## The giant
+
+For forty years, a huge block of white marble lay in the yard of the cathedral workshop, behind the Duomo. The Florentines called it 'the giant'. It had been quarried at Carrara for a statue to stand high up on the cathedral, and two sculptors had started on it and given up. It was tall and thin, and badly cut, with a hole in it near the legs. Everyone said it was spoiled.
+
+In 1501, the cathedral overseers gave it to Michelangelo Buonarroti, a young man of twenty-six, who had just come back from Rome, where he had made a *Pietà* that made everyone weep. He shut himself up with it behind a wooden screen in the yard, and worked on it day and night for more than two years. He did not let anyone see. He slept in his clothes and boots. He ate bread and drank wine while he worked. We could hear the hammer and the chisel at all hours.
+
+## David
+
+When he took the screen away in January 1504, we saw what he had made. David, the shepherd boy who killed Goliath. But not after the fight, with the giant's head at his feet, like Donatello's David. Before. Standing, with the sling over his shoulder and a stone in his right hand, watching the giant come, with a frown, his eyes fierce, every vein in his hands showing. Naked, and more than five times the height of a man. More beautiful than anything I had ever seen.
+
+It was too good to put up on the cathedral roof, where nobody would see it. The overseers called a meeting of all the great artists of Florence to decide where to put it: Leonardo da Vinci, Botticelli, Filippino Lippi, Perugino, the old architect Giuliano da Sangallo and many others. Some wanted it in the Loggia, under cover. Some, including Leonardo, wanted it in a niche, where it would be less prominent, and covered decently. In the end they decided: in front of the Palazzo della Signoria, the government palace, at the door, in the place of Donatello's Judith. A symbol of the Republic of Florence, small and brave, against the tyrants and the big powers.
+
+## The move
+
+Moving it was my job, with forty other men, under the architects Antonio and Giuliano da Sangallo. The statue weighs as much as a house. They built a wooden frame around it, a cage, and hung the statue inside on ropes, so that it would swing a little and not crack from the jolting. The cage rolled on greased wooden beams, which we moved from the back to the front, one after another, while men at the windlasses pulled it forward.
+
+We had to knock down the arch over the gate of the workshop to get it out. It left on the evening of 14 May. Half a mile, through the narrow streets. It took four days.
+
+## The stones
+
+On the first night, some young men came and threw stones at it. Nobody knows who: supporters of the Medici, who had been thrown out of Florence ten years before and hated the Republic; or just drunk boys. The guards caught some of them and they were put in prison. After that we guarded it every night.
+
+By day, all of Florence came to watch. People leaned from the windows and lined the streets. Children ran beside the cage. Old women crossed themselves at the naked figure, and young women did not. The giant walked slowly through the city, swaying in his cage, looking out over the rooftops.
+
+## The piazza
+
+On the 18th, we reached the piazza. Then it took weeks to raise it onto its base. Michelangelo was there every day, giving orders, shouting at us. He is a difficult man. Short, with a broken nose, from a fight with another young sculptor. He does not wash. But when the statue stood at last at the palace door, and the scaffolding came down, I saw him stand in the piazza and look up at it for a long time, and say nothing.
+
+The Signoria gave him four hundred florins. They gave us a barrel of wine. I think we got the better part. I can see him every day, our giant, from my door.
+
+# Really
+
+Michelangelo carved the *David* in 1501–04 from a tall block of Carrara marble that had been abandoned by earlier sculptors and left in the cathedral works yard for decades. A committee of artists, including Leonardo da Vinci, Botticelli, Filippino Lippi and Giuliano da Sangallo, met in January 1504 to choose a site; it was placed at the entrance to the Palazzo della Signoria, replacing Donatello's *Judith*. The statue left the workshop on the evening of 14 May 1504, suspended in a wooden frame moving on greased beams, an arch being demolished to let it out; the journey took four days, stones were thrown at it, and arrests followed. Michelangelo was paid 400 florins. Piero is invented.

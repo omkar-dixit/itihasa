@@ -29,3 +29,46 @@ Italy gained Venetia in 1866 by allying with Prussia against Austria, though Ita
 # Debate
 
 Was unification a triumph of the people or a conquest by Piedmont? The patriotic tradition celebrated the Risorgimento as a heroic national awakening. Antonio Gramsci, the Marxist thinker, called it a 'passive revolution' by elites that left the peasants out. Many southern Italians, then and now, see it as a conquest of the south by the north that impoverished the region, and the 'southern question' remains central to Italian politics.
+
+# Story
+
+title: The Thousand
+narrator: Told by **Giovanni Benaglio**, an imagined law student from Bergamo, aged 20, one of Garibaldi's Thousand, from May to October 1860. The events and people around him are real; Giovanni is invented.
+
+## Quarto
+
+On the night of 5 May 1860, we gathered on the rocks at Quarto, near Genoa, in the dark. About a thousand of us. Students, lawyers, doctors, artisans, sailors, poets, a few old soldiers from 1848, some boys of fifteen, a woman, Rosalie Montmasson, who was the wife of Crispi and would not be left behind. More men from Bergamo than from anywhere else. Most of us had never fired a gun.
+
+We were going to Sicily, where the people had risen against the Bourbon king of Naples, to help them. Garibaldi was taking us. He had fought for the freedom of Uruguay, and for the Roman Republic in 1849, and against the Austrians. When I was a boy, I had a print of him on my wall: the red shirt, the beard, the poncho, the round hat.
+
+We seized two steamships in the harbour, the *Piemonte* and the *Lombardo*, with the connivance of their owners, and sailed. Cavour's government in Turin pretended not to know about it. King Victor Emmanuel pretended not to know about it. The rifles we had been promised did not arrive. We had old muskets.
+
+## Marsala
+
+On 11 May we landed at Marsala, on the western tip of Sicily. Two Bourbon warships arrived just too late to stop us, because two British warships were in the harbour, and the Bourbons hesitated to fire. The townspeople stared at us. They had been told we were bandits. Some had never heard of Italy.
+
+## Calatafimi
+
+On 15 May, at Calatafimi, we met the Bourbon army, regular soldiers, on a hill covered in terraces. They had more men and better guns. We charged up the hill, terrace by terrace, with bayonets, under fire. I lost my friend Carlo on the third terrace. Garibaldi walked among us, under fire, calm, as if he was in his garden. Someone said we should retreat. He said: 'Here we make Italy, or we die.' And we did not retreat. The Bourbons broke and ran.
+
+## Palermo
+
+Palermo was held by twenty thousand Bourbon troops. We were fewer than a thousand, with a few thousand Sicilian peasants, the *picciotti*, who had joined us with their old guns and knives. Garibaldi pretended to march away inland, then came back through the mountains at night and attacked the city from the side where nobody expected us, through the Porta Termini, on 27 May. The people of Palermo rose and built barricades. The Bourbon navy bombarded the city from the harbour. After three days of street fighting, the Bourbon general asked for an armistice. They left. Sicily was free.
+
+## The mainland
+
+In August, we crossed the strait to Calabria, and marched up the boot of Italy, and the Bourbon army fell apart in front of us. On 7 September, Garibaldi entered Naples by train, almost alone, before his army. The king, Francesco II, had fled the day before. Hundreds of thousands of Neapolitans filled the streets, cheering.
+
+On the Volturno river, at the beginning of October, the Bourbon army made its last stand, and we beat it, with thousands of volunteers who had joined us from all over Italy. We were not a thousand any more. We were twenty thousand.
+
+## Teano
+
+Then the king's army came down from the north, through the Papal States, and on 26 October Garibaldi met King Victor Emmanuel at Teano, on the road. Garibaldi took off his hat and said, 'I salute the first King of Italy.' And he gave him the south, everything we had conquered.
+
+The king's officers despised us. They would not let us join the regular army. A few weeks later, Garibaldi went home to his island farm at Caprera, with a bag of seed corn and a little money borrowed for the journey. He refused all titles and rewards.
+
+I went back to my law books in Bergamo. They say there is an Italy now. I am an Italian. I have to keep reminding the Sicilians, and the Neapolitans, and myself.
+
+# Really
+
+On 5–6 May 1860, about a thousand volunteers, the *Mille*, many from Bergamo and including one woman, Rosalie Montmasson, sailed from Quarto near Genoa on two seized steamers, the *Piemonte* and *Lombardo*, and landed at Marsala on 11 May, where British warships' presence delayed Bourbon fire. Garibaldi defeated the Bourbon army at Calatafimi on 15 May, where tradition says he declared 'Here we make Italy or we die', took Palermo after an outflanking march and three days of street fighting from 27 May, crossed to the mainland, entered Naples by train on 7 September, won at the Volturno, and met Victor Emmanuel II at Teano on 26 October, saluting him as King of Italy. He retired to Caprera. Giovanni is invented.
