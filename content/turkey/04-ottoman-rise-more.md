@@ -27,3 +27,46 @@ Bayezid II (1481–1512) consolidated the empire and welcomed Jews expelled from
 # Debate
 
 How did a small frontier principality become a world empire? The historian Paul Wittek argued in the 1930s that the Ottomans were driven by the ideal of holy war, *gaza*, against Christians. Later historians, such as Cemal Kafadar and Heath Lowry, stress that early Ottoman society was flexible and pragmatic: it welcomed Christian allies, converts and Byzantine nobles, used marriage alliances, and offered peasants lighter taxes than their previous rulers, attracting support across religious lines.
+
+# Story
+
+title: The boy from the mountains
+narrator: Told by **Mustafa**, born **Marko**, an imagined boy from a Christian village in Bosnia, taken in the *devshirme* levy around 1470 at the age of 12, and later a Janissary. The system and events are real; Mustafa is invented.
+
+## The levy
+
+Every few years, the sultan's officers come to the Christian villages of the Balkans to take boys. It is called the *devshirme*, the gathering. They come with a scribe and a register and soldiers, and the priest must bring the baptism records, and all the boys between eight and eighteen are lined up in the square, and the officers choose. The strongest, the healthiest, the cleverest-looking. One boy in forty households. Never an only son. Never a married boy. Never a Jew. Never a Turk.
+
+I was twelve. My mother had cut my hair badly and rubbed dirt on my face so that I would look stupid and sick. It did not work. The officer looked at my teeth and my legs, like a horse, and said something, and the scribe wrote down my name, my father's name, my village, the colour of my eyes, the mark on my neck.
+
+Some mothers wept and screamed. Some fathers bribed the officers to take their sons, because a boy who is taken may become a pasha. My mother did not weep until I was gone. I heard her from the road.
+
+## The road
+
+We were marched to Istanbul, hundreds of boys, in red coats and tall caps so that we could not run away without being seen. It took weeks. In Istanbul they circumcised us and made us say the words: there is no god but God, and Muhammad is his messenger. They gave me a new name. Mustafa.
+
+Then they sent most of us to Anatolia, to live with Turkish farming families, to learn Turkish and the ways of Islam, and to work in the fields, for seven years. I lived with a farmer near Bursa. He was kind. His wife fed me as if I were her son. I forgot my own language, almost. I forgot my mother's face, almost.
+
+## The palace
+
+The cleverest and most handsome boys were sent to the palace schools instead, to be pages of the sultan, and to study Arabic and Persian and law and music and archery, and to rise to be governors and generals and viziers. Mehmed the Conqueror's grand viziers were nearly all boys like us. Mahmud Pasha, who served him for years, was a Serbian Christian once, born Angelović. The grand vizier is a slave of the sultan, and the most powerful man in the empire. He can be strangled on the sultan's word. But until then, he rules.
+
+I was not chosen for the palace. I was sent to the Janissaries.
+
+## The corps
+
+The Janissaries are the sultan's infantry, his own household troops, slaves of the Gate. We live in barracks in Istanbul, and may not marry or trade. Our symbol is the cooking pot; our officers are called the soup-maker and the cook, and when we are angry with the sultan, we overturn our soup kettles. We wear white felt caps with a long flap at the back, like a sleeve. We are the first troops in the world to fight with guns, all of us, not just a few. We are paid regularly, in silver, every three months. In battle, we stand in the centre, around the sultan, behind the cannon and the chained carts.
+
+The Janissaries are my family now. The corps is my father.
+
+## Going home
+
+Twenty years after I was taken, I rode back through Bosnia with the army, on campaign against Hungary. I asked the officers for leave, and found my village. My mother was dead. My father was old. My little brother had a wife and children. He was a Christian, a farmer, poor. I was a Muslim, an officer, rich, in silk and a fur-lined coat. We looked at each other for a long time. Then he embraced me and called me Marko.
+
+I gave him money for a new roof and a pair of oxen, and went back to the army. Some Janissaries do this. They help their families, and their villages, and some of their brothers come to Istanbul and make their fortunes too.
+
+I was taken from my mother. I became something she could never have dreamed of. I do not know whether to curse the day the officer looked at my teeth, or bless it. Both, I think.
+
+# Really
+
+The *devshirme* was the Ottoman levy of Christian boys, mainly from the Balkans, from the fourteenth to the seventeenth centuries; officials registered and selected boys, generally not only sons or married youths, who were converted to Islam, sent to Turkish families in Anatolia to learn the language, and then either trained in the palace schools for high office or enrolled in the Janissaries. Many grand viziers, such as Mahmud Pasha Angelović under Mehmed II, were devshirme recruits. Janissaries were salaried infantry armed with firearms, forbidden at first to marry, used the soup kettle as their symbol, and sometimes kept ties with their families. Some families sought to have sons taken. Mustafa is invented.

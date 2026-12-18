@@ -31,3 +31,46 @@ In the mid-seventeenth century the Köprülü family of grand viziers restored o
 # Debate
 
 Was the empire in decline after Suleiman? For a long time historians, following Ottoman writers who looked back to a golden age, said so. Most historians now reject this picture. They argue that the empire transformed itself rather than declined: power shifted from the sultan to the grand viziers and households, the timar army gave way to salaried soldiers, and the state adapted to new military and economic conditions. It remained a great power for another two centuries, and its retreats began only after 1683.
+
+# Story
+
+title: The architect's mosque
+narrator: Told by **Davud**, an imagined apprentice in the corps of royal architects under Mimar Sinan, aged 22, during the building of the Süleymaniye mosque in Istanbul, 1550 to 1557. The events and people are real; Davud is invented, though a later chief architect bore the same name.
+
+## The master
+
+The master, Sinan, was born a Christian, in a village in Anatolia, near Kayseri, and was taken in the devshirme as a young man. He became a Janissary, and a military engineer, and built bridges and boats on campaigns with the sultan, in Hungary and Persia. Once, on the shores of Lake Van, he built three galleys in thirteen days. When he was nearly fifty, the sultan made him the chief royal architect. Now he is over sixty, and he has built mosques, bridges, palaces, baths, schools, aqueducts, all over the empire.
+
+But this, he says, is his work as a journeyman. The mosque of Sultan Suleyman, on the third hill of Istanbul, above the Golden Horn.
+
+## The site
+
+The hill was where the old palace stood. The sultan gave it to the work. We cleared it and levelled it, and dug the foundations deep, down to rock. Thousands of men worked here: masons, carpenters, ironworkers, glaziers, tile makers, painters, porters. Christians and Muslims, free men and slaves, Janissaries, and galley convicts in chains. The registers list them all, with their wages.
+
+Materials came from everywhere. Marble from the island of Marmara. Columns from the ruins of old cities: one from Baalbek in Lebanon, one from Alexandria, two from the palace of the old emperors of Constantinople, dragged through the streets. Lead for the domes from the mines of the Balkans. Tiles from Iznik, white with blue and turquoise and the new tomato red that only the Iznik potters know how to make.
+
+## The dome
+
+The master's great problem is the dome. Everyone in Istanbul compares their mosques to Hagia Sophia, the great church of the Romans, built a thousand years ago, with its dome that seems to float on light. No one has ever built a dome as large. The master wants to show that he can do as well, with more light, more order, more harmony.
+
+He designed the central dome to rest on four great piers, with half-domes in front and behind, as at Hagia Sophia, but with the side walls opened up with arches and windows. More than a hundred windows, so that the light pours in from all sides. The piers are enormous, but he hid them, partly, inside the walls and the galleries, so that you do not feel their weight.
+
+When we took the scaffolding down from the dome, everyone was afraid. The master stood in the middle of the floor, under it, alone, and told us to take away the last supports. Nothing moved.
+
+## The sound
+
+He thought of everything. Under the dome, he placed clay jars, upside down, in the walls and the dome itself, sixty-four of them, so that the voice of the imam carries clearly to every corner, without echoes. He built channels to carry the soot from the thousands of oil lamps out through a room above the entrance, where it is collected and made into ink for the scribes.
+
+Around the mosque, he built a whole city: four colleges, a school of medicine and a hospital, a school for the Quran, a school for children, a bath, a kitchen that feeds the poor every day, a caravanserai for travellers, shops whose rents pay for everything. And two tombs in the garden behind the mosque: one for the sultan, one for his wife, Hürrem Sultan, who was a slave girl from Ruthenia, and became his only wife, and the most powerful woman in the empire.
+
+## Finished
+
+The mosque was finished in 1557. At the opening, the master was given the key to the mosque, on a silver tray, and the sultan asked him to open the door. He said that he did not deserve the honour, and gave it to his best student to do.
+
+He says that his true masterpiece is still to come. He is nearly seventy. He is thinking about a mosque in Edirne, with a dome even greater than Hagia Sophia's. I believe him.
+
+And he has built a small tomb for himself, at the corner of the Süleymaniye, outside the wall, at the crossroads. Simple. A little dome, and a fountain for passers-by to drink from.
+
+# Really
+
+Mimar Sinan, a devshirme recruit from near Kayseri who served as a Janissary military engineer, became chief royal architect around 1539 and built the Süleymaniye mosque complex for Suleiman the Magnificent between 1550 and 1557, on the site of the old palace on Istanbul's third hill. Building records list thousands of workers, and materials including reused ancient columns and Iznik tiles with bolas red. The mosque has about 140 windows below the dome and in the domes, acoustic resonating jars, and a soot room whose soot made ink. The complex included madrasas, a medical school, a hospital, a soup kitchen, a bath and the tombs of Suleiman and Hürrem Sultan. Sinan considered the Selimiye in Edirne his masterpiece and is buried in a modest tomb by the Süleymaniye. Davud is invented, though Sinan's successor was named Davud Ağa.
