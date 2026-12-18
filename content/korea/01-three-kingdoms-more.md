@@ -27,3 +27,44 @@ Silla allied with Tang China. In 660 Tang and Silla armies conquered Baekje. Bae
 # Debate
 
 Whose history is Goguryeo? Since the early 2000s, Chinese historians, in a state-sponsored 'Northeast Project', have described Goguryeo as a regional Chinese state, since much of its territory lay in today's China. Korean historians and the public reacted with outrage, regarding Goguryeo as one of the founding Korean kingdoms. The dispute became a diplomatic issue between the two countries.
+
+# Story
+
+title: The queen's star tower
+narrator: Told by **Seol Mae**, an imagined daughter of a stonemason in Gyeongju, the capital of Silla, aged 15, around 634–647, in the reign of Queen Seondeok. The events and the queen are drawn from the *Samguk sagi* and *Samguk yusa*, which mix history and legend; Seol Mae is invented.
+
+## The queen
+
+When King Jinpyeong died without a son, the council of nobles, the *hwabaek*, chose his daughter, Princess Deokman, to rule. A woman! The first queen in the history of Silla, or of any of the three kingdoms. She took the name Seondeok, 'good virtue'. Some of the great lords grumbled. Across the sea, the Tang emperor of China, people said, sent a message that the people of Silla must be weak, to be ruled by a woman, and offered to send them a Tang prince to be king.
+
+But she is clever. Everyone tells the story of the peonies. When she was a girl, the Tang emperor sent her father a painting of peonies and a packet of peony seeds. Deokman looked at the painting and said that the flowers would have no scent, because there were no bees or butterflies in the painting. They planted the seeds, and the flowers bloomed, and it was true. They had no scent.
+
+## The frogs
+
+There is another story. One winter, white frogs gathered at the Jade Gate Pond, west of the palace, and croaked for three days. The queen heard of it and immediately sent two generals with two thousand soldiers to the Valley of the Women's Root, west of the city, and they found five hundred soldiers of Baekje hiding there in ambush, and killed them all. When the courtiers asked how she knew, she said: the frogs had angry eyes, which is the sign of soldiers; the Jade Gate is a woman's place, and white is the colour of the west; so the enemy was hiding in the west, in a place named for women, and would die there, because a man who enters a woman will die. The courtiers were amazed at her wisdom.
+
+I do not know if it happened. But everyone in Gyeongju believes it.
+
+## The tower
+
+My father is a stonemason. In those years, the queen built many things. The great temple of Bunhwangsa, with its pagoda of black stone, cut like bricks. And, later, the wooden pagoda of Hwangnyongsa, nine storeys, the tallest building in the world, each storey for one of the nine enemy countries that threatened Silla, so that the Buddha would subdue them. A master carpenter came from Baekje, the enemy, to build it.
+
+And she built the Cheomseongdae. The star-gazing tower.
+
+My father worked on it. It stands in a field near the palace, a tower of granite blocks, round, shaped like a bottle, or a vase, wider at the bottom and narrowing upwards, with a square top. Twenty-seven layers of stone. Three hundred and sixty-two blocks, people say, one for each day of the lunar year. Halfway up, there is a square window, facing south, and inside, the tower is filled with earth up to the window. The astronomers climb up a ladder outside to the window, and in, and then up a ladder inside to the top, where they watch the stars and the moon and the planets all night.
+
+They watch for eclipses, and comets, and strange stars, which are messages from heaven about the fate of the kingdom. They make the calendar, so that the farmers know when to plant. My father says that the queen's tower will stand for a thousand years. It is the oldest of its kind in all the lands of the east.
+
+## The rebellion
+
+In the last year of her reign, a great noble named Bidam, the chief minister, rebelled, saying that a woman could not rule the country. His army camped outside the city, and the queen's army inside. One night a great star fell from the sky, near the palace. Bidam's soldiers shouted that it was a sign: the queen would fall. The queen's soldiers were afraid.
+
+The general Kim Yu-sin, the greatest general of Silla, who had been a *hwarang*, a flower youth, made a burning scarecrow, tied it to a great kite, and flew it into the sky at night, so that it looked as if the star had gone back up to heaven. Then he attacked, and defeated Bidam, and killed him and all his family.
+
+But the queen died during the rebellion, in the first month of 647. Her cousin became Queen Jindeok. Two queens, one after the other.
+
+Kim Yu-sin and Prince Kim Chunchu, her nephew, will make Silla great. They talk of allying with the Tang to destroy Baekje and Goguryeo. My father says that they will need many stonemasons.
+
+# Really
+
+Queen Seondeok (r. 632–647) was Silla's first reigning queen, chosen after King Jinpyeong died without a son. The twelfth-century *Samguk sagi* and thirteenth-century *Samguk yusa* tell the stories of the scentless peonies, the white frogs at the Jade Gate Pond revealing a Baekje ambush in the Valley of the Women's Root, and the Tang emperor's disparagement of a female ruler. She built Bunhwangsa, the nine-storey wooden pagoda of Hwangnyongsa, built with a Baekje master carpenter, and the Cheomseongdae observatory, of 27 courses and about 362 stones, with a south-facing window halfway up and an earth-filled interior. In 647 Bidam rebelled, claiming a woman could not rule; Kim Yu-sin countered the omen of a falling star with a burning kite and crushed the revolt, and Seondeok died during it. Seol Mae is invented, and the stories are partly legend.
