@@ -138,6 +138,24 @@ countries:
     bbox: [-10.6, 49.8, 2, 59]
     start: victorian
     blurb: From Stonehenge and Roman Britain to the Tudors, the industrial revolution, a world empire and Brexit.
+  - id: france
+    name: France
+    short: Gaul and France
+    kind: main
+    region: eu
+    at: [2.5, 46.8]
+    bbox: [-5.5, 41.3, 9.6, 51.2]
+    start: revolution
+    blurb: From Lascaux and Roman Gaul to Charlemagne, Versailles, the Revolution, Napoleon and the Fifth Republic.
+  - id: russia
+    name: Russia
+    short: Rus', Muscovy and the Soviet Union
+    kind: main
+    region: eu
+    at: [38, 55.5]
+    bbox: [20, 44, 58, 64]
+    start: russian-empire
+    blurb: From Kyivan Rus' and Muscovy to the empire of the tsars, the Soviet Union and Putin's Russia.
   - id: mexico
     name: Mexico
     short: Mesoamerica

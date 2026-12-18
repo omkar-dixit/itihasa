@@ -597,5 +597,126 @@
   ],
   "step": 0.6,
   "skip": "Cord. Central|Cordillera  Real|Llanos|Gran Chaco|Pantanal"
+ },
+ "france": {
+  "bbox": [
+   -5.5,
+   41.3,
+   9.6,
+   51.2
+  ],
+  "regionRank": 3,
+  "rankMax": 3,
+  "seas": [
+   [
+    "Bay of Biscay",
+    [
+     -4,
+     45.5
+    ]
+   ],
+   [
+    "English Channel",
+    [
+     -1.5,
+     50.1
+    ]
+   ],
+   [
+    "Mediterranean Sea",
+    [
+     5,
+     42.3
+    ]
+   ]
+  ],
+  "extra": [
+   [
+    "Massif Central",
+    [
+     3,
+     45.3
+    ],
+    "mtn"
+   ],
+   [
+    "Brittany",
+    [
+     -3,
+     48.1
+    ]
+   ],
+   [
+    "Normandy",
+    [
+     0.2,
+     49.1
+    ]
+   ],
+   [
+    "Provence",
+    [
+     5.9,
+     43.8
+    ]
+   ]
+  ]
+ },
+ "russia": {
+  "bbox": [
+   20,
+   44,
+   58,
+   64
+  ],
+  "regionRank": 3,
+  "rankMax": 3,
+  "seas": [
+   [
+    "Black Sea",
+    [
+     34.5,
+     43.2
+    ]
+   ],
+   [
+    "Baltic Sea",
+    [
+     19.5,
+     57
+    ]
+   ],
+   [
+    "Caspian Sea",
+    [
+     50.5,
+     42.2
+    ]
+   ],
+   [
+    "White Sea",
+    [
+     38,
+     65.3
+    ]
+   ]
+  ],
+  "extra": [
+   [
+    "Volga",
+    [
+     46,
+     53.5
+    ]
+   ],
+   [
+    "Ural Mountains",
+    [
+     59,
+     58
+    ],
+    "mtn"
+   ]
+  ]
  }
 }
