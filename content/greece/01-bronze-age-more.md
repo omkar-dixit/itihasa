@@ -29,3 +29,46 @@ Greece entered a 'Dark Age' lasting about three centuries. Population fell, writ
 # Debate
 
 Is Homer history? Some scholars think the *Iliad* preserves genuine memories of the Mycenaean world, such as boar's-tusk helmets and huge body shields, which went out of use long before Homer's time. Others point out that much of the poems' society reflects the later Dark Age and the eighth century BCE, and that the epics are a mixture of different periods, reshaped by generations of poets.
+
+# Story
+
+title: The bull-leaper
+narrator: Told by **Ariadna**, an imagined girl of 16 who trains as a bull-leaper at the palace of Knossos on Crete, around 1500 BCE. The Minoans' language is unread, so their names, beliefs and customs here are imagined from their art.
+
+## The court
+
+The great palace of Knossos is not like a house. It is like a hill full of rooms. Hundreds of them, on many floors, around a long courtyard paved with stone, with staircases going up and down, light wells open to the sky, corridors that turn and turn again. Strangers get lost in it. The storerooms are full of giant jars, taller than a man, full of oil and wine and grain, and the scribes write on clay tablets what goes in and what comes out.
+
+On the walls there are paintings: blue monkeys picking saffron, dolphins swimming, lilies, partridges, young men carrying jars, ladies in flounced skirts with their hair in curls, gossiping at a festival. And the bulls. Everywhere, bulls.
+
+## The bulls
+
+The bull is sacred. The great horns of consecration stand on the roofs of the palace, made of stone. The priestesses wear the double axe. The bulls come from the herds in the hills, huge, black and red, with horns as long as my arm. And at the festivals, in the great court, before the lady of the palace and the priestesses and all the people on the balconies, we leap them.
+
+I was chosen when I was twelve, because I was quick and light and not afraid. Girls and boys both. We train together, in the courtyard, with young bulls first, then bigger ones. We wear only a loincloth and a belt and boots, and the girls paint themselves white, and the boys red, like in the paintings.
+
+## The leap
+
+This is how it is done. The bull charges. You stand still, facing it, until the last moment. Then, as it lowers its head to toss you, you grab its horns, and it throws its head up, and you use its strength to throw yourself up and over, and somersault over its back, and land with your hands on its back, and spring off, and land on your feet behind it, where another leaper catches you.
+
+If you are early, the bull hits you. If you are late, the horns go through you. Three of the leapers in my time have died. One was my friend Kaira, from the town below the palace. The horn went through her side. They say she has gone to serve the goddess.
+
+When the leap goes well, the whole court roars, and the priestesses lift their arms, and I feel like a bird. There is nothing like it in the world.
+
+## The foreigners
+
+Ships come to Knossos from everywhere: from Egypt, from Syria, from Cyprus, from the islands. Our ships go to them too, with oil and wine and pottery painted with octopuses and seaweed. Our envoys have gone to the court of the pharaoh, carrying gifts. They say that on the walls of tombs in Egypt, there are paintings of our people, with our long hair and our patterned kilts, bringing tribute.
+
+And now there are other foreigners in the palace. Men from the mainland, from Mycenae, from the north. They are tall, with beards, and they carry big swords and wear boar's-tusk helmets. They speak a different language, which the scribes have started to write in our letters. Some say they have come to trade. Some say they have come to stay.
+
+## Thera
+
+My grandmother remembers when the mountain on Thera, the round island to the north, blew up. The sky went black for days. Ash fell on Crete like grey snow. The sea rose up and came over the coasts, and destroyed the towns and the ships. The town on Thera disappeared. My grandmother says that the people there had painted their houses with blue monkeys and swallows and young fishermen, more beautiful even than ours. Nobody lives there now. The island is half gone.
+
+Things have not been the same since. The harvests are smaller. The palaces in the east of the island have burned. The mainland men grow bolder every year.
+
+But in the great court of Knossos, the bulls still run, and we still leap them. For now.
+
+# Really
+
+The palace of Knossos, excavated by Arthur Evans from 1900, was a vast multi-storey complex around a central court, with storerooms of giant pithoi, light wells and frescoes of monkeys, dolphins, lilies, processions and bull-leaping; in the 'Toreador' fresco, white-painted figures (often read as female) and red ones (male) leap bulls. Horns of consecration and double axes were Minoan symbols. Egyptian tomb paintings show Keftiu, Cretans, bringing gifts. The Thera eruption, now dated to around 1600 BCE, buried Akrotiri, whose frescoes include monkeys, swallows and fishermen. Around 1450 BCE mainland Mycenaeans took control of Knossos, and Linear B, an early Greek script, replaced Linear A. How bull-leaping was done is debated, and Ariadna and Minoan customs here are imagined.
