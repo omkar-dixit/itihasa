@@ -35,3 +35,44 @@ After the Allied landings in Normandy on 6 June 1944 and in Provence in August, 
 # Debate
 
 How should France remember Vichy? For decades after the war, de Gaulle's version prevailed: the true France had been in London and the Resistance, and Vichy was a parenthesis. From the 1970s historians, notably the American Robert Paxton, showed that Vichy had collaborated willingly and pursued its own antisemitic policies. In 1995 President Jacques Chirac acknowledged France's responsibility for the deportation of Jews. Historians still debate how many French people resisted, collaborated, or simply tried to survive.
+
+# Story
+
+title: The Sacred Way
+narrator: Told by **Lucien Marchal**, an imagined truck driver in the French army, aged 27, from a village in the Jura, at Verdun from February to June 1916. The events and people around him are real; Lucien is invented.
+
+## Verdun
+
+Verdun is an old fortress town on the river Meuse, surrounded by hills and forts: Douaumont, Vaux, and others. The front line runs just north of it. On 21 February 1916, at seven in the morning, the Germans began a bombardment that went on for nine hours, a million shells, so loud it could be heard a hundred and fifty kilometres away. The forests were blown to matchwood. Then they attacked. Their general, Falkenhayn, people say, wanted to bleed the French army white, to make us lose so many men defending Verdun that we would have to give up the war.
+
+On 25 February, the Germans took Fort Douaumont, the strongest fort in the world, without a fight: a few soldiers walked in through a gap in the defences and found it held by a handful of old reservists. In Paris, there was panic.
+
+## Pétain
+
+General Pétain was given command of Verdun. He is a cold man, an infantry man, who always said that firepower kills, and that you must not waste men in attacks. He had pneumonia when he arrived. He organised the defence from his bed. He said that the most important thing was not courage. It was supply.
+
+Verdun had one railway, a narrow one, which could not carry enough. And one road: the departmental road from Bar-le-Duc, seventy-five kilometres, a narrow country road, with a ditch on each side. Pétain ordered that this road be used only by trucks, day and night, without stopping.
+
+## The road
+
+I am one of the drivers. Three thousand five hundred trucks, they say, at the busiest times. A truck passing every fourteen seconds, in both directions, day and night, for months. Taking up men, shells, food, water, wire. Bringing back the wounded, and the exhausted men whose turn is over. Pétain made sure that every division went to Verdun and came back again, in rotation, so that almost the whole French army has been through it.
+
+The road was not built for this. In the thaw, it turned to mud. So battalions of territorial soldiers, old men, and Annamese labourers from Indochina, stood along the road, all day, shovelling stones from quarries into the road, under the wheels of the trucks, as they passed. If a truck broke down, it was pushed into the ditch. We drove without lights at night. We drove sleeping. We drove for twenty, thirty hours.
+
+The writer Maurice Barrès called it *la Voie Sacrée*, the Sacred Way.
+
+## The men going up
+
+The men going up sing, sometimes. The men coming down do not. They have been in the shell holes, which is all the front is now, holes full of water and corpses, where the trenches used to be, with the shells falling day and night. They say you do not see the Germans. You only see the shells. A man from my village, Paul, came down in my truck in April. He did not speak for the whole journey. He kept looking at his hands.
+
+## 'They shall not pass'
+
+General Nivelle replaced Pétain in the spring. He said, '*Ils ne passeront pas*,' they shall not pass. They did not pass. But the fighting went on, back and forth, over the same few kilometres, for ten months. Fort Vaux fell in June after its garrison fought in the tunnels for a week without water, drinking their own urine. The village of Fleury changed hands sixteen times, until it no longer existed. In October, the French took Douaumont back.
+
+By the end, about three hundred thousand men were dead, French and German. Perhaps seven hundred thousand were killed or wounded. The forest is gone. There are villages that will never be rebuilt, because there is nothing left of them, not even the foundations, and the ground is full of shells and bones.
+
+I drove the road until June, when a shell hit the truck in front of me, and a splinter took my left eye. I can still drive. I drive a bus now. Every time I see a line of trucks on a road, I count the seconds.
+
+# Really
+
+The German offensive at Verdun began on 21 February 1916 with a massive bombardment; Fort Douaumont fell almost unopposed on 25 February. General Pétain, ill with pneumonia, organised the defence around supply via the road from Bar-le-Duc, which Maurice Barrès named the *Voie Sacrée*: thousands of trucks ran day and night, at peaks one every few seconds, with territorial troops and colonial labourers throwing stone under their wheels, and most of the French army rotated through Verdun. Nivelle's 'They shall not pass' became the battle's motto; Fort Vaux fell in June after a desperate defence, Fleury changed hands many times, and Douaumont was retaken in October. Total casualties were around 700,000, with about 300,000 dead. Lucien is invented.
