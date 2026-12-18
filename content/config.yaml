@@ -21,7 +21,7 @@ renames:
     Mamluke Sultanate: Mamluk Sultanate
   bc1000: { Zhoa: Zhou }
   '700': { Sui Empire: Tang Empire }
-  '1279': { Great Khanate: Yuan Empire }
+  '1279': { Great Khanate: Yuan Empire, Seljuk Caliphate: Sultanate of Rum }
   '1914': { Manchu Empire: Republic of China }
   '1920': { Chinese Warlords: Republic of China }
   '1938': { Chinese warlords: Republic of China, Israel: Mandatory Palestine (GB) }
@@ -102,6 +102,24 @@ countries:
     bbox: [128.5, 30.5, 146, 45.6]
     start: edo
     blurb: From the Jomon potters and the Heian court to samurai, shoguns, empire and the modern economic giant.
+  - id: turkey
+    name: Turkey
+    short: Anatolia, Byzantium and the Ottomans
+    kind: main
+    region: wa
+    at: [34, 39.3]
+    bbox: [25.5, 35.5, 45, 42.5]
+    start: ottoman-zenith
+    blurb: From Göbekli Tepe and the Hittites to Byzantium, the Ottoman Empire and Atatürk's republic.
+  - id: mesopotamia
+    name: Mesopotamia
+    short: Iraq, the land between the rivers
+    kind: main
+    region: wa
+    at: [44.4, 33.2]
+    bbox: [38, 29, 49, 38]
+    start: assyria
+    blurb: Where cities and writing began, from Sumer, Babylon and Assyria to Abbasid Baghdad and modern Iraq.
   - id: central-asia
     name: Central Asia
     short: Samarkand, Ferghana and the steppe
