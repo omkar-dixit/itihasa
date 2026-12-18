@@ -31,3 +31,42 @@ Britain joined the European Economic Community in 1973, and voters confirmed mem
 # Debate
 
 Has Britain found its role? In 1962 the American statesman Dean Acheson said that Britain had lost an empire and not yet found a role. Historians and politicians still argue about the balance between Britain's relationships with the United States, Europe and the Commonwealth, about whether its post-war history is one of decline or successful adaptation, and about how it should remember its empire.
+
+# Story
+
+title: The ship from Kingston
+narrator: Told by **Leonard Campbell**, an imagined Jamaican carpenter, aged 24, who arrives in Britain on the *Empire Windrush* in June 1948. The events are real; Leonard is invented.
+
+## The advertisement
+
+In Kingston, in the spring of 1948, there was an advertisement in the *Daily Gleaner*: a troopship, the *Empire Windrush*, was coming back from Australia and would stop in Jamaica, and there was room for passengers to England. Twenty-eight pounds and ten shillings for a place in the troop deck. Mother country needs workers, people said. There are jobs there, rebuilding after the war.
+
+There were no jobs in Jamaica. A hurricane in 1944 had wrecked the island, and the sugar and banana prices had fallen. I had served in the RAF during the war, in England, as a ground crew mechanic. Thousands of us from the West Indies did. I knew the cold, and I knew the English. My mother sold her pig and three goats for my fare.
+
+## The voyage
+
+We sailed on 27 May. There were nearly five hundred of us from the Caribbean, mostly young men, from Jamaica and Trinidad and other islands, and some women. Some of us were ex-servicemen going back. Some had never left home before. There were tailors, carpenters, mechanics, welders, clerks, a boxer, students, a few musicians. A calypsonian, Lord Kitchener, from Trinidad, played his guitar on the deck every evening, and made up a song about London, how it was the place for him.
+
+We heard on the way that some members of Parliament had complained about us coming, and that the government was worried, and had sent a warship to watch us. We did not believe it. We were British subjects. We had British passports. The new British Nationality Act would make us citizens of the United Kingdom and Colonies. We were coming home, to the mother country.
+
+## Tilbury
+
+On 22 June we came up the Thames to Tilbury docks. It was a warm day, warmer than I remembered England. Reporters came aboard and photographed us in our best suits and hats. A man from the *Evening Standard* had already written 'Welcome Home' as his headline. A Colonial Office man told us that those of us without anywhere to stay could sleep in an air-raid shelter, deep under Clapham Common, in south London.
+
+Two hundred and thirty of us went there. The nearest labour exchange was in Coldharbour Lane, in Brixton. Within a few weeks, nearly all of us had jobs: on the railways, in the foundries, in the hospitals, in the post office, on the buses, in the building trade.
+
+## The rooms
+
+The work was not the hard part. The rooms were. Everywhere, in the windows of the boarding houses, signs: 'No Coloureds'. 'No Irish, no Blacks, no dogs.' Landladies would open the door and close it again in your face. In the end, I shared a room with three other men in Brixton, in a house owned by another Jamaican, who had come before the war, and charged us double.
+
+On the street, people stared. Children asked if my colour came off when I washed. At the dance halls, sometimes, there was trouble. A man at work, a Londoner, said to me, 'Why don't you go back where you came from?' I said, 'I came here in 1942 to fix your planes, mister. Where were you?'
+
+## Staying
+
+I meant to stay five years and go back with money. That was 1948. I married a Jamaican nurse who came in 1952 to work for the new National Health Service, which needed nurses from everywhere. Our children were born in Lambeth. They talk like Londoners. They support Arsenal.
+
+In 2018, people my age, who came in those years as children on our parents' passports, started getting letters from the Home Office saying they had no right to be here, because nobody had given them papers. Some were deported to islands they did not remember. They called it the Windrush scandal. We had been invited. We came home. Some of us are still waiting to be welcomed.
+
+# Really
+
+The *Empire Windrush* left Kingston on 27 May 1948 and docked at Tilbury on 22 June 1948 with about 1,000 passengers, including about 500 to 800 from the Caribbean, many of them ex-servicemen; the fare for the troop deck was £28 10s, and passengers included the calypsonian Lord Kitchener. Eleven Labour MPs had written to the Prime Minister expressing concern. Many without housing were placed in the Clapham South deep shelter, near Brixton's labour exchange. The British Nationality Act 1948 created citizenship of the UK and Colonies. Discrimination in housing was widespread. The 'Windrush scandal' of 2018 revealed that Commonwealth-born residents who arrived before 1973 had been wrongly detained, denied rights or deported. Leonard is invented.

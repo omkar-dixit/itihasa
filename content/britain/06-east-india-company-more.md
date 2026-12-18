@@ -29,3 +29,46 @@ After the great uprising of 1857, the British government took over the governmen
 # Debate
 
 Was the East India Company the first multinational corporation? Writers such as William Dalrymple use its story as a warning about the power of corporations: a private company with its own army that conquered a subcontinent for its shareholders. Others stress how closely it was tied to the British state from the beginning, and that its conquests depended on Indian bankers, soldiers and allies as much as British ones.
+
+# Story
+
+title: The writer who could not die
+narrator: Told by **Edward Harding**, an imagined young 'writer' of the East India Company at Fort St George, Madras, aged 19, from 1744 to 1752. The events and people around him are drawn from history and early biographies of Robert Clive; Harding is invented.
+
+## Writers
+
+We are called 'writers', the lowest rank in the Company's service. Our fathers paid good money and called in favours to get us appointed. We sail out to India at sixteen or seventeen, and if we survive the fevers and the drink, we work our way up to factor, then junior merchant, then senior merchant, and come home rich men at forty. Most of us do not survive. In the churchyard at Madras there are more boys than old men.
+
+Our work is copying. Ledgers, letters, inventories of cloth: bales of chintz, calico, muslin, longcloth, salempores, bought from the weavers of the Coromandel coast, through Indian merchants, for shipping to London. Our salary is five pounds a year. Nobody can live on that. So we all trade on our own account, privately, which the Company allows, and borrow from Indian moneylenders at high interest.
+
+## Clive
+
+A young man arrived in 1744 from Shropshire, Robert Clive, eighteen years old. His father had sent him to India because he was wild, and nobody at home could manage him. He was moody, proud, quarrelsome and lonely. He had been nine months on the voyage. He arrived in debt, having lost most of his clothes. He hated the heat, the work and the place. He wrote home that he had not enjoyed one happy day since he left England.
+
+He fought with the senior clerk, and was made to apologise to the governor. He did not make friends.
+
+## The pistol
+
+One day I went to his room. He was sitting at the table, white as paper, with a pistol in front of him. He told me to take it and fire it out of the window. I did. It went off with a bang, and the shot went into the garden.
+
+He said: 'Well, I am reserved for something. I have twice snapped that pistol at my own head.'
+
+I do not know if it is true. That is what he told me, and what he told others afterwards. He became very strange after that, and very calm.
+
+## Madras falls
+
+In 1746 the French, from their settlement at Pondicherry down the coast, besieged and took Madras. We were made prisoners. Clive and some others escaped by blacking their faces and dressing as Indians, and walked to the English fort at Fort St David, fifty miles south. There, he volunteered for the Company's army. He found that he was good at war. He was afraid of nothing.
+
+## Arcot
+
+The French and English were each supporting different princes in the wars of the Carnatic, to put their own man on the throne, and win the right to trade, and the revenue of the land. In 1751, Clive, aged twenty-five, with two hundred Europeans and three hundred sepoys, Indian soldiers trained in the European way, marched to Arcot, the capital of the French candidate, and took it without a fight. Then he held it for fifty days against an army of ten thousand. He became a hero. They call him 'the heaven-born general'.
+
+## The fortune
+
+I am a junior merchant now, and I have made some money. Clive has gone home to England with forty thousand pounds, and a reputation. He says he will come back. They say that next time he will not come back as a soldier, but as a ruler. The Company is changing. We came here to buy cloth. Now we have an army, and we put princes on thrones.
+
+When I was a boy at Madras, the Company was a group of merchants. Now I am not sure what it is.
+
+# Really
+
+Robert Clive arrived at Madras as a writer of the East India Company in 1744, aged eighteen, unhappy and in debt; his early biographers record that he tried to shoot himself twice, the pistol misfiring, and that when a companion then fired it successfully, he declared he was reserved for something. When the French took Madras in 1746, Clive escaped to Fort St David in disguise and joined the Company's army. In 1751 he seized and held Arcot for some fifty days with a small force of Europeans and sepoys, making his name; he returned to England in 1753 wealthy. Writers' official salary was £5 a year, and private trade was the real income. Harding is invented.

@@ -37,7 +37,7 @@ Why did the Industrial Revolution begin in Britain? Historians have offered many
 # Story
 
 title: St Peter's Field
-narrator: Told by **Mary Fildes**' imagined friend **Hannah Whitworth**, a hand-loom weaver of 24 from Stockport, at the reform meeting in Manchester on 16 August 1819. The events and people around her are real; Hannah is invented.
+narrator: Told by **Hannah Whitworth**, an imagined hand-loom weaver of 24 from Stockport and friend of Mary Fildes, at the reform meeting in Manchester on 16 August 1819. The events and people around her are real; Hannah is invented.
 
 ## The weavers
 

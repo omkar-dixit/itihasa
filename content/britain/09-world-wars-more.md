@@ -31,7 +31,7 @@ Was Churchill a hero or a villain? To most Britons he is the greatest Briton, th
 # Story
 
 title: The little ships
-narrator: Told by **Arthur Noakes**, an imagined cockle fisherman from Leigh-on-Sea in Essex, aged 52, who sails his boat to Dunkirk on 31 May and 1 June 1940. The events are real; Arthur is invented, though the Leigh cockle boats that went were real.
+narrator: Told by **Arthur Kemp**, an imagined cockle fisherman from Leigh-on-Sea in Essex, aged 52, who sails his boat to Dunkirk on 31 May and 1 June 1940. The events are real; Arthur is invented, though the Leigh cockle boats that went were real.
 
 ## The call
 
@@ -55,7 +55,7 @@ We went in as close as we could, because the *Letitia* only draws a couple of fe
 
 We did that all night. Back and forth. The soldiers were very quiet, most of them. A sergeant from Lancashire with a bandaged head sat in the stern holding the tiller for me while I hauled men aboard, and every time a plane came over he said, 'Here we go again, Dad.' A boy, younger than Frank, could not stop shaking. Frank gave him his jersey.
 
-At dawn on 1 June, the *Renown*, one of our Leigh boats, hit a mine, or a mine hit her, and was blown to pieces. Her crew of three, all Leigh men, were killed. I knew them all my life. Frank saw it happen. He has not spoken of it since.
+At dawn on 1 June, the *Renown*, one of our Leigh boats, hit a mine, or a mine hit her, and was blown to pieces. Her crew were killed: three Leigh men, whom I knew all my life, and a young Navy stoker. Frank saw it happen. He has not spoken of it since.
 
 ## Home
 
