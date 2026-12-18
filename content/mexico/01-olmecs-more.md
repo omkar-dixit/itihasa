@@ -27,3 +27,44 @@ Around 400 BCE La Venta was abandoned, and its monuments were deliberately defac
 # Debate
 
 Were the Olmecs the 'mother culture' of Mesoamerica? Some archaeologists argue that the Olmecs invented the art, religion, calendar and political ideas that later Mesoamerican peoples inherited. Others argue for a 'sister cultures' model, in which several regions, such as Oaxaca and the Valley of Mexico, developed at the same time and influenced each other. In the 1940s and later, the African-looking features of the colossal heads led to claims of African voyages to America, which archaeologists reject: the heads depict local people.
+
+# Story
+
+title: The spring at El Manatí
+narrator: Told by **Seven Rain**, an imagined boy of 12 from a village near San Lorenzo, in the swamps of southern Veracruz, around 1200 BCE. The Olmecs' language, names and beliefs are unknown; everything about Seven Rain and his people is imagined from archaeology.
+
+## The rubber
+
+My father taps the rubber trees. You cut a slanting line in the bark with a stone knife, and the white milk runs down into a gourd. Then you mix it with the juice of the morning glory vine, which grows on the same trees, and it turns from milk into something that bounces, that stretches and springs back, that you can mould into a ball as big as a man's head, heavy, solid, that leaps higher than a child when you throw it down.
+
+The ball game is played with it, in the plazas of San Lorenzo, before the lord: two teams, hitting the ball with their hips, never with their hands, back and forth. The ball is the sun, my father says, crossing the sky and going down into the underworld and coming back. When a great ball is made, it is not only for the game. Some balls are given to the gods.
+
+## The great town
+
+San Lorenzo stands on a plateau above the river, a hill that people made, my grandfather says, by carrying earth in baskets for many generations, layer on layer, until it was high above the floods. The lord lives on top, in a house painted red, with the great men around him. Under the ground, there are channels made of carved stone, like stone gutters, laid end to end, with lids, to carry water. There are stone thrones, with the figure of a lord sitting in a cave mouth, coming out of the earth, holding a child.
+
+And there are the heads. Giant heads, of stone, taller than three men, of the lords of the past. They wear tight helmets, like the ball players. Each face is different. Their lips are thick, their noses broad, their eyes calm. The stone comes from the mountains of Tuxtla, far away. Men dragged the blocks on rollers and floated them on rafts down the rivers. It took a whole year for one block, my father says.
+
+## The water mountain
+
+To the south, in the swamp, at the foot of a little hill, there is a spring, El Manatí we would call it later, where the water comes up out of the earth, cold and clear, into a pond. It is a sacred place. The water comes from the mountain inside the earth, where the rain god lives, the one with the snarling mouth, half jaguar, half child.
+
+Every year, in the dry season, when the people need rain for the maize, they bring gifts to the spring and throw them into the water. Polished axes of green stone, jade from the south, the most precious thing there is. Rubber balls. Carved wooden figures of people, with long heads, wrapped in mats. Pottery. Bones of animals.
+
+## The children
+
+This year the rains were late, and the maize died in the fields. The priests said the god was angry. They said he was hungry for something more precious than jade.
+
+I will not tell what happened at the spring. I was there. I saw the bundles they carried. One of them was a baby from the next village. The mothers did not cry, or they did not cry where anyone could see. The priests said that the children would go to the god's mountain and live there, and speak to him for us, and bring the rain.
+
+The rain came, three days later. People said it was the children.
+
+My father did not say anything. That night, he made a little rubber ball, small, for a baby's hand, and went alone to the spring, and threw it in.
+
+## After
+
+The mud of the spring keeps everything, because the water keeps the air out. The wooden figures, the rubber balls, the bones. My father says that one day, long after us, someone will dig there and find them, and wonder what we were doing. I hope they understand. I hope they do not.
+
+# Really
+
+The Olmec site of San Lorenzo, on a vast artificial plateau in southern Veracruz, flourished around 1400–1000 BCE, with stone drains, thrones showing figures emerging from caves holding infants, and colossal basalt heads wearing helmets, made from stone brought from the Tuxtla mountains. At El Manatí, a sacred spring nearby, archaeologists found offerings including jade axes, the oldest known rubber balls (from about 1600 BCE), wooden bust figures wrapped in mats and the bones of infants, interpreted as possible sacrifices. Mesoamericans made rubber by mixing latex with morning glory juice. Olmec art features a 'were-jaguar' baby, perhaps a rain deity. The Olmec language and beliefs are unknown; Seven Rain and the events of the story are imagined.

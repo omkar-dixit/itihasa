@@ -37,7 +37,7 @@ Was the Spanish conquest a genocide? The 'Black Legend', spread by Spain's Prote
 # Story
 
 title: The nun who answered the bishop
-narrator: Told by **Juana de San José**, an imagined enslaved woman of African descent who serves Sor Juana Inés de la Cruz in the convent of San Jerónimo in Mexico City, aged 30, around 1690–1695. The events and Sor Juana are real; this Juana is invented, though Sor Juana did own an enslaved woman, given to her by her mother.
+narrator: Told by **Antonia**, an imagined enslaved woman of African descent who serves Sor Juana Inés de la Cruz in the convent of San Jerónimo in Mexico City, aged 30, around 1690–1695. The events and Sor Juana are real; Antonia is invented, though she is modelled on the enslaved woman Sor Juana's mother gave her, whose own story is barely recorded.
 
 ## The cell
 
@@ -73,4 +73,4 @@ In April 1695, a plague came to the convent. She nursed the sick sisters, day an
 
 # Really
 
-Sor Juana Inés de la Cruz (1648–1695), a self-taught prodigy who as a girl cut her hair to punish herself for slow learning and was examined by forty scholars at the viceroy's court, entered the Hieronymite convent of San Jerónimo in Mexico City, where she assembled a large library and wrote poetry, plays and carols, published in Spain by her patron the Marquise of la Laguna. In 1690 the bishop of Puebla published her critique of a sermon by António Vieira with a letter signed 'Sor Filotea' urging her to abandon secular learning; her *Respuesta a Sor Filotea* (1691) defended women's learning, with the remark about Aristotle cooking. After the 1692 riot and under pressure, she gave up her books and instruments, signed renunciations, and died in a plague in 1695 while nursing her sisters. She owned an enslaved woman given by her mother and sold to her sister. This Juana is invented.
+Sor Juana Inés de la Cruz (1648–1695), a self-taught prodigy who as a girl cut her hair to punish herself for slow learning and was examined by forty scholars at the viceroy's court, entered the Hieronymite convent of San Jerónimo in Mexico City, where she assembled a large library and wrote poetry, plays and carols, published in Spain by her patron the Marquise of la Laguna. In 1690 the bishop of Puebla published her critique of a sermon by António Vieira with a letter signed 'Sor Filotea' urging her to abandon secular learning; her *Respuesta a Sor Filotea* (1691) defended women's learning, with the remark about Aristotle cooking. After the 1692 riot and under pressure, she gave up her books and instruments, signed renunciations, and died in a plague in 1695 while nursing her sisters. She owned an enslaved woman given to her by her mother, whom she sold to her sister in 1684. Antonia is invented.

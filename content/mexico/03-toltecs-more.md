@@ -27,3 +27,44 @@ After Tula's fall, waves of Chichimecs, northern peoples whom the settled people
 # Debate
 
 Did the Toltecs really exist as the Aztecs described them? The Aztecs claimed Toltec descent to legitimise their rule, and their stories mixed history with myth; some scholars think 'Tollan' referred to more than one city, including Teotihuacan. Archaeology confirms that Tula was a powerful city, but its influence seems to have been smaller than the Aztec legends suggest.
+
+# Story
+
+title: The sacred well
+narrator: Told by **Ix Tzutz**, an imagined Maya girl of 14 at Chichén Itzá, in northern Yucatán, around 1000 CE. The events are drawn from archaeology and later accounts; Ix Tzutz is invented.
+
+## The city of the well
+
+There are no rivers in the north of Yucatán. The land is flat limestone, covered with scrub forest, and the rain sinks straight through it into the ground, to rivers that run in caves under the earth. Where the roof of a cave has fallen in, there is a great round hole, with straight walls, and water at the bottom: a *ts'onot*, a cenote. Without them, nobody could live here.
+
+Chichén Itzá means the mouth of the well of the Itzá. There are two great wells here. One gives us our water. The other, the Sacred Cenote, at the end of a white road from the great plaza, is for the god of rain, Chaak. Its walls drop sixty feet to green water, still and deep.
+
+## The feathered serpent
+
+Our rulers are the Itzá. They say they came from the west, from Tollan, the city of the Toltecs, led by a lord called K'uk'ulkan, the Feathered Serpent. In the west they call him Quetzalcoatl. They brought new gods, new ways of building, new ways of war. Their warriors wear butterfly breastplates and carry spear-throwers and round shields, and they are eagles and jaguars. The old Maya families have mixed with them. The city is ruled by a council of lords, not a single holy king, as in the old cities of the south, which are empty now, swallowed by the forest.
+
+## The pyramid
+
+In the middle of the great plaza is the pyramid of K'uk'ulkan. Four staircases, one on each side, each of ninety-one steps, and with the platform on top, three hundred and sixty-five, the days of the year. At the bottom of the northern stairway, there are two great stone serpent heads, with open mouths.
+
+In the spring and the autumn, at the times when the day and night are equal, people come from all over Yucatán. In the late afternoon, the sun shines on the edge of the pyramid's terraces, and their shadows fall on the side of the northern stairway, in a row of triangles of light and shadow, like the back of a snake, joining up with the serpent head at the bottom. The serpent comes down from the sky to the earth. The crowd goes silent, and then cries out.
+
+## The ball court
+
+Next to the plaza is the great ball court, the biggest in the world. Its walls are so high, and the stone rings that the ball must go through are so high up, that a goal hardly ever happens. The sound in the court is strange: if you whisper at one end, you can be heard at the other.
+
+On the walls, there are carvings of the ball players. In one, a player has been beheaded, kneeling, and out of his neck come seven serpents, like streams of blood, and a flowering vine. And the player who has beheaded him holds his head. People say the game is not always just a game.
+
+## The offering
+
+In the year of the drought, when the maize failed and the people grew thin, the priests went to the Sacred Cenote at dawn, with a procession, and the lords, and musicians with drums and conch shells and flutes, and threw in offerings. Jade beads and pendants. Gold discs from the south, from Panama, with pictures of warriors. Copal incense, painted blue. Wooden spear-throwers. Pottery. Sandals. And people. Children and young men, mostly, painted blue, the colour of the rain god.
+
+My cousin, Ix Kab, was one of them. She was eleven. The priests said she was chosen. She was given a drink before, so she would not be afraid. She did not look afraid.
+
+They say that sometimes, if a person thrown into the well at dawn is still alive at noon, they pull them out with a rope, and they bring back a message from the gods about the rain, and the year. Ix Kab did not come back.
+
+The rain came that summer. My mother says it was Ix Kab. I go to the edge of the well sometimes and look down at the green water and say her name.
+
+# Really
+
+Chichén Itzá, in northern Yucatán, dominated the region around 900–1100, with architecture showing strong links to Tula, including warrior figures with butterfly breastplates, and a cult of the feathered serpent K'uk'ulkan. The Temple of K'uk'ulkan has four stairways of 91 steps, totalling 365 with the top platform; at the equinoxes, afternoon shadows form a serpent-like pattern descending to the serpent heads. The Great Ball Court, about 168 metres long, has high stone rings, notable acoustics and reliefs of a decapitated player with serpents of blood. The Sacred Cenote received offerings including jade, gold from Central America, blue-painted copal and human remains, many of them children; the Spanish bishop Diego de Landa recorded the practice and the story of victims returning with prophecies. Ix Tzutz is invented.
