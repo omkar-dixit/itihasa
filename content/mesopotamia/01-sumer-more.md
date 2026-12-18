@@ -33,3 +33,40 @@ After the Akkadian empire, the Third Dynasty of Ur, from about 2112 to 2004 BCE,
 # Debate
 
 Why did the first cities arise in southern Mesopotamia? Some historians stress irrigation, which needed organisation and produced surpluses that supported priests, craftsmen and rulers. Others stress the richness of the marshes, with fish, reeds and dates, the role of temples in redistributing goods, or the need for trade, since the south lacked stone, timber and metals. Many argue that cities grew from a combination of these factors, and that religion played a central role.
+
+# Story
+
+title: The tablet house
+narrator: Told by **Lu-Nanna**, an imagined schoolboy of 12 in the city of Nippur, around 1800 BCE, at a scribal school. The details come from real school tablets and Sumerian school stories; Lu-Nanna is invented.
+
+## Early
+
+Every morning I get up before the sun, and my mother gives me two rolls of bread for my lunch, and I go to the *eduba*, the tablet house. If I am late, I will be beaten. If I talk without permission, I will be beaten. If I go out of the gate without permission, I will be beaten. If my tablet is untidy, I will be beaten. There is a man whose job is the whip. He is called the man in charge of the whip.
+
+## The tablets
+
+The tablet house is a room in the house of our teacher, the *ummia*, the 'expert', whom we call the school father. We sit on benches of baked brick. In a corner, there are bins of wet clay. We each make our own tablets: a lump of clay, patted smooth, round for practice, flat and square for copying. The stylus is a reed, cut square at one end, and you press it into the clay at an angle to make the wedges. One wedge for a sound, many wedges for a word. When you make a mistake, you smooth the clay with your thumb and write again.
+
+The teacher writes a line on one side of the tablet. I copy it on the other side, and turn it over, so I cannot look, and write it from memory. First, single signs. Then lists of signs. Then lists of words: names of trees, names of fish, names of birds, names of stones, names of gods, names of professions, hundreds and hundreds of them, in Sumerian and Akkadian side by side. Then proverbs. Then the old stories.
+
+Sumerian is a dead language now. Nobody speaks it at home. We speak Akkadian. But Sumerian is the language of the gods, and the hymns, and the old laws, and the great stories of the kings of the past: Enmerkar, who invented writing, they say, because his messenger could not remember a long message; Lugalbanda; Gilgamesh. A scribe must know it, the way a priest must know the prayers.
+
+## Numbers
+
+I am good at numbers. We count in sixties. Sixty is the best number, my teacher says, because you can divide it by two, three, four, five, six, ten, twelve, fifteen, twenty and thirty. We learn tables of multiplication, and reciprocals, and squares, and how to work out the area of a field, and the volume of a canal, and how many bricks are needed to build a wall, and how many workers to dig it, and how much barley to pay them. My older brother copied a tablet with a square and its diagonal, and the number for the diagonal correct to many places.
+
+## The story
+
+There is a story we copy, a very old one, about a schoolboy. He comes home and tells his father that he was beaten for everything: for being late, for talking, for his tablet. And his father invites the teacher home, and seats him in the place of honour, and gives him a good dinner, and a new robe, and a ring for his finger. And the teacher, pleased, praises the boy and says that he will become the best scribe of all. We laugh every time we copy it. But my father did invite my teacher to dinner last month. And I was beaten less after that.
+
+## Why
+
+My father is a scribe. He works for the temple of Enlil, keeping the accounts: the barley, the sheep, the oil, the beer for the workers. His father was a scribe. A scribe does not plough or dig canals or carry bricks in the sun. A proverb says: the scribal art is the mother of orators and the father of scholars. Another says: a scribe who does not know Sumerian, what kind of scribe is he?
+
+When I finish, in some years, I will be able to write contracts, letters, accounts, legal judgements, hymns, letters for the king. I may work for a temple, a palace, a merchant. If I am very good, I may write down the stories so that they are not forgotten. My teacher says that the gods gave writing to men so that what is said will last after the speaker has gone. Clay lasts. If you bake it, it lasts forever.
+
+I am going to make my tablet very neatly today.
+
+# Really
+
+Scribal schools, the *eduba* or 'tablet house', are known from thousands of school tablets from Nippur and Ur around 1800 BCE, showing exercises copied from a teacher's model on one side and from memory on the other, sign lists, bilingual word lists, proverbs, mathematical tables in base sixty and Sumerian literature, by then a dead language. The Sumerian composition known as 'Schooldays' tells of a boy beaten for being late, talking and untidiness, and of his father feasting the teacher and giving him gifts. The tablet YBC 7289 gives the square root of two to about six decimal places. The tale of Enmerkar credits him with inventing writing. Lu-Nanna is invented.
