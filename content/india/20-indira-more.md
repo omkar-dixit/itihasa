@@ -43,3 +43,44 @@ In January 1977, for reasons that are still debated, Indira suddenly called elec
 # Debate
 
 Indira Gandhi divides opinion like few Indian leaders. Admirers see a strong leader who fed India through the Green Revolution, won the 1971 war, created Bangladesh, made India a nuclear power and championed the poor. Critics see a leader who centralised power, hollowed out the Congress party and other institutions, turned politics into a cult of personality, and suspended democracy itself. Many historians date the decline of India's institutions, the politicisation of the bureaucracy, the courts and the police, to her years in power. Why she ended the Emergency and called elections remains a puzzle. Explanations range from democratic conscience and international pressure to false reports from her intelligence agencies that she would win.
+
+# Story
+
+title: The blank editorial
+narrator: Told by **Harish Malhotra**, an imagined typesetter on a Delhi English-language newspaper, aged 34, between June 1975 and March 1977, during the Emergency. The events and public figures around him are real; Harish and his family are invented.
+
+## The night the lights went out
+
+On the night of 25 June 1975, I was setting the front page when the lights went out. Not just ours: the whole of Bahadur Shah Zafar Marg, where all the big newspapers have their offices, went dark. The presses stopped. Somebody said it was a power cut. But the lights in the government buildings across the road were still on.
+
+At dawn the radio said that the President had proclaimed a state of emergency, because of a threat to the security of India from internal disturbance. Overnight, the police had arrested Jayaprakash Narayan, Morarji Desai and hundreds of opposition leaders. Two weeks before, the Allahabad High Court had found the Prime Minister guilty of electoral malpractice and set aside her election. Now the whole country was locked down instead.
+
+## The censor
+
+The next day, an officer from the Press Information Bureau came and sat in our news room. Every page had to go to the censor before printing. No reports of arrests. No criticism of the government. No speeches of opposition leaders. Not even the word 'Emergency' in a headline, unless it was praise.
+
+Some papers obeyed. Some fought. The *Indian Express* printed its editorial column blank one day. The *Statesman* printed passages from Tagore and Gandhi about freedom. A small notice appeared in the *Times of India*'s classifieds: 'O'Cracy, D.E.M., beloved husband of T. Ruth, loving father of L.I. Bertie, brother of Faith, Hope, Justicia, expired on June 26.' We passed it round the press room and laughed until we were afraid someone would hear.
+
+## Twenty points
+
+Then the posters went up everywhere: 'Talk less, work more.' 'Indira is India.' The Prime Minister announced a twenty-point programme against poverty. Trains ran on time, people said. Government clerks arrived at their offices at ten o'clock instead of eleven. Prices fell for a while. Some of my neighbours said the Emergency was a good thing, that India needed discipline.
+
+But her son, Sanjay Gandhi, who held no office, seemed to give the orders. He wanted to beautify Delhi and control the population. In April 1976 bulldozers came to Turkman Gate, in the old city, to clear the slums. The people protested, and the police opened fire. Nobody was allowed to report how many died.
+
+## The camp
+
+My cousin Ashok drives a bus for the Delhi Transport Corporation. In the autumn of 1976 his supervisor told him that every driver had to bring in two men to be sterilised, or his salary would be held back. Teachers were given quotas, and policemen, and clerks. In the villages of Haryana and Uttar Pradesh, people said, the police surrounded villages at night and took men to the camps by force. At Uttawar, near Delhi, the men ran into the fields to hide.
+
+Ashok did not want to tell me what he did. He bought a transistor radio for a man who had already had five children, and the man went to the camp. Ashok kept his salary. He does not sleep well.
+
+## The election
+
+In January 1977, to everyone's astonishment, Mrs Gandhi announced elections and released the prisoners. Perhaps her intelligence men told her she would win. The opposition parties united in a new party, the Janata, in a few weeks. At their rallies the crowds were enormous, even in the rain. People walked miles to hear Jayaprakash Narayan, who was old and ill from prison.
+
+In March the results came in, and I set them in type with my own hands. The Congress was swept out of the whole of the north. Mrs Gandhi lost her own seat in Rae Bareli to Raj Narain, and Sanjay lost in Amethi. Morarji Desai became the first prime minister who was not from the Congress.
+
+That night I set the headline in the biggest type we had. The censor's chair in the news room was empty. Someone had left a garland of marigolds on it.
+
+# Really
+
+The Emergency was proclaimed on the night of 25–26 June 1975, after the Allahabad High Court had found Indira Gandhi guilty of electoral malpractice; electricity to newspaper offices on Bahadur Shah Zafar Marg was cut, opposition leaders including Jayaprakash Narayan and Morarji Desai were arrested, and press censorship was imposed. The *Indian Express* published a blank editorial, and the 'O'Cracy' obituary appeared in the *Times of India*. Sanjay Gandhi drove slum clearances, including at Turkman Gate in April 1976, where police fired on protesters, and a sterilisation campaign with quotas for officials, in which about 8 million people were sterilised in 1976. In the March 1977 election the Janata Party won, and Indira and Sanjay Gandhi both lost their seats. Harish and Ashok are invented.

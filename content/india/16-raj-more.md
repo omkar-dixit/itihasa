@@ -49,3 +49,44 @@ When war came in 1914, India was declared a belligerent. Over a million Indians 
 # Debate
 
 Did British rule benefit India? The question is still asked, and fought over, in both countries. Defenders point to railways, a unified administration, law courts, English as a link language, and the foundations of parliamentary democracy. Critics, from Naoroji to modern writers like Shashi Tharoor, point to the drain of wealth, recurrent famines, deindustrialisation and racism, and argue that India's share of world output fell dramatically under British rule. Economic historians argue over the numbers: how much of the decline was caused by colonial policy and how much by the general rise of industrial Europe, and whether an independent India would have done better or worse in the 19th century. Most agree that per capita income in India barely grew between 1858 and 1947.
+
+# Story
+
+title: The Temple wage
+narrator: Told by **Venkataraman**, an imagined village schoolmaster near Bellary in the Madras Presidency, aged 38, in 1877, during the great famine. The events and people around him are real; Venkataraman and his village are invented.
+
+## The rains that did not come
+
+The south-west monsoon failed in 1876, and then the north-east monsoon failed too. By December the tanks were dry, and the black soil of our fields had cracked into plates you could slide a hand under. The ragi and jowar withered before they flowered. Grain merchants in Bellary had stocks, and grain was still coming by railway, but the price doubled, then tripled. A labourer who earned two annas a day could not buy enough to feed one person.
+
+I teach twenty boys the alphabet and arithmetic under the tamarind tree. By January only six came. The others had gone with their families to look for food, or were too weak to walk.
+
+## The relief works
+
+The Collector opened relief works: breaking stones for a road and digging a tank. People walked to them from twenty miles away. I went to write the names in the register, because I could write English.
+
+Then a new order came from the Lieutenant-Governor of Bengal, Sir Richard Temple, whom the Viceroy had sent south to inspect the relief and to cut its cost. The Viceroy, Lord Lytton, had written that the government would not let money be wasted on charity. Temple ordered that the ration for a man doing heavy work on the relief would be one pound of grain a day and one anna, less than what was given to prisoners in the Madras jails. Those who could work must walk to camps far from their villages, so that only the truly desperate would come.
+
+The Sanitary Commissioner of Madras, Dr Cornish, wrote that this was a starvation ration. He weighed people in the camps, and he was right. They grew thinner every week while they broke stones. They called it the Temple wage.
+
+## The durbar
+
+On the first day of 1877, while we were burying children in the dry riverbed, the Viceroy held a great durbar at Delhi to proclaim the Queen as Empress of India. A man came back from Madras with a newspaper. It described the princes on their elephants, the banners, the hundred-and-one-gun salute, the feast for the guests. The Maharaja of somewhere had worn diamonds the size of eggs.
+
+I read it aloud to the men waiting for the grain carts. Nobody said anything. Then old Hanumappa, who had once worked on the railway, said, 'And who is this Empress? Does she know we are here?'
+
+## The cholera
+
+In the summer the cholera came to the camps, and then the rain did not come again. In our village we lost a third of the people. My wife's mother died. My best pupil, Ramu, who could already do long division at nine, died in the relief camp at Hospet, where his father had taken him. I could not find where they buried him.
+
+Some of the English officials did what they could. Our Collector spent his own money and was reprimanded for overspending. A missionary lady in Bellary fed hundreds every day. People in England sent money to a Mansion House fund. But the grain kept going out on the railway to the ports, and the price kept rising.
+
+## Afterwards
+
+The rains returned in 1878. The fields were green again, and the survivors went back to work. I have twelve boys under the tamarind tree now.
+
+A man in Bombay named Dadabhai Naoroji says that India is poor because Britain drains its wealth every year, in salaries and pensions and the cost of wars, and that famine is the result of poverty, not of rain. Some people say he is a troublemaker. I have started to read his articles to the older boys. I tell them to learn their English well, so that one day they can write things down that cannot be ignored.
+
+# Really
+
+The great famine of 1876–78 struck the Madras and Bombay Presidencies, Mysore and Hyderabad after the monsoon failed; estimates of deaths range from about 5.5 to over 8 million. Lord Lytton's government emphasised cost-cutting, and Sir Richard Temple, sent to inspect relief, introduced a ration of one pound of grain and one anna for labourers on relief works, below the Madras jail ration; the Madras Sanitary Commissioner, William Cornish, protested that it was inadequate. Grain continued to be moved and exported, and the Delhi Durbar proclaiming Victoria Empress of India took place on 1 January 1877. Dadabhai Naoroji developed his 'drain theory' in the 1870s. Venkataraman, his village and pupils are invented.

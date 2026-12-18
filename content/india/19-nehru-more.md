@@ -43,3 +43,42 @@ On 20 October 1962 Chinese forces attacked on both fronts. Indian troops, poorly
 # Debate
 
 Nehru's reputation has swung widely. For decades he was revered as the architect of modern India: democratic, secular, scientific and independent in foreign policy. Economic liberals later blamed his planning and controls for decades of slow growth and the "licence raj". Many attribute the 1962 disaster to his misjudgement of China. Hindu nationalists criticise his secularism as hostile to Hindus and his handling of Kashmir, including taking it to the United Nations. His defenders reply that holding together a vast, poor, divided country as a democracy, when so many new nations of the time became dictatorships, was an achievement that should not be taken for granted.
+
+# Story
+
+title: The first voter
+narrator: Told by **Lakshmi Devi**, an imagined Hindi teacher from Shimla, aged 29, serving as a polling officer in the hill village of Chini, in Himachal Pradesh, in October 1951, during India's first general election. The events and people around her are real; Lakshmi and her team are invented.
+
+## Why we went first
+
+India's first election was supposed to be held in early 1952, but the snow closes the passes in the high Himalaya by November. So the Election Commission decided that the villages of Chini tehsil, in the Kinnaur valley, would vote first, in October 1951, before they were cut off for the winter. We walked up from the road with the ballot boxes on mules, five days through pine forests and over ridges, with the Sutlej roaring below.
+
+The Chief Election Commissioner, Sukumar Sen, a mathematician from Bengal, had organised it all. There were about 173 million voters in the whole country, more than in any election ever held anywhere. Most of them could not read. So each candidate had his own steel ballot box, painted with a symbol: a pair of bullocks with a yoke for the Congress, a hut, a lamp, a tree, an elephant. The voter would be given a ballot paper and would put it, in secret, into the box with the symbol he chose.
+
+## The registers
+
+We had spent months on the electoral rolls. When the clerks went from house to house, many women would not tell their names to strange men. They gave themselves as 'the mother of Ramu' or 'the wife of Kishan'. The Commission ruled that such entries were not valid; a voter must have her own name. Nearly three million women in India were struck off the lists. In some states they were given extra time to register. Here in Kinnaur, the women gave their names readily. They are independent people in the hills; they trade, they run the farms.
+
+## The day
+
+On the morning of 25 October 1951 it was freezing. We set up the booth in the school. I had the indelible marking, the boxes, the seals, and the instructions in Hindi and English. At seven o'clock there was already a man waiting outside, in a woollen cap and a coat, stamping his feet. He was a schoolteacher too, named Shyam Saran Negi. He had been assigned to election duty in another village, but he wanted to vote in his own booth first, so he had come early and asked us to let him go before anyone else, so he could get to his own posting in time.
+
+I checked his name on the roll, gave him his ballot and pointed him behind the screen. He came out after a minute, smiling. 'I have voted,' he said, as if he could not believe it himself. 'For the first time.' Then he hurried off down the path.
+
+I have heard since that he was the first person in the whole of India to vote.
+
+## The others
+
+They came all day: old men with prayer wheels, young mothers with babies on their backs, shepherds who had walked down from the high pastures, a lama in maroon robes. Some had never seen a ballot paper. One old woman asked which box was Pandit Nehru's. I said I could not tell her, that she must choose by the symbol. She looked at the bullocks and the hut and the lamp for a long time. Then she put her paper in, and touched the box to her forehead, as if it were a shrine.
+
+At the end of the day we sealed the boxes with wax and string and my own seal, and the next morning we loaded them on the mules for the long walk down.
+
+## The result
+
+The rest of the country voted over the next four months, until February 1952. More than half of the voters took part. The Congress won a large majority, and Jawaharlal Nehru became India's first elected prime minister. The Communists came second in seats. Ambedkar, who wrote our constitution, lost his own seat in Bombay.
+
+Some people in England and America had said that India was too poor and too illiterate for democracy, that it would end in chaos. I think of the old woman touching the ballot box to her forehead. Nobody had ever asked her anything before.
+
+# Really
+
+India's first general election took place between 25 October 1951 and 21 February 1952, organised by the Chief Election Commissioner Sukumar Sen, with about 173 million eligible voters and separate ballot boxes for each candidate marked with party symbols. Voting began early in the Chini tehsil of Himachal Pradesh because of the snow, and Shyam Saran Negi, a schoolteacher, is remembered as independent India's first voter; he voted in every general election until his death in 2022, aged 105. About 2.8 million women who had been listed only by their relationship to men were removed from the rolls. The Congress won 364 of 489 seats, and B. R. Ambedkar lost in Bombay. Lakshmi Devi and the voters described are invented.
