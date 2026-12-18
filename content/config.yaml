@@ -192,6 +192,33 @@ countries:
     bbox: [-82, -20, -68, 0]
     start: inca
     blurb: From Caral's pyramids and the Nazca Lines to the Inca Empire, the silver of Potosí and the modern republic.
+  - id: arabia
+    name: Arabia
+    short: Mecca, Medina and the Gulf
+    kind: main
+    region: wa
+    at: [44, 23.5]
+    bbox: [34, 12, 60, 32.5]
+    start: prophet
+    blurb: From the incense kingdoms and the birth of Islam to the pilgrim roads, the Saudi state, oil and the cities of the Gulf.
+  - id: southeast-asia
+    name: Southeast Asia
+    short: Angkor, Java and the straits
+    kind: main
+    region: se
+    at: [104, 8]
+    bbox: [92, -10, 126, 24]
+    start: angkor
+    blurb: From bronze drums and Funan to Srivijaya, Borobudur, Angkor, Malacca, the colonial empires and the tiger economies.
+  - id: spain
+    name: Spain
+    short: Iberia and al-Andalus
+    kind: main
+    region: eu
+    at: [-3.7, 40.2]
+    bbox: [-9.8, 35.8, 3.5, 43.9]
+    start: al-andalus
+    blurb: From Phoenician Cádiz and Roman Hispania to al-Andalus, the Reconquista, a world empire, civil war, Franco and democracy.
   - id: central-asia
     name: Central Asia
     short: Samarkand, Ferghana and the steppe
