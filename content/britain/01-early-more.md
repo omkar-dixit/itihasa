@@ -33,3 +33,46 @@ Britain had towns, roads, villas with mosaics, baths such as those at Bath, and 
 # Debate
 
 How Roman did Britain become? Some historians stress the towns, villas, Latin inscriptions and Christian communities, which show an elite that adopted Roman culture. Others point out that most Britons were farmers who lived much as before, that Latin never replaced the Celtic languages, as it did in Gaul and Spain, and that Roman towns and villas declined quickly after 410.
+
+# Story
+
+title: A birthday at Vindolanda
+narrator: Told by **Candidus**, an imagined slave in the household of Aelius Brocchus, commander of a fort on the northern frontier of Britain, aged 16, around 100 CE, who carries letters between the forts. The letters are real, found at Vindolanda; Candidus is invented.
+
+## The wooden letters
+
+My job is to carry letters. My master, Aelius Brocchus, commands the fort at Briga, and his wife, Claudia Severa, is the best friend of Sulpicia Lepidina, the wife of Flavius Cerialis, the commander at Vindolanda, a day's ride away. The two women write to each other all the time, and I ride back and forth with the letters.
+
+They write on thin slices of wood, from birch or alder, as thin as a fingernail, folded in half, with ink. Papyrus is too expensive here, at the end of the world. When the letter has been read, it is thrown away, or burned. I have seen hundreds of them in the rubbish at Vindolanda, half burned, soaking in the wet ground.
+
+## The invitation
+
+In September, Claudia Severa wanted to invite Lepidina to her birthday. She dictated the letter to a scribe, who wrote it in a neat hand. Then, at the end, she took the pen herself and added a few lines in her own handwriting, crooked and slanting, because she does not write often.
+
+The scribe's part said: 'Claudia Severa to her Lepidina, greetings. On the third day before the Ides of September, sister, for the day of the celebration of my birthday, I give you a warm invitation to make sure that you come to us, to make the day more enjoyable for me by your arrival, if you are present. Give my greetings to your Cerialis. My Aelius and my little son send him their greetings.'
+
+And then, in her own hand: 'I shall expect you, sister. Farewell, sister, my dearest soul, as I hope to prosper, and hail.'
+
+I rode with it to Vindolanda. Lepidina read it in the courtyard of the commander's house and smiled. She said she would come.
+
+## The fort
+
+Vindolanda is a fort of wood and turf, with a ditch and a rampart, on a hill above a stream. The soldiers are Batavians and Tungrians, from the lands at the mouth of the Rhine, far from home. They are not Romans, not really. They speak their own languages among themselves and Latin to the officers. They write home for socks and underpants and sandals, because it is so cold here, and wet, all the time. One letter I carried said, 'I have sent you pairs of socks from Sattua, two pairs of sandals and two pairs of underpants.'
+
+The Britons around here are Brigantes. The soldiers call them *Brittunculi*, wretched little Britons, and laugh at them because they do not wear armour, and their cavalry do not use swords, and they do not mount their horses to throw their javelins. But they watch them all the same. The frontier is not quiet.
+
+## Beer
+
+The commander's household eats well: chicken, venison, oysters brought from the coast, wine, fish sauce, pepper. The soldiers drink beer, *cervesa*, brewed locally. One of the officers, Masclus, wrote to Cerialis to say that his men had no beer and asked him to send some. Another wrote complaining that the roads were bad and the carts could not get through. Another, a merchant, complained that he had been beaten with rods by soldiers, and that he was not a soldier and did not deserve it.
+
+## The party
+
+On the day of the birthday, Lepidina came to Briga with her children and her maids. There was a feast, and music, and the two women walked in the garden, arm in arm, talking all afternoon. I served the wine. I do not know what they talked about. Their husbands, their children, their homes in Italy and Gaul that they will probably never see again. The weather.
+
+When she left, Lepidina said to me: 'Look after your mistress, Candidus.' I said I would.
+
+Sometimes I wonder what will happen to all those letters in the wet ground at Vindolanda. Nothing, probably. They will rot. Who would want to read them?
+
+# Really
+
+More than a thousand wooden writing tablets, dating from about 85 to 130 CE, were found at the fort of Vindolanda near Hadrian's Wall from 1973, preserved in waterlogged ground. They include Claudia Severa's birthday invitation to Sulpicia Lepidina, wife of the commander Flavius Cerialis, for 11 September, with a postscript in Claudia's own hand, among the earliest known writing in Latin by a woman; letters about socks, sandals and underpants; the term *Brittunculi*; a request from Masclus for more beer; and a civilian's complaint of being beaten. The garrison included Batavian and Tungrian units. Candidus is invented.

@@ -31,3 +31,44 @@ On 25 January 2011, inspired by the revolution in Tunisia, tens of thousands of 
 # Debate
 
 What was the legacy of the Arab Spring in Egypt? For many of those who were in Tahrir Square, the revolution's hopes of democracy were betrayed, first by the Brotherhood and then by the army. Supporters of Sisi argue that he saved Egypt from Islamist rule and the chaos that engulfed Syria, Libya and Yemen. Critics argue that his rule has been more repressive than Mubarak's.
+
+# Story
+
+title: The code word
+narrator: Told by **Fathi Mansour**, an imagined Egyptian petroleum engineer, aged 32, part of the team led by Colonel Mahmoud Younis that took over the Suez Canal Company's offices in Ismailia on 26 July 1956. The events and people around him are real; Fathi is invented.
+
+## The orders
+
+On the afternoon of 26 July 1956, I was in a car in Ismailia, with three other engineers and some army officers, parked near the headquarters of the Suez Canal Company. We had a radio. We did not know exactly what we were waiting for. Colonel Mahmoud Younis, our leader, an army engineer who runs the General Petroleum Authority, had told us only that we were on a mission for the President, that it was secret, and that we would know when it was time.
+
+He told us one more thing. The President would give a speech that evening in Alexandria. If, in the speech, he said the name 'de Lesseps', that was the signal.
+
+## The speech
+
+At seven o'clock the radio began. It was the anniversary of the revolution, and the President, Gamal Abdel Nasser, was speaking to a huge crowd in Manshiya Square, in Alexandria, from the balcony of the stock exchange. His voice was strong, and the crowd roared.
+
+He talked about the Aswan dam, and how the Americans and the British had withdrawn their promise to lend us money to build it, a week before. He talked about humiliation. He talked about colonialism. Then he began to talk about history, and about the man who built the canal. De Lesseps. De Lesseps. He said the name again and again, more than a dozen times. Colonel Younis said, 'Go.'
+
+## The offices
+
+We walked into the offices of the Suez Canal Company, the most powerful company in Egypt, owned by the French and the British, which had run the canal for almost ninety years and taken its profits to Paris. The French and British managers were at their desks, or getting ready to go home. Colonel Younis told them that by order of the President of the Republic, the company had been nationalised and was now under Egyptian management, and that nobody was to leave. Some of them laughed, thinking it was a joke. Then they saw the soldiers.
+
+At the same moment, other teams were doing the same in Port Said and Suez, and in Cairo. And at the same moment, on the radio, the President announced it to the world: 'Today, the Suez Canal has been nationalised. The canal will pay for the dam.' The crowd in Alexandria went wild. He laughed. I could hear him laughing on the radio.
+
+## The pilots
+
+The British and French said we could not run the canal ourselves. The canal needs pilots, experts who guide each ship through. Most of the pilots were foreigners. In September, the company told them to leave, to prove that we could not manage without them. They thought the canal would stop, and the world would come to its knees.
+
+We brought in Egyptian pilots, and Greek pilots, and Soviet pilots, and Yugoslav pilots, and anyone we could train. I worked twenty hours a day. The ships kept moving. In the first week without the foreign pilots, more ships passed through the canal than the week before.
+
+## The war
+
+In October, the Israelis invaded Sinai, and the British and French bombed our airfields and landed at Port Said, saying they were separating the fighters. We sank ships in the canal to block it, dozens of them, ships filled with concrete and stones. The canal was closed for months. The British bombed Port Said, and many people died.
+
+But the Americans told the British and French to stop, and the Russians threatened them, and the British pound began to fall. In December they left. In April 1957 the canal reopened, under Egyptian control. The money from the canal now goes to Egypt. The dam is being built with Russian help.
+
+My son is named Gamal. Everyone's son is named Gamal this year.
+
+# Really
+
+On 26 July 1956, in a speech in Manshiya Square in Alexandria, President Nasser announced the nationalisation of the Suez Canal Company; the repeated mention of Ferdinand de Lesseps was the code signal for Colonel Mahmoud Younis and his team to take over the company's offices in Ismailia, Port Said and Suez. After foreign pilots were withdrawn in September, Egyptian and other pilots kept the canal running. In late October and November, Israel invaded Sinai, and Britain and France attacked; Egypt blocked the canal with sunken ships. Under American and Soviet pressure, the invaders withdrew by December, and the canal reopened in 1957. Fathi is invented.
