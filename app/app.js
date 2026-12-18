@@ -42,11 +42,19 @@ function getJSON(url) {
   return cache.get(url);
 }
 const layerCache = new Map();
+// d3 reads polygons on the sphere; a ring wound the wrong way covers the whole globe, so turn it round
+function rewind(g) {
+  if (!g) return;
+  const fix = poly => d3.geoArea({ type: 'Polygon', coordinates: poly }) > 2 * Math.PI ? poly.map(r => r.slice().reverse()) : poly;
+  if (g.type === 'Polygon') g.coordinates = fix(g.coordinates);
+  else if (g.type === 'MultiPolygon') g.coordinates = g.coordinates.map(fix);
+}
 function layer(url) {
   if (!layerCache.has(url)) layerCache.set(url, getJSON(url).then(t => {
     const o = t.objects[Object.keys(t.objects)[0]];
     const fc = topojson.feature(t, o);
     if (fc.features) fc.features = fc.features.filter(f => f.geometry && isFinite(d3.geoCentroid(f)[0]));
+    for (const f of fc.features || [fc]) rewind(f.geometry);
     return fc;
   }));
   return layerCache.get(url);
@@ -86,10 +94,22 @@ const RIVER_NAMES = { Nile: 'Nile', Tigris: 'Tigris', Euphrates: 'Euphrates', 'A
 // ---------- map ----------
 const svg = d3.select('#map');
 let W = innerWidth, H = innerHeight, T = d3.zoomIdentity;
-const proj = d3.geoNaturalEarth1();
+// Two projections: a spinnable globe for the world, a flat atlas map for a country.
+const flat = d3.geoNaturalEarth1();
+const globe = d3.geoOrthographic().clipAngle(90).precision(0.6);
+let proj = flat;
 const path = d3.geoPath(proj);
+const GRAT = d3.geoGraticule10(), SPHERE = { type: 'Sphere' };
+const G = { on: false, rot: store.get('globeRot', [-62, -22, 0]), k: 1, base: 200, spin: null, raf: 0, moving: false };
 const defs = svg.append('defs');
+const seaGrad = defs.append('radialGradient').attr('id', 'seaGrad').attr('cx', '38%').attr('cy', '34%').attr('r', '72%');
+seaGrad.append('stop').attr('offset', '0%').attr('stop-color', '#e3ece4');
+seaGrad.append('stop').attr('offset', '62%').attr('stop-color', '#bcd0c6');
+seaGrad.append('stop').attr('offset', '100%').attr('stop-color', '#93aea3');
+const globeClip = defs.append('clipPath').attr('id', 'globeClip').append('path');
 const root = svg.append('g');
+const gShadow = root.append('ellipse').attr('class', 'gshadow');
+const gSphere = root.append('path').attr('class', 'sphere');
 const gGrat = root.append('path').attr('class', 'grat');
 const gWl = root.append('g');
 const gLand = root.append('g');
@@ -105,25 +125,136 @@ const gRivLbl = root.append('g');
 const gLbl = root.append('g');
 const gMarks = root.append('g');
 const gPins = root.append('g');
+const gRim = root.append('g').attr('class', 'rim');
+gRim.append('path').attr('class', 'rim1'); gRim.append('path').attr('class', 'rim2');
 
 const state = { mode: 'world', snap: 28, era: null, country: null, layerKey: null, features: [], labels: [], hl: new Set(), landFc: null };
 
+let lastZ = d3.zoomIdentity, vel = [0, 0], lastMove = 0, zoomQuiet = false;
 const zoom = d3.zoom().scaleExtent([1, 80]).clickDistance(10)
-  .on('zoom', ev => { T = ev.transform; root.attr('transform', T); deco(); })
-  .on('end', () => placeLabels());
+  .on('start', ev => { if (G.on) { lastZ = ev.transform; if (ev.sourceEvent) { stopSpin(); vel = [0, 0]; } } })
+  .on('zoom', ev => {
+    if (G.on) { globeZoom(ev); return; }
+    T = ev.transform; root.attr('transform', T); deco();
+  })
+  .on('end', ev => {
+    if (!G.on) { placeLabels(); return; }
+    if (!ev.sourceEvent) return;
+    if (!startInertia()) settleGlobe();
+  });
+// The globe reads gestures from d3-zoom: a drag turns it, a pinch or wheel grows or shrinks it.
+function globeZoom(ev) {
+  const t = ev.transform;
+  if (zoomQuiet || !ev.sourceEvent) { lastZ = t; return; }
+  const ratio = t.k / lastZ.k;
+  if (Math.abs(ratio - 1) > 1e-4) G.k = Math.max(0.8, Math.min(6, G.k * ratio));
+  else {
+    const dx = t.x - lastZ.x, dy = t.y - lastZ.y, deg = 180 / (Math.PI * globe.scale());
+    G.rot = [G.rot[0] + dx * deg, Math.max(-80, Math.min(80, G.rot[1] - dy * deg)), 0];
+    const now = performance.now(), dt = Math.max(8, now - lastMove); lastMove = now;
+    vel = [dx * deg / dt, -dy * deg / dt];
+  }
+  lastZ = t;
+  renderGlobeSoon();
+}
+function resetGlobeZoom() {
+  // keep d3-zoom's own scale in the middle of its range so pinching works both ways
+  zoomQuiet = true; svg.call(zoom.transform, d3.zoomIdentity.scale(8)); zoomQuiet = false;
+  T = d3.zoomIdentity; root.attr('transform', null);
+}
+function stopSpin() { if (G.spin) { G.spin.stop(); G.spin = null; } }
+function startInertia() {
+  let [vx, vy] = vel;
+  if (performance.now() - lastMove > 90 || Math.hypot(vx, vy) < 0.01) return false;
+  let prev = performance.now();
+  G.spin = d3.timer(() => {
+    const now = performance.now(), dt = Math.min(40, now - prev); prev = now;
+    const f = Math.pow(0.996, dt); vx *= f; vy *= f;
+    G.rot = [G.rot[0] + vx * dt, Math.max(-80, Math.min(80, G.rot[1] + vy * dt)), 0];
+    renderGlobe(true);
+    if (Math.hypot(vx, vy) < 0.004) { stopSpin(); settleGlobe(); }
+  });
+  return true;
+}
+function settleGlobe() {
+  renderGlobe(false);
+  store.set('globeRot', G.rot.map(v => Math.round(v * 10) / 10));
+  resetGlobeZoom();
+}
+function renderGlobeSoon() {
+  if (G.raf) return;
+  G.raf = requestAnimationFrame(() => { G.raf = 0; renderGlobe(true); });
+}
+function globeCentre() { return [-G.rot[0], -G.rot[1]]; }
+function facing(ll, margin = 0.08) { return !G.on || d3.geoDistance(ll, globeCentre()) < Math.PI / 2 - margin; }
+function globeArea() {
+  const top = topH() + 24, bottom = timeH() + tabH() + 16, avail = Math.max(160, H - top - bottom);
+  return { cx: W / 2, cy: top + avail / 2, r: Math.max(90, Math.min(W - 30, avail) / 2) };
+}
+function fitGlobe() {
+  const a = globeArea(); G.base = a.r;
+  globe.translate([a.cx, a.cy]).scale(a.r * G.k).rotate(G.rot);
+}
+function renderGlobe(moving) {
+  if (!G.on) return;
+  globe.scale(G.base * G.k).rotate(G.rot);
+  G.moving = moving;
+  const [cx, cy] = globe.translate(), r = globe.scale();
+  gShadow.attr('cx', cx + r * 0.05).attr('cy', cy + r * 0.08).attr('rx', r * 1.02).attr('ry', r * 1.02);
+  const sd = path(SPHERE);
+  gSphere.attr('d', sd); globeClip.attr('d', sd);
+  gRim.select('.rim1').attr('d', sd);
+  gRim.select('.rim2').attr('d', d3.geoPath(d3.geoOrthographic().translate([cx, cy]).scale(r + 6).clipAngle(90))(SPHERE));
+  gGrat.attr('d', path(GRAT));
+  if (state.landFc) drawLandPaths(state.landFc);
+  gPol.selectAll('path').attr('d', d => path(d.f));
+  gRiv.selectAll('path').attr('d', path);
+  gLakes.selectAll('path').attr('d', path);
+  gArcs.selectAll('path').attr('d', path);
+  gArcs.selectAll('text').each(function (d) { const m = proj(d.mid); d3.select(this).attr('x', m[0]).attr('y', m[1] - 4).style('visibility', facing(d.mid, 0.2) ? null : 'hidden'); });
+  gMarks.selectAll('g.mark').each(d => { d.xy = proj(d.c.at); d.vis = facing(d.c.at); })
+    .style('display', d => d.vis ? null : 'none');
+  deco();
+  gLbl.style('display', moving ? 'none' : null);
+  if (!moving) { computeLabels(); placeLabels(); }
+}
+function flyGlobe(toRot, toK, dur = 800) {
+  stopSpin();
+  const r0 = G.rot.slice(), k0 = G.k;
+  let lon = toRot[0]; while (lon - r0[0] > 180) lon -= 360; while (lon - r0[0] < -180) lon += 360;
+  const ir = d3.interpolate(r0, [lon, toRot[1], 0]), ik = d3.interpolateNumber(k0, toK);
+  return new Promise(res => {
+    if (!dur) { G.rot = ir(1); G.k = toK; renderGlobe(false); res(); return; }
+    const t = d3.timer(el => {
+      const p = d3.easeCubicInOut(Math.min(1, el / dur));
+      G.rot = ir(p); G.k = ik(p); renderGlobe(p < 1);
+      if (p >= 1) { t.stop(); G.rot[0] = ((G.rot[0] + 540) % 360) - 180; res(); }
+    });
+  });
+}
+function useGlobe(on) {
+  G.on = on; proj = on ? globe : flat; path.projection(proj);
+  document.documentElement.classList.toggle('globe', on);
+  gSphere.style('display', on ? null : 'none'); gRim.style('display', on ? null : 'none'); gShadow.style('display', on ? null : 'none');
+  gWl.attr('clip-path', on ? 'url(#globeClip)' : null);
+  if (on) { fitGlobe(); resetGlobeZoom(); }
+  else { G.k = 1; gLbl.style('display', null); }
+}
 svg.call(zoom).on('dblclick.zoom', null);
 svg.on('click', ev => { if (ev.target === svg.node()) closeSheet(); });
 
 function fitProj() {
   W = innerWidth; H = innerHeight;
-  proj.fitExtent([[6, 70], [W - 6, H - 40]], { type: 'Sphere' });
+  flat.fitExtent([[6, 70], [W - 6, H - 40]], SPHERE);
+  fitGlobe();
 }
 function redraw() {
-  gGrat.attr('d', path(d3.geoGraticule10()));
+  if (G.on) { drawGeography(); renderGlobe(false); return; }
+  gGrat.attr('d', path(GRAT));
   if (state.landFc) drawLandPaths(state.landFc);
   gPol.selectAll('path').attr('d', d => path(d.f));
   gEdge.selectAll('path').attr('d', d => path(d.f));
-  defs.selectAll('clipPath path').attr('d', d => path(d.f));
+  defs.selectAll('clipPath.cp path').attr('d', d => path(d.f));
   gStates.selectAll('path').attr('d', path);
   gArcs.selectAll('path').attr('d', path);
   drawGeography();
@@ -157,13 +288,19 @@ function readerSide() { return innerWidth >= 900 ? Math.min(640, innerWidth * 0.
 
 function drawLandPaths(fc) {
   const d = path(fc);
-  gWl.selectAll('path').data([16, 10, 5.5, 2.5]).join('path').attr('class', 'wl').attr('d', d)
+  // On the globe, coasts are drawn as lines so that nothing is stroked along the horizon.
+  const coast = G.on && state.coast ? path(state.coast) : null;
+  gWl.selectAll('path').data([16, 10, 5.5, 2.5]).join('path').attr('class', 'wl').attr('d', coast || d)
     .attr('stroke-width', w => w * 2).attr('stroke-opacity', (w, i) => [0.16, 0.24, 0.36, 0.55][i]);
-  gLand.selectAll('path').data([fc]).join('path').attr('class', 'land').attr('d', d);
+  gLand.selectAll('path.land').data([fc]).join('path').attr('class', 'land').attr('d', d);
+  gLand.selectAll('path.coast').data(coast ? [coast] : []).join('path').attr('class', 'coast').attr('d', c => c);
 }
+const meshCache = new Map();
 async function drawLand(url) {
   const fc = await layer(url);
   state.landFc = fc;
+  if (!meshCache.has(url)) { const t = await getJSON(url); meshCache.set(url, topojson.mesh(t, t.objects[Object.keys(t.objects)[0]])); }
+  state.coast = meshCache.get(url);
   drawLandPaths(fc);
 }
 
@@ -183,13 +320,13 @@ async function drawPolities(url, key, opts = {}) {
     .on('click', (ev, d) => { ev.stopPropagation(); onPolity(d, ev); })
     .transition().duration(600).attr('fill-opacity', fillOp);
   if (country) {
-    defs.selectAll('clipPath').data(state.features, d => d.k).join(en => { const c = en.append('clipPath').attr('id', d => 'cp-' + d.k); c.append('path'); return c; })
+    defs.selectAll('clipPath.cp').data(state.features, d => d.k).join(en => { const c = en.append('clipPath').attr('class', 'cp').attr('id', d => 'cp-' + d.k); c.append('path'); return c; })
       .select('path').attr('d', d => path(d.f));
     gEdge.selectAll('path').data(state.features, d => d.k).join(en => en.append('path').attr('class', 'edge').attr('stroke-opacity', 0))
       .attr('d', d => path(d.f)).attr('clip-path', d => `url(#cp-${d.k})`).attr('stroke', d => hue(d.name))
       .attr('stroke-width', d => hl.has(d.name) ? 13 : 7)
       .transition().duration(600).attr('stroke-opacity', d => hl.has(d.name) ? 0.8 : hl.size ? 0.3 : 0.5);
-  } else { defs.selectAll('clipPath').remove(); gEdge.selectAll('path').remove(); }
+  } else { defs.selectAll('clipPath.cp').remove(); gEdge.selectAll('path').remove(); }
   computeLabels(); placeLabels();
 }
 
@@ -261,7 +398,9 @@ function computeLabels() {
     }
     const b = path.bounds(best);
     const area = (b[1][0] - b[0][0]) * (b[1][1] - b[0][1]);
-    const c = proj(d3.geoCentroid(best));
+    const cll = d3.geoCentroid(best);
+    if (!facing(cll, 0.25)) return null;
+    const c = proj(cll);
     return c && isFinite(area) ? { name: d.name, x: c[0], y: c[1], area, hl: state.hl.has(d.name) } : null;
   }).filter(Boolean).sort((a, b) => (b.hl - a.hl) || (b.area - a.area));
   gLbl.selectAll('text').data(state.labels, d => d.name + d.x).join('text').attr('class', 'lbl').attr('x', d => d.x).attr('y', d => d.y).text(d => d.name)
@@ -300,12 +439,18 @@ function placeLabels() {
     d3.select(this).select('text').style('display', ok ? null : 'none');
   });
   gMarks.selectAll('g.mark').each(function (d) {
+    if (d.vis === false) return;
+    const [x, y] = T.apply(d.xy), r = d.c.kind === 'main' ? 9 : 6;
+    boxes.push([x - r, y - r, x + r, y + r]);
+  });
+  gMarks.selectAll('g.mark').each(function (d) {
+    if (d.vis === false) return;
     const [x, y] = T.apply(d.xy);
     const main = d.c.kind === 'main', fs = main ? 22 : 16;
     const w = d.c.name.length * fs * 0.55, top = y - (main ? 16 : 11) - fs;
     const box = [x - w / 2, top, x + w / 2, top + fs + 4];
-    const ok = main ? !hit(box) : (k >= 1.6 && !hit(box));
-    if (ok) boxes.push(box, [x - 10, y - 10, x + 10, y + 10]);
+    const ok = main ? !hit(box) : ((G.on ? G.k : k) >= 1.6 && !hit(box));
+    if (ok) boxes.push(box);
     d3.select(this).select('text').style('display', ok ? null : 'none');
   });
   gArcs.selectAll('text').style('display', k >= 4.5 ? null : 'none');
@@ -344,7 +489,8 @@ async function showWorldYear() {
   $('#yearLbl').textContent = fmtYear(y);
   const n = IDX.countries.filter(c => c.kind === 'main').length;
   $('#yearNote').textContent = `Borders c. ${fmtYear(y)} · tap a land to explore`;
-  setCart('The World', `as it stood c. ${fmtYear(y)}`, 'Drag the slider to travel in time');
+  $('#tpillT').textContent = fmtYear(y);
+  setCart('The World', `as it stood c. ${fmtYear(y)}`, 'Spin the globe · slide through time');
   store.set('snap', state.snap);
   await drawPolities(`maps/world/${key}.json`, key);
   drawArcs(y);
@@ -363,14 +509,14 @@ function drawArcs(y) {
     seen.add(key);
     const line = { type: 'LineString', coordinates: [from.at, to.at] };
     gArcs.append('path').datum(line).attr('class', 'arc').attr('d', path);
-    const mid = proj(d3.geoInterpolate(from.at, to.at)(0.5));
-    if (mid) gArcs.append('text').attr('class', 'arclbl').attr('x', mid[0]).attr('y', mid[1] - 4).text(l.label).attr('paint-order', 'stroke').attr('stroke', '#0b1531');
+    const mll = d3.geoInterpolate(from.at, to.at)(0.5), mid = proj(mll);
+    if (mid) gArcs.append('text').datum({ mid: mll }).attr('class', 'arclbl').attr('x', mid[0]).attr('y', mid[1] - 4).text(l.label).attr('paint-order', 'stroke').attr('stroke', '#0b1531').style('visibility', facing(mll, 0.2) ? null : 'hidden');
   }
   deco();
 }
 
 function drawMarks() {
-  const data = state.mode === 'world' ? IDX.countries.map(c => ({ c, xy: proj(c.at) })).filter(d => d.xy).sort((a, b) => (a.c.kind === 'main' ? 0 : 1) - (b.c.kind === 'main' ? 0 : 1)) : [];
+  const data = state.mode === 'world' ? IDX.countries.map(c => ({ c, xy: proj(c.at), vis: facing(c.at) })).filter(d => d.xy).sort((a, b) => (a.c.kind === 'main' ? 0 : 1) - (b.c.kind === 'main' ? 0 : 1)) : [];
   const g = gMarks.selectAll('g.mark').data(data, d => d.c.id).join(en => {
     const g = en.append('g').attr('class', d => 'mark' + (d.c.kind === 'main' ? '' : ' minor')).style('cursor', 'pointer');
     g.append('circle').attr('class', 'hit').attr('r', 22).attr('fill', 'transparent');
@@ -380,6 +526,7 @@ function drawMarks() {
     return g;
   });
   g.on('click', (ev, d) => { ev.stopPropagation(); onMark(d.c); });
+  g.style('display', d => d.vis === false ? 'none' : null);
   deco(); placeLabels();
 }
 
@@ -442,14 +589,23 @@ function buildRibbon(cid) {
   $('#ribbon').innerHTML = html;
 }
 
+let instantFit = false;
 async function enterCountry(cid, eraId) {
   const c = COUNTRY[cid];
   const first = state.mode !== 'country' || state.country !== cid;
+  const fromGlobe = G.on;
+  if (fromGlobe) {
+    closeSheet();
+    await flyGlobe([-c.at[0], -c.at[1], 0], 3.4, 850);
+    await svg.transition().duration(160).style('opacity', 0).end().catch(() => {});
+    useGlobe(false); gGrat.attr('d', path(GRAT)); instantFit = true;
+  }
   state.mode = 'country'; state.country = cid;
   $('#worldTime').hidden = true; $('#countryTime').hidden = false;
   gArcs.selectAll('*').remove(); drawMarks();
   if (first) { buildRibbon(cid); state.landUrl = null; }
   await selectEra(eraId || store.get('era:' + cid, c.start || c.eras[0]), first);
+  if (fromGlobe) svg.transition().duration(320).style('opacity', 1);
 }
 
 async function selectEra(id, zoomIn = true) {
@@ -461,10 +617,12 @@ async function selectEra(id, zoomIn = true) {
   document.querySelectorAll('.chip').forEach(ch => ch.classList.toggle('on', ch.dataset.chip === id));
   const chip = document.querySelector(`.chip[data-chip="${CSS.escape(id)}"]`);
   chip?.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
+  $('#tpillT').textContent = `${e.title} · ${fmtSpan(e.span)}`;
   $('#eraCard').innerHTML = `<div><h2>${esc(e.title)}</h2><p>${esc(fmtSpan(e.span))} · ${esc(e.tagline)}</p></div>${readButtons(e)}`;
   setSheetBottom();
   setCart(e.title, fmtSpan(e.span), (e.mapNote || `Borders c. ${fmtYear(snapNum(e.map))}`).split(' · ')[0], [['World', ''], [COUNTRY[e.country].name, e.country]]);
-  if (zoomIn) fitBox(e.focus || COUNTRY[e.country].bbox, 900);
+  if (zoomIn) { if (instantFit) svg.call(zoom.transform, boxTransform(e.focus || COUNTRY[e.country].bbox)); else fitBox(e.focus || COUNTRY[e.country].bbox, 900); }
+  instantFit = false;
   const lu = landUrl(eraRegion(e));
   if (state.landUrl !== lu) { state.landUrl = lu; await drawLand(lu); drawGeography(); }
   await drawPolities(polUrl(e), e.map, { highlight: e.polities });
@@ -517,17 +675,29 @@ function drawPins(e) {
 async function enterWorld() {
   const was = state.mode;
   const from = state.era && ERA[state.era];
+  const fromC = state.country && COUNTRY[state.country];
   if (from) { const i = IDX.snapshots.indexOf(from.map); if (i >= 0) { state.snap = i; $('#yr').value = i; } }
   state.mode = 'world'; state.country = null; state.era = null;
   $('#worldTime').hidden = false; $('#countryTime').hidden = true;
   gPins.selectAll('*').remove();
   closeSheet();
   await drawStates(false);
+  const swap = !G.on;
+  if (swap) {
+    await svg.transition().duration(150).style('opacity', 0).end().catch(() => {});
+    if (fromC) { G.rot = [-fromC.at[0], -fromC.at[1], 0]; G.k = 3.4; }
+    useGlobe(true);
+  }
   await drawLand('maps/land-world.json');
   drawGeography();
   setSheetBottom();
   await showWorldYear();
-  if (was !== 'world') svg.transition().duration(900).ease(d3.easeCubicInOut).call(zoom.transform, worldTransform());
+  if (swap) {
+    renderGlobe(false);
+    svg.transition().duration(260).style('opacity', 1);
+    await flyGlobe([G.rot[0], Math.max(-35, Math.min(-10, G.rot[1])), 0], 1, 950);
+    settleGlobe();
+  }
 }
 
 // ---------- sheet, title panel, tab bar ----------
@@ -881,6 +1051,17 @@ document.addEventListener('visibilitychange', () => { if (document.visibilitySta
 measureGap();
 
 $('#searchBtn').onclick = () => { if (location.hash === '#library') openLib(true); else { go('library'); setTimeout(() => $('#q').focus(), 350); } };
+// the time bar folds away into a small pill
+function foldTime(folded, save = true) {
+  $('#time').classList.toggle('folded', folded);
+  $('#tpill').hidden = !folded;
+  $('#tfold').setAttribute('aria-expanded', String(!folded));
+  if (save) store.set('timeFolded', folded);
+  setSheetBottom();
+  if (G.on) { fitGlobe(); renderGlobe(false); }
+}
+$('#tfold').onclick = () => foldTime(true);
+$('#tpill').onclick = () => foldTime(false);
 $('#yr').addEventListener('input', ev => { state.snap = +ev.target.value; closeSheet(); showWorldYear(); });
 function closeToast() { const t = $('#toast'); if (!t.classList.contains('up')) hideCont(); t.hidden = true; t.style.transform = t.style.opacity = t.style.transition = ''; }
 $('#toastNo').onclick = closeToast;
@@ -894,7 +1075,7 @@ addEventListener('keydown', ev => {
   }
 });
 let rz;
-addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { fitProj(); redraw(); setSheetBottom(); if (state.mode === 'country' && state.era) fitBox(ERA[state.era].focus || COUNTRY[state.country].bbox, 0); else if (state.mode === 'world') svg.call(zoom.transform, worldTransform()); }, 150); });
+addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { fitProj(); redraw(); setSheetBottom(); if (state.mode === 'country' && state.era) fitBox(ERA[state.era].focus || COUNTRY[state.country].bbox, 0); else if (state.mode === 'world') renderGlobe(false); }, 150); });
 
 // ---------- router ----------
 function go(h) { if (location.hash.slice(1) === h) route(); else location.hash = h; }
@@ -927,13 +1108,14 @@ async function boot() {
   $('#yr').value = state.snap;
   const ticks = ['bc3000', '1000', '1500', '1800', '2010'];
   $('#ticks').innerHTML = ticks.map(t => { const i = IDX.snapshots.indexOf(t); return i < 0 ? '' : `<span style="left:${(i / (n - 1)) * 100}%">${esc(fmtYear(snapNum(t)))}</span>`; }).join('');
+  foldTime(store.get('timeFolded', false), false);
   fitProj();
-  gGrat.attr('d', path(d3.geoGraticule10()));
+  useGlobe(true);
   await drawLand('maps/land-world.json');
   drawGeography();
   setSheetBottom();
   await showWorldYear();
-  svg.call(zoom.transform, worldTransform());
+  fitGlobe(); renderGlobe(false);
   $('#load').classList.add('done');
   if (location.hash.length > 1) route();
   else {

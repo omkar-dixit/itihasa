@@ -117,16 +117,30 @@ html.deep .cart{left:calc(var(--sl) + 68px);max-width:min(calc(100vw - var(--sl)
 </nav>
 
 <style>
-.time{position:fixed;left:0;right:0;bottom:var(--tabH);padding:10px calc(var(--sr) + 14px) 10px calc(var(--sl) + 14px);background:#f4ead0f5;border-top:1px solid #5a4628;box-shadow:0 -1px 0 4px #f4ead0aa,0 -2px 0 4px #5a462855;color:#3b2d18;z-index:4}
-.yearrow{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
-.year{font:600 40px/1 var(--display)}
+.time{position:fixed;left:0;right:0;bottom:var(--tabH);padding:6px calc(var(--sr) + 48px) 4px calc(var(--sl) + 14px);background:#f4ead0f5;border-top:1px solid #5a4628;box-shadow:0 -1px 0 4px #f4ead0aa,0 -2px 0 4px #5a462855;color:#3b2d18;z-index:4}
+.yrline{display:flex;align-items:center;gap:12px}
+.yrtrack{flex:1;min-width:0}
+.year{font:600 26px/1 var(--display);min-width:4.6em;white-space:nowrap}
 .yearnote{font:italic 500 16px var(--display);color:#6b5636}
-.range{width:100%;margin:6px 0 0;-webkit-appearance:none;appearance:none;background:transparent;height:44px}
+.range{display:block;width:100%;margin:0;-webkit-appearance:none;appearance:none;background:transparent;height:34px}
 .range::-webkit-slider-runnable-track{height:2px;background:#5a4628;border-radius:1px}
 .range::-moz-range-track{height:2px;background:#5a4628}
-.range::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-13px;border-radius:50%;background:#8a1e14;border:3px solid #f4ead0;box-shadow:0 0 0 1px #5a4628}
-.range::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:#8a1e14;border:3px solid #f4ead0}
-.ticks{position:relative;height:18px;font:13px var(--serif);color:#6b5636}
+.range::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;margin-top:-10px;border-radius:50%;background:#8a1e14;border:3px solid #f4ead0;box-shadow:0 0 0 1px #5a4628}
+.range::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:#8a1e14;border:3px solid #f4ead0}
+.ticks{position:relative;height:14px;margin-top:-6px;font:11px/14px var(--serif);color:#6b5636}
+.tfold{position:absolute;top:2px;right:calc(var(--sr) + 4px);width:44px;height:40px;display:grid;place-items:center;background:none;border:0;color:#6b5636;z-index:1}
+.time.folded{display:none}
+.tpill{position:fixed;z-index:4;left:calc(var(--sl) + 12px);bottom:calc(var(--tabH) + 10px);display:flex;align-items:center;gap:6px;min-height:40px;max-width:min(70vw,360px);padding:4px 12px 4px 14px;background:#f4ead0f5;color:#3b2d18;border:1px solid #5a4628;border-radius:999px;box-shadow:0 2px 8px #3b2d1833;font:600 17px/1.1 var(--display)}
+.tpill span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tpill[hidden]{display:none}
+html.globe #map{background:radial-gradient(120% 92% at 50% 45%,#f3e9cf,#e8dab6 70%,#d8c69c)}
+#map .sphere{fill:url(#seaGrad);pointer-events:none}
+html.globe #map .land{stroke:none}
+#map .coast{fill:none;stroke:#5a4628;stroke-width:.9px;vector-effect:non-scaling-stroke;pointer-events:none}
+#map .gshadow{fill:#4a3820;opacity:.14;pointer-events:none}
+#map .rim path{fill:none;pointer-events:none}
+#map .rim1{stroke:#5a4628;stroke-width:1.4px}
+#map .rim2{stroke:#5a4628;stroke-opacity:.5;stroke-width:1px;stroke-dasharray:1.5 3.5}
 .ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
 .ticks span:first-child{transform:none}.ticks span:last-child{transform:translateX(-100%)}
 .eracard{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin-bottom:8px}
@@ -148,16 +162,17 @@ html.deep .cart{left:calc(var(--sl) + 68px);max-width:min(calc(100vw - var(--sl)
 .agehead{flex:none;align-self:center;font:italic 600 14px var(--display);color:#7a2418;padding:0 2px 0 8px}
 </style>
 <div class="time" id="time">
+  <button class="tfold" id="tfold" aria-label="Hide the time bar" aria-expanded="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
   <div id="worldTime">
-    <div class="yearrow"><span class="year" id="yearLbl">1783</span><span class="yearnote" id="yearNote"></span></div>
-    <input class="range" id="yr" type="range" min="0" max="39" step="1" value="28" aria-label="Year">
-    <div class="ticks" id="ticks"></div>
+    <div class="yrline"><span class="year" id="yearLbl">1783</span><div class="yrtrack"><input class="range" id="yr" type="range" min="0" max="39" step="1" value="28" aria-label="Year"><div class="ticks" id="ticks"></div></div></div>
+    <span class="yearnote" id="yearNote" hidden></span>
   </div>
   <div id="countryTime" hidden>
     <div class="eracard" id="eraCard"></div>
     <div class="ribbon" id="ribbon"></div>
   </div>
 </div>
+<button class="tpill" id="tpill" hidden aria-label="Show the time bar"><span id="tpillT">1783</span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 15l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 
 <style>
 .sheet{position:fixed;left:calc(var(--sl) + 10px);right:calc(var(--sr) + 10px);bottom:var(--sheetBottom,220px);max-width:540px;margin:0 auto;max-height:min(46vh,420px);overflow:auto;background:#fbf6ea;color:#23190d;border:1px solid #5a4628;border-radius:6px;box-shadow:0 14px 40px #3b2d1855;padding:16px 16px 14px;z-index:6;transform:translateY(12px);opacity:0;pointer-events:none;transition:transform .22s,opacity .22s;overscroll-behavior:contain}
