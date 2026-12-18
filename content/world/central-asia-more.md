@@ -25,3 +25,42 @@ Babur, born in 1483 in the Fergana valley, descended from Timur through his fath
 # Debate
 
 How should Timur be remembered? In Iran, India and the Middle East he is remembered as a destroyer. In Uzbekistan, since independence in 1991, he has been made the national hero, replacing Marx and Lenin on pedestals in Tashkent and Samarkand, and celebrated as a great statesman and patron of culture. Historians note both the cultural achievements of his capital and the immense destruction of his conquests, which did not lead to a lasting empire.
+
+# Story
+
+title: The prince who counted stars
+narrator: Told by **Ali**, an imagined student at Ulugh Beg's madrasa and observatory in Samarkand, aged 20, from 1437 to 1449. The events and people around him are real; Ali is invented, and he is not the famous astronomer Ali Qushji, though he knows him.
+
+## The prince
+
+Ulugh Beg is the grandson of Timur, the great conqueror, the destroyer of cities. His father, Shah Rukh, rules the empire from Herat. Ulugh Beg has been the governor of Samarkand since he was a boy of sixteen. But he is not a conqueror. He went on campaigns with his grandfather as a child, and saw the cities burn. He loves books, and mathematics, and the stars.
+
+On the Registan, the great square of Samarkand, he built a madrasa, a college, with a portal of blue and turquoise tiles covered in stars, and he teaches there himself. He brought the best mathematicians in the world to Samarkand: Qadi Zada al-Rumi, from Anatolia, and the great Ghiyath al-Din Jamshid al-Kashi, from Kashan, who calculated the number pi to sixteen places, more exactly than anyone ever. And Ali Qushji, a young man who is now the best of us all.
+
+## The observatory
+
+On a hill north of the city, Ulugh Beg built an observatory. A round building, three storeys high, with walls covered in tiles, on a hill, so that nothing blocks the sky. Inside, there is the instrument that is the wonder of the age: a great arc, a quarter of a circle, cut into the hill along the line from north to south, faced with marble, marked with degrees and minutes, with a radius of forty metres, the largest in the world. Steps run down beside it, into the earth. At noon, the sun shines through a hole in the roof onto the arc, and you can measure its height exactly. At night, the stars.
+
+We worked there every night for years, in the cold, measuring the positions of the stars. One by one. The ancient Greek Ptolemy had made a catalogue of the stars, and the Arabs and Persians had copied it for a thousand years, with all its mistakes. Ulugh Beg wanted to measure them all again, with his own eyes, his own instruments.
+
+## The tables
+
+At the end, there was a book. The *Zij-i Sultani*, the Sultan's tables. Positions of one thousand and eighteen stars. Tables of the sun and moon and planets, for the calendar and for astrology. Tables of sines and tangents to many places. The length of the year, measured against the stars: three hundred and sixty-five days, six hours, ten minutes and eight seconds. Less than a minute wrong, Ali Qushji says. Nobody has ever been so exact.
+
+The prince did not do it alone. Al-Kashi died before it was finished, and Qadi Zada too, and Ali Qushji finished it. But the prince sat with us, night after night, wrapped in furs, at the instruments, and did the calculations himself, and argued with us like a student.
+
+## The father and son
+
+But being a scholar is not enough when you are the grandson of Timur. In 1447, Shah Rukh died, and Ulugh Beg became the ruler of the whole empire. He did not know how to rule. His nephews rebelled. He lost a battle. And the religious scholars of Samarkand hated him, because he cared more about the stars than about the law, and because he drank wine, and because he had the madrasa teaching mathematics and astronomy instead of only religion.
+
+And his own son, Abd al-Latif, rebelled against him, because, people say, his father loved his younger brother more. In 1449, Abd al-Latif defeated his father and captured him. He allowed him to go on pilgrimage to Mecca, as a penitent. But on the road, a few miles outside Samarkand, the son's men caught up with him, and a man whose father the prince had executed cut off his head.
+
+## After
+
+The son ruled for six months, and then his own soldiers killed him. The religious men took over the observatory, and destroyed it, and the people of Samarkand took its stones for their houses. Ali Qushji fled to Tabriz, and then to Istanbul, where Sultan Mehmed the Conqueror welcomed him, carrying copies of the tables. They are copied now in Persia, India, Istanbul. One day, people say, they reached even the Franks in Europe.
+
+I stayed in Samarkand. Sometimes I walk up the hill where the observatory was. The great arc is buried under the earth and rubble. Grass grows over it. But the stars are where we left them.
+
+# Really
+
+Ulugh Beg (1394–1449), Timur's grandson and governor of Samarkand from his teens, built a madrasa on the Registan (1417–20) and an observatory around 1428–29 whose great meridian arc, a sextant of about 40 metres radius, survives underground. With Qadi Zada al-Rumi, Jamshid al-Kashi, who computed pi to 16 decimal places, and Ali Qushji, he produced the *Zij-i Sultani* with positions of 1,018 stars and a sidereal year of 365 days, 6 hours, 10 minutes and 8 seconds. After Shah Rukh's death in 1447 he ruled briefly, was defeated by his son Abd al-Latif, and murdered in 1449 on the way to Mecca; Abd al-Latif was killed months later. The observatory was destroyed and rediscovered by V. Vyatkin in 1908; Ali Qushji took the tables to Istanbul, and they were published in Europe in the seventeenth century. Ali is invented.

@@ -31,3 +31,52 @@ The British in India, fearing Russian influence, invaded Afghanistan in 1839 to 
 # Debate
 
 Why has Afghanistan been called the 'graveyard of empires'? The phrase reflects the defeats of the British in 1842, the Soviets in the 1980s and, many argue, the Americans in 2021. Historians point out that empires did control the region at various times, from Alexander to the Mughals, and that Afghanistan's mountains, tribal structure and fierce resistance to foreign rule made it hard to hold but did not make it unconquerable.
+
+# Story
+
+title: The price of the mountain of light
+narrator: Told by **Gul Bibi**, an imagined Afghan maid in the household of Wafa Begum, wife of the exiled Durrani king Shah Shuja, aged 30, in Lahore, in 1813. The events and people around her are real; Gul Bibi is invented.
+
+## The diamond
+
+There is a diamond. It is as big as a hen's egg, people say, though it is not; it is as big as a small walnut, and flat on one side, and it does not sparkle much, because it is cut in the old Indian way, to keep as much stone as possible. But it is the most famous jewel in the world. Its name is Koh-i-Noor, the mountain of light. Nader Shah of Persia gave it that name, people say, when he saw it in Delhi in 1739, when he had taken the city and was taking everything from the Mughal emperor, and the emperor tried to hide it in his turban, and Nader proposed that they exchange turbans as a sign of brotherhood.
+
+When Nader Shah was murdered by his own officers, the captain of his Afghan guards, Ahmad Khan Abdali, took his men home to Kandahar, and the diamond went with him. The chiefs made him king of the Afghans. Ahmad Shah Durrani. He wore it on his arm. It went to his son, Timur Shah, and then to Timur's sons, who fought over the kingdom for thirty years, blinding and killing each other.
+
+## Shah Shuja
+
+My master, Shah Shuja, is one of those sons. He was king in Kabul, and lost his throne to his brother Mahmud in 1809, and fled. He was captured, and imprisoned in Kashmir, and the governor there tortured him to make him give up the diamond. He did not.
+
+My lady, Wafa Begum, is the cleverest person in the family. While her husband was a prisoner, she was in Lahore, with the women and children, under the protection of the Maharaja of the Punjab, Ranjit Singh. And she made a bargain. She told the Maharaja that if he rescued her husband from Kashmir, she would give him the Koh-i-Noor.
+
+The Maharaja sent his army to Kashmir, and brought Shah Shuja back to Lahore.
+
+## Lahore
+
+Then the Maharaja wanted the diamond. And my master did not want to give it up. He said it was pawned to a merchant in Kandahar. He said it was lost. The Maharaja put guards on the house. Our food was cut off. Then they took the women's servants away. My master was kept without food for two days. The Maharaja's men searched the house.
+
+Ranjit Singh is a small man, very dark, with one eye, the other lost to smallpox when he was a child, and a white beard, and he cannot read. But he has made the Sikhs into a kingdom, from the Sutlej to the Khyber, with an army trained by French and Italian officers who fought for Napoleon. He is the most powerful man between Delhi and Kabul. And he is very patient.
+
+## The first of June
+
+On 1 June 1813, the Maharaja came to our house himself, with a few attendants. He sat with my master on the carpet. For an hour, neither of them spoke. They just sat. Then my master gave a sign to a eunuch, who went out and came back with a small bundle, and put it on the carpet between them, and unwrapped it.
+
+The Maharaja looked at it. He picked it up and turned it in his fingers. And then, people say, he asked my master what it was worth.
+
+My master said: good fortune. Because whoever has it has always defeated his enemies.
+
+My lady had said something else, which everyone in Lahore repeats. That if a strong man threw a stone to the north, and to the south, and to the east, and to the west, and one straight up into the air, and all the space between were filled with gold and jewels, it would not equal the value of the Koh-i-Noor.
+
+The Maharaja put it in his own turban, and left.
+
+## After
+
+He wore it on his arm, at festivals, on the back of his horse. When he died, in 1839, he wanted to give it to the temple of Jagannath at Puri. His ministers did not let him.
+
+My master never got his throne back by himself. The British put him back on it, in 1839, with an army, and the Afghans hated him for coming with the English, and he was killed in 1842. The British army was destroyed in the snow, in the passes. The Afghans do not forget.
+
+And the diamond: after the Sikh wars, when the English took the Punjab, in 1849, they took it from the Maharaja's son, Duleep Singh, a little boy of ten. They sent it to the Queen in London. They say they cut it down, to make it shine, and it lost almost half its weight. It is in her crown now. Everyone who has owned it, people say, has lost everything. Except, so far, the English.
+
+# Really
+
+Nader Shah took the Koh-i-Noor after sacking Delhi in 1739; the turban-exchange story is legend. After his murder in 1747, it passed to Ahmad Shah Durrani and his descendants. Shah Shuja, deposed in 1809 and imprisoned in Kashmir, was rescued by Ranjit Singh's forces after his wife Wafa Begum promised the diamond; under pressure in Lahore, Shah Shuja handed it to Ranjit Singh on 1 June 1813 after a long silent meeting, reportedly saying its value was good fortune, and Wafa Begum is credited with the image of stones thrown in five directions. Ranjit Singh, blind in one eye from smallpox, wore it and wished to leave it to Jagannath. Shah Shuja was restored by the British in 1839 and killed in 1842. The British took the diamond from Duleep Singh in 1849; it was recut in 1852, losing about 42 per cent of its weight, and is in the British Crown Jewels. Gul Bibi is invented.
