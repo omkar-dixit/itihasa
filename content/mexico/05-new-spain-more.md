@@ -33,3 +33,44 @@ In the eighteenth century the Bourbon kings of Spain tightened control, raised t
 # Debate
 
 Was the Spanish conquest a genocide? The 'Black Legend', spread by Spain's Protestant rivals, portrayed Spanish colonisation as uniquely cruel. Most historians agree that the great majority of native deaths were caused by epidemics, though war, forced labour, famine and the disruption of societies made them worse. Some argue that the term genocide applies, given the scale of the destruction; others reserve it for deliberate extermination, which was not Spanish policy.
+
+# Story
+
+title: The nun who answered the bishop
+narrator: Told by **Juana de San José**, an imagined enslaved woman of African descent who serves Sor Juana Inés de la Cruz in the convent of San Jerónimo in Mexico City, aged 30, around 1690–1695. The events and Sor Juana are real; this Juana is invented, though Sor Juana did own an enslaved woman, given to her by her mother.
+
+## The cell
+
+My mistress's cell in the convent of San Jerónimo is not a cell. It is a house, two storeys, with a kitchen, a room for me and the other servant girl, and a library. She has four thousand books, people say, the biggest library in New Spain. And scientific instruments: a telescope, maps, globes, compasses, musical instruments. The other nuns pray. She reads. And writes. Plays for the cathedral, carols for the feast days, poems for the viceroys and their wives, poems in Latin and Nahuatl and Spanish. The most famous poet in the Spanish world, they say, and a woman, and a nun.
+
+She was born in a village near the volcanoes, Popocatépetl and Iztaccíhuatl, the daughter of a Creole woman who was not married. She learned to read at three, by following her sister to school. She wanted to dress as a boy to go to the university in Mexico City, but she could not. When she was a girl, she cut her hair, and promised herself that if she did not learn a lesson by the time it grew back, she would cut it again, because a head empty of knowledge should not be covered in beautiful hair.
+
+## The court
+
+As a girl of sixteen, she lived at the palace of the viceroy, as a lady-in-waiting to the vicereine. The viceroy, to test her, called forty professors from the university, theologians, philosophers, mathematicians, poets, to examine her, all at once. She answered them all, like a royal galleon fighting off little boats, the viceroy said afterwards.
+
+Then she entered the convent, at twenty, because, she said, she had no wish to marry, and in a convent she could study in peace. The vicereine, the Marquise of la Laguna, loves her, and publishes her poems in Spain.
+
+## Me
+
+I was born in the house of Sor Juana's mother, in Panoayan. My mother was a slave from Africa, from Angola. When my mistress entered the convent, her mother gave me to her. In 1684, my mistress sold me to her sister for two hundred and fifty pesos. Her sister lent me back. I do not know what to think about that. She wrote that men are foolish to accuse women of the very things they cause, and I agree. But I am still a slave, and she has never written a poem about that.
+
+She is kind to me. She taught me to read. She lets me borrow her books. Few in this city would do that.
+
+## The letter
+
+In 1690, the bishop of Puebla, Manuel Fernández de Santa Cruz, published one of my mistress's writings, a criticism of a sermon by a famous Portuguese Jesuit, without asking her. And with it, he published a letter, signed with a woman's name, 'Sor Filotea', though everyone knew it was the bishop, telling her that her learning was admirable, but that she should give up profane studies and devote herself to religion.
+
+My mistress wrote an answer. It took her three months. I brought her candles and ink at night. She wrote that God had given her this inclination to learning, and she could not refuse it; that she had tried to stop and could not. That she studied even when she could not read: she learned from watching a spinning top, from the yolk of an egg frying in the pan, from two little girls playing. That if Aristotle had cooked, he would have written much more. And she wrote a long list of learned women, from the Bible, from Greece and Rome, from the Church, to prove that women have always had the right to learn. And that old women should teach young women, so that girls would not need men to teach them.
+
+## The silence
+
+That was 1691. In the next years, everything went wrong. There was a terrible riot in the city, over the price of maize, and the palace was burned. Her friends at court went back to Spain. The archbishop, who hates women, became powerful. Her confessor, Father Núñez, abandoned her, and then came back, and demanded that she renounce everything.
+
+In 1694, she sold her books, all four thousand, and her instruments, and gave the money to the poor. She signed a declaration in her own blood, renewing her vows, and signing herself the worst of women. She stopped writing.
+
+In April 1695, a plague came to the convent. She nursed the sick sisters, day and night. Then she caught it herself. She died on 17 April, aged forty-six. I was with her. She did not say anything at the end. I think everything had already been said.
+
+# Really
+
+Sor Juana Inés de la Cruz (1648–1695), a self-taught prodigy who as a girl cut her hair to punish herself for slow learning and was examined by forty scholars at the viceroy's court, entered the Hieronymite convent of San Jerónimo in Mexico City, where she assembled a large library and wrote poetry, plays and carols, published in Spain by her patron the Marquise of la Laguna. In 1690 the bishop of Puebla published her critique of a sermon by António Vieira with a letter signed 'Sor Filotea' urging her to abandon secular learning; her *Respuesta a Sor Filotea* (1691) defended women's learning, with the remark about Aristotle cooking. After the 1692 riot and under pressure, she gave up her books and instruments, signed renunciations, and died in a plague in 1695 while nursing her sisters. She owned an enslaved woman given by her mother and sold to her sister. This Juana is invented.
