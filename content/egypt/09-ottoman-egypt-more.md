@@ -29,3 +29,46 @@ His successor Said Pasha granted his friend Ferdinand de Lesseps the concession 
 # Debate
 
 Was Muhammad Ali the founder of modern Egypt? Egyptian nationalists long celebrated him as the father of the modern Egyptian state. Historians such as Khaled Fahmy have stressed that he saw himself as an Ottoman Albanian building a dynasty, not an Egyptian nationalist, and that his reforms were paid for by the forced labour, conscription and heavy taxation of Egyptian peasants.
+
+# Story
+
+title: The black stone at Rashid
+narrator: Told by **Hassan**, an imagined labourer from Rashid, Rosetta, on the Nile delta, aged 30, in July 1799, during the French occupation of Egypt. The events and people around him are real; Hassan is invented.
+
+## The French
+
+They came a year ago, in ships, with guns and drums and blue coats. Their general, Bonaparte, a small man with long hair, said in a proclamation in Arabic that he had come to free us from the Mamluks, that the French were good Muslims, that they respected the Prophet and the Quran. Nobody believed him. They beat the Mamluks at Imbaba, near the pyramids, with their squares of soldiers that the horsemen could not break. Then the English sank their ships at Abu Qir, and now they cannot go home. So they stay, and we must live with them.
+
+In Cairo, the people rose against them in the autumn, and they fired their cannon into al-Azhar, the great mosque, and rode their horses into it. Here in Rashid, it is quieter. The French have taken over the old fort by the river, the Mamluk fort that the Sultan Qaitbay built, and they are rebuilding it against the English and the Turks. They call it Fort Julien. They hired men from the town to work on it. I am one of them. The pay is not bad.
+
+## The wall
+
+We were pulling down an old wall in the fort, to build a new one. The wall was full of old stones taken from old buildings, as walls here always are. There are ruins everywhere in Egypt, and why cut new stone when the old is lying around?
+
+One of the stones was different. Dark grey, almost black, very hard and smooth, broken at the top. I pulled it out with two others, and we turned it over, and it was covered in writing. Tiny writing, carved very neatly, in rows, all over the face.
+
+## The officer
+
+I called the French officer, a young engineer named Bouchard. He came and looked at it and became very excited. He called other officers. They brought a lamp and looked closely. They were talking very fast in French.
+
+Even I could see that there were three kinds of writing on it. At the top, the old pictures, the birds and eyes and snakes and little men, like on the walls of the old temples. In the middle, a kind of running script, like scribbling. And at the bottom, letters that the officers could read: Greek, the language of the old kings after Alexander.
+
+One of them, who knew Greek, read part of it aloud, translating it into French, and the interpreter told us in Arabic. It was a decree of the priests, in the time of King Ptolemy, to honour the king. And at the end, it said that the decree should be written in the sacred letters, the native letters and the Greek letters, and set up in every temple.
+
+The officers looked at each other. Bouchard said something, and one of them laughed and slapped him on the back. The interpreter explained: if the three writings say the same thing, then the Greek one can be used to read the other two. Nobody in the world has been able to read the old pictures, the hieroglyphs, for more than a thousand years. Now, perhaps, they could.
+
+## Cairo
+
+They wrapped the stone in cloth and took it to Cairo, to Bonaparte's Institute, where his scholars work, the ones who measure the pyramids and draw the temples and collect plants and animals and dead crocodiles. They made copies of the writing in ink, pressing paper on the stone, and sent them to France.
+
+Bonaparte left a month later, secretly, at night, on a ship to France, and left his soldiers behind.
+
+## The English
+
+In 1801 the English and the Turks came. The French surrendered. The French scholars tried to take the stone with them, and the English general demanded it, and there was a great quarrel. In the end the English took it, and the French were allowed to keep their drawings and notes. They put it on a ship to London.
+
+The men of Rashid laugh about it. All that fighting over a broken stone. I tell them: that stone came out of the wall in my hands. One day, perhaps, someone will read it.
+
+# Really
+
+In July 1799 French soldiers rebuilding Fort Julien, the old Mamluk fort of Qaitbay near Rashid (Rosetta), found a broken granodiorite stele built into a wall; the officer Pierre-François Bouchard recognised its importance. It carries a decree of 196 BCE honouring Ptolemy V, in hieroglyphs, demotic and Greek, ending with an instruction that it be written in all three scripts. Copies were sent to France, and after the French surrender in 1801 the stone was handed to the British under the Capitulation of Alexandria and placed in the British Museum, while the French scholars kept their notes. Jean-François Champollion announced the decipherment of hieroglyphs in 1822. Hassan is invented.
