@@ -29,3 +29,54 @@ In 2018 Abiy Ahmed, an Oromo, became prime minister. He freed political prisoner
 # Debate
 
 Has ethnic federalism helped or harmed Ethiopia? Its supporters argue that it recognised the rights of Ethiopia's many peoples, long dominated by Amhara elites, giving them self-government and their own languages in schools. Critics argue that it hardened ethnic divisions, encouraged conflict over territory, and contributed to the violence of recent years. The question of how to hold together a country of over 120 million people with more than eighty ethnic groups remains Ethiopia's central challenge.
+
+# Story
+
+title: Barefoot in Rome
+narrator: Told by **Tesfaye**, an imagined soldier of 25 in the Imperial Bodyguard in Addis Ababa and a friend of the runner Abebe Bikila, in 1960. The events and Abebe Bikila are real; Tesfaye is invented.
+
+## The guard
+
+Abebe and I joined the Imperial Bodyguard of His Majesty Haile Selassie together. He was the son of a shepherd from a village called Jato, near Mendida, in the highlands of Shewa, more than two thousand metres up. He grew up running, after cattle, up and down the hills, to school and back. In the Bodyguard, he was a private. He ran because a Swedish coach, Onni Niskanen, who trained the Ethiopian athletes, saw him. Niskanen made him run on the hills around Addis Ababa, in the thin air, for hours, over the rough ground.
+
+In 1960, Abebe was not even supposed to go to the Olympic Games in Rome. Another runner, Wami Biratu, was chosen, but he broke his ankle playing football. So Abebe went instead. Nobody in the world knew his name.
+
+## Shoes
+
+When he got to Rome, the shoes that Adidas gave the team did not fit him. They gave him blisters. So he decided to run without them. Barefoot, the way he had always trained. Niskanen agreed. The other teams laughed.
+
+## The marathon
+
+The marathon in Rome was run in the evening, because of the heat, and finished at night, along the old Appian Way, under the stars, by the light of torches held by Italian soldiers. The finish was not in the stadium, but at the Arch of Constantine, near the Colosseum.
+
+We listened on the radio in the barracks in Addis Ababa, crowded around one set, with the Italian commentator and a man translating.
+
+Abebe ran with a Moroccan, Rhadi Ben Abdesselam, for most of the race. Niskanen had told him to watch for the runner with the number 26, the favourite, but Rhadi wore a different number, and Abebe did not know who he was. They ran side by side, in the dark, along the ancient road, past the tombs of the Romans.
+
+Niskanen had told him to make his attack at the obelisk.
+
+## The obelisk
+
+Every Ethiopian knows about the obelisk. In 1937, when Mussolini's army occupied Ethiopia, after they had dropped poison gas on our soldiers and on our villages, and killed thousands in Addis Ababa, the Italians took one of the great stelae of Aksum, twenty-four metres of carved granite, the second largest, which had stood for sixteen hundred years. They cut it into pieces and shipped it to Rome and stood it up in front of the Ministry of the Colonies, to celebrate their empire.
+
+The marathon route passed it.
+
+About a kilometre from the finish, near the obelisk, Abebe began to run faster. Rhadi could not stay with him. Abebe ran away from him, barefoot, in the dark, on the stones of the Appian Way, past the stele of Aksum, and through the finish under the Arch of Constantine. A world record. Two hours, fifteen minutes and sixteen seconds. The first black African ever to win an Olympic gold medal.
+
+In the barracks, we went mad. Men were shouting, dancing, crying, firing guns in the air. Out in the streets, all of Addis Ababa was out.
+
+## The words
+
+The reporters asked him why he ran barefoot. He said, people tell it, that he wanted the world to know that his country, Ethiopia, has always won with determination and heroism. Twenty-five years after Mussolini's army marched into Ethiopia, an Ethiopian soldier had marched into Rome, and conquered it, barefoot.
+
+When he came home, the Emperor gave him a medal and promoted him. Four years later, in Tokyo, he won again, six weeks after an operation on his appendix, in shoes this time, and was the first man to win the Olympic marathon twice.
+
+## Afterwards
+
+A few months after Rome, some officers of the Bodyguard, our own commanders, tried to overthrow the Emperor while he was visiting Brazil. Abebe was caught up in it, but he was not punished. In 1969, a car accident left him paralysed. He competed in archery from his wheelchair. He died in 1973, at forty-one. Hundreds of thousands followed his funeral.
+
+The stele of Aksum came home in 2005, in three pieces, on an Antonov plane. It stands again in Aksum now. I went to see it.
+
+# Really
+
+Abebe Bikila, a private in Haile Selassie's Imperial Bodyguard from Jato in Shewa, coached by the Swede Onni Niskanen, replaced the injured Wami Biratu in the 1960 Rome Olympic team. He ran the marathon barefoot, reportedly because the shoes provided did not fit, in an evening race along the Appian Way lit by torches, breaking away from Rhadi Ben Abdesselam near the Axum obelisk and finishing under the Arch of Constantine in a world-best 2:15:16, the first gold medal for a sub-Saharan African. He won again in Tokyo in 1964 weeks after an appendectomy. He was briefly detained after the 1960 Bodyguard coup attempt, paralysed in a 1969 car crash, competed in archery, and died in 1973. The Aksum stele, taken by Italy in 1937, was returned in 2005 and re-erected in 2008. Tesfaye is invented.

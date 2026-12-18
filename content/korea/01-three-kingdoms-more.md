@@ -41,7 +41,7 @@ But she is clever. Everyone tells the story of the peonies. When she was a girl,
 
 ## The frogs
 
-There is another story. One winter, white frogs gathered at the Jade Gate Pond, west of the palace, and croaked for three days. The queen heard of it and immediately sent two generals with two thousand soldiers to the Valley of the Women's Root, west of the city, and they found five hundred soldiers of Baekje hiding there in ambush, and killed them all. When the courtiers asked how she knew, she said: the frogs had angry eyes, which is the sign of soldiers; the Jade Gate is a woman's place, and white is the colour of the west; so the enemy was hiding in the west, in a place named for women, and would die there, because a man who enters a woman will die. The courtiers were amazed at her wisdom.
+There is another story. One winter, white frogs gathered at the Jade Gate Pond, west of the palace, and croaked for three days. The queen heard of it and immediately sent two generals with two thousand soldiers to the Valley of the Women's Root, west of the city, and they found five hundred soldiers of Baekje hiding there in ambush, and killed them all. When the courtiers asked how she knew, she said: the frogs had angry eyes, which is the sign of soldiers; the Jade Gate is a woman's place, and white is the colour of the west; so the enemy was hiding in the west, in a place named for women, where, by the same signs, they were sure to be destroyed. The courtiers were amazed at her wisdom.
 
 I do not know if it happened. But everyone in Gyeongju believes it.
 
