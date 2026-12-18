@@ -61,7 +61,7 @@ I was standing there, with the other grooms. During the siege there had been no 
 
 Piye stood in the doorway and looked at them for a long time. Then he turned to my master, and I saw his face. I have never seen a king so angry.
 
-He said: 'As I live, as Ra loves me, as my nose is refreshed with life: that my horses have been made to hunger pains me more than any other crime that you have committed in your recklessness.'
+He swore by his own life, and by the love of Ra, that seeing his horses starved hurt him more than any other wrong my master had done in all his reckless war.
 
 He said other things too, which I will not repeat. My master said nothing.
 

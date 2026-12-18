@@ -53,13 +53,13 @@ His statue stands beside it. People say he set it up so that his sons would see 
 
 My work is to write the reports. Every day, the patrols go out into the desert to watch for Nubians, and every day I write down what they found, and the report is sent by runner down the river to the fortresses and to the commander at Thebes.
 
-'The patrol that went out to patrol the edge of the desert near the fortress of Khesef-Medjau has returned, and reports to me thus: we found the track of thirty-two men and three donkeys. I have written this to inform my lord.'
+A patrol along the desert edge comes back and reports the tracks of thirty-two men and three donkeys. I write it down for my lord.
 
-'Two Medjay men and three women and two children came down from the desert in the third month of winter, day 8. They said: we have come to serve the Palace. They were questioned about the state of the desert. They said: we have heard nothing. They said: the desert is dying of hunger. They were sent back to the desert the same day.'
+Two Medjay men come in from the desert with three women and two children, saying they want to serve the Palace. We ask them what is happening out there. They say they have heard nothing, but that the desert is dying of hunger. They are sent back the same day.
 
-'Six Nubians arrived at the fortress of Iken to trade. They traded what they brought, and were sent back south the same day.'
+Six Nubians come to Iken to trade. They sell what they have brought and are sent home south before nightfall.
 
-Every letter ends: 'All the affairs of the King's Domain, may it live, prosper and be healthy, are safe and sound.'
+And every report ends with the same words: that all the business of the King's Domain is safe and sound.
 
 ## The traders
 

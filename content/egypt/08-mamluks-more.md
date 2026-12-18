@@ -49,7 +49,7 @@ For eight years I lived in the barracks of the Citadel. They taught me Arabic, t
 
 ## The envoys
 
-In the spring of 1260 the Mongols took Baghdad, then Aleppo, then Damascus. Nothing could stop them. Their general Hülegü sent four envoys to Cairo with a letter for our sultan, Qutuz. It said: 'You have heard that we have conquered a vast empire and purified the earth of the disorders that tainted it. Where can you flee? What road will you use to escape us? Our horses are swift, our arrows sharp, our swords like thunderbolts.' It said that our fortresses would not stop them, nor our armies, nor our prayers.
+In the spring of 1260 the Mongols took Baghdad, then Aleppo, then Damascus. Nothing could stop them. Their general Hülegü sent four envoys to Cairo with a letter for our sultan, Qutuz. It boasted of the empire the Mongols had conquered, asked where we thought we could run, and promised that their horses were faster, their arrows sharper and their swords deadlier than anything we had. It said that our fortresses would not stop them, nor our armies, nor our prayers.
 
 Qutuz had the envoys cut in two at the waist, and their heads hung on the Zuwayla gate. There could be no going back after that.
 

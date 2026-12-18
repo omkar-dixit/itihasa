@@ -49,15 +49,15 @@ They write on thin slices of wood, from birch or alder, as thin as a fingernail,
 
 In September, Claudia Severa wanted to invite Lepidina to her birthday. She dictated the letter to a scribe, who wrote it in a neat hand. Then, at the end, she took the pen herself and added a few lines in her own handwriting, crooked and slanting, because she does not write often.
 
-The scribe's part said: 'Claudia Severa to her Lepidina, greetings. On the third day before the Ides of September, sister, for the day of the celebration of my birthday, I give you a warm invitation to make sure that you come to us, to make the day more enjoyable for me by your arrival, if you are present. Give my greetings to your Cerialis. My Aelius and my little son send him their greetings.'
+The scribe's part greeted 'her Lepidina' and asked her, as a sister, to come to Briga on the eleventh of September for Claudia's birthday, because her being there would make the day so much happier. It sent greetings to Cerialis from Aelius and from their little boy.
 
-And then, in her own hand: 'I shall expect you, sister. Farewell, sister, my dearest soul, as I hope to prosper, and hail.'
+Then, in her own hand, Claudia added that she would be waiting, and said goodbye to her sister, her dearest soul.
 
 I rode with it to Vindolanda. Lepidina read it in the courtyard of the commander's house and smiled. She said she would come.
 
 ## The fort
 
-Vindolanda is a fort of wood and turf, with a ditch and a rampart, on a hill above a stream. The soldiers are Batavians and Tungrians, from the lands at the mouth of the Rhine, far from home. They are not Romans, not really. They speak their own languages among themselves and Latin to the officers. They write home for socks and underpants and sandals, because it is so cold here, and wet, all the time. One letter I carried said, 'I have sent you pairs of socks from Sattua, two pairs of sandals and two pairs of underpants.'
+Vindolanda is a fort of wood and turf, with a ditch and a rampart, on a hill above a stream. The soldiers are Batavians and Tungrians, from the lands at the mouth of the Rhine, far from home. They are not Romans, not really. They speak their own languages among themselves and Latin to the officers. They write home for socks and underpants and sandals, because it is so cold here, and wet, all the time. One parcel I carried came with a note listing socks from a place called Sattua, two pairs of sandals and two pairs of underpants.
 
 The Britons around here are Brigantes. The soldiers call them *Brittunculi*, wretched little Britons, and laugh at them because they do not wear armour, and their cavalry do not use swords, and they do not mount their horses to throw their javelins. But they watch them all the same. The frontier is not quiet.
 

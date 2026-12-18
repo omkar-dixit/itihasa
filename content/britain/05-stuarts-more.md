@@ -33,3 +33,46 @@ In 1707, under Queen Anne, the Acts of Union joined England and Scotland into th
 # Debate
 
 Was the English Civil War a revolution? Marxist historians such as Christopher Hill saw it as a bourgeois revolution, in which a rising gentry and merchant class overthrew a feudal monarchy. 'Revisionist' historians, such as Conrad Russell, argued that it was an unplanned breakdown caused by religion, the problems of ruling three kingdoms, and Charles I's own failings. Others call it the 'War of the Three Kingdoms', stressing the roles of Scotland and Ireland.
+
+# Story
+
+title: A cold morning in Whitehall
+narrator: Told by **Thomas Halliwell**, an imagined London apprentice carpenter, aged 19, on 30 January 1649. The events and people around him are real; Thomas is invented.
+
+## The trial
+
+All January the city talked of nothing else. The king, Charles Stuart, was on trial in Westminster Hall, before a court set up by the House of Commons, charged with treason against his own people, for making war on his parliament. Nobody had ever heard of such a thing. A king tried by his subjects.
+
+My master is for Parliament, like most of London. He fought at Edgehill and Naseby, and he says the king is a man of blood who started two wars and brought in the Scots and the Irish against his own people. My mother is for the king. She says that God makes kings, and no man may judge them. We argue at supper.
+
+The king would not answer the charges. He said the court had no lawful authority, and that he would not plead. He said he stood for the liberty of the people. He was sentenced to death on the 27th, as a tyrant, traitor, murderer and public enemy.
+
+## The scaffold
+
+On the morning of the 30th, it was bitterly cold. I went to Whitehall early, with my friend Ned, and we pushed through the crowd to stand near the Banqueting House, where the scaffold had been built against the wall, hung with black cloth. There were soldiers everywhere, horse and foot, rows of them between the crowd and the scaffold. Nobody could hear anything that was said on it.
+
+We waited for hours. They said the executioner had refused, and they had to find another, and that the men on the scaffold wore masks and false beards so they would not be known. They said Parliament had to pass a law first, that morning, forbidding anyone to proclaim a new king, because the moment one king dies, another king lives, and that would be his son.
+
+## Two shirts
+
+Around two in the afternoon, the king came out through a window of the Banqueting House, onto the scaffold. He was smaller than I expected. He wore two shirts, people said afterwards, so that he would not shiver in the cold, and the crowd would not think he was afraid.
+
+He spoke for some time, to the men on the scaffold, but we could not hear. Then he took off his cloak, and his George, his jewel of the Garter, and gave them to the bishop. He put his long hair up inside a white cap. He knelt, and laid his neck on the block, which was very low, so that he almost had to lie down. He stretched out his hands as a signal.
+
+The axe came down once.
+
+## The groan
+
+The executioner held up the head and said something. And then a sound came out of the crowd that I will never forget. Not a cheer. A groan. Thousands of people groaning at once, as if they had all been struck. A boy near me, younger than me, said that he had never heard such a sound, and hoped he never would again.
+
+Then the soldiers rode at us, to clear the street, and people ran. Some dipped their handkerchiefs in the king's blood, which ran through the boards, for luck or for relics. The soldiers sold pieces of the bloody wood and locks of his hair.
+
+## Afterwards
+
+My master says it was justice. My mother wept for three days. Within a week, a little book appeared, called *Eikon Basilike*, the King's Image, said to be the king's own prayers and meditations in prison. Everyone bought it. It made him a martyr. Parliament had to pay John Milton to write a book against it, which nobody read.
+
+They have abolished the monarchy now, and the House of Lords. England is a commonwealth. General Cromwell has gone to Ireland with the army. My master says that now there will be liberty, and godliness, and no more kings. I hope he is right. But I still hear that groan, at night, sometimes.
+
+# Really
+
+Charles I was tried by a High Court of Justice set up by the Rump of the House of Commons, refused to plead, and was sentenced to death on 27 January 1649. He was beheaded on 30 January outside the Banqueting House in Whitehall; he wore two shirts against the cold, the executioners were disguised, and Parliament passed an act that day forbidding the proclamation of a successor. Philip Henry, a young witness, wrote that the crowd gave 'such a groan' as he never heard before. Spectators dipped handkerchiefs in the blood. The *Eikon Basilike* became a bestseller, and John Milton wrote *Eikonoklastes* in reply. Thomas is invented.
