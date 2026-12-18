@@ -5,7 +5,7 @@ const CFG = JSON.parse(fs.readFileSync('tools/relief.json', 'utf8'));
 const geo = JSON.parse(fs.readFileSync('data/ne/ne_10m_geography_regions_polys.geojson'));
 const RENAME = { 'ELBURZ MTS.': 'Elburz', 'ZAGROS MOUNTAINS': 'Zagros', 'CAUCASUS MTS.': 'Caucasus', 'RUB’ AL KHALI': 'Empty Quarter', 'APPENNINI': 'Apennines', 'S. Nevada': 'Sierra Nevada',
   'Cord. Cantábrica': 'Cantabrian Mts', 'CHAÎNE ANNAMITIQUE': 'Annamite Range', 'PENÍNSULA IBÉRICA': 'Iberia', 'HIMALAYAS': 'Himalaya', 'KARAKORAM RA.': 'Karakoram', 'Qinling Mountains': 'Qinling',
-  'GARAGUM DESERT': 'Karakum', 'QIZILQUM DESERT': 'Kyzylkum', 'LUT DESERT': 'Dasht-e Lut', 'NORTH CHINA PLAIN': 'North China Plain', 'PLATEAU OF TIBET': 'Plateau of Tibet', 'KJØLEN MOUNTAINS': 'Kjølen', 'QUILIAN MOUNTAINS': 'Qilian', 'TIAN SHAN': 'Tian Shan' };
+  'GARAGUM DESERT': 'Karakum', 'QIZILQUM DESERT': 'Kyzylkum', 'LUT DESERT': 'Dasht-e Lut', 'NORTH CHINA PLAIN': 'North China Plain', 'PLATEAU OF TIBET': 'Plateau of Tibet', 'KJØLEN MOUNTAINS': 'Kjølen', 'QUILIAN MOUNTAINS': 'Qilian', 'TIAN SHAN': 'Tian Shan', 'Pen. De Yucatán': 'Yucatán', 'Alti-Planicie Mexicana': 'Mexican Plateau' };
 const pretty = n => RENAME[n] || n.replace(/\s+(MOUNTAINS|Mountains|MTS\.|Mts\.|RANGE|Range|RA\.|Ra\.)$/, '').toLowerCase().replace(/(^|[\s-])(\p{L})/gu, (m, a, b) => a + b.toUpperCase()).replace(/\bOf\b/g, 'of').replace(/\bThe\b/g, 'the');
 const LABEL_CLASSES = /Desert|Plateau|Plain|Basin|Geoarea|Pen\/cape|Valley|Delta|Lowland/;
 for (const id of process.argv.slice(2)) {
@@ -16,7 +16,7 @@ for (const id of process.argv.slice(2)) {
   const meets = f => { const [[x0, y0], [x1, y1]] = d3.geoBounds(f); return !(x1 < V[0] || x0 > V[2] || y1 < V[1] || y0 > V[3]); };
   const skip = new RegExp(c.skip || '^$');
   const ranges = geo.features.filter(f => /Range\/mtn/.test(f.properties.FEATURECLA) && f.properties.SCALERANK <= (c.rankMax ?? 4) && meets(f) && !skip.test(f.properties.NAME));
-  const step = Math.max(0.3, 0.62 * (bx1 - bx0) / 32);
+  const step = c.step || Math.max(0.3, 0.62 * (bx1 - bx0) / 32);
   const pts = [];
   for (const f of ranges) {
     const [[x0, y0], [x1, y1]] = d3.geoBounds(f);
@@ -36,6 +36,8 @@ for (const id of process.argv.slice(2)) {
     if (!inV(ctr)) continue;
     labels.push({ t: pretty(n), c: ctr.map(v => +v.toFixed(2)), k: isR ? 'mtn' : 'region' });
   }
+  for (const l of labels) l.t = l.t.replace(/^Pen\. De /, '').replace(/^Cord\. /, 'Cordillera ').replace('Alti-Planicie Mexicana', 'Mexican Plateau').replace(/\s+/g, ' ');
+  for (let i = labels.length - 1; i >= 0; i--) if (labels.findIndex(l => l.t === labels[i].t) < i) labels.splice(i, 1);
   for (const [t, xy, k] of c.extra || []) labels.push({ t, c: xy, k: k || 'region' });
   for (const [t, xy] of c.seas || []) labels.push({ t, c: xy, k: 'sea' });
   fs.writeFileSync(`app/maps/relief-${id}.json`, JSON.stringify({ hills: pts, labels }));

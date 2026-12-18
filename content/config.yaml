@@ -57,15 +57,15 @@ countries:
     bbox: [66, 6, 98, 37.5]
     start: mughals-rise
     blurb: Five thousand years of cities, empires, faiths and politics on the subcontinent.
-  - id: china
-    name: China
-    short: The Middle Kingdom
+  - id: mesopotamia
+    name: Mesopotamia
+    short: Iraq, the land between the rivers
     kind: main
-    region: ea
-    at: [112, 33]
-    bbox: [73, 18, 135, 54]
-    start: tang
-    blurb: Over three thousand years of written history, from oracle bones to the world's second-largest economy.
+    region: wa
+    at: [44.4, 33.2]
+    bbox: [38, 29, 49, 38]
+    start: assyria
+    blurb: Where cities and writing began, from Sumer, Babylon and Assyria to Abbasid Baghdad and modern Iraq.
   - id: egypt
     name: Egypt
     short: The Nile valley
@@ -75,6 +75,24 @@ countries:
     bbox: [24, 21, 37, 32]
     start: egypt-new
     blurb: Five thousand years along the Nile, from the first pharaohs to Tahrir Square.
+  - id: china
+    name: China
+    short: The Middle Kingdom
+    kind: main
+    region: ea
+    at: [112, 33]
+    bbox: [73, 18, 135, 54]
+    start: tang
+    blurb: Over three thousand years of written history, from oracle bones to the world's second-largest economy.
+  - id: persia
+    name: Persia
+    short: Iran
+    kind: main
+    region: wa
+    at: [53, 32.5]
+    bbox: [43, 24, 64, 40.5]
+    start: achaemenids
+    blurb: Five thousand years on the Iranian plateau, from Elam and the first world empire to the Islamic Republic.
   - id: greece
     name: Greece
     short: The Aegean world
@@ -93,15 +111,6 @@ countries:
     bbox: [6, 36.5, 19, 47.2]
     start: rome-empire
     blurb: Three thousand years from Rome's kings and emperors to the Renaissance, unification and the modern republic.
-  - id: japan
-    name: Japan
-    short: The islands of the rising sun
-    kind: main
-    region: ea
-    at: [138, 36.5]
-    bbox: [128.5, 30.5, 146, 45.6]
-    start: edo
-    blurb: From the Jomon potters and the Heian court to samurai, shoguns, empire and the modern economic giant.
   - id: turkey
     name: Turkey
     short: Anatolia, Byzantium and the Ottomans
@@ -111,38 +120,15 @@ countries:
     bbox: [25.5, 35.5, 45, 42.5]
     start: ottoman-zenith
     blurb: From Göbekli Tepe and the Hittites to Byzantium, the Ottoman Empire and Atatürk's republic.
-  - id: mesopotamia
-    name: Mesopotamia
-    short: Iraq, the land between the rivers
+  - id: japan
+    name: Japan
+    short: The islands of the rising sun
     kind: main
-    region: wa
-    at: [44.4, 33.2]
-    bbox: [38, 29, 49, 38]
-    start: assyria
-    blurb: Where cities and writing began, from Sumer, Babylon and Assyria to Abbasid Baghdad and modern Iraq.
-  - id: central-asia
-    name: Central Asia
-    short: Samarkand, Ferghana and the steppe
-    kind: linked
-    at: [66.97, 39.65]
-    bbox: [55, 35, 80, 46]
-    blurb: The homeland of Babur and the Timurids, and the steppe road along which many invaders and ideas reached India.
-  - id: persia
-    name: Persia
-    short: Iran
-    kind: main
-    region: wa
-    at: [53, 32.5]
-    bbox: [43, 24, 64, 40.5]
-    start: achaemenids
-    blurb: Five thousand years on the Iranian plateau, from Elam and the first world empire to the Islamic Republic.
-  - id: afghanistan
-    name: Afghanistan
-    short: Kabul and Kandahar
-    kind: linked
-    at: [65.71, 31.61]
-    bbox: [60, 29, 66, 38.5]
-    blurb: The gateway of the mountain passes, from Mahmud of Ghazni to Ahmad Shah Abdali and the Anglo-Afghan wars.
+    region: ea
+    at: [138, 36.5]
+    bbox: [128.5, 30.5, 146, 45.6]
+    start: edo
+    blurb: From the Jomon potters and the Heian court to samurai, shoguns, empire and the modern economic giant.
   - id: britain
     name: Britain
     short: England, Scotland, Wales and Ireland
@@ -152,6 +138,38 @@ countries:
     bbox: [-10.6, 49.8, 2, 59]
     start: victorian
     blurb: From Stonehenge and Roman Britain to the Tudors, the industrial revolution, a world empire and Brexit.
+  - id: mexico
+    name: Mexico
+    short: Mesoamerica
+    kind: main
+    region: am
+    at: [-99.1, 19.4]
+    bbox: [-118, 14, -86, 33]
+    start: aztecs
+    blurb: From the first maize farmers, the Olmecs, the Maya and the Aztecs to New Spain, revolution and the modern republic.
+  - id: peru
+    name: Peru
+    short: The Andes
+    kind: main
+    region: am
+    at: [-75.5, -11]
+    bbox: [-82, -20, -68, 0]
+    start: inca
+    blurb: From Caral's pyramids and the Nazca Lines to the Inca Empire, the silver of Potosí and the modern republic.
+  - id: central-asia
+    name: Central Asia
+    short: Samarkand, Ferghana and the steppe
+    kind: linked
+    at: [66.97, 39.65]
+    bbox: [55, 35, 80, 46]
+    blurb: The homeland of Babur and the Timurids, and the steppe road along which many invaders and ideas reached India.
+  - id: afghanistan
+    name: Afghanistan
+    short: Kabul and Kandahar
+    kind: linked
+    at: [65.71, 31.61]
+    bbox: [60, 29, 66, 38.5]
+    blurb: The gateway of the mountain passes, from Mahmud of Ghazni to Ahmad Shah Abdali and the Anglo-Afghan wars.
   - id: portugal
     name: Portugal
     short: Lisbon and the sea route to India

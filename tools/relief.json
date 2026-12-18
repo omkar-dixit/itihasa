@@ -512,5 +512,90 @@
     ]
    ]
   ]
+ },
+ "mexico": {
+  "bbox": [
+   -118,
+   14,
+   -86,
+   33
+  ],
+  "regionRank": 3,
+  "seas": [
+   [
+    "Gulf of Mexico",
+    [
+     -92,
+     24.5
+    ]
+   ],
+   [
+    "Pacific Ocean",
+    [
+     -108,
+     17
+    ]
+   ],
+   [
+    "Caribbean Sea",
+    [
+     -84,
+     17
+    ]
+   ]
+  ],
+  "extra": [
+   [
+    "Valley of Mexico",
+    [
+     -99.0,
+     19.6
+    ]
+   ],
+   [
+    "Oaxaca",
+    [
+     -96.7,
+     17.2
+    ]
+   ]
+  ],
+  "skip": "Mississippi|Florida|FLORIDA|Coastal|Bahamas|Cuba"
+ },
+ "peru": {
+  "bbox": [
+   -82,
+   -20,
+   -68,
+   0
+  ],
+  "regionRank": 3,
+  "seas": [
+   [
+    "Pacific Ocean",
+    [
+     -82,
+     -12
+    ]
+   ]
+  ],
+  "extra": [
+   [
+    "Cuzco",
+    [
+     -71.97,
+     -13.4
+    ]
+   ],
+   [
+    "Amazonia",
+    [
+     -73.5,
+     -5
+    ]
+   ]
+  ],
+  "step": 0.6,
+  "skip": "Cord. Central|Cordillera  Real|Llanos|Gran Chaco|Pantanal"
  }
 }
