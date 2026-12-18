@@ -657,3 +657,105 @@ today:
   - file: "Bandra–Worli_Sea_Link.jpg"
     caption: "The Bandra–Worli Sea Link in Mumbai, opened in 2009."
     credit: "Photo Streetsoda · CC0"
+
+# Pictures for Arabia, Southeast Asia, Spain and Germany.
+arabia-ancient:
+  - file: "Al_Deir_Petra.JPG"
+    caption: "Ad-Deir, 'the Monastery', a Nabataean tomb-temple carved into the cliffs above Petra in the 1st century CE."
+    credit: "Photo Azurfrog · CC BY-SA 3.0"
+prophet:
+  - file: "Birmingham_Quran_manuscript_full.jpg"
+    caption: "Leaves of the Birmingham Quran manuscript, written on parchment. Radiocarbon dating places it between about 568 and 645."
+    credit: "Public domain"
+arabia-caliphates:
+  - file: "The_Ka'ba,_Great_Mosque_of_Mecca,_Saudi_Arabia_(4).jpg"
+    caption: "The Kaaba at the centre of the Great Mosque of Mecca, the focus of the Hajj pilgrimage."
+    credit: "Photo Richard Mortel · CC BY 2.0"
+ottoman-arabia:
+  - file: "At-Turaif_District.jpg"
+    caption: "The mud-brick palaces of at-Turaif in Diriyah, seat of the first Saudi state, ruined in 1818 and now restored."
+    credit: "Photo xiquinhosilva · CC BY 2.0"
+saudi-kingdom:
+  - file: "Masmak_Fort_(12753717253).jpg"
+    caption: "The Masmak fort in Riyadh, taken by Abdulaziz ibn Saud in his raid of January 1902."
+    credit: "Photo Francisco Anzola · CC BY 2.0"
+gulf-today:
+  - file: "Burj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg"
+    caption: "The Burj Khalifa above the Dubai skyline, opened in 2010 at 828 metres."
+    credit: "Photo imran shahabuddin · CC BY 2.0"
+funan:
+  - file: "Tambour-song-da2.jpg"
+    caption: "A Dong Son bronze drum from the Song Da region of northern Vietnam, decorated with birds, boats and a star."
+    credit: "Public domain"
+srivijaya:
+  - file: "Pradaksina.jpg"
+    caption: "Monks walk clockwise around Borobudur in the ritual circling called pradaksina, as pilgrims have done since the 9th century."
+    credit: "Photo Heri nugroho · CC BY-SA 4.0"
+angkor:
+  - file: "Angkor_Wat.jpg"
+    caption: "Angkor Wat, built for Suryavarman II in the first half of the 12th century."
+    credit: "Photo Bjørn Christian Tørrissen · CC BY-SA 4.0"
+malacca:
+  - file: "A_Famosa_Fortress.JPG"
+    caption: "The Porta de Santiago, the last surviving gate of A Famosa, the fortress the Portuguese built at Malacca after 1511."
+    credit: "Photo Chongkian · CC BY-SA 4.0"
+colonial-sea:
+  - file: "Mandalay_Palace,_Myanmar.jpg"
+    caption: "Mandalay Palace, the last royal palace of Burma, taken by the British in 1885. It was destroyed in 1945 and rebuilt in the 1990s."
+    credit: "Photo Vyacheslav Argenberg · CC BY 4.0"
+modern-sea:
+  - file: "Marina_Bay_Singapore-3499.jpg"
+    caption: "Singapore's Marina Bay, on land reclaimed from the sea, a symbol of the city-state's rise since independence in 1965."
+    credit: "Photo Bijay Chaurasia · CC BY-SA 4.0"
+hispania:
+  - file: "Aqueduct_of_Segovia_08.jpg"
+    caption: "The Roman aqueduct of Segovia, built around 100 CE of granite blocks laid without mortar."
+    credit: "Photo Bernard Gagnon · CC BY-SA 3.0"
+al-andalus:
+  - file: "Mezquita_de_Córdoba_desde_el_aire_(Córdoba,_España).jpg"
+    caption: "The Great Mosque of Córdoba from the air, with the cathedral built into its centre in the 16th century."
+    credit: "Photo Toni Castillo Quero · CC BY-SA 2.0"
+reconquista:
+  - file: "Granada_-_View_from_Mirador_de_San_Nicolás_-_02.jpg"
+    caption: "The Alhambra of the Nasrid sultans above Granada, with the Sierra Nevada behind."
+    credit: "Photo Diego Delso · CC BY-SA 4.0"
+spanish-empire:
+  - file: "Monasterio_de_El_Escorial_en_Madrid.jpg"
+    caption: "The monastery-palace of El Escorial, built for Philip II in 1563–84."
+    credit: "Photo Zvonimir Stamenov · CC BY-SA 4.0"
+spain-bourbons:
+  - file: "El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_thin_black_margin.jpg"
+    caption: "Goya's The Third of May 1808, painted in 1814: French soldiers shoot citizens of Madrid after the uprising."
+    credit: "Francisco de Goya · Public domain"
+modern-spain:
+  - file: "Congreso_de_los_Diputados_(España)_17.jpg"
+    caption: "The Congress of Deputies in Madrid, home of Spain's democratic parliament, stormed in the failed coup of 1981."
+    credit: "Photo Luis García · CC BY-SA 4.0"
+germania:
+  - file: "Porta_Nigra_morgens_(100MP).jpg"
+    caption: "The Porta Nigra, the Roman gate of Trier, built around 170 CE."
+    credit: "Photo Thomas Wolf · CC BY-SA 3.0 DE"
+holy-roman:
+  - file: "Weltliche_Schatzkammer_Wien_(190)2.JPG"
+    caption: "The imperial crown of the Holy Roman Empire, probably made in the late 10th century, now in Vienna."
+    credit: "Photo Gryffindor · Public domain"
+reformation:
+  - file: "Thuringia_Eisenach_asv2020-07_img23_Wartburg_Castle.jpg"
+    caption: "The Wartburg castle above Eisenach, where Luther translated the New Testament in 1521–22."
+    credit: "Photo A. Savin · Free Art License"
+prussia:
+  - file: "Schloss_Sanssouci_2014.jpg"
+    caption: "Sanssouci, Frederick the Great's summer palace at Potsdam, built in 1745–47."
+    credit: "Photo ernstol · CC BY-SA 3.0"
+german-empire:
+  - file: "A_v_Werner_-_Kaiserproklamation_am_18_Januar_1871_(3._Fassung_1885).jpg"
+    caption: "The proclamation of the German Empire at Versailles on 18 January 1871, in Anton von Werner's 1885 version, with Bismarck in white at the centre."
+    credit: "Anton von Werner · Public domain"
+weimar-nazi:
+  - file: "Auschwitz_I_(22_May_2010)_b.jpg"
+    caption: "The gate of Auschwitz I, with the slogan 'Arbeit macht frei' ('Work sets you free'). More than a million people were murdered at Auschwitz."
+    credit: "Photo xiquinhosilva · CC BY 2.0"
+two-germanies:
+  - file: "Berlinermauer.jpg"
+    caption: "The Berlin Wall, covered in graffiti on its western side, in the 1980s."
+    credit: "Photo Noir · CC BY-SA 3.0"
