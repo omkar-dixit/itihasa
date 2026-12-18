@@ -31,3 +31,46 @@ During the First World War, though Iran was neutral, Russian, British and Ottoma
 # Debate
 
 Were the Qajars to blame for Iran's weakness? Iranian nationalists, and the Pahlavis who replaced them, portrayed the Qajars as corrupt and incompetent rulers who sold the country to foreigners. Historians such as Abbas Amanat stress the constraints they faced: a weak central state, powerful tribes, an empty treasury and two great empires pressing on their borders. They also point out that Iran, unlike much of Asia and Africa, was never formally colonised.
+
+# Story
+
+title: The shah's water pipe
+narrator: Told by **Golbanu**, an imagined maid in the *andarun*, the women's quarters of Naser al-Din Shah's palace in Tehran, aged 25, in the winter of 1891–92. The events and people around her are real; Golbanu is invented.
+
+## The concession
+
+Everyone in Iran smokes. The men smoke water pipes, *qalyan*, in the tea houses and the bazaar, and so do the women in the andarun, all day, while they talk and play cards and gossip. It is the pleasure of rich and poor alike. My job is to prepare the qalyans for the ladies of the shah's household: filling the base with rose water, packing the bowl with damp tobacco, laying on the hot coals.
+
+In 1890, people say, the shah sold the tobacco of Iran to an Englishman. A man named Talbot, from a company in London. For fifty years, all tobacco grown in Iran must be sold to the company, and all tobacco smoked in Iran must be bought from the company, at the company's price. The shah got fifteen thousand pounds a year and a quarter of the profits. He likes money. He has travelled to Europe three times, and Europe is expensive.
+
+## The bazaar
+
+The merchants were furious. Tobacco is their living. Every grower, every seller, every shopkeeper must now deal with the foreigners. The company's men arrived in Shiraz and Isfahan and Tabriz to count every leaf. In the spring there were protests in Shiraz, and in Tabriz, and the clerics preached against the concession in the mosques. They said Muslims should not be ruled by infidels in their own markets.
+
+## The fatwa
+
+In December, a paper came to Tehran from Samarra, in Iraq, where the greatest of all the Shia scholars, the *marja*, Mirza Hasan Shirazi, lives. It said: 'In the name of God, the Merciful, the Compassionate. Today the use of tobacco, in whatever form, is reckoned war against the Imam of the Age, may God hasten his return.'
+
+Some people said it was a forgery. It did not matter. Overnight, Iran stopped smoking.
+
+## The andarun
+
+The next morning, I prepared the qalyans for the ladies as usual. I carried the first one to Anis al-Dowleh, the shah's favourite wife, who rules the andarun. She looked at it and said, 'Take it away.' She said it to all of us. Every wife, every daughter, every maid. No one smoked. They broke the water pipes. They put away the tobacco. In the bazaar, the merchants closed their shops. The tobacco sellers burned their stocks. Even the Christians and Jews stopped smoking in public, people said, so as not to give offence.
+
+The shah came into the andarun that evening and called for his qalyan. Nobody brought it. He called again. A eunuch said, very quietly, that the ladies would not prepare it.
+
+'Who has forbidden it?' said the shah.
+
+'The one who made us lawful to you,' Anis al-Dowleh answered. Meaning the religion, which had made her his wife. Meaning the cleric.
+
+The shah went pale. I will never forget it. The king of kings, the shadow of God on earth, could not get a smoke in his own house.
+
+## The end of it
+
+In January, the shah gave in. He cancelled the concession. Iran had to pay the English company half a million pounds in compensation, which it did not have, so it borrowed it from an English bank. When the news came, Mirza Hasan lifted the fatwa. People lit their water pipes in the streets, laughing.
+
+I prepared the ladies' qalyans again. They smoked as if nothing had happened. But something had happened. The shah's ministers say that the clerics and the bazaar have learned their power, and that next time it will be more than tobacco. The shah says nothing. He has started looking at the clerics the way he looks at the Russians.
+
+# Really
+
+In 1890 Naser al-Din Shah granted a British subject, Major Gerald Talbot, a fifty-year monopoly over the production, sale and export of Iranian tobacco. Protests by merchants and clerics spread in 1891, and in December 1891 a fatwa attributed to the leading Shia jurist Mirza Hasan Shirazi in Samarra declared the use of tobacco equivalent to war against the Hidden Imam. Iranians, including women in the shah's harem, boycotted tobacco; a famous account has the shah's wife refusing him a water pipe. The concession was cancelled in January 1892, and Iran paid £500,000 in compensation, financed by a loan. Golbanu is invented.

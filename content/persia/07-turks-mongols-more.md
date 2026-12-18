@@ -31,3 +31,46 @@ The Ilkhanate collapsed in 1335. In the 1380s Timur, a Turkic-Mongol conqueror f
 # Debate
 
 How lasting was the damage of the Mongol invasions? Some historians argue that the destruction of cities and irrigation systems set back the Iranian world for centuries. Others stress that within a few generations Mongol rulers adopted Islam and Persian culture, that trade across Eurasia flourished under them, and that the Ilkhanate period was one of great achievements in art, history and science.
+
+# Story
+
+title: The Book of Kings
+narrator: Told by **Banu**, the imagined daughter of the poet Ferdowsi, at Tus in Khorasan, aged about 40, around 1010–1020. The events and people around her are drawn from history and legend; Banu is invented, though Ferdowsi did have a daughter.
+
+## My father's work
+
+For as long as I can remember, my father has been writing the book. When I was a child, he was a *dehqan*, a landowner, with orchards and fields outside Tus, and enough money to live and write. He wrote at night, by lamplight. My mother sang to me the stories he was writing: how the hero Rostam was born, how he chose his horse Rakhsh, how he fought the White Demon, how he killed his own son Sohrab, not knowing him, and how Sohrab, dying, showed him the arm-band his mother had given him, and Rostam knew.
+
+My father was collecting the old stories of Iran, the stories of the kings from the beginning of the world to the coming of the Arabs, from an old book in Middle Persian prose that a poet named Daqiqi had begun to put into verse before a slave murdered him. My father put it all into verse. Tens of thousands of couplets. He tried to use as few Arabic words as possible, to write in pure Persian, so that the language of Iran would live.
+
+## Thirty years
+
+It took him thirty-five years. He spent all his money on it. He sold the orchards. My brother died, at thirty-seven, while my father was sixty-five. My father wrote a lament for him into the book. He wrote that he had suffered for thirty years, but that he had brought Iran back to life with this Persian.
+
+## The sultan
+
+When it was finished, the book was taken to the court of the sultan, Mahmud of Ghazni, the great conqueror, who was gathering poets and scholars around him. My father hoped that the sultan would reward him, so that he would not die poor.
+
+But Mahmud is a Turk, and a strict Sunni, and my father is a Shia, and the book is about the kings of Iran, the old kings, the Zoroastrians, not about the sultan. Some of the court poets were jealous. People said the sultan had promised a gold coin for every verse. But when the reward came, it was silver, not gold, twenty thousand dirhams.
+
+My father was in the bath house in Tus when the money arrived. He was so angry that he gave a third of it to the bath attendant, a third to the man who sold him a drink of beer, and a third to the messenger. Then he wrote a satire against the sultan, calling him the son of a slave, and fled, and hid for years in Herat and Tabaristan.
+
+## The gold
+
+That is the story everyone tells. Some of it may even be true.
+
+Years later, they say, the sultan was marching against a rebel, and his minister recited some verses from the book, a fine couplet about victory, and the sultan asked who wrote them. 'Poor Ferdowsi,' said the minister, 'who laboured for twenty-five years and got nothing.' The sultan was ashamed and sent camels loaded with indigo, worth sixty thousand dinars, to Tus.
+
+As the camels entered the city by the Rudbar gate, my father's coffin was being carried out by the Razan gate.
+
+## The gift
+
+They brought the gold to me. I am his only living child. I did not want it. What should I do with the sultan's gold, now? I told them to use it to build a rest house for travellers on the road to Nishapur, near Tus, which my father had always wanted to do. They did.
+
+The cleric of Tus would not let my father be buried in the Muslim cemetery, because he had praised the fire-worshipping kings. So we buried him in his own garden.
+
+People recite his verses in the bazaars of Tus, and in the courts of kings, and in the tea houses, and to their children at night. In a hundred years, a thousand years, they will still be reciting them. He wrote it himself, at the end of the book: 'I will not die, for I am alive, since I have scattered the seeds of words.'
+
+# Really
+
+Ferdowsi of Tus completed the *Shahnameh*, about 50,000 couplets on the history of Iran from creation to the Arab conquest, around 1010, after more than thirty years, continuing the work of the poet Daqiqi and drawing on a Middle Persian prose history. He lamented the death of his son in the poem. The story of Sultan Mahmud's silver instead of gold, Ferdowsi's distribution of it and his satire, the late gift arriving as his coffin left, his daughter's refusal and the rest house, and his burial in his garden are told by the twelfth-century writer Nizami Aruzi and are partly legend. Ferdowsi's daughter's name is not known; Banu is invented.

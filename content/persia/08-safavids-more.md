@@ -37,7 +37,7 @@ narrator: Told by **Khachatur**, an imagined Armenian silk merchant of New Julfa
 
 ## The march
 
-I was a boy of thirty when the shah came to old Julfa, our town on the river Araxes, in 1604. The Ottomans were coming, and the shah did not want to leave them anything: not crops, not towns, not people. His soldiers burned everything. Then they drove us south, all of us, tens of thousands of Armenians, across the river and over the mountains, in winter. Many drowned crossing the Araxes. Many died on the road. My mother died at Tabriz.
+I was a young man of thirty when the shah came to old Julfa, our town on the river Araxes, in 1604. The Ottomans were coming, and the shah did not want to leave them anything: not crops, not towns, not people. His soldiers burned everything. Then they drove us south, all of us, tens of thousands of Armenians, across the river and over the mountains, in winter. Many drowned crossing the Araxes. Many died on the road. My mother died at Tabriz.
 
 Shah Abbas is a great king, and I will say nothing against him. But I will not forget that winter.
 
