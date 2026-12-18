@@ -31,3 +31,51 @@ The pious, mentally unstable Henry VI could not control his nobles. From 1455 th
 # Debate
 
 Did Richard III murder the Princes in the Tower? The Tudors, and Shakespeare, portrayed Richard as a hunchbacked monster who killed his nephews. The Richard III Society and some historians argue that the case is unproven and that Tudor propaganda blackened his name, and other suspects have been proposed, including Henry VII himself. Most historians think Richard is the most likely culprit, since the boys disappeared while in his custody.
+
+# Story
+
+title: When Adam delved
+narrator: Told by **Joan Ferrour**, an imagined brewer's widow from a village in Kent, aged 35, in June 1381, during the Peasants' Revolt. The events and people around her are real; Joan is invented, though a real woman of that name took part.
+
+## The poll tax
+
+The plague came when I was a child, and killed half the village, and came back again and again. Afterwards there were fewer hands to work the land, and the lords had to pay more to get their harvests in, or the villeins ran away to another manor where the pay was better. So Parliament passed laws to keep wages as they were before the plague, and to stop us leaving. And the lords made their villeins do their old labour services again, which they had been glad to forget.
+
+Then the king's council needed money for the war in France, and they made a tax. Not on land, on people. Every person over fifteen, rich or poor, the same: twelve pence each, a shilling. Three times in four years. A shilling is three days' wages for a labourer. For a family with grown children, it is ruin. People hid their daughters from the tax collectors. The collectors came back and searched.
+
+## The priest
+
+There was a priest called John Ball, who had been in and out of the archbishop's prison for twenty years, for preaching in churchyards without a licence. He said that things in England would never go well until everything was held in common, and there were no villeins and no gentlemen. He had a rhyme, which everyone in Kent knew:
+
+When Adam delved and Eve span,
+Who was then the gentleman?
+
+## The rising
+
+At the end of May, in Essex, the villagers of Fobbing drove out the tax commissioners with clubs and stones. The news spread like fire. In Kent, we rose under a man named Wat Tyler. We broke open Maidstone jail and freed John Ball. We took Rochester castle. We burned the tax records and the manor rolls, where it was written who was a villein and what he owed. Thousands of us marched on London, from Kent and from Essex, with bows and staves and old swords.
+
+## London
+
+The Londoners opened the gates of the bridge to us. We were not there to rob. Wat Tyler said that anyone who stole would be beheaded. We went to the Savoy, the palace of John of Gaunt, the king's uncle, the most hated man in England, and burned it, with everything in it. A man who was caught stealing a silver cup was thrown into the fire.
+
+On the Friday, the young king, Richard, fourteen years old, rode out to meet the Essex men at Mile End and promised them everything: no more villeinage, free pardons, land at fourpence an acre. While he was there, some of us got into the Tower of London. I was one of them. We found the Archbishop of Canterbury, Simon Sudbury, who was the Chancellor and had made the tax, and the Treasurer, Robert Hales. We dragged them out to Tower Hill and cut off their heads. I will not pretend I was sorry.
+
+## Smithfield
+
+On Saturday, the king met Wat Tyler at Smithfield, outside the walls, where the horse fair is. We were drawn up in a great host. Wat rode up to the king, alone, on a little horse, and shook his hand, and called him brother, and asked for the end of all lordship except the king's, and that the Church's lands be given to the people, and that there be no more villeins in England. Then he called for a jug of water and rinsed his mouth, rudely, in front of the king.
+
+There was an argument. One of the king's men called Wat a thief. Wat drew his dagger. The Mayor of London, Walworth, pulled him from his horse and stabbed him, and another squire ran him through. He rode a little way and fell.
+
+We drew our bows. And the king, the boy, rode out alone towards us, and cried: 'Sirs, will you shoot your king? I am your captain. Follow me.'
+
+And we lowered our bows. God help us, we did.
+
+## After
+
+He led us out to the fields at Clerkenwell, and the Londoners' soldiers surrounded us, and we were sent home. The promises were cancelled within weeks. 'Villeins you are,' the king said, 'and villeins you shall remain.' John Ball was hanged, drawn and quartered at St Albans. Hundreds were hanged. My name is on a list of those who were not pardoned. I have gone to my sister's in Sussex.
+
+But the poll tax was never collected again. And the lords are more careful now.
+
+# Really
+
+The Peasants' Revolt of 1381 followed the labour shortages after the Black Death, the Statute of Labourers, and three poll taxes, the last of a shilling a head. It began at Fobbing in Essex at the end of May; the Kentish rebels under Wat Tyler freed the preacher John Ball, whose sermon used the couplet about Adam and Eve, and entered London, burning John of Gaunt's Savoy Palace and executing Archbishop Sudbury and Treasurer Hales. At Smithfield on 15 June, Tyler was killed by Mayor William Walworth, and Richard II, aged 14, rode to the rebels claiming to be their captain. The concessions were revoked, and Ball was executed. A Joan Ferrour is named in court records as a leader of the attack on the Tower. This Joan is invented.
