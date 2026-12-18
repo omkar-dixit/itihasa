@@ -31,7 +31,7 @@ Was Iraq an artificial creation of the British? It is often said that Britain st
 # Story
 
 title: Liberators, not conquerors
-narrator: Told by **Rachel Sassoon-Ezra**, an imagined girl of 16 from a Jewish merchant family in Baghdad, from 1914 to 1920. The events and people around her are real; Rachel and her family are invented.
+narrator: Told by **Rachel Shamash**, an imagined girl of 16 from a Jewish merchant family in Baghdad, from 1914 to 1920. The events and people around her are real; Rachel and her family are invented.
 
 ## The city
 

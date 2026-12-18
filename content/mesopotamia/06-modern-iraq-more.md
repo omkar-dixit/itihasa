@@ -29,3 +29,50 @@ In June 2014 the Islamic State, which grew out of al-Qaeda in Iraq, seized Mosul
 # Debate
 
 Was the 2003 invasion a mistake? Its supporters argued that it removed a brutal dictator who had used chemical weapons, and gave Iraqis the chance of democracy. Critics argue that it was based on false claims about weapons, that it was poorly planned, and that it unleashed sectarian war, empowered Iran and led to the rise of the Islamic State, at the cost of hundreds of thousands of Iraqi lives. Most historians and the British government's Chilcot inquiry of 2016 were highly critical of how the decision was taken.
+
+# Story
+
+title: The museum
+narrator: Told by **Layla Hamid**, an imagined assistant curator at the Iraq Museum in Baghdad, aged 32, in March and April 2003. The events are real; Layla is invented.
+
+## The treasures
+
+I have worked at the Iraq Museum since I left the university. It holds the history of the world's oldest civilisations: the Warka vase from Uruk, five thousand years old, carved with the procession to the goddess Inanna; the gold of the royal tombs of Ur; the gold of the queens of Nimrud, found only in 1989; the lyres, the seals, the cuneiform tablets, a hundred and seventy thousand objects, more. My grandfather took me here when I was six, and I stood in front of the great stone winged bulls of Assyria, with their human faces, and I decided.
+
+For twelve years, under the sanctions, we had nothing. No money, no new equipment, no foreign scholars. The museum was closed for years. The archaeological sites in the south were being looted by poor farmers, digging for tablets and seals to sell to dealers who smuggled them to Jordan and Europe and America.
+
+## Before the war
+
+In the spring of 2003, everyone knew the Americans were coming. We had done this before, in 1991. We emptied the galleries. We wrapped the smallest, most valuable objects, the gold, the jewels, the seals, and hid them in a secret place, a place I still will not name. We moved thousands more into the storerooms in the basement and sealed the doors with bricks. The great statues that were too heavy to move, we surrounded with sandbags and foam. The director, Dr Donny George, and the others made lists, endless lists.
+
+We wrote to the Americans, through scholars abroad, and told them where the museum was, and asked them to protect it.
+
+## The war
+
+On 20 March, the bombing began. We watched it from our houses. Shock and awe, they called it. On 8 April, the Americans reached the centre of Baghdad. On 9 April, in Firdos Square, the statue of Saddam came down. People hit it with their shoes.
+
+That day, the guards left the museum. There was fighting around it: Iraqi soldiers and fighters had taken positions in the grounds, and an American tank fired at the building. We, the staff, hid in our homes.
+
+## The looting
+
+On 10 April, the looters came. For two days, while nobody stopped them, hundreds of people went through the museum. Some were just poor people from the neighbourhood, who took anything: chairs, computers, light bulbs, filing cabinets, and smashed what they could not carry. They broke into the offices and burned the records. But some knew exactly what they were doing. They went straight to certain cases, and took certain objects, and left the copies. They had keys, or glass cutters. They found some of the basement storerooms, and took thousands of cylinder seals and small objects.
+
+Our director went to an American tank nearby and begged the soldiers to come and protect the museum. They said they had no orders.
+
+On 12 April, a few of us came back. I walked through the galleries. Glass on the floor everywhere. Empty pedestals. Broken statues: the heads of Assyrian kings knocked off, Sumerian worshippers with their hands broken. The Warka vase was gone, ripped from its base. I sat down on the floor among the glass and cried until I could not breathe.
+
+The Americans came on 16 April and put tanks around the museum. The Ministry of Oil had been guarded from the first day.
+
+## What came back
+
+At first, the newspapers said that a hundred and seventy thousand objects were stolen. That was not true. Most were in the storerooms and the secret place, safe. But about fifteen thousand were taken. Some came back. People brought them, when the imams in the mosques said that stealing from the museum was a sin. An American Marine colonel, Matthew Bogdanos, who was a prosecutor in New York, led a team to recover them, with an amnesty, no questions asked.
+
+In June, three men brought the Warka vase back, in the boot of a car, wrapped in a blanket, broken into pieces. We put it together again. You can see the cracks.
+
+The gold of Nimrud was safe, in the vault of the Central Bank, which had been flooded with sewage; we found it in the mud, intact. Thousands of objects are still missing. Every year, a few come back, from auctions in London or New York, from the collections of rich men.
+
+The museum reopened in 2015. The Warka vase is back in its case. When children come, I take them to it, and tell them to look at the cracks.
+
+# Really
+
+The Iraq Museum in Baghdad holds collections from Sumer, Babylon and Assyria, including the Warka Vase and the gold of the royal tombs of Ur and of the Nimrud queens. Before the 2003 invasion, staff hid many objects in secret locations and storerooms. After Baghdad fell on 9 April 2003, the museum was looted from 10 to 12 April, with about 15,000 objects stolen, some by organised thieves, while US forces did not protect it until 16 April, although the Oil Ministry was guarded; Donny George was a senior official there. Initial reports of 170,000 losses were wrong. Colonel Matthew Bogdanos led recovery efforts with an amnesty; the Warka Vase was returned in pieces in June 2003 and restored, and the Nimrud gold was found safe in the flooded Central Bank vault. The museum reopened in 2015. Layla is invented.
