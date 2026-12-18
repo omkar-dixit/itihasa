@@ -31,3 +31,51 @@ From its strong position in the Wei valley, protected by mountain passes, Qin at
 # Debate
 
 Why did Qin win? Traditional Confucian historians blamed Qin's victory on ruthless Legalism and condemned it. Modern historians point to Qin's defensible location, its control of rich farmland in Sichuan and the Wei valley, its efficient administration and mobilisation of the population, and its willingness to employ talented men from other states. Some, such as Victoria Tin-bor Hui, compare the Warring States with early modern Europe and ask why China was unified while Europe stayed divided.
+
+# Story
+
+title: Farewell at the Yi river
+narrator: Told by **Shu**, an imagined servant of the crown prince Dan of Yan, aged about 20, in 228–227 BCE. The events and people around her are real, as told by the historian Sima Qian; Shu is invented.
+
+## The crown prince's hatred
+
+My master, Crown Prince Dan of Yan, was a hostage in Qin when he was young, and the King of Qin, Ying Zheng, treated him with contempt. He escaped and came home, and ever since he has thought of nothing but revenge. Every year Qin swallows another kingdom. Han is gone. Zhao is falling. Yan, our kingdom in the north, will be next. Our army is small. We cannot fight Qin. So the prince decided to kill its king.
+
+## Jing Ke
+
+The prince found a man named Jing Ke, a wanderer from Wey who loved books and swordsmanship and wine. He spent his days in the markets of our capital, Ji, drinking with a dog butcher and with Gao Jianli, who plays the *zhu*, a stringed instrument you strike with a bamboo stick. When they were drunk, Gao Jianli played and Jing Ke sang, and then they wept together, as if nobody else were there.
+
+The prince gave Jing Ke the best house, the finest food, carriages, women, everything he wanted. I served him. He was quiet and polite and drank a lot. He always seemed to be waiting for something.
+
+## The head and the map
+
+To get close to the King of Qin, you need a gift he wants. Jing Ke said he needed two things. The first was a map of the richest district of Yan, Dukang, which we would offer to Qin, as if we were surrendering it. The second was the head of General Fan Yuqi, a Qin general who had fled to Yan after the king had his family killed. The king had offered a thousand pieces of gold and a city for his head.
+
+The prince would not ask Fan Yuqi to die. So Jing Ke went to him himself and explained. The general bared his arm and said, 'Day and night I grind my teeth over this. Now you have shown me the way.' And he cut his own throat. I saw them bring the box with the head. It was sealed with lime.
+
+The prince bought the sharpest dagger in the world, from a man of Zhao named Xu, and had its blade dipped in poison, and tested it on prisoners: the smallest scratch, and they died. They rolled it up inside the map.
+
+## The river
+
+In the winter, Jing Ke set out. The prince and all those who knew of the plan went with him to the Yi river, dressed in white, the colour of mourning. They made offerings to the road spirits. Then Gao Jianli struck his zhu, and Jing Ke sang, and all of us wept. Then he sang the song that people now sing all over the land:
+
+The wind is howling, the Yi river is cold.
+The hero, once gone, will never return.
+
+He got into his carriage and did not look back.
+
+## Xianyang
+
+What happened at Xianyang, we heard later from people who were there. The King of Qin was so pleased to receive Fan Yuqi's head and the map of Dukang that he received the envoys in full ceremony. Jing Ke's assistant, a boy of thirteen named Qin Wuyang, who had killed a man at twelve, turned pale and trembled at the steps of the throne. Jing Ke laughed and apologised for him: a country boy, overawed.
+
+Jing Ke unrolled the map before the king. When the end came, the dagger was there. He seized the king's sleeve with his left hand and stabbed with his right. The sleeve tore away. The king leapt up and tried to draw his sword, but it was too long, and caught in the scabbard. He ran around a pillar, with Jing Ke after him. The law of Qin forbids anyone to carry weapons in the hall, and the guards outside could not come in without the king's command. The court physician threw his medicine bag at Jing Ke. Someone shouted: 'Put the sword on your back!' The king did, drew it over his shoulder, and cut Jing Ke's left thigh. Jing Ke threw the dagger. It missed and struck the bronze pillar. The king struck him eight times.
+
+Jing Ke leaned against the pillar, laughing, and said that he had failed because he wanted to take the king alive, and force him to sign a treaty.
+
+## Afterwards
+
+The King of Qin attacked Yan in fury. Our king, to save himself, had Crown Prince Dan beheaded and sent his head to Qin. It did not help. Five years later, Yan was gone too. Gao Jianli changed his name and hid, but later he was found and brought before the king, now the First Emperor, who loved his music so much that he spared him, but had him blinded. Gao Jianli filled his zhu with lead, and when he was close enough, he swung it at the emperor's head. He missed too.
+
+# Really
+
+The historian Sima Qian's *Records of the Grand Historian* tells how Crown Prince Dan of Yan, once a hostage in Qin, recruited Jing Ke, who drank in the markets with the zhu player Gao Jianli; how General Fan Yuqi cut his own throat to provide his head; how a poisoned dagger was hidden in a map of Dukang; the farewell at the Yi river with the song of the cold river; and the attempt on the King of Qin in 227 BCE, with the king running around a pillar and drawing his sword over his back. Dan was later killed by his own father, and Gao Jianli, blinded, later attacked the emperor with a lead-filled zhu. Shu is invented.

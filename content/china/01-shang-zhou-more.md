@@ -31,3 +31,40 @@ Confucius, Kong Qiu, was born in 551 BCE in Lu to a minor noble family. He faile
 # Debate
 
 Did the Xia dynasty exist? Many Chinese archaeologists, and the state-sponsored Xia-Shang-Zhou Chronology Project of 1996–2000, identify Erlitou with the Xia capital. Many Western scholars are more cautious, pointing out that no contemporary writing names the Xia, and that later texts may have created it to fit the pattern of dynasties succeeding one another under the Mandate of Heaven.
+
+# Story
+
+title: The cracks in the shell
+narrator: Told by **Que**, an imagined apprentice diviner at the court of King Wu Ding of Shang, at Great City Shang near today's Anyang, aged about 16, around 1200 BCE. The events are drawn from real oracle bone inscriptions; Que is invented.
+
+## The bones
+
+My master is a diviner, named Que like me, which is why he took me. Every day the king has questions for the ancestors, and we ask them. We use the shoulder blades of oxen and the under-shells of turtles, which come from the south as tribute, hundreds at a time. I scrape them clean and smooth, and cut little hollows in the back in rows, half-moons and ovals. That is my work, mostly. My hands are always sore.
+
+When the king has a question, the diviner speaks it aloud, twice, in two ways. 'The harvest will be good.' 'The harvest will perhaps not be good.' Then he takes a hot bronze rod from the fire and presses it into a hollow. The bone cracks with a sharp sound, *bu*, and a crack spreads across the front, in the shape of the character *bu*, a line with a branch. Then the king reads the cracks, and says whether it is lucky or unlucky. And the scribe carves the question, and sometimes the answer, and sometimes what actually happened, into the bone beside the crack.
+
+## Questions
+
+The king asks about everything. Will it rain? Will the millet be harvested? Should we go hunting tomorrow? Will there be disaster in the next ten days? Should the king attack the Qiang people? Should we sacrifice thirty Qiang prisoners to Grandfather Ding? Should we sacrifice ten cattle or twenty? Is it Father Yi who is causing the king's toothache? Is the king's dream of a white ox a bad omen? Will the wind be strong? Will the enemy come from the west?
+
+The ancestors are hungry and powerful and easily offended. If they are not fed with sacrifices of wine, cattle, pigs, dogs and people, they send sickness, drought and defeat. The high god Di sends rain and wind and thunder, but Di cannot be fed directly. Only the ancestors can talk to Di.
+
+## The lady Hao
+
+The king has many wives, but the one people talk about is Lady Hao. She commands armies. Last year the king asked the bones whether he should order Lady Hao to raise three thousand soldiers and attack the Qiang, and the cracks said yes, and she did it, and she came back with prisoners. She leads the sacrifices herself. She has her own lands and her own revenues. The soldiers are more afraid of her than of the king.
+
+This spring she was pregnant. The king was anxious. My master heated the shell and asked: 'Lady Hao's childbirth will be good.' The king studied the cracks for a long time. Then he said: 'If she gives birth on a *ding* day, it will be good. If on a *geng* day, it will be very lucky.'
+
+Thirty-one days later, on a *jiayin* day, she gave birth. The scribe carved the result: 'It was not good. It was a girl.'
+
+## Lady Hao's grave
+
+Lady Hao died young, not long after. The king mourned her terribly. He asked the bones many times whether her spirit was safe, whether she had been received by the ancestors, whether she was angry with him. He buried her inside the palace grounds, not in the royal cemetery, so she would be close to him, in a deep pit with a temple built on top of it.
+
+I helped prepare the grave goods. There were hundreds of bronze vessels, many with her name cast in them, axes, mirrors, more than seven hundred pieces of jade, ivory cups inlaid with turquoise, thousands of cowrie shells, which are our money. Sixteen people were buried with her, and six dogs. I knew one of the girls. She was a maid in the palace kitchen. She did not cry. She had been given a drink first.
+
+I will be a diviner myself one day, if the ancestors allow. I will put the hot rod to the hollows and listen to the crack. I hope the king never asks me a question about someone he loves.
+
+# Really
+
+Oracle bones from Anyang, the last Shang capital, record divinations by named diviners for King Wu Ding and others, about rain, harvests, hunts, sacrifices, illness, dreams and war, with hollows drilled in the back and cracks produced by heat. Several inscriptions concern Fu Hao, a consort of Wu Ding, including one ordering her to raise 3,000 troops against the Qiang, and a divination about her childbirth recording that 'it was not good; it was a girl'. Her tomb, found intact in 1976 inside the palace area, contained 468 bronzes, about 755 jades, ivory cups inlaid with turquoise, some 6,900 cowries, sixteen human sacrificial victims and six dogs. Que the apprentice is invented; Que was the name of a real diviner.

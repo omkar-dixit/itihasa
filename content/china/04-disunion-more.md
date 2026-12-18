@@ -33,3 +33,40 @@ In 581 Yang Jian, a general of mixed Chinese and Xianbei descent, seized power i
 # Debate
 
 How Chinese were the northern dynasties? Traditional historians saw the period as a time when barbarians were gradually civilised by Chinese culture. Historians now stress that the exchange went both ways: the Xianbei and other peoples brought new forms of government, cavalry warfare, music, clothing and the custom of sitting on chairs, and the Sui and Tang dynasties that reunified China were themselves of mixed Chinese and Xianbei origin.
+
+# Story
+
+title: Cups on the stream
+narrator: Told by **A-Sheng**, an imagined servant boy of about 12 in the household of Wang Xizhi, at the Orchid Pavilion near Kuaiji, today's Shaoxing, on the third day of the third month, 353 CE. The events and people around him are real; A-Sheng is invented.
+
+## The spring festival
+
+On the third day of the third month, people go down to the water to wash away bad luck and pray for a good year. My master, Wang Xizhi, the governor of Kuaiji, invited forty-one friends to celebrate it at the Orchid Pavilion, in the hills outside the city. They were all gentlemen of the great families, many of them from the north, whose grandfathers had fled south when the barbarians took Luoyang. There were poets and officials and Daoist thinkers, and my master's sons, and the great statesman Xie An, who was then living in retirement in the hills.
+
+The place is beautiful: high mountains, thick forests and tall bamboo, and a clear, rushing stream that winds between the rocks. It was a fine day, the sky bright, the breeze gentle.
+
+## The game
+
+The gentlemen sat on the banks of the stream, here and there. My job, with the other boys, was to float the wine cups. We filled lacquered cups with wine, with little wings on the sides so they float, and set them on the water upstream. The cups drifted down, turning and bumping against the rocks. Whenever a cup stopped in front of a gentleman, he had to compose a poem on the spot. If he could not, he had to drink the cup as a forfeit.
+
+Some of them were very good at it. Some drank a great deal. My master's youngest son, Wang Xianzhi, who was only nine, could not think of a poem and had to drink, and he went red and fell asleep against a tree. In the end, twenty-six gentlemen composed thirty-seven poems. Sixteen could not, and drank three cups each.
+
+## The preface
+
+When it was getting dark, the poems were collected, and someone asked my master to write a preface for them. He was famous as the greatest calligrapher in the empire. People paid fortunes for a few lines of his writing. There is a story that he once wrote out a Daoist scripture for a priest in exchange for a flock of white geese, because he loved to watch the way geese turned their necks.
+
+He was a little drunk. He took a brush made of mouse whiskers, and paper made of silkworm cocoons, and wrote, quickly, without stopping. Three hundred and twenty-four characters. He wrote about the beauty of the day, the pleasure of friends, and how happiness passes so quickly; how what we enjoy today will soon become the past; how life and death are both great matters, and how sad that is. He wrote that later generations would look at us the way we look at those before us, and that, though times change, the feelings that move people will be the same.
+
+He crossed out some words and wrote over others. The character *zhi*, which appears twenty times, he wrote twenty different ways.
+
+## The next day
+
+The next day, sober, he tried to copy it out neatly, several times. He could not do it as well. He said that the drunk version was better, and he kept it, and never let it out of his family.
+
+My master gave up his post a few years later and went to live in the hills, gathering herbs and seeking immortality, and travelling to see the mountains. When I was old, I heard that the preface had passed down through his family for seven generations, to a monk named Zhiyong, and then to his disciple Biancai, who hid it in a hole in a beam in his room, until the Tang emperor Taizong, who loved my master's writing above everything, sent an official disguised as a scholar to win the monk's trust and steal it.
+
+They say the emperor was buried with it. Nobody has seen it since. There are only copies. But I was there. I filled the cups.
+
+# Really
+
+On the third day of the third month of 353, Wang Xizhi hosted a gathering of 41 friends, including Xie An and his son Wang Xianzhi, at the Orchid Pavilion near Kuaiji, where wine cups were floated down a winding stream and those who failed to compose a poem drank forfeits; 26 men wrote 37 poems. Wang Xizhi wrote the *Preface to the Orchid Pavilion Poems*, of 324 characters, in which the character *zhi* appears 20 times in different forms, and is said to have been unable to surpass it when sober. Tradition holds that the Tang emperor Taizong obtained it by trickery from the monk Biancai and was buried with it; only copies survive. A-Sheng is invented.
