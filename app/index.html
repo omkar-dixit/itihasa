@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Itihasa — an atlas of history</title>
+<meta name="claude:search" content="Itihasa is an interactive atlas of history: a world map with a time slider whose borders change through the centuries. Tap into India to choose an era, see the kingdoms of that time, tap regions and pins for stories, and read each era as a quick summary, a deep read or a chaptered story told by someone who lived it. Deep lapis seas, sandstone lands and gold lines, like an illuminated map.">
+<meta name="theme-color" content="#142a5c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Itihasa">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<style>
+@font-face{font-family:Literata;src:url(fonts/literata-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Literata;src:url(fonts/literata-latin-400-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:Literata;src:url(fonts/literata-latin-600-normal.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:Cormorant;src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:Cormorant;src:url(fonts/cormorant-garamond-latin-600-italic.woff2) format('woff2');font-weight:600;font-style:italic;font-display:swap}
+@font-face{font-family:Cormorant;src:url(fonts/cormorant-garamond-latin-500-italic.woff2) format('woff2');font-weight:500;font-style:italic;font-display:swap}
+:root{color-scheme:light dark;
+--sea:light-dark(#163066,#0b1531);--sea2:light-dark(#0f2350,#070f24);--land:light-dark(#eadfc4,#c9bd9e);--coast:light-dark(#8a7a55,#5e5338);
+--paper:light-dark(#fbf8f1,#10182f);--paper2:light-dark(#f2ecdf,#18223f);--ink:light-dark(#1d1b16,#ece4d2);--muted:light-dark(#6a6252,#a89f8c);
+--accent:light-dark(#1d3a8a,#a9bdf5);--verm:light-dark(#b23f2a,#e88a6e);--gold:light-dark(#b38a22,#d9b65c);--line:light-dark(#ddd3bf,#2b3658);
+--serif:Literata,Georgia,'Times New Roman',serif;--display:Cormorant,'Cormorant Garamond',Georgia,serif;
+--st:env(safe-area-inset-top,0px);--sb:env(safe-area-inset-bottom,0px);--sl:env(safe-area-inset-left,0px);--sr:env(safe-area-inset-right,0px)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--sea);color:var(--ink);font:16px/1.6 var(--serif);overflow:hidden;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;cursor:pointer;-webkit-user-select:none;user-select:none}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#map{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;background:radial-gradient(120% 90% at 50% 40%,var(--sea),var(--sea2))}
+#map .sphere{fill:none}
+#map .grat{fill:none;stroke:#d9b65c;stroke-opacity:.16;stroke-width:.6px;vector-effect:non-scaling-stroke}
+#map .land{fill:var(--land);stroke:var(--coast);stroke-width:.6px;vector-effect:non-scaling-stroke}
+#map .pol{stroke:#5b4a2a;stroke-opacity:.55;stroke-width:.7px;vector-effect:non-scaling-stroke;transition:fill .5s,opacity .5s;cursor:pointer}
+#map .pol.dim{opacity:.55}
+#map .pol.hl{stroke:#7a5a10;stroke-opacity:1;stroke-width:1.6px}
+#map .pol.sel{stroke:#b23f2a;stroke-width:2.4px;stroke-opacity:1}
+#map .state{fill:none;stroke:#4a3d22;stroke-opacity:.75;stroke-width:1px;vector-effect:non-scaling-stroke;stroke-dasharray:4 3;pointer-events:none}
+#map .lbl{font-family:var(--display);font-style:italic;font-weight:600;fill:#2b2414;paint-order:stroke;stroke:#f6efdc;stroke-opacity:.8;stroke-linejoin:round;pointer-events:none;text-anchor:middle}
+#map .lbl.big{font-weight:600}
+#map .arc{fill:none;stroke:#e8c66a;stroke-width:1.6px;stroke-dasharray:5 4;vector-effect:non-scaling-stroke;opacity:.9;pointer-events:none}
+#map .arclbl{font-family:var(--display);font-style:italic;fill:#f3dd9b;pointer-events:none;text-anchor:middle}
+#map .pin circle.dot{fill:#b23f2a;stroke:#fff6e0}
+#map .pin.battle circle.dot{fill:#8f1d12}
+#map .pin.city circle.dot{fill:#1d3a8a}
+#map .pin.culture circle.dot{fill:#2f7a55}
+#map .pin.politics circle.dot{fill:#6b3f8a}
+#map .pin circle.hit{fill:transparent}
+#map .pin text{font-family:var(--serif);font-weight:600;fill:#1b170d;paint-order:stroke;stroke:#fbf3dc;stroke-linejoin:round;pointer-events:none}
+#map .pin.on circle.dot{stroke:#e8c66a}
+#map .mark circle.ring{fill:none;stroke:#e8c66a;animation:pulse 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
+#map .mark circle.core{fill:#e8c66a;stroke:#5b4207}
+#map .mark text{font-family:var(--display);font-weight:600;fill:#fff3cf;paint-order:stroke;stroke:#0b1531;stroke-linejoin:round;text-anchor:middle;pointer-events:none}
+#map .mark.minor circle.core{fill:#f3e3b3}
+@keyframes pulse{0%{transform:scale(.6);opacity:1}100%{transform:scale(2.4);opacity:0}}
+</style>
+<svg id="map" role="img" aria-label="Map of the world showing historical borders"></svg>
+
+<style>
+.top{position:fixed;top:calc(var(--st) + 10px);left:calc(var(--sl) + 12px);right:calc(var(--sr) + 12px);display:flex;align-items:center;gap:10px;pointer-events:none;z-index:5}
+.top>*{pointer-events:auto}
+.brand{font:600 26px/1 var(--display);color:#f6e7bd;margin-right:auto;border:1px solid #e8c66a66;border-radius:16px;background:#0b1531cc;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:6px 14px 7px;min-height:44px;text-align:left}
+.brand small{display:block;font:italic 500 14px/1.1 var(--display);color:#d9c48c}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #e8c66a66;background:#0b1531cc;color:#f6e7bd;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font:600 15px var(--serif)}
+.pill svg{width:18px;height:18px}
+.pill[hidden]{display:none}
+</style>
+<header class="top">
+  <button class="brand" id="home" aria-label="Back to world map">Itihasa<small id="crumb">The world through time</small></button>
+  <button class="pill" id="backWorld" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>World</button>
+  <button class="pill" id="openLib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M8 7h7"/></svg>Library</button>
+</header>
+
+<style>
+.time{position:fixed;left:0;right:0;bottom:0;padding:28px calc(var(--sr) + 14px) calc(var(--sb) + 12px) calc(var(--sl) + 14px);background:linear-gradient(to top,#070f24f2 55%,#070f2400);color:#f6e7bd;z-index:4}
+.yearrow{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.year{font:600 44px/1 var(--display)}
+.yearnote{font:italic 500 17px var(--display);color:#d9c48c}
+.range{width:100%;margin:10px 0 2px;-webkit-appearance:none;appearance:none;background:transparent;height:44px}
+.range::-webkit-slider-runnable-track{height:3px;background:linear-gradient(90deg,#e8c66a55,#e8c66a);border-radius:2px}
+.range::-moz-range-track{height:3px;background:#e8c66a99}
+.range::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-13.5px;border-radius:50%;background:#e8c66a;border:3px solid #0b1531;box-shadow:0 0 0 2px #e8c66a}
+.range::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:#e8c66a;border:3px solid #0b1531}
+.ticks{position:relative;height:18px;font:13px var(--serif);color:#cbbd94}
+.ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.ticks span:first-child{transform:none}.ticks span:last-child{transform:translateX(-100%)}
+.ribbon{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 2px 6px;scrollbar-width:none}
+.ribbon::-webkit-scrollbar{display:none}
+.chip{flex:none;scroll-snap-align:center;text-align:left;min-height:56px;max-width:220px;padding:8px 14px;border-radius:14px;border:1px solid #e8c66a40;background:#0f1d42d9;color:#f6e7bd}
+.chip b{display:block;font:600 18px/1.15 var(--display)}
+.chip span{font-size:13px;color:#cbbd94}
+.chip.on{background:#f6e7bd;color:#1b1608;border-color:#e8c66a;box-shadow:0 0 0 2px #e8c66a}
+.chip.on span{color:#5a4c2c}
+.chip.start{background:none;border-style:dashed}
+.agehead{flex:none;align-self:center;font:italic 500 15px var(--display);color:#d9c48c;padding:0 4px 0 8px;writing-mode:horizontal-tb}
+.hint{font:italic 500 15px var(--display);color:#d9c48c;margin:0 0 4px}
+</style>
+<div class="time" id="time">
+  <div id="worldTime">
+    <div class="yearrow"><span class="year" id="yearLbl">1783</span><span class="yearnote" id="yearNote">Borders as they stood</span></div>
+    <input class="range" id="yr" type="range" min="0" max="39" step="1" value="28" aria-label="Year">
+    <div class="ticks" id="ticks"></div>
+  </div>
+  <div id="countryTime" hidden>
+    <p class="hint" id="eraHint">Choose an era, then tap a region or a pin</p>
+    <div class="ribbon" id="ribbon"></div>
+  </div>
+</div>
+
+<style>
+.sheet{position:fixed;left:calc(var(--sl) + 10px);right:calc(var(--sr) + 10px);bottom:var(--sheetBottom,150px);max-width:560px;margin:0 auto;max-height:min(52vh,460px);overflow:auto;background:var(--paper);color:var(--ink);border-radius:18px;box-shadow:0 18px 50px #0009;padding:18px 18px 16px;z-index:6;transform:translateY(16px);opacity:0;pointer-events:none;transition:transform .25s,opacity .25s;overscroll-behavior:contain}
+.sheet.open{transform:none;opacity:1;pointer-events:auto}
+.sheet.compact{padding:14px 16px 12px}
+.sheet.compact h2{font-size:24px}
+.sheet.compact .meta{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:0;font-size:15px}
+.sheet.compact .btns{margin-top:10px;flex-wrap:nowrap}
+.sheet.compact .btn{flex:1;padding:6px 10px}
+.sheet h2{font:600 28px/1.05 var(--display);margin:0 40px 4px 0;color:var(--accent)}
+.sheet .meta{font-size:14px;color:var(--muted);margin:0 0 8px}
+.sheet p{margin:0 0 10px}
+.x{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:50%;border:0;background:transparent;color:var(--muted);font-size:26px;line-height:1}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.btn{min-height:44px;padding:8px 16px;border-radius:12px;border:1px solid var(--line);background:var(--paper2);color:var(--ink);font:600 15px var(--serif);text-align:left}
+.btn small{display:block;font-weight:400;font-size:13px;color:var(--muted)}
+.btn.main{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+.btn.main small{color:var(--paper);opacity:.8}
+.btn[disabled]{opacity:.45;cursor:default}
+.kind{display:inline-block;font-size:13px;padding:1px 9px;border-radius:999px;background:var(--paper2);color:var(--verm);border:1px solid var(--line);margin-right:6px}
+.list{list-style:none;padding:0;margin:8px 0 0}
+.list li{border-top:1px solid var(--line)}
+.list button{width:100%;text-align:left;background:none;border:0;padding:10px 0;min-height:44px}
+.list b{font:600 19px/1.2 var(--display);color:var(--accent)}
+.list span{display:block;font-size:14px;color:var(--muted)}
+</style>
+<section class="sheet" id="sheet" aria-live="polite"><button class="x" id="sheetX" aria-label="Close">×</button><div id="sheetBody"></div></section>
+
+<style>
+.reader{position:fixed;inset:0;background:var(--paper);color:var(--ink);z-index:10;overflow-y:auto;overscroll-behavior:contain;transform:translateY(100%);transition:transform .3s;-webkit-overflow-scrolling:touch}
+.reader.open{transform:none}
+@media (min-width:900px){.reader{left:auto;width:min(640px,58vw);box-shadow:-20px 0 60px #0007;transform:translateX(100%)}}
+.rbar{position:sticky;top:0;z-index:2;background:var(--paper);border-bottom:1px solid var(--line);padding:calc(var(--st) + 6px) calc(var(--sr) + 10px) 6px calc(var(--sl) + 10px);display:flex;align-items:center;gap:6px}
+.rbar .back{width:44px;height:44px;border:0;background:none;font-size:26px;color:var(--accent);border-radius:50%}
+.rbar .rt{flex:1;font:600 19px/1.15 var(--display);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rbar .aa{min-width:44px;height:44px;border:1px solid var(--line);background:var(--paper2);border-radius:10px;font:600 15px var(--serif)}
+.tabs{display:flex;gap:6px;padding:10px calc(var(--sr) + 16px) 0 calc(var(--sl) + 16px);max-width:680px;margin:0 auto}
+.tab{flex:1;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--paper2);font:600 16px var(--serif);padding:4px 6px}
+.tab small{display:block;font-weight:400;font-size:12px;color:var(--muted)}
+.tab.on{background:var(--accent);color:var(--paper);border-color:var(--accent)}
+.tab.on small{color:var(--paper);opacity:.8}
+.tab[disabled]{opacity:.4}
+.rbody{max-width:680px;margin:0 auto;padding:6px calc(var(--sr) + 20px) calc(var(--sb) + 60px) calc(var(--sl) + 20px);font-size:var(--fs,18px);line-height:1.68}
+.rbody h1{font:600 clamp(34px,8vw,48px)/1.04 var(--display);margin:16px 0 6px;color:var(--accent)}
+.rbody .dates{font:italic 500 20px var(--display);color:var(--verm);margin:0 0 12px}
+.rbody .tagline{font-size:1.06em;color:var(--muted);font-style:italic;margin:0 0 14px}
+.rbody h2{font:600 1.55em/1.12 var(--display);margin:1.6em 0 .4em;color:var(--accent)}
+.rbody h3{font:600 1.15em/1.25 var(--serif);margin:1.3em 0 .3em}
+.rbody p{margin:0 0 1em}
+.rbody blockquote{margin:1.2em 0;padding:.2em 0 .2em 1em;border-left:3px solid var(--gold);font-style:italic;color:var(--muted)}
+.rbody ul{padding-left:1.2em;margin:0 0 1em}
+.rbody li{margin:.25em 0}
+.rbody hr{border:0;text-align:center;margin:1.6em 0}
+.rbody hr::after{content:'❖';color:var(--gold);font-size:18px}
+.mini{margin:6px -6px 10px;border-radius:14px;overflow:hidden;background:var(--sea);position:relative}
+.mini svg{display:block;width:100%;height:auto}
+.mini figcaption{position:absolute;left:12px;bottom:8px;font:italic 500 14px var(--display);color:#f6e7bd;text-shadow:0 1px 4px #000}
+.note{background:var(--paper2);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:1.2em 0;font-size:.92em}
+.note b.h{display:block;font:600 1.2em var(--display);color:var(--verm);margin-bottom:4px}
+.imagined{border-left:4px solid var(--verm)}
+.toc{list-style:none;padding:0;margin:0 0 1.2em;counter-reset:c}
+.toc li{border-top:1px solid var(--line)}
+.toc a{display:flex;gap:10px;padding:10px 0;color:var(--ink);text-decoration:none;min-height:44px;align-items:center}
+.toc a::before{counter-increment:c;content:counter(c);font:600 22px var(--display);color:var(--gold);width:26px}
+.chap{font:600 1.7em/1.1 var(--display);color:var(--accent);margin:2em 0 .2em;scroll-margin-top:80px}
+.chapno{font:italic 500 18px var(--display);color:var(--verm);display:block;margin-top:2.2em}
+.links{display:grid;gap:10px;margin:.6em 0 1.4em}
+.link{display:block;text-align:left;width:100%;border:1px solid var(--line);background:var(--paper2);border-radius:14px;padding:12px 14px;min-height:44px}
+.link b{font:600 20px/1.15 var(--display);color:var(--accent)}
+.link span{display:block;font-size:15px;color:var(--muted);line-height:1.45;margin-top:2px}
+.pager{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:2em}
+.pager .btn{width:100%}
+.pager .nx{text-align:right;grid-column:2}
+.soon{color:var(--muted);font-style:italic}
+</style>
+<article class="reader" id="reader" aria-label="Reader">
+  <div class="rbar"><button class="back" id="rBack" aria-label="Back to map">‹</button><div class="rt" id="rTitle"></div><button class="aa" id="fsDown" aria-label="Smaller text">A−</button><button class="aa" id="fsUp" aria-label="Larger text">A+</button></div>
+  <div class="tabs" id="tabs"></div>
+  <div class="rbody" id="rbody"></div>
+</article>
+
+<style>
+.lib{position:fixed;inset:0;background:var(--paper);color:var(--ink);z-index:9;overflow-y:auto;transform:translateY(100%);transition:transform .3s;overscroll-behavior:contain}
+.lib.open{transform:none}
+.libin{max-width:760px;margin:0 auto;padding:calc(var(--st) + 10px) calc(var(--sr) + 20px) calc(var(--sb) + 40px) calc(var(--sl) + 20px)}
+.libin h1{font:600 clamp(36px,9vw,52px)/1.02 var(--display);color:var(--accent);margin:8px 0 4px}
+.libin .sub{color:var(--muted);margin:0 0 14px}
+.libin h2{font:600 28px/1.1 var(--display);margin:28px 0 6px;color:var(--verm)}
+.libin h3{font:italic 500 20px var(--display);color:var(--muted);margin:18px 0 4px}
+.depth{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 6px;align-items:center}
+.depth .tab{flex:none;min-height:44px;padding:4px 14px}
+.era{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;width:100%;text-align:left;border:0;border-top:1px solid var(--line);background:none;padding:12px 0;min-height:44px}
+.era .yr{font:italic 500 16px var(--display);color:var(--verm);width:92px;padding-top:4px}
+.era b{font:600 21px/1.15 var(--display);color:var(--ink)}
+.era span{grid-column:2;font-size:14px;color:var(--muted)}
+.has{display:inline-block;font-size:12px;border-radius:999px;padding:0 8px;margin-left:4px;border:1px solid var(--line);color:var(--accent)}
+.has.s{color:var(--verm)}
+.libx{position:sticky;top:calc(var(--st) + 6px);float:right;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--paper2);font-size:24px;z-index:2}
+.libnote{font-size:14px;color:var(--muted);margin-top:30px;border-top:1px solid var(--line);padding-top:12px}
+</style>
+<section class="lib" id="lib" aria-label="Library">
+  <div class="libin" id="libin"></div>
+</section>
+
+<style>
+.load{position:fixed;inset:0;display:grid;place-items:center;z-index:20;background:var(--sea2);color:#f6e7bd;font:italic 500 22px var(--display);transition:opacity .4s}
+.load.done{opacity:0;pointer-events:none}
+</style>
+<div class="load" id="load">Unrolling the map…</div>
+
+<script src="lib/d3.min.js"></script>
+<script src="lib/topojson-client.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

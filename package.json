@@ -1,0 +1,21 @@
+{
+  "name": "itihasa",
+  "version": "1.0.0",
+  "description": "Itihasa \u2014 an atlas of history",
+  "scripts": {
+    "build": "node build.mjs && node pwa.mjs"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  },
+  "private": true,
+  "devDependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "@fontsource/literata": "^5.3.1",
+    "d3": "^7.9.0",
+    "mapshaper": "^0.6.121",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  }
+}

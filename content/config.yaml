@@ -1,0 +1,83 @@
+snapshots: [bc3000, bc2000, bc1000, bc500, bc323, bc200, bc1, '100', '200', '300', '400', '500', '600', '700', '800', '900', '1000', '1100', '1200', '1279', '1300', '1400', '1500', '1530', '1600', '1650', '1700', '1715', '1783', '1800', '1815', '1880', '1900', '1914', '1920', '1938', '1945', '1960', '1994', '2010']
+
+renames:
+  all:
+    Satavahanihara: Satavahanas
+    Klachuris: Kalachuris
+    Paramas: Paramaras
+    Shaskanka: Gauda (Shashanka)
+    Saylan: Ceylon
+    Rajastan: Rajputana
+    Arakan (Indian princely state): Arakan
+    Mahratta states: Maratha chiefs (Sindhia, Holkar)
+    Mysore (Indian princely state): Mysore
+    Sikkim (Indian princely state): Sikkim
+    Bukara Khanate: Bukhara Khanate
+    Indus valley civilization: Indus Valley Civilisation
+    Gandhāra: Gandhara
+    British East India Company: East India Company
+  '300': { Satavahanihara: Vakatakas }
+  '400': { Satavahanihara: Vakatakas }
+  '1783':
+    India: Northern Circars (Company)
+    Madras: Madras (Company)
+    Bengal: Bengal (Company)
+    Golconda: Hyderabad (Nizam)
+    Lahore: Sikh misls
+    Multan: Multan (Afghan)
+  '1800':
+    Nizam's Dominions: Hyderabad (Nizam)
+  '1945':
+    Bangladesh: East Pakistan
+    Sri Lanka: Ceylon
+    Tibet: Tibet
+  '1960':
+    Sri Lanka: Ceylon
+
+hide:
+  '1900': [India]
+
+countries:
+  - id: india
+    name: India
+    short: South Asia
+    kind: main
+    at: [79, 22.5]
+    bbox: [66, 6, 98, 37.5]
+    start: mughals-rise
+    blurb: Five thousand years of cities, empires, faiths and politics on the subcontinent.
+  - id: central-asia
+    name: Central Asia
+    short: Samarkand, Ferghana and the steppe
+    kind: linked
+    at: [66.97, 39.65]
+    bbox: [55, 35, 80, 46]
+    blurb: The homeland of Babur and the Timurids, and the steppe road along which many invaders and ideas reached India.
+  - id: persia
+    name: Persia
+    short: Iran
+    kind: linked
+    at: [51.67, 32.65]
+    bbox: [44, 25, 63, 40]
+    blurb: India's great western neighbour, which gave the Mughal court its language, painting and poetry.
+  - id: afghanistan
+    name: Afghanistan
+    short: Kabul and Kandahar
+    kind: linked
+    at: [65.71, 31.61]
+    bbox: [60, 29, 66, 38.5]
+    blurb: The gateway of the mountain passes, from Mahmud of Ghazni to Ahmad Shah Abdali and the Anglo-Afghan wars.
+  - id: britain
+    name: Britain
+    short: London and the East India Company
+    kind: linked
+    at: [-0.13, 51.5]
+    bbox: [-8, 49.8, 2, 59]
+    blurb: The island kingdom whose trading company became the ruler of India.
+  - id: portugal
+    name: Portugal
+    short: Lisbon and the sea route to India
+    kind: linked
+    at: [-9.14, 38.72]
+    bbox: [-9.6, 36.9, -6.1, 42.2]
+    blurb: The first Europeans to sail to India, and the last to leave.
