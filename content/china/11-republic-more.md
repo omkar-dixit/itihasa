@@ -33,3 +33,44 @@ After Japan's surrender in 1945, American efforts to mediate failed, and civil w
 # Debate
 
 Why did the Communists win? Historians have stressed the Nationalists' weaknesses: corruption, inflation, harsh conscription and failure to reform the countryside. Others stress the Communists' strengths: organisation, discipline, land reform and their reputation as the true resisters of Japan. Many argue that the Japanese invasion was decisive, destroying the Nationalists' best troops and urban bases while allowing the Communists to expand behind Japanese lines.
+
+# Story
+
+title: The fourth of May
+narrator: Told by **Zhou Wenying**, an imagined student at the Beijing Women's Higher Normal School, aged 19, in May and June 1919. The events and people around her are real; Wenying is invented.
+
+## The news from Paris
+
+We had all believed in President Wilson. He said that every nation had the right to decide its own fate. China had sent nearly 140,000 labourers to France to dig trenches for the Allies during the war. Surely, at the peace conference in Paris, the German concessions in Shandong, the province of Confucius, would be returned to China.
+
+Then, at the end of April 1919, the news came by telegraph. The great powers had given Germany's rights in Shandong to Japan. And worse: our own government, in 1918, had secretly agreed to it, in return for Japanese loans.
+
+## Tiananmen
+
+On the afternoon of Sunday 4 May, more than three thousand students from thirteen universities and colleges in Beijing gathered in front of the Gate of Heavenly Peace. I went with five girls from my school, though the head teacher had forbidden it. We carried white banners: 'Return our Qingdao!' 'Refuse to sign the peace treaty!' 'Down with the traitors!' A student from Peking University wrote a manifesto saying that China's territory may be conquered but cannot be given away, and that the Chinese people may be killed but will not bow their heads.
+
+We marched to the Legation Quarter, to present a petition to the foreign ambassadors, but the police would not let us in. So we turned and marched to the house of Cao Rulin, the minister who had signed the loans with Japan.
+
+## Zhaojialou
+
+The house was guarded, but some of the boys climbed over the wall and opened the gate. Cao Rulin had escaped. But Zhang Zongxiang, our ambassador to Japan, was inside, and the students beat him badly. Then someone set fire to the house. I saw the smoke rising over the rooftops. I was frightened. I had not thought it would be like this.
+
+The police arrested thirty-two students. That night, I could not sleep.
+
+## The strike
+
+But the movement did not stop. The students went on strike. We formed lecture teams and went into the streets, standing on boxes at street corners, explaining to the rickshaw pullers and shopkeepers and old women why they should care about Shandong. People listened. Merchants stopped selling Japanese goods. In June, when the police arrested more than a thousand students and held them in the Law School building, the merchants of Shanghai closed their shops and the workers went on strike, in the factories, the docks, the railways. Tens of thousands of workers. It was the first time I had seen the workers move.
+
+The government gave in. It released the students and dismissed the three 'traitors'. On 28 June, in Paris, the Chinese delegation refused to sign the peace treaty.
+
+## New culture
+
+My grandmother had bound feet. My mother married a man she had never met. I want to choose my own life. At school we read *New Youth*, the magazine of Chen Duxiu, the dean of Peking University. It says that Confucian ethics have kept China weak and slavish, that the old family is a prison, and that China needs 'Mr Science and Mr Democracy'. In it we read Lu Xun's story, 'A Madman's Diary', in which a madman reads the old classics and finds the words 'eat people' written between every line. It is written in the language we speak, not the classical language. Now we all write that way.
+
+Some of the boys at Peking University have started to study a new idea from Russia, where the workers have taken power. The librarian, Li Dazhao, holds meetings about it. His young assistant, a tall country boy from Hunan named Mao Zedong, has gone home to start a magazine there.
+
+I don't know where all this will lead. But on the fourth of May, I learned that we can move the country if we stand together. My head teacher has forgiven me. She says she wishes she had been there.
+
+# Really
+
+On 4 May 1919 about 3,000 students from Beijing colleges protested at Tiananmen against the Paris peace conference's decision to give Germany's rights in Shandong to Japan, and against officials seen as pro-Japanese; they burned the house of Cao Rulin at Zhaojialou and beat Zhang Zongxiang. In June, mass arrests of students were followed by strikes of merchants and workers in Shanghai and elsewhere; the government dismissed the three officials, and China's delegation refused to sign the Treaty of Versailles on 28 June. China had sent about 140,000 labourers to France. Chen Duxiu's *New Youth*, Lu Xun's 'A Madman's Diary' and Li Dazhao's Marxist study groups, with Mao Zedong as a library assistant in 1918–19, were central to the New Culture Movement. Wenying is invented.

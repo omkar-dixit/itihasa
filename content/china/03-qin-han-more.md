@@ -33,3 +33,44 @@ In 9 CE a regent, Wang Mang, seized the throne and tried to restore an idealised
 # Debate
 
 Was the First Emperor a monster or a unifier? Confucian historians for two thousand years portrayed him as a cruel tyrant who burned books and buried scholars. Mao Zedong admired him as a revolutionary unifier, and in the 1970s he was rehabilitated in official histories. Many historians now see him as both: the founder of a unified Chinese state whose institutions lasted two millennia, and a ruler whose demands on his people were so crushing that his dynasty collapsed within four years of his death.
+
+# Story
+
+title: The clay soldier
+narrator: Told by **Gong**, an imagined potter from a workshop near Xianyang, aged about 30, working on the First Emperor's tomb near Mount Li around 212–209 BCE. The events and people around him are real; Gong is invented.
+
+## Called to Mount Li
+
+The order came from the county office: every workshop must send its best men to the emperor's tomb at Mount Li. The tomb had been under construction since the emperor was thirteen and became King of Qin. Now he was emperor of all under heaven, and the work had become enormous. Seven hundred thousand men, people said, convicts and conscripts and craftsmen, were digging and building. I did not believe the number until I saw the camps, stretching along the river as far as I could see.
+
+## The army
+
+East of the mound, in great pits roofed with timber, we were making an army. Not a small army of figurines, like the ones in the tombs of the old kings, but life-size soldiers, thousands of them, with horses and chariots, lined up in battle formation, facing east, towards the lands the emperor had conquered.
+
+We made them in pieces, like a house. The legs were solid, to hold the weight. The bodies were coiled from strips of clay, hollow inside. The arms and hands were moulded separately and attached. The heads were made in moulds, a few basic shapes, but then we added the ears, the hair, the moustaches and the beards by hand, and carved the faces, so that every one was different. Some were fat, some thin, some young, some old, some smiling, some grim. I gave one of mine the face of my brother, who died fighting against Chu.
+
+Each figure was fired in a kiln, then painted in bright colours: red, green, purple, blue, with pink faces and black hair. Their weapons were real: bronze crossbows, spears, halberds, swords, thousands of arrowheads.
+
+## The names
+
+Every workshop had to stamp its name on its figures, and every foreman his own name. If a figure cracked or was badly made, they would know who was responsible. That is the Qin way. Everything is written down, every weight and every measure, everywhere the same, from the length of the cart axles to the shape of the characters, so that nobody can cheat. If you fail, you are punished. If your neighbour fails and you did not report him, you are punished too.
+
+My name is on the back of a soldier's robe in the second row. Gong. I scratched it small.
+
+## The emperor
+
+I never saw the emperor. Nobody saw him. He lived in his palaces, connected by covered walkways so that no one would know which one he was in. He was afraid of assassins and afraid of death. He sent men to the eastern sea to find the island of the immortals and bring back the elixir of life. They never came back. He drank medicines made of mercury, which the magicians said would make him live forever.
+
+The year before, his chancellor Li Si had ordered all the books of history and philosophy burned, except the histories of Qin and books on medicine, divination and farming, so that people would not use the past to criticise the present. The next year, the emperor had hundreds of scholars who had talked against him buried alive, or so people whispered. We potters did not talk about such things.
+
+## The death
+
+In the autumn of 210 BCE the emperor died on a tour in the east, far from the capital. Li Si and the eunuch Zhao Gao hid his death. They carried his body back in his carriage, with carts of salted fish behind it to hide the smell. They forged a letter ordering the crown prince to kill himself, and made the younger son, Huhai, emperor.
+
+The emperor was buried under the mound. They say the tomb is a palace under the earth, with the heavens painted on the ceiling, with pearls for stars, and rivers of mercury flowing with machines, and crossbows set to shoot anyone who breaks in. They say the workmen who built the inner tomb were sealed inside, so that no one could tell its secrets. I believe it.
+
+The work on the army went on for a while. Then the uprisings began, in the east, and the convicts were taken from the tomb and given weapons to fight the rebels. Within three years the dynasty was finished. The rebels came and burned the pits. I do not know what happened to my soldier. Perhaps he is still standing there, in the dark, under the earth, with my name on his back.
+
+# Really
+
+The First Emperor's tomb near Mount Li was begun when he became king of Qin in 246 BCE; the historian Sima Qian says that 700,000 men worked on it and describes rivers of mercury, a ceiling of stars and crossbow traps, and that workers were sealed inside. The terracotta army, discovered by farmers in 1974, contains an estimated 8,000 soldiers, made in sections with individually finished faces, painted, armed with real bronze weapons, and stamped with the names of workshops and foremen. Soil tests have found high mercury levels in the mound. The burning of books in 213 BCE, the burial of scholars, the search for immortality, and the concealment of the emperor's death in 210 BCE with salted fish are told by Sima Qian, though some historians doubt the scholars story. Gong is invented.

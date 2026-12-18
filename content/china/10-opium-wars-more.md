@@ -33,3 +33,46 @@ In 1900 the Boxers, a movement of peasants who believed their martial arts made 
 # Debate
 
 Were the Opium Wars about opium or about trade and diplomacy? British leaders at the time, and some later historians, argued that the deeper issue was China's refusal to treat other states as equals or allow normal trade. Most historians today stress that the immediate cause was Britain's determination to protect a lucrative drug trade, and in China the wars mark the start of the 'century of humiliation', a central theme in Chinese national memory.
+
+# Story
+
+title: Two thousand tonnes in the sea
+narrator: Told by **Chen Asan**, an imagined coolie and boatman from Humen, at the mouth of the Pearl River, aged about 25, between March and June 1839. The events and people around him are real; Chen is invented.
+
+## The commissioner
+
+Everyone in Guangzhou smoked, or knew someone who did. The rich smoked in their gardens on silk cushions. The poor smoked in dark dens by the river. My own uncle sold his boat, then his wife's earrings, then his daughter, for the black smoke. He sleeps all day now, with his eyes half open, thin as a reed.
+
+The foreigners brought it. Their ships anchored at Lintin island, and fast boats with fifty oars, 'scrambling dragons' and 'fast crabs', rowed it in at night, with bribes for every officer on the river. The foreign merchants said they were only traders; they did not sell it in China themselves. They sold it to our smugglers.
+
+In March 1839 a new commissioner came from the emperor: Lin Zexu. He was famous for being honest, which nobody believed was possible. He arrested dealers and smokers. He seized pipes by the tens of thousands. And he ordered the foreign merchants to hand over all their opium, and to sign a bond promising never to bring any more, on pain of death.
+
+## The siege
+
+The foreign merchants refused. So Lin surrounded their factories, the row of buildings on the river front where they lived and traded, with soldiers, and withdrew all their Chinese servants and cooks. For six weeks the foreigners had to cook for themselves and fetch their own water. The British Superintendent of Trade, a captain named Elliot, finally ordered the merchants to hand over their opium, more than twenty thousand chests, and promised them that the British government would pay them for it. Some of us laughed at that. Why would a government pay for poison?
+
+## The pits
+
+The opium was brought to Humen, my town, where the river meets the sea. Lin ordered three great trenches dug on the beach, each about fifty metres long, lined with stone and timber. I was hired to dig, and then to work in the trenches. We were paid well. We were also searched every evening, all over, in case we stole any.
+
+The process was this. We filled the trenches with water from the sea, and threw in salt. Then the balls of opium, each as big as a man's two fists, wrapped in leaves, were cut up and thrown in. We stood in the trenches with long spades and stamped and stirred until the opium dissolved into a thick black soup. Then lime was thrown in, and it boiled and steamed and stank. When the tide went out, the sluice gates were opened, and the black mud washed out into the sea.
+
+It took twenty-three days. More than a thousand tonnes. It smelled like burning hair and rotten fish.
+
+## The prayer
+
+Before he started, Commissioner Lin performed a ceremony to the spirit of the sea, apologising for the poison he was about to pour into its waters, and advising the fish and creatures to move away for a while. I thought it was strange, but I liked him for it.
+
+He also wrote a letter to the Queen of England. People copied it and read it aloud in the teahouses. He asked her: if foreigners brought opium to England and sold it to her people, would she not hate it? He said he had heard that in her own country opium smoking was forbidden. 'Why do you let it be passed on to harm other countries?' he wrote.
+
+I don't know if she ever read it.
+
+## What came next
+
+That summer some drunken English sailors killed a villager named Lin Weixi in Kowloon, and Captain Elliot would not hand them over. Then the British warships came. They were not like our junks. Some of them were made of iron and moved without sails, puffing black smoke, against the wind. Their guns could hit a fort from further than our guns could reach.
+
+I hear that the emperor has blamed Commissioner Lin for the war and sent him in disgrace to the far west, to Ili, on the edge of the empire. My uncle still smokes. The black ships are back at Lintin. Nothing has changed, except that now they have guns.
+
+# Really
+
+Lin Zexu arrived in Guangzhou in March 1839, blockaded the foreign factories for six weeks and forced Charles Elliot, the British Superintendent of Trade, to surrender over 20,000 chests of opium, promising the merchants compensation from the British government. At Humen, from 3 June 1839, the opium, over 1,000 tonnes, was destroyed over about 23 days in trenches using salt, lime and seawater, after Lin offered a sacrifice to the sea spirit. Lin wrote a letter to Queen Victoria asking how Britain would feel if foreigners sold opium there. The killing of Lin Weixi by British sailors in July 1839 contributed to the outbreak of the First Opium War, and Lin was later exiled to Ili. Chen Asan and his uncle are invented.

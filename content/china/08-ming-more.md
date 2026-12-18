@@ -37,7 +37,7 @@ Why did the Ming stop Zheng He's voyages and turn inward? Older histories saw th
 # Story
 
 title: The qilin
-narrator: Told by **Ma Huan**'s imagined younger colleague **Hong Bao**'s servant **Ah Fu**, a eunuch boy of 15 in the treasure fleet of Admiral Zheng He, between 1413 and 1415. The events and people around him are real; Ah Fu is invented.
+narrator: Told by **Ah Fu**, an imagined eunuch boy of 15 in the treasure fleet of Admiral Zheng He, between 1413 and 1415. The events and people around him are real; Ah Fu is invented.
 
 ## The fleet
 
@@ -65,12 +65,12 @@ We had to build a special pen for it on the deck of the horse ship, with a hole 
 
 ## The court
 
-The qilin was brought to Nanjing in the autumn. There were crowds in the streets. The officials of the court came to congratulate the emperor, saying that the qilin's arrival proved that his virtue was equal to that of the ancient sage-kings. The emperor said modestly that he had no virtue, and that the credit belonged to his late father. But he was pleased. A court painter, Shen Du, painted it, and wrote a poem above it, praising the emperor.
+The qilin was brought to Nanjing in 1415. There were crowds in the streets. The officials of the court came to congratulate the emperor, saying that the qilin's arrival proved that his virtue was equal to that of the ancient sage-kings. The emperor said modestly that he had no virtue, and that the credit belonged to his late father. But he was pleased. A court painter, Shen Du, painted it, and wrote a poem above it, praising the emperor.
 
-The next year another one came, from the king of Malindi, and others came later. The emperor sent the Admiral out again, and again. They say that the fleet will go even further next time.
+Another giraffe had come the year before, with envoys from Bengal, and more came later. The emperor sent the Admiral out again, and again. They say that the fleet will go even further next time.
 
 But I have heard some of the scholar-officials muttering. They say the voyages are a waste of money, that the people are taxed for the ships and the gifts, that the real danger is the Mongols in the north, not the barbarians of the sea. They say that the qilin is just a strange animal from a hot country. They are probably right. But I fed it melons, and it lowered its head for me.
 
 # Really
 
-Zheng He's fourth voyage (1413–15) reached Hormuz, and part of the fleet visited the East African coast; the interpreter Ma Huan, a Muslim, recorded the countries visited in his *Yingya Shenglan*. In 1414 envoys from Bengal brought a giraffe, originally from Malindi, to China, and in 1415 Malindi sent another; Chinese officials identified them with the *qilin*, and the court painter Shen Du painted one with a poem of praise. The voyages ended after 1433. Ah Fu is invented, and Hong Bao, mentioned in the narrator line, was a real eunuch commander.
+Zheng He's fourth voyage (1413–15) reached Hormuz, and part of the fleet visited the East African coast; the interpreter Ma Huan, a Muslim, recorded the countries visited in his *Yingya Shenglan*. In 1414 envoys from Bengal brought a giraffe, originally from Malindi, to China, and in 1415 Malindi sent another; Chinese officials identified them with the *qilin*, and the court painter Shen Du painted one with a poem of praise. The voyages ended after 1433. Ah Fu is invented.
