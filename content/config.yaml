@@ -18,12 +18,13 @@ renames:
     British East India Company: East India Company
     Manchu Empire: Qing Empire
     Ming Chinese Empire: Ming Empire
+    Mamluke Sultanate: Mamluk Sultanate
   bc1000: { Zhoa: Zhou }
   '700': { Sui Empire: Tang Empire }
   '1279': { Great Khanate: Yuan Empire }
   '1914': { Manchu Empire: Republic of China }
   '1920': { Chinese Warlords: Republic of China }
-  '1938': { Chinese warlords: Republic of China }
+  '1938': { Chinese warlords: Republic of China, Israel: Mandatory Palestine (GB) }
   '300': { Satavahanihara: Vakatakas }
   '400': { Satavahanihara: Vakatakas }
   '1783':
@@ -64,6 +65,24 @@ countries:
     bbox: [73, 18, 135, 54]
     start: tang
     blurb: Over three thousand years of written history, from oracle bones to the world's second-largest economy.
+  - id: egypt
+    name: Egypt
+    short: The Nile valley
+    kind: main
+    region: wa
+    at: [31.2, 27.5]
+    bbox: [24, 21, 37, 32]
+    start: egypt-new
+    blurb: Five thousand years along the Nile, from the first pharaohs to Tahrir Square.
+  - id: greece
+    name: Greece
+    short: The Aegean world
+    kind: main
+    region: wa
+    at: [22.5, 38.8]
+    bbox: [19, 34.5, 29.8, 42]
+    start: greece-classical
+    blurb: From the palaces of Crete and classical Athens to Byzantium, independence and the modern republic.
   - id: central-asia
     name: Central Asia
     short: Samarkand, Ferghana and the steppe

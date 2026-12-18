@@ -1,7 +1,7 @@
 // Builds regional map layers: node tools/maps.mjs wa ea eu
 import fs from 'node:fs';
 import { execSync } from 'node:child_process';
-const REGIONS = { wa: [10, 8, 75, 48], ea: [70, 5, 150, 56], eu: [-12, 34, 45, 66] };
+const REGIONS = { wa: [10, 8, 75, 48], ea: [70, 5, 150, 56], eu: [-12, 22, 48, 66] };
 const MS = 'node_modules/.bin/mapshaper';
 const run = c => execSync(`${MS} ${c}`, { stdio: ['ignore', 'ignore', 'inherit'] });
 const cfgSnaps = fs.readFileSync('content/config.yaml', 'utf8').match(/^snapshots:\s*\[([^\]]+)\]/m)[1].split(',').map(s => s.trim().replace(/'/g, ''));
