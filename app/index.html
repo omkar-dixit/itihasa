@@ -43,9 +43,10 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 .mapfx{position:fixed;inset:0;pointer-events:none;z-index:1}
 #paper{background:url(img/paper.jpg) repeat;background-size:384px;mix-blend-mode:multiply;opacity:.38}
 #vignette{background:radial-gradient(120% 95% at 50% 45%,transparent 55%,rgba(60,40,10,.22))}
+#topband{inset:0 0 auto 0;height:var(--st);background:#efe3c2;z-index:4;box-shadow:0 1px 0 #5a462833}
 #frame{inset:calc(var(--st) + 4px) calc(var(--sr) + 4px) calc(var(--tabH) + 4px) calc(var(--sl) + 4px);border:1px solid #5a4628;outline:1px solid #5a462866;outline-offset:3px;border-radius:2px}
-:root[data-theme=dark] #map,:root[data-theme=dark] .mapfx.dim{filter:brightness(.72) saturate(.9)}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #map,:root:not([data-theme=light]) .mapfx.dim{filter:brightness(.72) saturate(.9)}}
+:root[data-theme=dark] #map,:root[data-theme=dark] .mapfx.dim,:root[data-theme=dark] #topband{filter:brightness(.72) saturate(.9)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #map,:root:not([data-theme=light]) .mapfx.dim,:root:not([data-theme=light]) #topband{filter:brightness(.72) saturate(.9)}}
 #map .grat{fill:none;stroke:#5a4628;stroke-opacity:.14;stroke-width:.6px;vector-effect:non-scaling-stroke}
 #map .wl{fill:none;stroke:var(--wl);vector-effect:non-scaling-stroke;stroke-linejoin:round}
 #map .land{fill:var(--parch);stroke:#5a4628;stroke-width:.9px;vector-effect:non-scaling-stroke}
@@ -79,7 +80,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 .compass{position:fixed;z-index:2;right:calc(var(--sr) + 12px);width:58px;height:58px;pointer-events:none;opacity:.85;bottom:var(--compassB,230px)}
 </style>
 <svg id="map" role="img" aria-label="Map of the world showing historical borders"></svg>
-<div class="mapfx dim" id="paper"></div><div class="mapfx" id="vignette"></div><div class="mapfx" id="frame"></div>
+<div class="mapfx dim" id="paper"></div><div class="mapfx" id="vignette"></div><div class="mapfx" id="frame"></div><div class="mapfx" id="topband"></div>
 <svg class="compass" viewBox="-50 -50 100 100" aria-hidden="true"><g fill="none" stroke="#5a4628" stroke-width="1.2"><circle r="30"/><circle r="26" stroke-width=".6"/></g><g fill="#5a4628"><path d="M0-46 6-6 0 0-6-6Z"/><path d="M0 46 6 6 0 0-6 6Z" fill="#f4ead0" stroke="#5a4628"/><path d="M46 0 6 6 0 0 6-6Z" fill="#f4ead0" stroke="#5a4628"/><path d="M-46 0-6 6 0 0-6-6Z" fill="#f4ead0" stroke="#5a4628"/></g><text y="-34" x="0" text-anchor="middle" font-family="Cormorant,Georgia,serif" font-weight="700" font-size="12" fill="#3b2d18" dy="-14">N</text></svg>
 
 <style>
@@ -284,7 +285,8 @@ html.deep .cart{left:calc(var(--sl) + 68px);max-width:min(calc(100vw - var(--sl)
 <style>
 .lib{position:fixed;inset:0 0 var(--tabH) 0;background:var(--rp);color:var(--ri);z-index:9;overflow-y:auto;transform:translateY(100%);transition:transform .3s;overscroll-behavior:contain}
 .lib.open{transform:none}
-.libin{max-width:820px;margin:0 auto;padding:calc(var(--st) + 14px) calc(var(--sr) + 16px) 40px calc(var(--sl) + 16px)}
+.lib::before{content:'';position:sticky;top:0;display:block;height:var(--st);background:var(--rp);z-index:2}
+.libin{max-width:820px;margin:0 auto;padding:14px calc(var(--sr) + 16px) 40px calc(var(--sl) + 16px)}
 .libin h1{font:600 clamp(34px,9vw,48px)/1.02 var(--display);margin:4px 0 2px}
 .libin .sub{color:var(--rm);margin:0 0 12px;font-size:16px}
 .search{position:relative;margin:6px 0 10px}
