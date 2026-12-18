@@ -31,3 +31,46 @@ From April 1915 the CUP government deported the Armenian population of Anatolia 
 # Debate
 
 Was the empire the 'sick man of Europe'? European diplomats used the phrase from the 1850s to describe an empire waiting to die. Historians now stress that the nineteenth-century Ottoman state was reforming energetically and in many ways successfully, and that its losses were caused largely by European intervention and the rise of nationalism among its peoples. The question of whether the Armenian deportations and massacres constituted genocide remains bitterly contested by the Turkish state, though most historians and many governments recognise them as genocide.
+
+# Story
+
+title: The 57th Regiment
+narrator: Told by **Hüseyin**, an imagined Ottoman infantryman of 20 from a village near Bursa, serving at Gallipoli from April to December 1915. The events and people around him are real; Hüseyin is invented.
+
+## The straits
+
+The Dardanelles is a narrow strait, a few miles wide, between the Gallipoli peninsula in Europe and the coast of Anatolia. It is the door to Istanbul. If the English and the French can force their way through, their warships will be under the sultan's palace in a day, and the war will be over, and the empire too.
+
+In March, they tried to break through with ships alone, the biggest battleships in the world. Our forts and our guns fired on them, and our mines, laid at night by the little minelayer *Nusret* in a line nobody expected, sank three of them and crippled others. They turned back. We celebrated in the streets of Istanbul. But we knew they would come back by land.
+
+## The landing
+
+On 25 April, at dawn, they came: English at the tip of the peninsula, and the Australians and New Zealanders, whom we call the Anzacs, on the west coast, at a little cove called Arıburnu. They landed in the wrong place, at the foot of steep cliffs and gullies, and climbed up.
+
+I was in the 57th Infantry Regiment, in reserve, behind the ridge. Our division commander, Lieutenant Colonel Mustafa Kemal, a thin, fierce man with pale eyes, heard the guns and did not wait for orders. He led us up the ridge himself, at a run. At the top, we met some of our soldiers running back, out of ammunition. The enemy was right behind them, coming up the slope.
+
+Kemal told the retreating men to fix bayonets and lie down. The enemy lay down too. That gave us time to come up. And then he said to us, the 57th: 'I am not ordering you to attack. I am ordering you to die. In the time it takes us to die, other troops and commanders can come and take our places.'
+
+## The ridge
+
+We attacked. All day. Most of my company died. The enemy did not get the ridge. By evening, they were dug in on the slopes below, and we were dug in above them, and that is where we stayed, both of us, for eight months.
+
+The 57th Regiment ceased to exist. Almost every man was killed or wounded. After the war, they say, the army did not give its number to any other regiment, in its memory.
+
+## The trenches
+
+In some places, our trenches and theirs were only a few yards apart. We could hear them talking, coughing, singing. We threw bombs at each other, and sometimes, in quiet moments, tins of food and cigarettes. In May, there was a truce for a day, to bury the dead, thousands of them, rotting between the lines, in the heat. The Anzacs and our men stood together among the bodies and exchanged cigarettes and badges, and then went back to their trenches and started killing each other again.
+
+The flies were the worst. And the dysentery. And the smell. In the summer, the enemy landed again at Suvla Bay and attacked our ridges at Conkbayırı, and Kemal led us again, and was hit in the chest by shrapnel; his pocket watch stopped it. In the winter, there was a terrible storm and snow, and men froze in the trenches on both sides.
+
+## The empty trenches
+
+In December, the enemy left. They slipped away at night, so quietly that we did not notice, leaving rifles rigged to fire by themselves with dripping water. In the morning, their trenches were empty.
+
+We had won. The door to Istanbul was shut. But perhaps a quarter of a million of our men were killed or wounded, and almost as many of theirs. My two cousins are buried somewhere on the peninsula. Nobody knows where.
+
+Mustafa Kemal is a hero now. People in Istanbul know his name. I went home to the village. In the spring, the army will call me again, for another front.
+
+# Really
+
+On 18 March 1915 Allied battleships failed to force the Dardanelles after mines laid by the *Nusret* sank three of them. On 25 April British, French and ANZAC troops landed on the Gallipoli peninsula; at Arıburnu, Lieutenant Colonel Mustafa Kemal led the 57th Infantry Regiment to stop the advance, reportedly ordering them, 'I am not ordering you to attack; I am ordering you to die.' The regiment was almost wiped out, and the Turkish army later retired its number. A truce to bury the dead was held on 24 May, Kemal was saved by his watch at Conkbayırı in August, and the Allies evacuated secretly in December 1915 and January 1916, using self-firing rifles. Casualties on each side were around a quarter of a million. Hüseyin is invented.

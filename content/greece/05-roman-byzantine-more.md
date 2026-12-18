@@ -31,7 +31,7 @@ Were the Byzantines Greeks? Western Europeans called them 'Greeks', partly to de
 # Story
 
 title: To an unknown god
-narrator: Told by **Timon**, an imagined young man studying philosophy in Athens, aged 20, in Athens around 50 CE, when the apostle Paul visited. The events are drawn from the Acts of the Apostles; Timon is invented.
+narrator: Told by **Timon**, an imagined young man studying philosophy, aged 20, in Athens around 50 CE, when the apostle Paul visited. The events are drawn from the Acts of the Apostles; Timon is invented.
 
 ## Athens
 
