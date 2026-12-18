@@ -29,3 +29,46 @@ When Tsar Alexei died in 1676, a struggle between the families of his two wives 
 # Debate
 
 Was Ivan IV mad? Some historians think he suffered from mental illness, perhaps paranoia, worsened by mercury in medicines; examinations of his bones found high levels of mercury. Others see his terror as a calculated policy to break the power of the boyars and centralise the state. Stalin admired Ivan and commissioned Sergei Eisenstein's film *Ivan the Terrible*, but banned its second part, which showed the tsar's madness and his secret police.
+
+# Story
+
+title: The butcher of Nizhny Novgorod
+narrator: Told by **Anna Minina**, an imagined townswoman of Nizhny Novgorod, aged 30, from October 1611 to November 1612, during the Time of Troubles. The events and people around her are real; Anna is invented, and not related to Kuzma Minin.
+
+## The Troubles
+
+For ten years, Russia has had no true tsar. Since the old tsar Fyodor died and the line of Rurik ended, there has been Boris Godunov, who people say murdered the little prince Dmitry; then a famine, so terrible that people ate grass and bark, and each other; then a young man who said he was Prince Dmitry, miraculously saved, and came with the Poles and became tsar, and was killed, and his ashes fired from a cannon; then Tsar Vasily Shuisky, who was deposed; then another false Dmitry; and now the Poles hold Moscow itself, and the Kremlin, and the boyars have offered the throne to the son of the King of Poland, a Catholic. The Swedes hold Novgorod. Cossacks and bandits roam the land, burning and robbing. There is no order anywhere.
+
+## The letters
+
+In the autumn of 1611, letters came to our town from the monks of the Trinity Monastery, near Moscow, and from Patriarch Hermogenes, who is a prisoner of the Poles in the Kremlin and starving to death because he will not bless the Polish prince. The letters said: Orthodox people, rise up, save the Muscovite state, save the true faith.
+
+The letters were read out in the town square. And a man stood up. Kuzma Minin, a butcher, a meat trader, the elected elder of our town's tradespeople. Not a noble. A man of the market.
+
+## Minin's speech
+
+He said that Saint Sergius of Radonezh had appeared to him in a dream three times, and told him to rouse the people. He said: if we want to save the Muscovite state, let us not spare our goods, let us sell our houses, let us pawn our wives and children, and find a good commander, and save Moscow.
+
+And then he put his own money down, a third of everything he had. And people began to come forward, one after another. The merchants gave. The craftsmen gave. The widows gave. I gave my silver earrings and my mother's cross. A widow, they say, gave ten thousand of her twelve thousand roubles. The town council decided that everyone must give a fifth of their property. Those who would not give were made to.
+
+## The prince
+
+For a commander, they chose Prince Dmitry Pozharsky, a nobleman who had been wounded fighting the Poles in Moscow and was recovering on his estate nearby. He was honest, they said, and not a traitor, which was rare among the boyars. He agreed, on condition that Minin be in charge of the money.
+
+They raised an army: townsmen, soldiers, Cossacks, Tatars from the Volga, people from all the towns along the river. It took months. In the spring, they marched up the Volga to Yaroslavl, and stayed there, gathering men and making a government, a council of the whole land.
+
+## Moscow
+
+In August 1612 they reached Moscow. The Polish hetman Chodkiewicz came with an army to relieve the Poles in the Kremlin, with supplies of food. For three days there was fighting in the ruins of the city. Minin himself led a charge across the river with a few hundred horsemen, and the Poles broke. The relief army went home.
+
+Inside the Kremlin, the Polish garrison held out for two more months. They were starving. They ate horses, cats, dogs, rats, belts and boots. And worse. In October, the militia stormed the Kitay-gorod, the merchants' quarter. And at the end of October, the Poles in the Kremlin surrendered. The boyars who had sided with them came out first, with the boy Michael Romanov among them, pale and thin.
+
+## A tsar
+
+In the winter, a great assembly of the land met in Moscow, boyars, clergy, merchants, Cossacks, even peasants, and chose a tsar: that boy, Michael Romanov, sixteen years old. He was chosen because his family was old, and because he was young enough that nobody hated him yet.
+
+Minin was made a member of the duma, the council, a butcher among the boyars. Pozharsky was made a boyar. They say one day the people will put up a statue to them in Moscow. I hope so. My earrings are in it somewhere.
+
+# Really
+
+During the Time of Troubles (1598–1613), after the end of the Rurikid line, famine, pretenders and Polish and Swedish intervention, a Polish garrison held the Moscow Kremlin from 1610. In autumn 1611, appeals from the Trinity Monastery and Patriarch Hermogenes, who died starving in Polish captivity in 1612, reached Nizhny Novgorod, where the meat trader and elected elder Kuzma Minin called for contributions, reportedly including a fifth of townspeople's property, and recruited Prince Dmitry Pozharsky. The militia gathered at Yaroslavl, defeated Hetman Chodkiewicz's relief army outside Moscow in August 1612, with Minin leading a decisive attack, and took the Kremlin after the starving garrison surrendered in early November. The Assembly of the Land elected Michael Romanov tsar in 1613. A statue of Minin and Pozharsky stands in Red Square. Anna is invented.
