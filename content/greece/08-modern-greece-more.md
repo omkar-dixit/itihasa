@@ -29,3 +29,44 @@ In 2009 a new government revealed that the budget deficit was far larger than re
 # Debate
 
 Who was to blame for the Greek debt crisis? Some blamed Greek governments for decades of overspending, tax evasion, clientelism and falsified statistics. Others blamed the design of the eurozone, which let Greece borrow cheaply without the possibility of devaluation, the banks that lent recklessly, and the European institutions whose austerity programmes, they argued, deepened the depression.
+
+# Story
+
+title: The flag on the Acropolis
+narrator: Told by **Nikos Theodorou**, an imagined Athenian student of 18, during the German occupation, from May 1941 to October 1944. The events and the two real young men he describes are real; Nikos is invented.
+
+## The swastika
+
+On 27 April 1941, the Germans entered Athens. The first thing they did was to go up to the Acropolis and raise the swastika flag over it. It is said that the Greek soldier on guard, an evzone, was ordered to take down the Greek flag, and did, and then wrapped himself in it and jumped off the rock. I do not know if that is true. Everyone in Athens believes it.
+
+Every day after that, we saw the swastika flying over the Parthenon, a great red flag, from every street in the city. It was like a knife in the eye.
+
+## Manolis and Lakis
+
+On the night of 30 May, two young men climbed up the Acropolis in the dark. Manolis Glezos, eighteen, and Apostolos Santas, nineteen, students. I knew Manolis a little; we were at the same night school. They had read in a library book about a cave on the north side of the rock, near the Erechtheion, with a passage leading up. They climbed through it, avoided the German guards, who were drinking to celebrate the fall of Crete, climbed up the flagpole, which was too high, so they pulled the flag down with its rope, and tore it into pieces, and took a piece each, and came down again.
+
+In the morning, Athens woke up and looked up. The flag was gone.
+
+I have never seen a city so happy. People smiled at each other in the street. Nobody said anything, but everyone knew. The Germans were furious. They sentenced the unknown culprits to death in their absence. Nobody betrayed them for years.
+
+## The hunger
+
+Then the winter came. The Germans and Italians took everything: the harvest, the oil, the livestock, the ships. The British blockaded the ports, so no grain could come in. In Athens, there was nothing to eat. People ate grass, and wild greens from the hills, and cats. In the winter of 1941 to 1942, people died in the streets every day, of hunger, and lay there in the snow, and the municipal carts came in the mornings and collected the bodies. I saw a man fall down dead in front of me in Omonia square, holding a piece of bread he had just been given. Perhaps a hundred thousand died, in Athens and Piraeus alone. My little sister died in January.
+
+In the end, the Red Cross was allowed to bring in grain, on Swedish ships, and the worst was over.
+
+## The resistance
+
+I joined EAM, the National Liberation Front, the biggest resistance movement, in 1942. We wrote slogans on walls at night, printed leaflets, organised strikes. In March 1943 the Germans tried to send Greek workers to Germany, and Athens went on strike and filled the streets, and they had to cancel it. In the mountains, ELAS, the army of EAM, fought the Germans. The Germans took revenge on villages. At Kalavryta, in December 1943, they shot all the men and boys of the town, almost five hundred, and burned it. At Distomo, they killed two hundred and eighteen people, babies too.
+
+In Thessalonica, the Jews, fifty thousand of them, were sent to Auschwitz in the spring of 1943. Their cemetery, the biggest in Europe, was destroyed, and its gravestones used to pave the roads.
+
+## Liberation
+
+On 12 October 1944, the Germans left Athens. The church bells rang all day. The people poured into the streets, singing, with Greek flags, British flags, and red flags. Someone raised the blue and white flag on the Acropolis again. I went up the rock to see it, with half of Athens. I cried like a child.
+
+Manolis Glezos was arrested by the Germans, and the Italians, and after the war, he was arrested again, many times, by the Greek government, for being a communist, and sentenced to death, and spent many years in prison. That is Greece too. But he lived. And nobody can take away that morning when we woke up and the flag was gone.
+
+# Really
+
+German forces entered Athens on 27 April 1941 and raised the swastika on the Acropolis; a story, possibly legend, holds that the evzone guard Konstantinos Koukidis wrapped himself in the Greek flag and leapt to his death. On the night of 30 May 1941, Manolis Glezos and Apostolos Santas climbed the Acropolis through a cave and tore down the swastika. The famine of 1941–42 killed perhaps 100,000 or more in Athens and Piraeus, eased by Red Cross grain shipments. EAM-ELAS led mass resistance; the Germans massacred civilians at Kalavryta in December 1943 and Distomo in June 1944. About 50,000 Jews of Thessaloniki were deported in 1943 and their cemetery destroyed. Athens was liberated on 12 October 1944. Glezos, later imprisoned as a leftist, died in 2020. Nikos is invented.
