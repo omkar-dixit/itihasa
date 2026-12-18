@@ -33,3 +33,42 @@ In the 630s the Arabs, united by Islam, attacked both empires. At Qadisiyyah, ar
 # Debate
 
 Why did the Sasanian empire fall so quickly to the Arabs, after holding off Rome for four centuries? Historians point to the exhaustion of the long war with Byzantium, the civil wars after 628, a devastating plague and floods that ruined the irrigation of Mesopotamia, and divisions among the great noble families, some of whom made deals with the conquerors. Others stress the strengths of the Arab armies: mobility, morale and a new faith that united them. The conquest was not instant: some regions, such as Tabaristan by the Caspian, held out for over a century.
+
+# Story
+
+title: The emperor's bridge
+narrator: Told by **Gaius Aurelius Marcellus**, an imagined Roman legionary from Syria, aged 30, captured with the emperor Valerian near Edessa in 260 and sent to work at Shushtar in Khuzestan. The events and people around him are real; Marcellus is invented.
+
+## Edessa
+
+We were seventy thousand men, people said, the army of the emperor Valerian, marching to relieve Edessa from the Persian king Shapur. But the plague was in our camp, and the Persians were everywhere, and the cavalry, those men in mail from head to foot, whose horses wore mail too, cut off our supplies. The emperor went to negotiate with Shapur, with a small escort. He never came back.
+
+Then they came for us. We surrendered, what was left of us. They took our weapons, our standards, our armour. They marched us east, thousands of us, across the Tigris, into Persia. Many died on the road.
+
+## The king
+
+I saw Shapur once, from far away, on a great horse, with a tall crown with a globe on top, and ribbons fluttering. They say he used the emperor as a footstool to mount his horse. I do not know if that is true. I know that in the rock at Naqsh-e Rostam, near the old Persian kings' tombs, he had himself carved on horseback, with one Roman emperor kneeling before him, and he holds another by the wrist. One is Philip, who paid him for peace. The one held by the wrist is Valerian.
+
+He also had an inscription carved, in Persian, Parthian and Greek, listing his victories. It says that he captured the Caesar Valerian with his own hands, and the praetorian prefect and senators and officers, and led them all to Persia. And that he settled them in his cities. That was us.
+
+## Shushtar
+
+We were sent to Khuzestan, to the city of Shushtar, on the river Karun. The king wanted a dam and a bridge, to raise the river and water the plain for sugar and rice. Persians are good at canals. But Romans are good at building in stone, with arches and mortar, and they had thousands of us. Engineers, masons, carpenters, labourers.
+
+We built a weir across the river, more than five hundred metres long, of cut stone blocks bound with iron clamps and lead, with a road on top, on dozens of arches. It took years. We dug a new channel for the river beside it. The Persian overseers were not cruel, mostly. We were fed. Some of us were even paid. The locals called it *Band-e Kaisar*, the dam of Caesar.
+
+## A new life
+
+After some years, they let us live in the town. I married a Persian girl, Mahin, whose father owned a mill. I learned the language. I worship my own gods in private. The king's priests, the mobeds, tend the sacred fires and do not like foreigners much. But there are Christians here, deported from Antioch like us, with their own bishop, and Jews, and followers of the new prophet Mani, whom the king has welcomed to his court.
+
+Shapur built a new city near here for the Romans and the Syrians he brought from Antioch. He called it *Veh-Andiokh-Shapur*: Better-than-Antioch-Shapur. It has a school where Greek doctors teach. In time, they say, it will be the greatest centre of medicine in the east. The locals call it Gundeshapur.
+
+## Valerian
+
+The emperor Valerian died in captivity. People say different things about how. The Christians say that God punished him for persecuting them, that Shapur had him flayed and his skin dyed red and hung in a temple, as a warning to Roman envoys. I do not know. I never saw him again after Edessa. No Roman army came to rescue him. His own son, Gallienus, who was emperor in Rome, did not try.
+
+My children speak Persian. My son will work the mill. Sometimes I walk on the dam at evening, along the road over the arches, and watch the river come through the gates below, and I think: this will be here long after Shapur, and long after me. Romans build things that last. Even as slaves.
+
+# Really
+
+In 260 Shapur I captured the emperor Valerian near Edessa with much of his army; his inscription at Naqsh-e Rostam, the *Res Gestae Divi Saporis* in Middle Persian, Parthian and Greek, records it, and his reliefs show Roman emperors submitting. Roman prisoners were settled in Persian cities, including Gundeshapur, and are traditionally credited with building the Band-e Kaisar, a weir and bridge over the Karun at Shushtar, part of a UNESCO-listed hydraulic system. Christian writers such as Lactantius claimed Valerian was used as a footstool and later flayed, stories most historians doubt. Marcellus and his family are invented.

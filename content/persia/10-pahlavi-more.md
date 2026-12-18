@@ -31,3 +31,46 @@ In 1977 the shah, who was secretly ill with cancer, eased repression slightly un
 # Debate
 
 Why did the shah fall? Some historians emphasise the shah's personal weaknesses, his illness and indecision; others the long resentment of the 1953 coup and of foreign influence; others the social upheavals of rapid modernisation and the oil boom; others the organisational strength of the Shia clergy and the mosque network. Many stress the remarkable coalition behind the revolution, of clerics, students, liberals, leftists, bazaar merchants and workers, which broke apart after victory.
+
+# Story
+
+title: The plane from Paris
+narrator: Told by **Shirin Rahimi**, an imagined engineering student at Tehran University, aged 21, from the autumn of 1978 to February 1979. The events and people around her are real; Shirin and her family are invented.
+
+## Two Irans
+
+My father is an engineer for the National Iranian Oil Company. We live in the north of Tehran, in a house with a garden and a swimming pool, and my mother wears Paris dresses and plays bridge. In the south of the city, where people from the villages have come looking for work, families live six to a room, and the open drains run down the middle of the streets. The shah talks about the 'Great Civilisation' and says Iran will be one of the five great powers of the world. On television we see his parties, his jets, his American advisers. In the south of the city they see them too.
+
+At the university, we whisper about SAVAK, the secret police. A boy from my class disappeared last year. When he came back, he would not talk, and his fingernails had not grown back.
+
+## Black Friday
+
+In September 1978 the government declared martial law. On the morning of Friday, 8 September, thousands of people gathered in Jaleh Square for a demonstration, not knowing about the martial law, or not caring. The soldiers opened fire. Helicopters fired from above. My cousin was there. He came home covered in someone else's blood. Nobody knows how many died. The opposition said thousands. The government said dozens. After that day, nobody I knew believed the shah could stay.
+
+## Strikes
+
+In the autumn, everything stopped. The oil workers went on strike, and the oil stopped flowing. My father did not go to work for two months. The banks, the schools, the newspapers, the bazaar, all closed. At night, at nine o'clock, people went up on the rooftops and shouted 'Allahu akbar' into the dark, from every roof in the city, so that the sound rolled across Tehran like a wave. My mother, who had never prayed in her life, went up on the roof and shouted too.
+
+On the holy day of Ashura, in December, more than a million people marched through Tehran, perhaps two million, from every part of the city, rich and poor, women in chadors and women in jeans, clerics and communists and nationalists. I marched with my friends from the university. We shouted 'Death to the shah' and 'Independence, freedom, Islamic Republic'. I did not know exactly what an Islamic Republic was. Nobody I knew did. We thought it meant justice.
+
+## The shah leaves
+
+On 16 January 1979, the shah left Iran. The news came on the radio at lunchtime: 'The shah has gone.' People poured into the streets. Cars drove around honking their horns with their headlights on in the middle of the day. Strangers kissed each other. Someone handed out sweets. The newspapers printed the headline in the biggest letters they had: *Shah raft*, the shah is gone.
+
+## The return
+
+On 1 February, Ayatollah Khomeini came back from Paris, after fifteen years of exile, on an Air France jumbo jet. I went to the airport road with my brother at dawn. There were millions of people. More people than I had ever imagined existed, lining the road from the airport to the Behesht-e Zahra cemetery, where he went to speak to the families of the martyrs. When his car passed, the crowd surged so much that he had to be lifted out and taken by helicopter. I saw his face for a second through the window. He did not smile.
+
+A journalist on the plane had asked him how he felt about returning to Iran. He said, 'Nothing.' People said it meant he was a man of God, above earthly feeling.
+
+Ten days later, the army declared itself neutral, and the shah's last government fell. We had won.
+
+## Afterwards
+
+That was the happiest month of my life. I am writing this a year later. In March, the women who marched for the revolution marched again, against the new rule that we must wear the hijab at work. The newspapers are being closed. The executions are on television. My friend Leila, who marched with me on Ashura, has been arrested for being a leftist. My father says we should leave, for Los Angeles or London.
+
+I keep thinking of that word. *Nothing.*
+
+# Really
+
+On 8 September 1978, 'Black Friday', troops fired on demonstrators in Jaleh Square in Tehran, killing scores, though the opposition claimed thousands. Strikes in the autumn, including in the oil industry, paralysed the country, and nightly rooftop chants of 'Allahu akbar' became a form of protest. Huge marches took place on Tasua and Ashura in December 1978. The shah left Iran on 16 January 1979, and Ayatollah Khomeini returned from Paris on an Air France flight on 1 February, to crowds of millions, and spoke at Behesht-e Zahra cemetery; asked by a journalist on the plane how he felt, he answered 'nothing'. The monarchy fell on 11 February. In March 1979 women protested against compulsory hijab. Shirin and her family are invented.
