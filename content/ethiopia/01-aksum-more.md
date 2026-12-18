@@ -61,7 +61,7 @@ The generals agreed. But the king said: no, I will not give them up until I have
 
 ## Jafar
 
-So the king summoned the refugees to the court, with the bishops, who had their holy books open in front of them. I stood by the door. Jafar spoke for them. He said: O king, we were a people of ignorance, worshipping idols, eating dead animals, committing shameful deeds, breaking the ties of kinship, mistreating our neighbours, and the strong among us devoured the weak. Then God sent us a messenger from among ourselves, whose lineage, truthfulness, trustworthiness and integrity we knew, who called us to worship God alone, to speak the truth, to keep faith, to be kind to our kin and our neighbours, to stop wrongdoing and bloodshed.
+So the king summoned the refugees to the court, with the bishops, who had their holy books open in front of them. I stood by the door. Jafar spoke for them. He told the king how they had lived before: bowing to idols, cruel to their neighbours and their own families, a people where the powerful crushed the weak. Then God had sent them a messenger from among their own people, a man they had always known to be honest and trustworthy, who told them to worship the one God, to tell the truth, to keep their promises, to care for their families and neighbours, and to stop the killing.
 
 The king asked: do you have anything of what he brought from God? Jafar said yes, and he recited, in his beautiful voice, the beginning of a chapter about Mary, the mother of Jesus, and how the angel came to her, and how she gave birth to Jesus under a palm tree, and how the baby spoke from the cradle.
 
