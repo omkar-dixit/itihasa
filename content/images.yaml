@@ -149,3 +149,511 @@ east-india-company:
   - file: East_India_House_by_Thomas_Malton_the_Younger.jpg
     caption: East India House on Leadenhall Street, London, the Company's headquarters, painted by Thomas Malton.
     credit: Public domain
+
+# Added December 2026: one picture for each era that had none.
+gaul:
+  - file: "Lascaux_painting.jpg"
+    caption: "Horses and aurochs painted on the walls of the Lascaux cave in the Dordogne, about 17,000 years ago."
+    credit: "Public domain"
+franks:
+  - file: "Aachen_Germany_Imperial-Cathedral-01.jpg"
+    caption: "Aachen Cathedral, whose eight-sided core was built as Charlemagne's palace chapel around 800. He was buried here in 814."
+    credit: "Photo CEphoto, Uwe Aranas · CC BY-SA 3.0"
+capetians:
+  - file: "Notre_Dame_de_Chartres.jpg"
+    caption: "Chartres Cathedral, rebuilt in a single burst of work after a fire in 1194 and famous for its stained glass."
+    credit: "Photo Olvr · CC BY-SA 3.0"
+ancien-regime:
+  - file: "Versailles_Palace_(FRA)_–_Equestrian_Olympic_Venue.jpg"
+    caption: "The Palace of Versailles, which Louis XIV turned from a hunting lodge into the seat of his court in 1682."
+    credit: "Photo ToucanWings · CC BY-SA 3.0"
+revolution:
+  - file: "Anonymous_-_Prise_de_la_Bastille.jpg"
+    caption: "The storming of the Bastille on 14 July 1789, painted by an unknown artist soon afterwards."
+    credit: "Public domain"
+france-19th:
+  - file: "Tour_Eiffel_Wikimedia_Commons_(cropped).jpg"
+    caption: "The Eiffel Tower, built for the Paris World's Fair of 1889."
+    credit: "Photo Benh LIEU SONG · Public domain"
+france-wars:
+  - file: "Crowds_of_French_patriots_line_the_Champs_Elysees-edit2.jpg"
+    caption: "Crowds line the Champs-Élysées as Leclerc's Free French tanks pass the Arc de Triomphe, 26 August 1944."
+    credit: "Jack Downey, US Office of War Information · Public domain"
+modern-france:
+  - file: "Louvre_Museum_Wikimedia_Commons.jpg"
+    caption: "The Louvre with I. M. Pei's glass pyramid, finished in 1989 as one of President Mitterrand's grand projects."
+    credit: "Photo Benh LIEU SONG · CC BY-SA 3.0"
+japan-early:
+  - file: "Tōdai-ji_Kon-dō.jpg"
+    caption: "The Great Buddha Hall of Tōdai-ji in Nara, built to house the giant bronze Buddha dedicated in 752. The present hall is a rebuilding of 1709."
+    credit: "Photo Wiiii · CC BY-SA 3.0"
+heian:
+  - file: "Phoenix_Hall,_Byodo-in,_November_2016_-01.jpg"
+    caption: "The Phoenix Hall of the Byōdō-in at Uji, built in 1053 for the Fujiwara regent Yorimichi."
+    credit: "Photo Martin Falbisoner · CC BY-SA 4.0"
+kamakura:
+  - file: "Templo_Kōtoku-in,_Kamakura_-_2026_-_05.jpg"
+    caption: "The Great Buddha of Kamakura, cast in bronze around 1252."
+    credit: "Photo ProtoplasmaKid · CC BY 4.0"
+sengoku:
+  - file: "Himeji_castle_in_may_2015.jpg"
+    caption: "Himeji Castle, rebuilt in its present form between 1601 and 1609 as the age of war came to an end."
+    credit: "Photo Nikos Kitsakis · CC BY-SA 4.0"
+edo:
+  - file: "Tsunami_by_hokusai_19th_century.jpg"
+    caption: "Hokusai's Under the Wave off Kanagawa, a woodblock print of about 1831."
+    credit: "Katsushika Hokusai · Public domain"
+meiji:
+  - file: "富岡製糸場・繰糸場.jpg"
+    as: meiji-pic
+    caption: "The reeling hall of the Tomioka silk mill, a state factory opened in 1872 with French machines and advisers."
+    credit: "Photo yellow bird woodstock · CC BY-SA 2.0"
+japan-empire:
+  - file: "Genbaku_Dome04-r.JPG"
+    caption: "The Hiroshima Peace Memorial, the shell of a hall left standing near the centre of the atomic blast of 6 August 1945."
+    credit: "Photo Oilstreet · CC BY 2.5"
+japan-postwar:
+  - file: "Shinkansen_Series0_R67_JNRcolor.jpg"
+    caption: "A 0-series Shinkansen, the bullet train that began running between Tokyo and Osaka in 1964."
+    credit: "Photo Nadate · CC BY 3.0"
+hittites:
+  - file: "Göbekli_Tepe,_Urfa.jpg"
+    caption: "Carved stone pillars at Göbekli Tepe, raised around 9500 BCE by people who still lived largely by hunting and gathering."
+    credit: "Photo Teomancimit · CC BY-SA 3.0"
+byzantium:
+  - file: "Hagia_Sophia_(228968325).jpeg"
+    caption: "Hagia Sophia in Istanbul, built for Justinian in 532–537. The minarets were added after the Ottoman conquest of 1453."
+    credit: "Photo Adli Wahid · CC BY-SA 3.0"
+seljuks-anatolia:
+  - file: "Sultan_Hanı_Kervansaray;_Nordseite.jpg"
+    caption: "Sultan Han near Aksaray, a fortified caravanserai built in 1229 on the Seljuk trade road from Konya."
+    credit: "Photo Christian1311 · CC BY-SA 4.0"
+ottoman-rise:
+  - file: "Le_siège_de_Constantinople_(1453)_by_Jean_Le_Tavernier_after_1455.jpg"
+    caption: "The siege of Constantinople in 1453, as a French illuminator imagined it a few years later."
+    credit: "Jean Le Tavernier · Public domain"
+ottoman-zenith:
+  - file: "SüleymaniyeMosqueIstanbul_(cropped).jpg"
+    caption: "The Süleymaniye Mosque in Istanbul, built for Suleiman by the architect Sinan in 1550–57."
+    credit: "Photo Hunanuk · CC0"
+ottoman-decline:
+  - file: "Dolmabahce_Istanbul_Turkey.jpg"
+    caption: "Dolmabahçe Palace on the Bosphorus, finished in 1856 in a European style as the sultans' new home."
+    credit: "Photo flowcomm · CC BY 2.0"
+ataturk:
+  - file: "Ataturk's_Mausoleum_(6225341313).jpg"
+    caption: "Anıtkabir in Ankara, Atatürk's mausoleum, completed in 1953."
+    credit: "Photo William Neuheisel · CC BY 2.0"
+modern-turkey:
+  - file: "Bosphorus_Bridge_(1973)_in_Istanbul.jpg"
+    caption: "The Bosphorus Bridge, opened in 1973 for the Republic's fiftieth anniversary and the first to join Europe and Asia at Istanbul."
+    credit: "Photo Huseyinakbas63 · CC BY 4.0"
+olmecs:
+  - file: "San_Lorenzo_Monument_4_crop.jpg"
+    caption: "An Olmec colossal head from San Lorenzo, carved from basalt around 1200–900 BCE."
+    credit: "Photo Marshall Astor · CC BY-SA 2.0"
+maya-teotihuacan:
+  - file: "ZA77_Teotihuacán_edo_de_mex_Herberto_de_la_rosa.jpg"
+    caption: "The ruins of Teotihuacan, which around 450 CE was one of the largest cities in the world."
+    credit: "Photo Hdlrosa · CC BY-SA 4.0"
+toltecs:
+  - file: "Chichen_Itza_3.jpg"
+    caption: "El Castillo, the pyramid of Kukulcán at Chichén Itzá."
+    credit: "Photo Daniel Schwen · CC BY-SA 4.0"
+aztecs:
+  - file: "CodexMendoza01.jpg"
+    caption: "The founding of Tenochtitlan on the first page of the Codex Mendoza, painted by Mexica artists in the 1540s. The eagle on the cactus marks the city."
+    credit: "Public domain"
+new-spain:
+  - file: "Catedral_y_Sagrario_Metropolitano_33.jpg"
+    caption: "Mexico City's Metropolitan Cathedral, built over 250 years (1573–1813) on top of the Aztec sacred precinct."
+    credit: "Photo Ulisesmorales · CC BY-SA 3.0"
+mexico-independence:
+  - file: "Dolores_hidalgo.jpg"
+    caption: "The parish church of Dolores, where Miguel Hidalgo called the people to revolt on 16 September 1810."
+    credit: "Photo Paigemorrison · CC BY-SA 2.5"
+modern-mexico:
+  - file: "Bellas_Artes_01.jpg"
+    caption: "The Palacio de Bellas Artes in Mexico City, begun under Porfirio Díaz and finally opened in 1934, with murals by Rivera and Orozco inside."
+    credit: "Photo Xavier Quetzalcoatl Contreras Castillo · CC BY-SA 3.0"
+sumer:
+  - file: "Ziggarat_of_Ur_001.jpg"
+    caption: "The Ziggurat of Ur, built for King Ur-Nammu around 2100 BCE, when Sumerian kings ruled again after Akkad. Its lower stages were restored in the 1980s."
+    credit: "Photo Tla2006 · Public domain"
+akkad-babylon:
+  - file: "P1050763_Louvre_code_Hammurabi_face_rwk.JPG"
+    caption: "The top of Hammurabi's law stele, about 1754 BCE: the king stands before the sun god Shamash."
+    credit: "Photo Mbzt · CC BY 3.0"
+assyria:
+  - file: "Berlín,_Museo_de_Pérgamo_05.jpg"
+    caption: "The Ishtar Gate of Nebuchadnezzar's Babylon, built around 575 BCE, as rebuilt in the Pergamon Museum in Berlin."
+    credit: "Photo LBM1948 · CC BY-SA 4.0"
+abbasid-baghdad:
+  - file: "المدرسة_المستنصرية_في_بغداد.jpg"
+    as: abbasid-baghdad-pic
+    caption: "The Mustansiriya madrasa in Baghdad, founded by the caliph al-Mustansir in 1227–34."
+    credit: "Photo Mustafa Waad Saeed · CC BY-SA 4.0"
+ottoman-iraq:
+  - file: "خان_مرجان.jpg"
+    as: ottoman-iraq-pic
+    caption: "Khan Mirjan in Baghdad, a brick caravanserai built in 1358 under the Jalayirids."
+    credit: "Photo Zaid isam · CC BY-SA 4.0"
+modern-iraq:
+  - file: "نصب_الشهيد_2024.jpg"
+    as: modern-iraq-pic
+    caption: "The Al-Shaheed (Martyr's) Monument in Baghdad, built in 1983 for the dead of the Iran–Iraq War."
+    credit: "Photo Mohmmd Abd · CC0"
+elam:
+  - file: "زیگورات_چغا_زنبیل.jpg"
+    as: elam-pic
+    caption: "The ziggurat of Chogha Zanbil, built by the Elamite king Untash-Napirisha around 1250 BCE."
+    credit: "Photo Mobina ghanbaryan · CC BY-SA 4.0"
+achaemenids:
+  - file: "2018-09-21_Iran,_Persepolis,_Tachara_(from_the_southeast).jpg"
+    caption: "The Tachara, Darius the Great's palace at Persepolis, begun around 515 BCE."
+    credit: "Photo Laurens R. Krol · CC BY 4.0"
+seleucids:
+  - file: "Seleukos_I_Nikator_Bronze_Roman_100BCE-100CE_Museo_Archeologico_Nazionale_Naples_AN_5590_1.jpg"
+    caption: "Seleucus I, founder of the Seleucid empire, in a Roman bronze copy of a Greek portrait (Naples)."
+    credit: "Photo Allan Gluck · CC BY 4.0"
+parthians:
+  - file: "Nisa-Entrance-2015.JPG"
+    caption: "The ruins of Nisa, near Ashgabat, an early Parthian royal seat."
+    credit: "Photo Bjørn Christian Tørrissen · CC BY-SA 4.0"
+sasanians:
+  - file: "001125-TaqKasra-Iraq-IMG_7914-2.jpg"
+    caption: "The Taq Kasra at Ctesiphon, the great vaulted hall of the Sasanian kings, probably 6th century."
+    credit: "Photo Safa.daneshvar · CC BY-SA 4.0"
+caliphs:
+  - file: "UZ_Bukhara_Samanid-mausoleum.jpg"
+    caption: "The Samanid Mausoleum in Bukhara, built in the 10th century for the dynasty that revived written Persian."
+    credit: "Photo Apfel51 · Public domain"
+turks-mongols:
+  - file: "Goharshad_Mosque_Maqsura_Iwan.jpg"
+    caption: "The Goharshad Mosque in Mashhad, built in 1418 for the Timurid queen Goharshad."
+    credit: "Photo Goudarz.memar · CC BY-SA 4.0"
+qajars:
+  - file: "Palais_du_Golestan,_Téhéran_(5).jpg"
+    caption: "The Golestan Palace in Tehran, the Qajar shahs' court, richly tiled in the 19th century."
+    credit: "Photo ZarlokX · CC BY-SA 4.0"
+pahlavi:
+  - file: "Azadi_Tower_(29358497718).jpg"
+    caption: "The Azadi Tower in Tehran, built in 1971 as the Shahyad, the 'Shah's memorial', for 2,500 years of Persian monarchy."
+    credit: "Photo Blondinrikard Fröberg · CC BY 2.0"
+islamic-republic:
+  - file: "Tehran_Milad_Tower.jpg"
+    caption: "The Milad Tower in Tehran, finished in 2007."
+    credit: "Photo Morteza Jrk · CC BY-SA 4.0"
+egypt-old:
+  - file: "Pyramids_of_the_Giza_Necropolis.jpg"
+    caption: "The pyramids of Giza, built for Khufu, Khafre and Menkaure between about 2600 and 2500 BCE."
+    credit: "Photo KennyOMG · CC BY-SA 4.0"
+egypt-middle:
+  - file: "Portrait_head_of_pharaoh_Sesostris-Senusret_III_from_a_sphinx_statue_02_(cropped).jpg"
+    caption: "The careworn face of Senusret III (about 1878–1839 BCE), from a sphinx statue."
+    credit: "Photo ArchaiOptix · CC BY-SA 4.0"
+egypt-new:
+  - file: "Ramsis,_Aswan_Governorate,_Egypt_-_panoramio.jpg"
+    caption: "The great temple of Ramesses II at Abu Simbel, cut into the cliff around 1264 BCE."
+    credit: "Photo youssef_alam · CC BY 3.0"
+egypt-late:
+  - file: "Taharqa,_Louvre_Museum.jpg"
+    caption: "Taharqa, the Kushite king from Nubia who ruled Egypt in 690–664 BCE, in a statue in the Louvre."
+    credit: "Photo Tangopaso · Public domain"
+ptolemies:
+  - file: "Rosetta_Stone.JPG"
+    caption: "The Rosetta Stone, a decree of 196 BCE for Ptolemy V, written in hieroglyphs, demotic and Greek."
+    credit: "Photo Hans Hillewaert · CC BY-SA 4.0"
+roman-egypt:
+  - file: "Fayum-34.jpg"
+    caption: "A painted mummy portrait from the Fayum, Roman Egypt, 1st–3rd century CE."
+    credit: "Public domain"
+islamic-egypt:
+  - file: "Kairo_Ibn_Tulun_Moschee_BW_4.jpg"
+    caption: "The Mosque of Ibn Tulun in Cairo, finished in 879, the oldest mosque in Egypt that keeps its original form."
+    credit: "Photo Berthold Werner · CC BY 3.0"
+mamluks:
+  - file: "Flickr_-_archer10_(Dennis)_-_Egypt-13A-061_(cropped).jpg"
+    caption: "The Mosque-Madrasa of Sultan Hasan in Cairo, built in 1356–63."
+    credit: "Photo Dennis G. Jarvis · CC BY-SA 2.0"
+ottoman-egypt:
+  - file: "جامع_محمد_علي.JPG"
+    as: ottoman-egypt-pic
+    caption: "The Mosque of Muhammad Ali on the Cairo Citadel, built in Ottoman style between 1830 and 1848."
+    credit: "Photo Ahmed Ragheb 97 · CC BY-SA 3.0"
+british-egypt:
+  - file: "British_Bombardment_of_Alexandria_1882_-_Square_of_consuls.jpeg"
+    caption: "The Square of the Consuls in Alexandria, wrecked after the British bombardment of July 1882."
+    credit: "Public domain"
+modern-egypt:
+  - file: "BarragemAssuão.jpg"
+    caption: "The Aswan High Dam and Lake Nasser seen from space. Nasser's dam was finished in 1970."
+    credit: "NASA · Public domain"
+britain-early:
+  - file: "Stonehenge2007_07_30.jpg"
+    caption: "Stonehenge, whose great circle of sarsen stones was raised around 2500 BCE."
+    credit: "Photo garethwiscombe · CC BY 2.0"
+anglo-saxons:
+  - file: "Sutton_Hoo_helmet_2016.png"
+    caption: "The Sutton Hoo helmet, buried with an East Anglian king, probably Rædwald, around 625."
+    credit: "Photo Geni · Public domain"
+plantagenets:
+  - file: "Odo_bayeux_tapestry.png"
+    caption: "Bishop Odo rallies the Norman troops at Hastings, from the Bayeux Tapestry, embroidered in the 1070s."
+    credit: "Public domain"
+tudors:
+  - file: "Loutherbourg-Spanish_Armada.jpg"
+    caption: "The defeat of the Spanish Armada in 1588, painted by Philip James de Loutherbourg in 1796."
+    credit: "Philip James de Loutherbourg · Public domain"
+stuarts:
+  - file: "Battle_of_Naseby,_hand-coloured_copper_engraving.jpg"
+    caption: "The Battle of Naseby, 1645, where the New Model Army broke Charles I's army. A hand-coloured engraving."
+    credit: "Public domain"
+georgian:
+  - file: "Iron_Bridge_east_side_in_February_2019_(cropped).jpg"
+    caption: "The Iron Bridge at Coalbrookdale, the first major bridge made of cast iron, opened in 1781."
+    credit: "Photo Tk420 · CC BY-SA 4.0"
+victorian:
+  - file: "Crystal_Palace_General_view_from_Water_Temple.jpg"
+    caption: "The Crystal Palace after it was rebuilt at Sydenham in 1854, photographed by Philip Henry Delamotte."
+    credit: "Photo Philip Henry Delamotte · Public domain"
+world-wars:
+  - file: "Going_over_the_top_01.jpg"
+    caption: "British soldiers go 'over the top' during the Battle of the Somme, 1916. This famous photograph was probably staged behind the lines."
+    credit: "Photo Ivor Castle · Public domain"
+postwar-britain:
+  - file: "Royal_Festival_Hall,_Belvedere_Road_(1).jpg"
+    caption: "The Royal Festival Hall on London's South Bank, built for the Festival of Britain in 1951."
+    credit: "Photo Stephen Richards · CC BY-SA 2.0"
+greece-bronze:
+  - file: "Lion_Gate_-_Mycenae_by_Joy_of_Museums.jpg"
+    caption: "The Lion Gate of Mycenae, about 1250 BCE."
+    credit: "Photo Joyofmuseums · CC BY-SA 4.0"
+greece-archaic:
+  - file: "Kouros_anavissos.jpg"
+    caption: "The Anavyssos kouros, a marble grave statue of a young man named Kroisos, about 530 BCE."
+    credit: "Photo Mountain · Public domain"
+greece-classical:
+  - file: "The_Parthenon_in_Athens.jpg"
+    caption: "The Parthenon on the Acropolis of Athens, built in 447–432 BCE under Pericles."
+    credit: "Photo Steve Swayne · CC BY 2.0"
+hellenistic:
+  - file: "Battle_of_Issus_mosaic_-_Museo_Archeologico_Nazionale_-_Naples_2013-05-16_16-25-06_BW.jpg"
+    caption: "Alexander at the Battle of Issus, from the Alexander Mosaic in Pompeii, a Roman copy of a Greek painting."
+    credit: "Photo Berthold Werner · Public domain"
+roman-greece:
+  - file: "Μονή_Οσίου_Λουκά_1290.jpg"
+    as: roman-greece-pic
+    caption: "The monastery of Hosios Loukas in Boeotia, with its 11th-century Byzantine churches."
+    credit: "Photo C messier · CC BY-SA 4.0"
+ottoman-greece:
+  - file: "The_Fethiye_Mosque_on_June_1,_2020.jpg"
+    caption: "The Fethiye Mosque in the Roman Agora of Athens, first built after the Ottomans took the city in 1458 and rebuilt in the 1660s."
+    credit: "Photo George E. Koronaios · CC BY-SA 4.0"
+greek-independence:
+  - file: "Eugène_Delacroix_-_La_Grèce_sur_les_ruines_de_Missolonghi_(1826).jpg"
+    caption: "Delacroix's Greece on the Ruins of Missolonghi (1826), painted after the town fell to the Ottomans."
+    credit: "Eugène Delacroix · Public domain"
+modern-greece:
+  - file: "Rio-Antirrio_Bridge.jpg"
+    caption: "The Rio–Antirrio bridge across the Gulf of Corinth, opened in 2004."
+    credit: "Photo Erik Drost · Public domain"
+caral-chavin:
+  - file: "Mayor_Pyramid_and_circular_enclosure._Caral,_Peru.jpg"
+    caption: "The great pyramid and sunken circular plaza at Caral, a city of about 2600 BCE."
+    credit: "Photo Jon Gudorf Photography · CC BY-SA 2.0"
+moche-nazca:
+  - file: "Líneas_de_Nazca,_Nazca,_Perú,_2015-07-29,_DD_49.JPG"
+    caption: "One of the Nazca lines in the desert of southern Peru, made between about 500 BCE and 500 CE."
+    credit: "Photo Diego Delso · CC BY-SA 4.0"
+wari-chimu:
+  - file: "Chan_chan_view1.jpg"
+    caption: "Adobe walls at Chan Chan, the Chimú capital and the largest mud-brick city of the Americas."
+    credit: "Photo Håkan Svensson · CC BY-SA 3.0"
+inca:
+  - file: "Machu_Picchu,_2023_(012).jpg"
+    caption: "Machu Picchu, the royal estate built for the Inca emperor Pachacuti around 1450."
+    credit: "Photo Draceane · CC BY-SA 4.0"
+viceroyalty-peru:
+  - file: "Catedral_de_Limaa1.jpg"
+    caption: "Lima Cathedral on the Plaza Mayor, begun in 1535 and rebuilt after earthquakes."
+    credit: "Photo Gatodemichi · CC BY-SA 4.0"
+modern-peru:
+  - file: "Batalla_de_Ayacucho_by_Martín_Tovar_y_Tovar_(1827_-_1902).jpg"
+    caption: "The Battle of Ayacucho, 1824, which ended Spanish rule in Peru, painted by Martín Tovar y Tovar."
+    credit: "Martín Tovar y Tovar · Public domain"
+shang-zhou:
+  - file: "HouMuWuDingFullView.jpg"
+    caption: "The Houmuwu ding, the heaviest bronze vessel known from ancient China, cast under the Shang around 1200 BCE."
+    credit: "Photo Mlogic · CC BY-SA 3.0"
+warring-states:
+  - file: "湖北博物館曾侯乙編鐘.jpg"
+    as: warring-states-pic
+    caption: "The bronze bells of Marquis Yi of Zeng, buried with him in 433 BCE and still playable."
+    credit: "Photo YouTable · CC BY-SA 4.0"
+qin-han:
+  - file: "51714-Terracota-Army.jpg"
+    caption: "The terracotta army buried with the First Emperor, Qin Shi Huang, around 210 BCE."
+    credit: "Photo xiquinhosilva · CC BY 2.0"
+disunion:
+  - file: "61292-Yungang-Grottoes_(28498548881).jpg"
+    caption: "Buddhas carved into the cliffs at Yungang by the Northern Wei, from about 460."
+    credit: "Photo xiquinhosilva · CC BY 2.0"
+tang:
+  - file: "Giant_Wild_Goose_Pagoda.jpg"
+    caption: "The Giant Wild Goose Pagoda in Xi'an, the Tang capital Chang'an, first built in 652 to keep the scriptures the monk Xuanzang brought from India."
+    credit: "Photo Alex Kwok · CC BY-SA 3.0"
+song:
+  - file: "Bianjing_city_gate.JPG"
+    caption: "A city gate of Kaifeng, the Song capital, from Zhang Zeduan's scroll Along the River During the Qingming Festival, early 12th century."
+    credit: "Zhang Zeduan · Public domain"
+yuan:
+  - file: "Miaoying_Temple_8.jpg"
+    caption: "The White Stupa of the Miaoying Temple in Beijing, designed by the Nepalese craftsman Araniko for Kublai Khan in 1279."
+    credit: "Photo EditQ · CC0"
+ming:
+  - file: "The_Forbidden_City_-_View_from_Coal_Hill.jpg"
+    caption: "The Forbidden City in Beijing, built for the Yongle emperor in 1406–20."
+    credit: "Photo Pixelflake · CC BY-SA 3.0"
+qing:
+  - file: "Longevity_Hill_of_the_Summer_Palace.jpg"
+    caption: "Longevity Hill at the Summer Palace in Beijing, laid out for the Qianlong emperor in 1750."
+    credit: "Photo xiquinhosilva · CC BY 2.0"
+opium-wars:
+  - file: "Destroying_Chinese_war_junks,_by_E._Duncan_(1843).jpg"
+    caption: "The steamer Nemesis destroying Chinese war junks in January 1841, painted by Edward Duncan."
+    credit: "Edward Duncan · Public domain"
+republic-china:
+  - file: "Sun_Yat-sen_Mausoleum_-_54400198691.jpg"
+    caption: "The Sun Yat-sen Mausoleum in Nanjing, finished in 1929 for the founder of the Republic."
+    credit: "Photo xiquinhosilva · CC BY 2.0"
+mao:
+  - file: "China_Senate_House.jpg"
+    caption: "The Great Hall of the People on Tiananmen Square, built in ten months for the People's Republic's tenth anniversary in 1959."
+    credit: "Photo Zheng Zhou · CC BY-SA 3.0"
+reform-china:
+  - file: "Huangpu_Park_20124-Shanghai_(32208802494).jpg"
+    caption: "The Lujiazui skyline in Pudong, Shanghai, mostly warehouses and fields when building began in the 1990s."
+    credit: "Photo xiquinhosilva · CC BY 2.0"
+aksum:
+  - file: "Rome_Stele.jpg"
+    caption: "The Obelisk of Axum, carved around the 4th century CE. Mussolini's army took it to Rome in 1937; it went home to Aksum in 2005."
+    credit: "Photo Ondřej Žváček · CC BY 2.5"
+lalibela-solomonic:
+  - file: "Lalibela,_san_giorgio,_esterno_24.jpg"
+    caption: "The church of St George at Lalibela, carved down into the solid rock, by tradition under King Lalibela around 1200."
+    credit: "Photo Sailko · CC BY 3.0"
+gondar:
+  - file: "Fasilides_Palace_01.jpg"
+    caption: "The castle of Fasilides at Gondar, built after he made it his capital in 1636."
+    credit: "Photo Bernard Gagnon · CC BY-SA 3.0"
+adwa:
+  - file: "Adoua_1.jpg"
+    caption: "The Battle of Adwa, 1 March 1896, as drawn for the British magazine The Graphic from survivors' accounts."
+    credit: "The Graphic · Public domain"
+modern-ethiopia:
+  - file: "GERD_2.jpg"
+    caption: "The Grand Ethiopian Renaissance Dam on the Blue Nile, begun in 2011."
+    credit: "Prime Minister Office Ethiopia · Public domain"
+rome-kings-republic:
+  - file: "Lupa_Capitolina,_Rome.jpg"
+    caption: "The Capitoline Wolf, the she-wolf of Rome's founding legend. The twins were added in the Renaissance."
+    credit: "CC0"
+rome-republic:
+  - file: "Appian_Way.jpg"
+    caption: "The Appian Way, the road south from Rome begun in 312 BCE."
+    credit: "Photo Livioandronico2013 · CC BY-SA 4.0"
+rome-empire:
+  - file: "Colosseo_2020.jpg"
+    caption: "The Colosseum in Rome, opened in 80 CE."
+    credit: "Photo FeaturedPics · CC BY-SA 4.0"
+rome-late:
+  - file: "Basilica_of_San_Vitale.jpg"
+    caption: "San Vitale in Ravenna, consecrated in 547, famous for its mosaics of Justinian and Theodora."
+    credit: "Photo Commonists · CC BY-SA 4.0"
+italy-medieval:
+  - file: "Italy_-_Pisa_-_Leaning_Tower.jpg"
+    caption: "The leaning bell tower of Pisa, begun in 1173 when the city was a great sea power."
+    credit: "Photo Arne Müseler · CC BY-SA 3.0 DE"
+renaissance:
+  - file: "Cattedrale_di_Santa_Maria_del_Fiore_–_Il_Duomo_di_Firenze.jpg"
+    caption: "Florence Cathedral, crowned by Brunelleschi's dome, finished in 1436."
+    credit: "Photo Gary Campbell-Hall · CC BY 2.0"
+italy-baroque:
+  - file: "St_Peter's_Square,_Vatican_City_-_April_2007.jpg"
+    caption: "St Peter's Square in Rome, framed by Bernini's colonnades of 1656–67."
+    credit: "Photo Diliff · CC BY-SA 3.0"
+risorgimento:
+  - file: "Partenza_da_Quarto.jpg"
+    caption: "Garibaldi's Thousand set sail from Quarto, near Genoa, for Sicily on 5 May 1860."
+    credit: "Public domain"
+fascist-italy:
+  - file: "Palazzo_della_civiltà_del_lavoro_(EUR,_Rome)_(5904657870).jpg"
+    caption: "The Palazzo della Civiltà Italiana in Rome's EUR district, built for a world's fair planned for 1942 that never took place."
+    credit: "Photo dalbera · CC BY 2.0"
+italian-republic:
+  - file: "Palazzo_Montecitorio_-_esterno.jpg"
+    caption: "Palazzo Montecitorio in Rome, home of the Chamber of Deputies."
+    credit: "Photo DellaGherardesca · CC BY 4.0"
+three-kingdoms-korea:
+  - file: "Cheomseongdae_Observatory_under_blue_sky_in_Gyeongju_South_Korea.jpg"
+    caption: "Cheomseongdae in Gyeongju, an observatory tower of the Silla kingdom built in the 7th century."
+    credit: "Photo Basile Morin · CC BY-SA 4.0"
+goryeo:
+  - file: "Tripitaka_Koreana_02.jpg"
+    caption: "Woodblocks of the Tripitaka Koreana, the Buddhist scriptures carved in 1237–48 while the Mongols invaded."
+    credit: "Photo Bernard Gagnon · CC0"
+joseon:
+  - file: "광화문_월대.jpg"
+    as: joseon-pic
+    caption: "Gwanghwamun, the main gate of Gyeongbokgung, the palace of the new Joseon capital founded in 1395 (the gate has been rebuilt several times)."
+    credit: "Seoul Tourism Archive · KOGL Type 1"
+korea-colony-war:
+  - file: "Battle_of_Inchon.png"
+    caption: "American landing ships at Incheon in September 1950, the landing that turned the Korean War."
+    credit: "US Navy · Public domain"
+two-koreas:
+  - file: "North_Korean_Peace_Museum_(1976)_-_Panmunjom.jpg"
+    caption: "Panmunjom on the border between the two Koreas, where the armistice was signed in 1953."
+    credit: "Photo Wbfergus · Public domain"
+kievan-rus:
+  - file: "80-391-0151_Kyiv_St.Sophia's_Cathedral_RB_18_2_(cropped).jpg"
+    caption: "St Sophia's Cathedral in Kyiv, founded under Yaroslav the Wise in the 11th century. Its outside was rebuilt in Baroque style."
+    credit: "Photo Rbrechko · CC BY-SA 4.0"
+moscow-rise:
+  - file: "Dormition_Cathedral,_Moscow.jpg"
+    caption: "The Cathedral of the Dormition in the Moscow Kremlin, built in 1475–79 by the Italian Aristotele Fioravanti for Ivan III."
+    credit: "Photo Daniel Kruczynski · CC BY-SA 2.0"
+muscovy:
+  - file: "Saint_Basil's_Cathedral_in_Moscow.jpg"
+    caption: "St Basil's Cathedral in Moscow, built in 1555–61 for Ivan the Terrible after his capture of Kazan."
+    credit: "Photo Tsy1980 · CC BY-SA 4.0"
+russian-empire:
+  - file: "RUS-2016-Aerial-SPB-Winter_Palace_(crop).jpg"
+    caption: "The Winter Palace in St Petersburg, built for Empress Elizabeth in 1754–62."
+    credit: "Photo Godot13 · CC BY-SA 4.0"
+soviet-union:
+  - file: "Первый_в_мире_искусственный_спутник_Земли.jpg"
+    as: soviet-union-pic
+    caption: "A replica of Sputnik 1, the first artificial satellite, launched by the Soviet Union on 4 October 1957."
+    credit: "Photo Andrey Butko · CC BY-SA 3.0"
+russia-today:
+  - file: "Moscow-City_04.jpg"
+    caption: "The towers of the Moscow International Business Center, built mostly since 2000."
+    credit: "mos.ru · CC BY 4.0"
+estado-da-india:
+  - file: "Front_Elevation_of_Basilica_of_Bom_Jesus.jpg"
+    caption: "The Basilica of Bom Jesus in Old Goa, finished in 1605, where St Francis Xavier is buried."
+    credit: "Photo iMahesh · CC BY-SA 4.0"
+indus:
+  - file: "Mohenjodaro_-_view_of_the_stupa_mound.JPG"
+    caption: "Mohenjo-daro, one of the great Indus cities, around 2500 BCE. The mound is crowned by a much later Buddhist stupa."
+    credit: "Photo Saqib Qayyum · CC BY-SA 3.0"
+indira:
+  - file: "Aryabhata_Satellite.jpg"
+    caption: "Aryabhata, India's first satellite, launched in 1975."
+    credit: "ISRO · Public domain"
+today:
+  - file: "Bandra–Worli_Sea_Link.jpg"
+    caption: "The Bandra–Worli Sea Link in Mumbai, opened in 2009."
+    credit: "Photo Streetsoda · CC0"

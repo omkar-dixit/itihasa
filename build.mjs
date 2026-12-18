@@ -85,7 +85,7 @@ for (const { meta, sec, story } of eras) {
       hasDeep: !!sec.deep, deepWords: words(sec.deep) + words(sec.debate),
       hasStory: !!story && story.chapters.length > 0, storyWords, storyTitle: story?.title,
       chapters: story ? story.chapters.map(c => c.title) : [],
-      images: (IMG[meta.id] || []).map(im => ({ src: 'img/' + imgSlug(im.file) + '.jpg', caption: im.caption, credit: im.credit, story: !!im.story }))
+      images: (IMG[meta.id] || []).map(im => ({ src: 'img/' + (im.as || imgSlug(im.file)) + '.jpg', caption: im.caption, credit: im.credit, story: !!im.story }))
     };
     for (const im of e.images) if (!fs.existsSync(path.join(ROOT, 'app', im.src))) problems.push(`${e.id}: missing picture ${im.src}`);
     for (const p of e.places) if (!Array.isArray(p.at) || p.at.length !== 2) problems.push(`${e.id}: bad place ${p.name}`);

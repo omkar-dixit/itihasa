@@ -1,0 +1,21 @@
+name: Fetch pictures
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: npm install --no-save --no-audit --no-fund js-yaml@4.1.0
+      - run: sudo apt-get update -q && sudo apt-get install -y -q imagemagick
+      - run: python3 images.py
+      - run: |
+          git config user.name "Claude"
+          git config user.email "noreply@anthropic.com"
+          git add app/img
+          git diff --cached --quiet || git commit -m "Add era pictures from Wikimedia Commons [skip ci]"
+          git push

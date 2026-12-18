@@ -43,7 +43,7 @@ done = {}
 for era, items in data.items():
     for it in items:
         name = it['file']
-        s = slug(name)
+        s = it.get('as') or slug(name)
         out = os.path.join(OUT, s + '.jpg')
         if not os.path.exists(out):
             raw = os.path.join(RAW, s)
@@ -51,7 +51,7 @@ for era, items in data.items():
             import time
             ok = False
             for attempt in range(3):
-                time.sleep(6 + attempt * 20)
+                time.sleep(2 + attempt * 30)
                 ok = get(thumb, raw) or (time.sleep(4) or get(orig, raw))
                 if ok: break
             if not ok:
