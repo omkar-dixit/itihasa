@@ -29,3 +29,54 @@ Kumaragupta I (c. 415–455) ruled in peace for forty years. In his last years t
 # Debate
 
 Was the Gupta age really a golden age? Nationalist historians of the early twentieth century saw it as a high point of Hindu civilisation, before Muslim rule. Later historians have questioned this. They point out that most of the achievements were for the elite, that the caste system and untouchability hardened in this period, that the position of women declined, and that the growing practice of land grants to Brahmins and temples may have laid the ground for a more feudal society. Others argue that the period's achievements in literature, science and art still justify calling it classical.
+
+# Story
+
+title: The pilgrim from the land of Han
+narrator: Told by **Ratnavati**, an imagined widow who runs a rest house for travellers near the Gupta capital Pataliputra, around 405 CE. The events and people around her are real; Ratnavati and her household are invented.
+
+## A strange guest
+
+He arrived in the rains, with mud to his knees and a bundle of scrolls wrapped in oiled cloth, which he held as if it were a child. He was small and thin, with a shaved head and a face like dried ginger. He spoke our language badly and Sanskrit better. He said his name was Faxian, that he was a monk, and that he had walked from the land of Han, far beyond the snowy mountains, to find the rules of the Buddha's order, which in his country were incomplete.
+
+'How long did it take you?' I asked him.
+
+'Six years,' he said. 'I set out with ten companions. Some turned back. Some died on the mountains. One stayed in a monastery and did not wish to come on. I am alone now.'
+
+I gave him the room by the well.
+
+## What he saw
+
+Faxian stayed at Pataliputra for three years, learning Sanskrit and copying texts in the monastery south of Ashoka's old stupa. But he came often to my rest house, because he liked my lentils and because he liked to ask questions. He asked everything. How much tax did we pay? A share of the grain from the king's land. Were there many robbers? Not many. What happened to a man who did wrong? He paid a fine, I told him, heavy or light according to the crime. Even a man who rebelled twice would only lose his right hand.
+
+He wrote it all down, in his strange marks that went from top to bottom. 'In my country,' he said, 'they execute people for much less.'
+
+He was most astonished by the houses of healing. The great families of the city had set up a place where the poor, orphans, widows, the crippled and the sick could come, and physicians would examine them and give them food and medicine for free, until they were well. 'Who pays?' he asked. 'The families,' I said. 'It is merit.' He wrote that down too.
+
+## The chariots
+
+In the spring, on the eighth day of the second month, the city holds the procession of images. Faxian went with me. There were more than twenty great carts, four-wheeled, built like five-storey pagodas, covered with white cloth and painted with the figures of gods, and with Buddhas seated at the top, and silver and gold and lapis on every side. Brahmins came and invited the Buddhas into the city, one after another. There was music all night, and lamps, and dancing.
+
+'Your king is a follower of the Buddha?' he asked.
+
+'No,' I said. 'The Maharajadhiraja Chandragupta is a devotee of Vishnu. His coins have Lakshmi on them. But he gives to the monks also, and to the Jains, and to everyone. That is how a great king is.'
+
+He looked at the carts for a long time.
+
+## The other people
+
+There was one thing he did not like. My sweeper, Kalu, is a *chandala*. He lives outside the town with his people, and when he comes in, he must strike a piece of wood so that we hear him and keep away. He does not come into the kitchen. He eats from a different pot.
+
+Faxian watched him strike his wood in the lane. 'In this country,' he said slowly, 'no one kills living things, no one drinks wine, no one eats onions or garlic. Only these people. They live apart. They hunt and sell meat.' He was silent. Then he said, 'The Buddha accepted a sweeper into the order.'
+
+'That was the Buddha,' I said. I am ashamed of it now.
+
+## Leaving
+
+In the end he left us, to go down the Ganga to Tamralipti and take a ship to Lanka, and then home by sea. He said it was too far to walk back. He had collected the rules of discipline of the Mahasanghikas, and other texts. He gave me a little bronze bell from his country, which I keep by the well.
+
+I heard much later, from a merchant, that his ship was caught in a storm, and that the other passengers wanted to throw the monk overboard, thinking he was bad luck, and that someone defended him. I hope he reached home. I hope he wrote everything down. He would write that we were kind, and that we were rich, and that our fines were light. I hope he writes about Kalu too.
+
+# Really
+
+The Chinese monk Faxian left Chang'an around 399, travelled overland through Central Asia to India, and spent about three years at Pataliputra, around 405–408, studying Sanskrit and copying texts of the monastic rules, before sailing home via Sri Lanka and Java, surviving storms; he reached China around 412–413 and wrote his *Record of Buddhist Kingdoms*. His account describes light fines and few executions, free hospitals in Pataliputra founded by leading families, a great annual procession of image-cars, and the chandalas, who lived apart and struck wood when entering towns. The Gupta king of the time, Chandragupta II, was a devotee of Vishnu, though Faxian does not name him. Ratnavati, her rest house and Kalu are invented.

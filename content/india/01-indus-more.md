@@ -35,3 +35,44 @@ From about 1900 BCE the great cities declined. Mohenjo-daro was abandoned; the p
 # Debate
 
 Who were the Indus people, and how do they relate to later Indians? Ancient DNA from a woman buried at Rakhigarhi, published in 2019, showed ancestry from early Iranian-related farmers and South Asian hunter-gatherers, with no Steppe ancestry. Most geneticists think Steppe ancestry, associated with Indo-European languages, arrived in South Asia after the cities declined, in the second millennium BCE, mixing with the existing population. Some Indian scholars argue that the Indus civilisation was itself Vedic. The question remains politically charged in India.
+
+# Story
+
+title: The bead-maker's seal
+narrator: Told by **Ishkun**, an imagined bead-maker's daughter of about 15, at Mohenjo-daro around 2300 BCE. We do not know the language, names or beliefs of the Indus people; everything about Ishkun is invented, but the city, its crafts and its trade are drawn from archaeology.
+
+## The drill
+
+My father makes the long beads, the red ones, from the stone that comes from Gujarat. Carnelian, he calls it, though that is not what we call it. Every bead takes days. First he heats the stone in a pot to make it redder. Then he shapes it with a little copper hammer, then grinds it on a stone, then polishes it with leather. Then the hardest part: the hole. He drills it from both ends with a special drill made of a stone that only he knows where to find, twisting a bow back and forth, back and forth, with water and sand, until the holes meet in the middle. A bead the length of my hand can take him twelve days just to drill.
+
+I am learning. My hands are steadier than his now. He says that the women's hands are always steadier.
+
+## The city
+
+We live in the lower town, in a house with a courtyard and a well of our own, two streets from the great avenue. Every house in our street has a bathing room with a sloping floor of fired brick, and a drain that runs out under the wall into the drain in the lane, which is covered with bricks you can lift. Men come once a month to clean the drains, and if a house lets its waste run into the street, the elders hear of it.
+
+All the bricks in the city are the same shape, two hands long and one hand wide and half a hand thick, whether you are in the high mound or in the lowest lane. My father says they are the same in Harappa, far up the river, and in the towns of the south by the sea. He says the weights are the same too, the little stone cubes that the merchants use, every one exactly double the one before. If you cheat with the weights, he says, everyone will know, because every weight is the same everywhere.
+
+## The bath
+
+On the high mound, where the great families live, there is the great bath. I have only been inside once, at the festival of the flood, when the river rises. It is a pool of brick, as long as ten men lying end to end, with steps at each end going down into the water, and it is sealed with black bitumen so that not a drop escapes. The men of the high mound wash there before the ceremonies. We stood on the edges and watched the water shine.
+
+My mother says the water must be clean, always, or the river will be angry. I do not know if that is true. But it is true that the river is angry sometimes. Three summers ago it rose so high that the houses at the edge of the lower town fell down, and the people built them again, higher, on top of the old ones.
+
+## The seal
+
+Our family has a seal. It is a little square of soapstone, as big as my thumb, carved with a bull with one horn, and above it some signs. My father says the signs are our name, or the name of his master, or the name of the god; I do not understand writing, only the scribes do. When my father ties up a bundle of beads for the merchants, he puts clay on the knot and presses the seal into it, so that the merchant will know the beads are ours, and no one has opened the bundle.
+
+The merchants take the beads down the river to the sea, and then in boats across the sea, to the west, to a land of great cities where people pay more for one red bead than we would pay for a cow. They say that in that land, the lords bury their dead queens with our beads around their necks. They say that the people there call our country by a strange name, Meluhha, and that there are men from our country living there in a village of their own, speaking our language.
+
+## The question
+
+Sometimes I think of going. My cousin went with the boats last year, and he has not come back. Some of the merchants say he is a rich man now, in the country of the two rivers. Some say he drowned.
+
+My father says I am needed here, at the drill. He is getting old, and his eyes are failing. The streets are not as clean as they used to be, he says. There are more people in the lower town, and fewer boats come from the west. The river has moved away from the city, a little, every year.
+
+But the drill goes back and forth, back and forth, and the hole goes through, and the bead is done, and it is beautiful. That is enough for today.
+
+# Really
+
+Mohenjo-daro had standardised baked bricks with proportions of about 1:2:4, houses with private wells and bathing platforms connected to covered street drains, a standardised system of cube-shaped weights, and the Great Bath, a brick tank sealed with bitumen, on its raised western mound. Indus craftsmen made long carnelian beads, heating the stone to redden it and drilling with special 'Ernestite' stone drills; such beads have been found in the Royal Tombs of Ur. Mesopotamian texts refer to a land called Meluhha and to a 'Meluhha village' in Mesopotamia. Indus stamp seals, often showing a one-horned animal and signs, were pressed into clay sealings on goods. The script remains undeciphered, and Ishkun, her family and their beliefs are invented.
