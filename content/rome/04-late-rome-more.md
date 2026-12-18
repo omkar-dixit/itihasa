@@ -31,3 +31,48 @@ The eastern emperor Justinian (527–565) tried to restore the empire. His gener
 # Debate
 
 Why did the western Roman empire fall? Edward Gibbon, in the eighteenth century, blamed 'the triumph of barbarism and religion'. Historians have since proposed hundreds of causes. Some, such as Peter Heather, stress the external pressure of the Huns and Germanic peoples. Others stress internal weaknesses: civil wars, the division of the empire, the loss of tax revenue, climate change and plague. Historians such as Peter Brown prefer to speak of the 'transformation' of the Roman world into late antiquity, rather than its fall, though others insist that the collapse of the economy and living standards was real.
+
+# Story
+
+title: The city which took the whole world
+narrator: Told by **Principia**, a real young woman in the household of the Roman widow Marcella, on the Aventine hill in Rome, in August 410, when Alaric's Goths sacked the city. Principia's words, thoughts and details are imagined; the events are drawn from the letter of St Jerome describing Marcella's death.
+
+## The house on the Aventine
+
+My lady Marcella is a widow of one of the oldest families in Rome. When her husband died, after seven months of marriage, she refused to remarry, and turned her great house on the Aventine into a kind of convent, where she and other women live a life of prayer and study. She reads the Scriptures in Hebrew and Greek. She writes letters to the great scholar Jerome in Bethlehem, and he writes back, at length, and complains that she asks him harder questions than his students. I came to her as a girl, and she has been my mother.
+
+She is eighty years old now.
+
+## The sieges
+
+Three times the Goths came to Rome. Their king, Alaric, had been a commander in the Roman army, and he wanted land for his people and a Roman title for himself. The emperor Honorius, who sits in Ravenna, safe behind the marshes, and is said to care more for his chickens than for the empire, would not give him what he wanted, and would not fight him.
+
+The first siege, two years ago, the Senate paid Alaric off with five thousand pounds of gold, thirty thousand of silver, four thousand silk robes, three thousand dyed skins, and three thousand pounds of pepper. People melted down the statues of the gods to pay. There was famine in the city. Mothers, people whispered, ate their children. I do not know if it is true.
+
+## The gate
+
+On the night of 24 August, someone opened the Salarian Gate, on the north-east of the city. Some say it was slaves within the city, who hated their masters. Some say a rich widow, out of pity for the starving. The Goths poured in, with trumpets blaring. For the first time in eight hundred years, since the Gauls, an enemy was inside Rome.
+
+They burned the houses near the gate, and the gardens of Sallust. For three days they plundered the city. They went from house to house looking for gold. The rich were tortured to make them reveal their treasure. Alaric had ordered that the churches be spared, and that anyone who took refuge in the churches of Peter and Paul should not be harmed. Most of his men were Christians, of the Arian kind.
+
+## The soldiers
+
+They came to our house on the second day. They were tall, with long hair, in leather and mail, and they did not speak Latin well. They demanded gold. My lady Marcella received them in her plain brown dress and told them that she had no gold, that she had given everything she had to the poor long ago. They did not believe her. They beat her with clubs and whips.
+
+She did not cry out for herself. She threw herself at their feet and begged them, with tears, not to take me from her. She said I was young, and asked them to spare me what she, at her age, did not need to fear.
+
+## Saint Paul's
+
+And something changed in them. Perhaps it was her age, or her courage. They stopped. One of them, an officer, who spoke some Latin, said they would take us to the basilica of the apostle Paul, outside the walls, where it was safe. And they did. They escorted us through the streets, past the burning houses and the bodies, to the church, and left us there with hundreds of others who had fled.
+
+In the church, my lady gave thanks to God that the Goths had found her poor, and had not made her poor, and that I was safe.
+
+## The end
+
+A few months later, she died, in my arms, peacefully. She had been ill since the beating. I wrote to Jerome to tell him. He wrote back that when he heard that Rome had been taken, his voice stuck in his throat, and sobs choked his words as he dictated: the city which had taken the whole world was itself taken.
+
+The Goths left after three days, laden with treasure, and went south, and Alaric died soon after in Calabria. They say his men diverted a river and buried him in its bed with his treasure, and killed the slaves who dug the grave. Rome is still here. But it is not the same Rome.
+
+# Really
+
+Alaric's Visigoths besieged Rome three times from 408, extracting a ransom including 5,000 pounds of gold and 3,000 pounds of pepper, and on 24 August 410 entered through the Salarian Gate, sacking the city for three days while largely sparing the basilicas of Peter and Paul. St Jerome's letter 127 tells how the aged widow Marcella was beaten by Goths seeking gold, pleaded for her young companion Principia, and was escorted to the basilica of St Paul, dying some months later; he wrote that the city which had taken the whole world was itself taken. Alaric died soon after and was buried, according to Jordanes, in the bed of the Busento river. Principia's narration is imagined.
