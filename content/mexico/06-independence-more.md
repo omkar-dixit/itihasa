@@ -31,3 +31,46 @@ In 1910 Francisco Madero, a wealthy liberal, challenged Díaz in elections, was 
 # Debate
 
 What was the Mexican Revolution? Some historians see it as a genuine social revolution of peasants and workers, which transformed land ownership and created a new national culture. Others argue that it was mainly a struggle among elites and that the new regime that emerged, eventually the PRI, recreated a centralised, authoritarian state. Historians such as Alan Knight stress that popular, rural movements were central.
+
+# Story
+
+title: The bell of Dolores
+narrator: Told by **Juana Ramírez**, an imagined potter's daughter of 18 in the town of Dolores, in the province of Guanajuato, from September 1810 to the summer of 1811. The events and people around her are real; Juana is invented.
+
+## The priest
+
+Father Miguel Hidalgo is not like other priests. He is old, almost sixty, with white hair and a bald head, and he reads French books that the Inquisition forbids, and plays cards, and he has children, people say. When he came to Dolores, he taught the people new trades so they could earn a living: pottery, tanning, silk, with mulberry trees for the silkworms, and grapes for wine. The Spanish government forbade the colonies to grow grapes and silk, so as not to compete with Spain. The soldiers came and cut down his vines. My father learned to make glazed pottery in Father Hidalgo's workshop.
+
+Father Hidalgo speaks Otomí and Nahuatl with the Indians, and he treats them as people. That is rare.
+
+## The conspiracy
+
+In the summer of 1810, there were meetings at night in Querétaro, in the house of the magistrate, Miguel Domínguez, and his wife, Doña Josefa Ortiz. Creoles, born in Mexico of Spanish blood, who were tired of being ruled by Spaniards born in Spain, the *gachupines*, who take all the best posts. Napoleon had taken the King of Spain prisoner, and nobody knew who ruled Spain any more. Father Hidalgo was part of it, and Captain Ignacio Allende, and others. They planned to rise in December.
+
+But they were betrayed. On the night of 15 September, Doña Josefa learned that the conspiracy had been discovered. Her husband had locked her in her room to keep her out of it. She stamped on the floor to signal to a man below, and sent a message to Captain Allende. The messenger rode all night to Dolores.
+
+## The cry
+
+At two in the morning on 16 September, Father Hidalgo was woken and told. He said: 'Gentlemen, we are lost. There is nothing left but to go and catch gachupines.'
+
+He freed the prisoners from the town jail. Then, at dawn, he rang the church bell, as if for Mass, though it was Sunday and very early. The people came, hundreds of us, Indians and mestizos and Creoles, from the town and the fields around. He spoke to us from the church steps. I was there, with my father. I cannot remember all his words. People remember them differently. He called on us to rise against the bad government, to take back the land stolen from our ancestors three hundred years ago. 'Long live Our Lady of Guadalupe! Death to bad government! Death to the gachupines!' And we shouted it back, until the bell rang again.
+
+That morning, six hundred men followed him out of Dolores, with machetes, slings, sticks and a few muskets.
+
+## The army
+
+At the sanctuary of Atotonilco, Father Hidalgo took a painting of the Virgin of Guadalupe from the church and tied it to a lance as our banner. Within days, there were thousands of us. Tens of thousands. Indian peasants, miners, the poor of every town. It was not an army. It was a flood. We took San Miguel, Celaya, and then Guanajuato, the rich mining city.
+
+In Guanajuato, the Spaniards and the rich Creoles had shut themselves in the Alhóndiga, the great stone granary, with their silver. A miner called El Pípila tied a stone slab to his back, to protect himself from the bullets, and crawled to the wooden door with a torch, and set it on fire. The crowd rushed in. They killed everyone. Hundreds. They looted the city for days. Father Hidalgo could not stop them. I saw things in Guanajuato I will never tell my children.
+
+## The end
+
+The army marched on Mexico City, eighty thousand strong, and beat the royalists at Monte de las Cruces, in the mountains. From the hills, we could see the city. And then, nobody knows why, Father Hidalgo turned back. Perhaps he feared another massacre. Perhaps the Indians of the valley did not rise. Perhaps he lost his nerve.
+
+After that, everything went wrong. In January 1811, at the Bridge of Calderón, the royalist army destroyed us. Father Hidalgo and Allende fled north, and were betrayed and captured. In July, in Chihuahua, they shot Father Hidalgo. They cut off his head, and the heads of Allende and the others, and hung them in iron cages on the four corners of the Alhóndiga in Guanajuato, to warn us.
+
+They hung there for ten years. Until Mexico was free.
+
+# Really
+
+Miguel Hidalgo, the parish priest of Dolores, promoted local industries such as pottery, silk and vines, which authorities destroyed. The Querétaro conspiracy, including Ignacio Allende and the magistrate's wife Josefa Ortiz de Domínguez, was discovered; she warned the conspirators, and in the early hours of 16 September 1810 Hidalgo freed prisoners and rang the church bell, calling the people to revolt, the *Grito de Dolores*, whose exact words are uncertain. At Atotonilco he took a banner of the Virgin of Guadalupe. His huge, undisciplined force stormed the Alhóndiga de Granaditas in Guanajuato, where El Pípila is said to have burned the door, and massacred its defenders; after winning at Monte de las Cruces it turned back, was routed at the Bridge of Calderón, and Hidalgo was captured and shot in July 1811. The heads of Hidalgo, Allende, Aldama and Jiménez hung at the Alhóndiga until 1821. Juana is invented.
