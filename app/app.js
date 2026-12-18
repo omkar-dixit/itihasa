@@ -1136,13 +1136,40 @@ try {
   if ('serviceWorker' in navigator && /github\.io$|localhost/.test(location.hostname)) {
     const had = !!navigator.serviceWorker.controller;
     navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(reg => {
-      const check = () => reg.update().catch(() => {});
+      // Compare the version this copy is running with the one on the web. If they differ, ask the
+      // worker to update; if that has not taken over within 20 seconds, offer a clean refresh.
+      let offered = false;
+      const check = async () => {
+        reg.update().catch(() => {});
+        try {
+          const [run, live] = await Promise.all([
+            fetch('version.json').then(r => r.json()),
+            fetch('version.json?live=' + Date.now(), { cache: 'no-store' }).then(r => r.json())
+          ]);
+          if (!live?.version || !run?.version || live.version === run.version || offered) return;
+          setTimeout(() => { if (shown || offered) return; offered = true; offerRefresh(); }, 20000);
+        } catch {}
+      };
+      check();
       document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') check(); });
+      addEventListener('pageshow', check);
       setInterval(check, 30 * 60 * 1000);
     }).catch(() => {});
     // Ask the worker to finish saving every picture, map and read for offline use.
     navigator.serviceWorker.ready.then(r => r.active && r.active.postMessage('fill')).catch(() => {});
     let shown = false;
+    function offerRefresh() {
+      $('#toastGo').innerHTML = 'A new version is available<small>Tap to update. Your place is kept.</small>';
+      $('#toastGo').onclick = hardRefresh;
+      $('#toast').classList.add('up');
+      $('#toast').hidden = false;
+    }
+    async function hardRefresh() {
+      $('#toastGo').innerHTML = 'Updating…<small>One moment</small>';
+      try { for (const r of await navigator.serviceWorker.getRegistrations()) await r.unregister(); } catch {}
+      try { for (const k of await caches.keys()) await caches.delete(k); } catch {}
+      location.replace(location.pathname + '?u=' + Date.now() + location.hash);
+    }
     navigator.serviceWorker.addEventListener('controllerchange', () => {
       if (!had || shown) return;
       shown = true;
