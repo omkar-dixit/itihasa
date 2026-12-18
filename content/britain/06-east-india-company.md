@@ -1,16 +1,18 @@
 ---
 id: east-india-company
 country: britain
-age: Connected worlds
-order: 1
+age: Union and empire
+order: 6
 title: The East India Company
 span: [1600, 1874]
 map: '1783'
+region: world
+mapNote: Borders c. 1783 · the world map, from London to Bengal
 focus: [-12, 5, 92, 58]
-polities: [United Kingdom]
+polities: [Great Britain]
 tagline: A London trading company with a royal charter that grew an army, ruled India, and was finally dissolved.
 regions:
-  United Kingdom: Great Britain in 1783, having just lost its American colonies. Its empire was turning east, and India would become its centre.
+  Great Britain: Great Britain in 1783, having just lost its American colonies. Its empire was turning east, and India would become its centre.
 places:
   - name: East India House, London
     at: [-0.082, 51.513]

@@ -34,6 +34,7 @@ renames:
     Golconda: Hyderabad (Nizam)
     Lahore: Sikh misls
     Multan: Multan (Afghan)
+    United Kingdom: Great Britain
   '1800':
     Nizam's Dominions: Hyderabad (Nizam)
   '1945':
@@ -83,6 +84,15 @@ countries:
     bbox: [19, 34.5, 29.8, 42]
     start: greece-classical
     blurb: From the palaces of Crete and classical Athens to Byzantium, independence and the modern republic.
+  - id: rome
+    name: Italy
+    short: Rome and Italy
+    kind: main
+    region: eu
+    at: [12.5, 42.5]
+    bbox: [6, 36.5, 19, 47.2]
+    start: rome-empire
+    blurb: Three thousand years from Rome's kings and emperors to the Renaissance, unification and the modern republic.
   - id: central-asia
     name: Central Asia
     short: Samarkand, Ferghana and the steppe
@@ -108,11 +118,13 @@ countries:
     blurb: The gateway of the mountain passes, from Mahmud of Ghazni to Ahmad Shah Abdali and the Anglo-Afghan wars.
   - id: britain
     name: Britain
-    short: London and the East India Company
-    kind: linked
-    at: [-0.13, 51.5]
-    bbox: [-8, 49.8, 2, 59]
-    blurb: The island kingdom whose trading company became the ruler of India.
+    short: England, Scotland, Wales and Ireland
+    kind: main
+    region: eu
+    at: [-1.6, 52.6]
+    bbox: [-10.6, 49.8, 2, 59]
+    start: victorian
+    blurb: From Stonehenge and Roman Britain to the Tudors, the industrial revolution, a world empire and Brexit.
   - id: portugal
     name: Portugal
     short: Lisbon and the sea route to India

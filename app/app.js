@@ -46,12 +46,17 @@ function layer(url) {
   if (!layerCache.has(url)) layerCache.set(url, getJSON(url).then(t => {
     const o = t.objects[Object.keys(t.objects)[0]];
     const fc = topojson.feature(t, o);
-    if (fc.features) fc.features = fc.features.filter(f => f.geometry);
+    if (fc.features) fc.features = fc.features.filter(f => f.geometry && isFinite(d3.geoCentroid(f)[0]));
     return fc;
   }));
   return layerCache.get(url);
 }
 const regionOf = cid => (COUNTRY[cid] && COUNTRY[cid].region) || 'sa';
+// An era can use the world layers when its story reaches far beyond its country's region.
+const eraRegion = e => e.region || regionOf(e.country);
+const polUrl = e => eraRegion(e) === 'world' ? `maps/world/${e.map}.json` : `maps/${eraRegion(e)}/${e.map}.json`;
+// Country maps share one detailed world coastline, so no region ever ends in a straight cut.
+const landUrl = reg => reg === 'world' ? 'maps/land-world.json' : 'maps/land-50.json';
 function nm(name, key) {
   const r = IDX.renames || {};
   return (r[key] && r[key][name]) || (r.all && r.all[name]) || name;
@@ -443,7 +448,7 @@ async function enterCountry(cid, eraId) {
   state.mode = 'country'; state.country = cid;
   $('#worldTime').hidden = true; $('#countryTime').hidden = false;
   gArcs.selectAll('*').remove(); drawMarks();
-  if (first) { buildRibbon(cid); await drawLand(`maps/land-${regionOf(cid)}.json`); drawGeography(); }
+  if (first) { buildRibbon(cid); state.landUrl = null; }
   await selectEra(eraId || store.get('era:' + cid, c.start || c.eras[0]), first);
 }
 
@@ -460,7 +465,9 @@ async function selectEra(id, zoomIn = true) {
   setSheetBottom();
   setCart(e.title, fmtSpan(e.span), (e.mapNote || `Borders c. ${fmtYear(snapNum(e.map))}`).split(' · ')[0], [['World', ''], [COUNTRY[e.country].name, e.country]]);
   if (zoomIn) fitBox(e.focus || COUNTRY[e.country].bbox, 900);
-  await drawPolities(`maps/${regionOf(e.country)}/${e.map}.json`, e.map, { highlight: e.polities });
+  const lu = landUrl(eraRegion(e));
+  if (state.landUrl !== lu) { state.landUrl = lu; await drawLand(lu); drawGeography(); }
+  await drawPolities(polUrl(e), e.map, { highlight: e.polities });
   await drawStates(!!e.states);
   drawPins(e);
   if (pendingPin != null) { const i = pendingPin; pendingPin = null; setTimeout(() => openPin(i), 950); }
@@ -648,8 +655,8 @@ function renderBody() {
 
 async function miniMap(e) {
   const f = e.focus || COUNTRY[e.country].bbox;
-  const reg = COUNTRY[e.country].kind === 'main' ? regionOf(e.country) : null;
-  const [pol, land] = await Promise.all([layer(reg ? `maps/${reg}/${e.map}.json` : `maps/world/${e.map}.json`), layer(reg ? `maps/land-${reg}.json` : 'maps/land-world.json')]);
+  const reg = COUNTRY[e.country].kind === 'main' ? eraRegion(e) : 'world';
+  const [pol, land] = await Promise.all([layer(reg === 'world' ? `maps/world/${e.map}.json` : polUrl(e)), layer(reg === 'world' ? 'maps/land-world.json' : `maps/land-${reg}.json`)]);
   const w = 640, h = 380;
   const pts = [];
   for (let i = 0; i <= 8; i++) { const t = i / 8; pts.push([f[0] + (f[2] - f[0]) * t, f[1]], [f[0] + (f[2] - f[0]) * t, f[3]], [f[0], f[1] + (f[3] - f[1]) * t], [f[2], f[1] + (f[3] - f[1]) * t]); }

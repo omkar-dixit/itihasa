@@ -77,7 +77,7 @@ for (const { meta, sec, story } of eras) {
     const storyWords = story ? story.chapters.reduce((a, c) => a + words(c.body), 0) : 0;
     const e = {
       id: meta.id, country: meta.country, age: meta.age, order: meta.order ?? 0, title: meta.title, span: meta.span,
-      map: String(meta.map), focus: meta.focus, polities: meta.polities || [], tagline: meta.tagline,
+      map: String(meta.map), region: meta.region, focus: meta.focus, polities: meta.polities || [], tagline: meta.tagline,
       states: !!meta.states, mapNote: meta.mapNote,
       regions: meta.regions || {}, places: (meta.places || []).map(p => ({ name: p.name, at: p.at, year: p.year, kind: p.kind, text: String(p.text || '').trim() })),
       links: (meta.links || []).map(l => ({ to: l.to, label: l.label, text: l.text })),

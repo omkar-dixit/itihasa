@@ -8,7 +8,7 @@ const states = names('app/maps/india-states.json');
 let bad = 0;
 for (const e of idx.eras) {
   const c = C[e.country];
-  const file = `app/maps/${c.kind === 'main' ? (c.region || 'sa') : 'world'}/${e.map}.json`;
+  const file = `app/maps/${c.kind === 'main' ? (e.region || c.region || 'sa') : 'world'}/${e.map}.json`;
   const ns = new Set([...names(file)].map(n => nm(n, e.map)));
   const badP = e.polities.filter(p => !ns.has(p));
   const badR = Object.keys(e.regions).filter(r => !ns.has(r) && !(e.states && states.has(r)));
