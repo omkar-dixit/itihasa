@@ -31,3 +31,48 @@ Around 1560 BCE the Theban king Seqenenre Tao fought the Hyksos; his mummy shows
 # Debate
 
 Who were the Hyksos, and how did they take power? The Egyptian historian Manetho, writing over a thousand years later, described a violent invasion. Archaeology at Avaris shows instead a long, gradual settlement of Asiatic people in the delta over generations, and a mixed culture of Egyptian and Levantine elements. Most historians now think the Hyksos took power from within, as local rulers, when the Egyptian state was weak, rather than by conquest.
+
+# Story
+
+title: Dispatches from Semna
+narrator: Told by **Senbi**, an imagined scribe at the fortress of Semna, at the southern frontier of Egypt in Nubia, aged 24, around 1830 BCE, in the reign of King Amenemhat III. The events are drawn from real fortress documents; Senbi is invented.
+
+## The edge of Egypt
+
+Semna is the end of Egypt. South of here, the river runs through a gorge of black rock, the second cataract, and beyond it lies Kush, whose king rules at Kerma, and whose archers are the best in the world. The great king Senusret, the father of our king, built a chain of fortresses here, one after another, along the river: Buhen, Mirgissa, Shalfak, Uronarti, Semna, Kumma, each one in sight of the next. The walls are of mud brick, twice as high as a house, with towers and ditches and covered stairways down to the river, so that the garrison can fetch water under attack.
+
+My father was a scribe at Buhen. I learned my letters at the school there, copying out *The Satire of the Trades*, which says that every trade is miserable except that of the scribe: the potter is covered in mud, the washerman beats clothes all day beside crocodiles, the soldier is beaten like a papyrus roll. Only the scribe is his own master. I believed it until I was sent to Semna.
+
+## The boundary stone
+
+At the gate of Semna stands the boundary stone of King Senusret. It says that he made his boundary further south than his fathers, and that no Nubian is to pass it, by water or by land, by boat or with herds, except a Nubian coming to trade at Iken, or on official business. Any son of his who maintains this boundary is his son, it says. Any son who abandons it, and does not fight for it, is not his son, and was not born of him.
+
+His statue stands beside it. People say he set it up so that his sons would see him watching.
+
+## The dispatches
+
+My work is to write the reports. Every day, the patrols go out into the desert to watch for Nubians, and every day I write down what they found, and the report is sent by runner down the river to the fortresses and to the commander at Thebes.
+
+'The patrol that went out to patrol the edge of the desert near the fortress of Khesef-Medjau has returned, and reports to me thus: we found the track of thirty-two men and three donkeys. I have written this to inform my lord.'
+
+'Two Medjay men and three women and two children came down from the desert in the third month of winter, day 8. They said: we have come to serve the Palace. They were questioned about the state of the desert. They said: we have heard nothing. They said: the desert is dying of hunger. They were sent back to the desert the same day.'
+
+'Six Nubians arrived at the fortress of Iken to trade. They traded what they brought, and were sent back south the same day.'
+
+Every letter ends: 'All the affairs of the King's Domain, may it live, prosper and be healthy, are safe and sound.'
+
+## The traders
+
+The Nubians who come to trade bring gold, ebony, ivory, incense, ostrich feathers, panther skins, and cattle. They take bread, beer, linen, oil, honey, copper. They are not allowed to stay overnight. They are not allowed to come by boat past Semna. The fortresses are not just for war. They are for controlling the trade, so that the gold of Kush goes to the king.
+
+Sometimes I talk to them, while the officers count the goods. A Nubian trader I know, who speaks Egyptian, told me that the King of Kush at Kerma has a palace as large as ours, and a temple of mud brick as tall as a hill, and that when he dies, hundreds of his people will be buried with him. He laughed at our walls. 'You build a wall,' he said, 'because you are afraid of what is on the other side.'
+
+## The river level
+
+We have another duty at Semna. Every year, at the height of the flood, we carve a mark on the rock beside the river, recording the height of the water, with the year of the king. The marks go back many years. This year the flood was very high, higher than any mark on the rock, many cubits higher than the floods at home. When the river is this high at Semna, the fields of Egypt drown. When it is too low, they starve.
+
+I wrote it down, and sent it north. All the affairs of the King's Domain are safe and sound. I hope.
+
+# Really
+
+The Twelfth Dynasty built a chain of mud-brick fortresses at the Second Cataract, including Buhen, Mirgissa, Uronarti, Semna and Kumma. Senusret III's boundary stelae at Semna forbid Nubians to pass except to trade at Iken, and declare that a son who abandons the boundary is not his son. The 'Semna Dispatches', papyrus copies of reports from the fortresses, record patrols finding tracks, Medjay people coming from a desert 'dying of hunger', and Nubians trading at Iken and being sent back the same day, ending with 'all the affairs of the King's Domain are safe and sound'. Nile flood levels were recorded on the rocks at Semna and Kumma under Amenemhat III, some extremely high. Senbi is invented.
