@@ -2,13 +2,9 @@
 
 # Deep
 
-## Muhammad Ali
+## Bankrupt
 
-After Napoleon's French army left Egypt in 1801, an Albanian officer in the Ottoman army, Muhammad Ali, seized power in the chaos and was recognised as governor in 1805. In 1811 he invited the leading Mamluks to a celebration in the Cairo Citadel and had them massacred as they left. He then set out to build a powerful, modern state. He took control of almost all farmland, introduced long-staple cotton, which became Egypt's main export, dug canals, and built factories, an arsenal and a navy. He conscripted Egyptian peasants into a large modern army, trained by French officers. He sent students to Europe and founded schools of medicine, engineering and translation. His armies conquered Sudan, where they founded Khartoum, fought the Wahhabis in Arabia, and occupied Syria; in 1839 they defeated the Ottoman army and might have taken Istanbul. The European powers intervened, forcing him back to Egypt, but he won hereditary rule for his family.
-
-## The canal
-
-His successors continued to modernise. Said Pasha granted his friend, the French diplomat Ferdinand de Lesseps, a concession to build a canal across the isthmus of Suez. The Suez Canal was dug from 1859 to 1869, largely by forced labour of Egyptian peasants in its early years, many of whom died. It opened in November 1869 with a lavish celebration attended by the French Empress Eugénie. Khedive Ismail (1863–79) built a new Paris-style quarter of Cairo, railways, telegraphs, bridges, schools and an opera house. During the American Civil War, cotton prices soared. But Ismail borrowed huge sums from European bankers at high interest. In 1875, bankrupt, he sold Egypt's shares in the canal to Britain. In 1876 Britain and France took control of Egypt's finances, and in 1879 they had the Ottoman sultan depose him.
+By the 1870s Egypt, ruled by the descendants of Muhammad Ali, was deeply in debt to European bankers after the lavish spending of Khedive Ismail. In 1875 he sold Egypt's shares in the Suez Canal to Britain. In 1876 Britain and France took control of Egypt's finances, and in 1879 they had the Ottoman sultan depose him in favour of his son Tawfiq.
 
 ## Urabi and the occupation
 
