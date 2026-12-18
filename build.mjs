@@ -97,7 +97,9 @@ for (const { meta, sec, story } of eras) {
 eras.length = 0; eras.push(...built);
 const ids = new Set(eras.map(e => e.id));
 const cids = new Set(cfg.countries.map(c => c.id));
-for (const e of eras) for (const l of e.links) if (!ids.has(l.to) && !cids.has(l.to)) problems.push(`${e.id}: link to unknown ${l.to}`);
+const pending = [];
+for (const e of eras) for (const l of e.links) if (!ids.has(l.to) && !cids.has(l.to)) pending.push(`${e.id} → ${l.to}`);
+if (pending.length) console.log(`${pending.length} links wait for eras not yet written (hidden until then): ${pending.join(', ')}`);
 for (const c of cfg.countries) {
   byCountry[c.id].sort((a, b) => a.order - b.order || a.span[0] - b.span[0]);
   c.eras = byCountry[c.id].map(e => e.id);
