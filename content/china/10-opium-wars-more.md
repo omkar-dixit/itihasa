@@ -36,7 +36,7 @@ Were the Opium Wars about opium or about trade and diplomacy? British leaders at
 
 # Story
 
-title: Two thousand tonnes in the sea
+title: A thousand tonnes in the sea
 narrator: Told by **Chen Asan**, an imagined coolie and boatman from Humen, at the mouth of the Pearl River, aged about 25, between March and June 1839. The events and people around him are real; Chen is invented.
 
 ## The commissioner

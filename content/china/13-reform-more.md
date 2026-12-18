@@ -29,3 +29,44 @@ Xi Jinping, son of a revolutionary veteran and himself sent down to the countrys
 # Debate
 
 Has China's rise disproved the idea that economic growth leads to democracy? In the 1990s and 2000s many Western leaders believed that trade and a growing middle class would make China more liberal. Under Xi, China has become more authoritarian. Some argue that the Communist Party's success shows that authoritarian states can deliver growth; others think that slowing growth, an ageing population and debt will test the system severely.
+
+# Story
+
+title: The secret contract
+narrator: Told by **Yan Fang**, an imagined daughter of one of the eighteen farmers of Xiaogang village, Fengyang county, Anhui province, aged 14, in the winter of 1978 and after. The events are real; Fang and her family are invented.
+
+## The beggar village
+
+Fengyang is famous for two things. It is the birthplace of Zhu Yuanzhang, the beggar who became the first Ming emperor. And it is famous for its beggars. Every winter, after the harvest, the people of Xiaogang went begging, because the commune's harvest was never enough to last until spring. My father went every year, with a bowl and a stick, as far as Jiangsu. My mother sang the flower-drum songs of Fengyang in the markets for coins: 'Fengyang was a good place until Zhu Yuanzhang came, and now nine years out of ten there is famine.'
+
+In the famine of 1959 and 1960, more than sixty people in our little village starved to death. In 1978, there were only twenty households left. We worked the collective fields together, and we were paid in work points, and it did not matter how hard anyone worked, because everyone got the same. So nobody worked hard. Why should they? The fields were full of weeds.
+
+## The night meeting
+
+One night in December 1978, my father came home late, and I heard him whispering with my mother. The heads of the households had met in secret in the house of Yan Lihua, by the light of an oil lamp. They had agreed to divide the collective land among the families. Each family would farm its own plot, deliver its share of the grain to the state and the collective, and keep the rest.
+
+It was against the law. It was capitalism. People had been beaten to death for less during the Cultural Revolution. So they wrote a contract, on a piece of paper, and all eighteen men pressed their red fingerprints on it. It said that if the leaders were arrested or killed for this, the others would raise their children until they were eighteen.
+
+My father said, 'If I go to prison, you must look after your brothers.' I was very frightened.
+
+## The harvest
+
+That spring, everyone worked as if possessed. My father was in the field before dawn. My mother, my brothers and I weeded and carried water and spread manure. Nobody had to tell us. The neighbours worked the same. We all knew that whatever we grew beyond the quota was ours.
+
+The harvest in 1979 was more than the village's harvests of the previous five years put together. For the first time in twenty years, nobody from Xiaogang went begging. We delivered our grain to the state, the first time ever that the village had paid its full quota. My father cried when he saw the granary full.
+
+## Found out
+
+Of course the county officials found out. Some of them were angry and said we were taking the capitalist road and must be stopped. Our commune leaders were criticised. But the party secretary of Anhui province, Wan Li, came to see for himself. He walked through the village and looked at our grain, and said, 'Let them do it.' He protected us.
+
+Within a few years, the same thing was happening all over China, with permission. They called it the 'household responsibility system'. The communes were abolished. My father says that Deng Xiaoping got the credit, but that it was eighteen farmers in a mud house in Xiaogang who did it first, and that the old people in Beijing only followed.
+
+## Now
+
+The paper with the eighteen fingerprints is in the National Museum in Beijing now, behind glass. Tourists come to Xiaogang to see the house where the meeting happened. There is a museum and a souvenir shop. Our village has paved roads and new houses with tiled roofs, and most of the young people have gone to work in the factories of Shanghai and Shenzhen.
+
+My father is old now. When the television people come to interview him, he tells the story of the night meeting, and he always says the same thing at the end: 'We were not brave. We were hungry.'
+
+# Really
+
+In late 1978, eighteen farmers of Xiaogang village in Fengyang county, Anhui, secretly divided collective land into household plots, signing a contract with their fingerprints pledging to raise each other's children if the leaders were jailed. Their 1979 harvest far exceeded previous years, and Anhui's party secretary, Wan Li, defended the experiment; the household responsibility system spread nationwide in the early 1980s, and the communes were dissolved. The contract is displayed in the National Museum of China, and Xiaogang has become a site for visitors. Fengyang was notorious for its begging and its flower-drum songs. Yan Fang and her family are invented.
