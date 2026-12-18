@@ -736,7 +736,7 @@ function renderLib() {
     if (linked.length) h += `<h2>Connected worlds</h2><p class="sub">Lands whose stories run into India's.</p><div class="cards">${linked.map(e => eraCardHtml(e, `${COUNTRY[e.country].name} · ${fmtSpan(e.span)}`)).join('')}</div>`;
   }
   $('#libList').innerHTML = h;
-  $('#libNote').innerHTML = 'Borders come from the open <i>historical-basemaps</i> project (A. Ourednik, GPL-3.0) and Natural Earth, and are approximate: frontiers in the past were often fluid or contested. Modern boundaries in Kashmir and parts of the Himalaya are disputed. Pictures are from Wikimedia Commons; each is credited under its picture. Stories marked "imagined" are historical fiction anchored in real events.';
+  $('#libNote').innerHTML = ($('#libNote').dataset.ver ? `<b>${esc($('#libNote').dataset.ver)}</b><br>` : '') + 'Borders come from the open <i>historical-basemaps</i> project (A. Ourednik, GPL-3.0) and Natural Earth, and are approximate: frontiers in the past were often fluid or contested. Modern boundaries in Kashmir and parts of the Himalaya are disputed. Pictures are from Wikimedia Commons; each is credited under its picture. Stories marked "imagined" are historical fiction anchored in real events.';
 }
 function openLib(focus) {
   renderLib(); $('#lib').classList.add('open'); updateTabs();
@@ -840,7 +840,29 @@ async function boot() {
 }
 boot().catch(err => { $('#load').textContent = 'The map could not load. ' + err.message; });
 
+// ---------- updates ----------
+// The service worker keeps a full copy for offline use. When a new version is
+// published it downloads in the background; then we offer (or do) a reload.
 try {
-  if ('serviceWorker' in navigator && /github\.io$|localhost/.test(location.hostname)) navigator.serviceWorker.register('sw.js').catch(() => {});
+  if ('serviceWorker' in navigator && /github\.io$|localhost/.test(location.hostname)) {
+    const had = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(reg => {
+      const check = () => reg.update().catch(() => {});
+      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') check(); });
+      setInterval(check, 30 * 60 * 1000);
+    }).catch(() => {});
+    let shown = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (!had || shown) return;
+      shown = true;
+      const reading = $('#reader').classList.contains('open') || $('#lib').classList.contains('open');
+      if (!reading) { location.reload(); return; }
+      $('#toastGo').innerHTML = 'A new version is ready<small>Tap to load it. Your place is kept.</small>';
+      $('#toastGo').onclick = () => location.reload();
+      $('#toast').classList.add('up');
+      $('#toast').hidden = false;
+    });
+  }
 } catch {}
+getJSON('version.json').then(v => { const n = $('#libNote'); if (n && v?.date) n.dataset.ver = `Version ${v.version.slice(0, 6)} · ${v.date}`; }).catch(() => {});
 }
