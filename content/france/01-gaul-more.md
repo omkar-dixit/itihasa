@@ -31,3 +31,46 @@ From the third century Germanic peoples raided Gaul. In 406 Vandals, Alans and S
 # Debate
 
 Are the French descended from the Gauls? French schoolchildren in the nineteenth and early twentieth centuries, including those in Africa and Indochina, were taught about 'our ancestors the Gauls'. Historians point out that France's population descends from many peoples: prehistoric inhabitants, Gauls, Romans, Franks and other Germanic peoples, and later immigrants. The image of Gallic ancestors was a nineteenth-century political creation that served the Republic's search for a national identity.
+
+# Story
+
+title: The siege of Alesia
+narrator: Told by **Epona**, an imagined woman of the Mandubii tribe inside the hill town of Alesia, in Burgundy, aged 25, in the summer and autumn of 52 BCE. The events and people around her are real, as told mostly by Julius Caesar; Epona is invented.
+
+## The young king
+
+Vercingetorix was young, perhaps thirty, tall, of the Arverni, the greatest tribe of central Gaul. His father had been killed by his own people for wanting to be king. Vercingetorix did what no one had done before: he made the tribes of Gaul fight together, against Rome. For six years Caesar had been taking Gaul piece by piece, tribe by tribe, turning one against another. Now, at last, almost all of us rose together.
+
+Vercingetorix burned our own towns and fields, so the Romans would starve. At Gergovia, his home, he beat Caesar. Then, after a cavalry battle that went badly, he brought his army here, to Alesia, our town, on a flat hill between two rivers, with eighty thousand men. We had to feed them.
+
+## The walls
+
+Caesar did not attack. He started digging.
+
+Around the whole hill, his legions built a wall. Not a wall, a ring of works: a ditch, then two more ditches, one filled with water from the river, then a rampart of earth with a palisade and towers every eighty feet. In front of the ditches, rows of pits with sharpened stakes hidden in them, covered with branches, which the soldiers called lilies; and rows of logs with iron hooks set in the ground. Eleven miles round. It took them about a month.
+
+Then Vercingetorix sent his cavalry out at night, through a gap before the ring was closed, to ride to every tribe in Gaul and bring a relief army. And Caesar, when he learned of it, built a second ring of walls, facing outwards, fourteen miles round, so that his army sat between the two rings, protected from both sides.
+
+## The hunger
+
+The food ran out. Vercingetorix rationed the grain. The relief army did not come. In the council, a chief named Critognatus said that rather than surrender, we should eat the bodies of those who were too old or weak to fight, as our ancestors had done when the Cimbri came. The council did not agree. Instead, they decided to send out of the town all the people who could not fight: the Mandubii, the people of Alesia, my people, the women and children and old men.
+
+We went down to the Roman walls, with our children, and begged the Romans to take us as slaves, to feed us. Caesar put guards on the rampart and would not let us in. Vercingetorix would not let us back. We stayed between the walls, in the open, for days. I will not say what happened to us there. My mother died. My son died. I survived because a man from the town threw bread down to us over the wall at night.
+
+## The relief
+
+Then the relief army came: a quarter of a million men, from every tribe of Gaul, and eight thousand horsemen, covering the plain to the west. From the hill, our warriors cheered and wept. For three days they attacked, from outside and inside at once, against Caesar's double walls. On the last day, they attacked at the weakest point, on the north, the camp below Mount Réa, and broke through, and the Romans were about to break.
+
+Then Caesar himself came, in his red cloak, so that everyone could see him, with the reserves, and his German cavalry rode around behind the Gauls. The relief army broke and ran, and was cut down as it fled. It was over.
+
+## The surrender
+
+The next day, Vercingetorix called his chiefs together and said that he had not fought this war for himself, but for the freedom of all, and that since he must yield to fortune, he offered himself to them, to be killed or handed over to the Romans, to save the rest.
+
+Caesar sat on a raised seat in front of his camp. The chiefs were brought out. And then Vercingetorix rode out, in his finest armour, on his horse, and rode around Caesar's seat once, and dismounted, and threw down his arms at Caesar's feet, and sat down at his feet, in silence.
+
+Caesar gave one Gallic prisoner to every Roman soldier as a slave. I was one of them. I belong to a centurion from Campania. Vercingetorix has been taken to Rome in chains. They say he will be kept until Caesar has his triumph, and then strangled.
+
+# Really
+
+In 52 BCE Vercingetorix of the Arverni led a Gallic uprising, defeated Caesar at Gergovia, and withdrew with about 80,000 men to Alesia, where Caesar built an inner ring of siege works with ditches, stakes ('lilies') and towers, and an outer ring against relief. Caesar's *Gallic War* records Critognatus's speech urging cannibalism, the expulsion of the Mandubii, whom Caesar would not admit, the huge relief army, the final assault near Mount Réa, Caesar's appearance in his red cloak, and Vercingetorix's surrender, after which each soldier received a captive. Plutarch and Dio describe Vercingetorix riding around Caesar in armour and casting down his arms. He was executed after Caesar's triumph in 46 BCE. Epona is invented.
