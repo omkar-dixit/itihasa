@@ -45,10 +45,13 @@ const layerCache = new Map();
 function layer(url) {
   if (!layerCache.has(url)) layerCache.set(url, getJSON(url).then(t => {
     const o = t.objects[Object.keys(t.objects)[0]];
-    return topojson.feature(t, o);
+    const fc = topojson.feature(t, o);
+    if (fc.features) fc.features = fc.features.filter(f => f.geometry);
+    return fc;
   }));
   return layerCache.get(url);
 }
+const regionOf = cid => (COUNTRY[cid] && COUNTRY[cid].region) || 'sa';
 function nm(name, key) {
   const r = IDX.renames || {};
   return (r[key] && r[key][name]) || (r.all && r.all[name]) || name;
@@ -62,7 +65,10 @@ const POWER = [
   [/Mysore/, '#55559f'], [/Oudh/, '#3f80a6'], [/Sikh/, '#c99a12'], [/Rajput|Chauhan/, '#bb4b33'], [/Safavid|Persia|^Iran/, '#3a74a3'],
   [/Afghan|Durrani/, '#7a6634'], [/Timurid/, '#2f8796'], [/Palas/, '#9c4f86'], [/Chalukya|Rashtrakuta/, '#6d7f2a'],
   [/Ming|Qing|Manchu|^China/, '#b5645c'], [/Tibet/, '#998764'], [/Nepal|Bhutan/, '#8a7a55'], [/Ottoman/, '#9b3d3d'], [/Russian|USSR/, '#7d6c8c'],
-  [/Achaemenid|Parthian|Sasanian/, '#4a77a0'], [/Bahmani|Bijapur|Ahmadnagar|Golkonda|Golconda|Bidar/, '#5c8f7a']
+  [/Achaemenid|Parthian|Sasanian/, '#4a77a0'], [/Roman|Rome/, '#9b2335'], [/Byzantine|Eastern Roman/, '#7b3f8c'], [/Egypt/, '#c08a2e'],
+  [/Han|Tang|Song|Yuan|Jin Empire|Zhou|Qin|Shang|Wei|Sui/, '#b5645c'], [/Japan|Yamato|Tokugawa|Ashikaga|Kamakura/, '#a8423a'], [/Abbasid|Umayyad|Caliphate|Rashidun/, '#2f7d5b'],
+  [/Mongol|Golden Horde|Ilkhan|Chagatai/, '#6d6a3a'], [/Seleucid|Ptolem|Macedon/, '#6a5a9e'], [/Athen|Sparta|Greek|Greece|Hellenic/, '#3b6fa8'], [/England|English|Britain|United Kingdom|Wessex/, '#b0302a'],
+  [/Assyria|Babylon|Akkad|Sumer|Ur III|Mitanni|Hittite/, '#8c5a2b'], [/France|Frank/, '#2e5e9e'], [/Venice|Genoa|Papal/, '#8a6a3a'], [/Seljuk|Rum/, '#5f7f3a'], [/Bahmani|Bijapur|Ahmadnagar|Golkonda|Golconda|Bidar/, '#5c8f7a']
 ];
 const QUIET = ['#b59e6c', '#9eab84', '#bf9a84', '#97a5b6', '#b49fb4', '#c6b27c', '#a9b48e', '#c2a08e'];
 function hue(name) {
@@ -70,7 +76,7 @@ function hue(name) {
   let h = 7; for (const c of name) h = (h * 31 + c.charCodeAt(0)) | 0; return QUIET[Math.abs(h) % QUIET.length];
 }
 const INK = '#3b2d18';
-const RIVER_NAMES = { Ganges: 'Ganga', Indus: 'Indus', Yamuna: 'Yamuna', Narmada: 'Narmada', Godavari: 'Godavari', Krishna: 'Krishna', Cauvery: 'Kaveri', Brahmaputra: 'Brahmaputra', Sutlej: 'Sutlej', Chambal: 'Chambal', 'Mahana Nadi': 'Mahanadi', Tapi: 'Tapti', Son: 'Son', Jhelum: 'Jhelum', Chenab: 'Chenab', Ravi: 'Ravi', Ghaghara: 'Ghaghara', Tungabhadra: 'Tungabhadra', Helmand: 'Helmand', Gandak: 'Gandak' };
+const RIVER_NAMES = { Nile: 'Nile', Tigris: 'Tigris', Euphrates: 'Euphrates', 'Amu  Darya': 'Oxus', 'Syr  Darya': 'Jaxartes', 'Chang Jiang': 'Yangtze', Yangtze: 'Yangtze', Huang: 'Yellow River', Xi: 'Xi Jiang', Amur: 'Amur', Thames: 'Thames', Seine: 'Seine', Loire: 'Loire', Rhine: 'Rhine', Danube: 'Danube', Donau: 'Danube', Po: 'Po', Tiber: 'Tiber', Tevere: 'Tiber', Volga: 'Volga', Dnipro: 'Dnieper', Ebro: 'Ebro', Elbe: 'Elbe', Rhône: 'Rhône', Kura: 'Kura', Karun: 'Karun', Jordan: 'Jordan', Kizilirmak: 'Halys', Mekong: 'Mekong', Ganges: 'Ganga', Indus: 'Indus', Yamuna: 'Yamuna', Narmada: 'Narmada', Godavari: 'Godavari', Krishna: 'Krishna', Cauvery: 'Kaveri', Brahmaputra: 'Brahmaputra', Sutlej: 'Sutlej', Chambal: 'Chambal', 'Mahana Nadi': 'Mahanadi', Tapi: 'Tapti', Son: 'Son', Jhelum: 'Jhelum', Chenab: 'Chenab', Ravi: 'Ravi', Ghaghara: 'Ghaghara', Tungabhadra: 'Tungabhadra', Helmand: 'Helmand', Gandak: 'Gandak' };
 
 // ---------- map ----------
 const svg = d3.select('#map');
@@ -119,7 +125,7 @@ function redraw() {
   computeLabels(); drawMarks(); drawPins(); deco(); placeLabels();
 }
 
-const OLD_WORLD = [12, -14, 128, 60];
+const OLD_WORLD = [-12, 2, 146, 60];
 function worldTransform() {
   if (W / H >= 1.1) return d3.zoomIdentity;
   return boxTransform(OLD_WORLD, 0);
@@ -195,9 +201,9 @@ let geoData = null;
 async function drawGeography() {
   const country = state.mode === 'country';
   const [riv, relief, lakes] = await Promise.all([
-    layer(country ? 'maps/rivers-sa.json' : 'maps/rivers-world.json'),
-    country ? getJSON('maps/relief-sa.json') : null,
-    country ? null : layer('maps/lakes-world.json')
+    layer(country ? `maps/rivers-${regionOf(state.country)}.json` : 'maps/rivers-world.json'),
+    country ? getJSON(`maps/relief-${state.country}.json`).catch(() => null) : null,
+    layer('maps/lakes-world.json')
   ]);
   geoData = { riv, relief };
   gRiv.selectAll('path').data(riv.features.filter(f => f.geometry)).join('path').attr('class', 'riv').attr('d', path)
@@ -205,7 +211,7 @@ async function drawGeography() {
     .attr('stroke-opacity', country ? 0.9 : 0.55);
   gLakes.selectAll('path').data(lakes ? lakes.features : []).join('path').attr('class', 'lake').attr('d', path);
   // river names along their course
-  const rl = [];
+  const rlBy = new Map();
   if (country) for (const f of riv.features) {
     const label = RIVER_NAMES[f.properties.name];
     if (!label || !f.geometry) continue;
@@ -214,15 +220,17 @@ async function drawGeography() {
     for (const ln of lines) { const pts = ln.map(c => proj(c)).filter(Boolean); let L = 0; for (let i = 1; i < pts.length; i++) L += Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]); if (L > bl) { bl = L; best = pts; } }
     if (!best || best.length < 2) continue;
     if (best[0][0] > best[best.length - 1][0]) best = best.slice().reverse();
-    rl.push({ id: 'rv-' + label.replace(/\W/g, ''), label, d: 'M' + best.map(p => p[0].toFixed(2) + ',' + p[1].toFixed(2)).join('L'), len: bl });
+    const id = 'rv-' + label.replace(/\W/g, '');
+    if (!rlBy.has(id) || rlBy.get(id).len < bl) rlBy.set(id, { id, label, d: 'M' + best.map(p => p[0].toFixed(2) + ',' + p[1].toFixed(2)).join('L'), len: bl });
   }
+  const rl = [...rlBy.values()];
   defs.selectAll('path.rvp').data(rl, d => d.id).join('path').attr('class', 'rvp').attr('id', d => d.id).attr('d', d => d.d);
   gRivLbl.selectAll('text').data(rl, d => d.id).join(en => { const t = en.append('text').attr('class', 'rlbl'); t.append('textPath').attr('startOffset', '50%').attr('text-anchor', 'middle'); return t; })
     .select('textPath').attr('href', d => '#' + d.id).text(d => d.label);
   // hills drawn like an old atlas
   let hd = '', sd = '';
   if (country && relief) {
-    const kRef = boxTransform(COUNTRY.india.bbox).k;
+    const kRef = boxTransform(COUNTRY[state.country].bbox).k;
     for (const [lon, lat, big] of relief.hills) {
       const p = proj([lon, lat]); if (!p) continue;
       const hw = (big ? 5.4 : 4) / kRef, h = hw * (big ? 1.45 : 1.1), [x, y] = p;
@@ -265,6 +273,20 @@ function placeLabels() {
     const box = [x - w / 2, y - fs, x + w / 2, y + 4]; if (inView(x, y)) boxes.push(box);
     d3.select(this).style('display', inView(x, y) ? null : 'none');
   });
+  const polLabel = hlPass => function (d) {
+    if (!!d.hl !== hlPass) return;
+    const sa = d.area * k * k;
+    const fs = Math.max(10.5, Math.min(d.hl ? 19 : 15, (d.hl ? 10 : 8) + Math.sqrt(sa) / 26));
+    const [x, y] = T.apply([d.x, d.y]);
+    const w = d.name.length * fs * 0.8, h = fs;
+    const box = [x - w / 2, y - h, x + w / 2, y + 3];
+    const vis = (d.hl ? sa > 400 : sa > minArea) && inView(x, y) && !hit(box);
+    if (vis) boxes.push(box);
+    d.fs = fs;
+    d3.select(this).style('display', vis ? null : 'none').attr('font-size', fs / k).attr('stroke-width', 3.5 / k);
+  };
+  // the era's own powers are named first, so pins and other labels make way for them
+  gLbl.selectAll('text').each(polLabel(true));
   gPins.selectAll('g.pin').each(function (d) { const [x, y] = T.apply(d.xy); boxes.push([x - 9, y - 9, x + 9, y + 9]); });
   gPins.selectAll('g.pin').each(function (d) {
     const [x, y] = T.apply(d.xy);
@@ -277,22 +299,12 @@ function placeLabels() {
     const main = d.c.kind === 'main', fs = main ? 22 : 16;
     const w = d.c.name.length * fs * 0.55, top = y - (main ? 16 : 11) - fs;
     const box = [x - w / 2, top, x + w / 2, top + fs + 4];
-    const ok = main || (k >= 1.6 && !hit(box));
+    const ok = main ? !hit(box) : (k >= 1.6 && !hit(box));
     if (ok) boxes.push(box, [x - 10, y - 10, x + 10, y + 10]);
     d3.select(this).select('text').style('display', ok ? null : 'none');
   });
   gArcs.selectAll('text').style('display', k >= 4.5 ? null : 'none');
-  gLbl.selectAll('text').each(function (d) {
-    const sa = d.area * k * k;
-    const fs = Math.max(10.5, Math.min(d.hl ? 19 : 15, (d.hl ? 10 : 8) + Math.sqrt(sa) / 26));
-    const [x, y] = T.apply([d.x, d.y]);
-    const w = d.name.length * fs * 0.8, h = fs;
-    const box = [x - w / 2, y - h, x + w / 2, y + 3];
-    const vis = (d.hl ? sa > 400 : sa > minArea) && inView(x, y) && !hit(box);
-    if (vis) boxes.push(box);
-    d.fs = fs;
-    d3.select(this).style('display', vis ? null : 'none').attr('font-size', fs / k).attr('stroke-width', 3.5 / k);
-  });
+  gLbl.selectAll('text').each(polLabel(false));
   gGeo.selectAll('text:not(.sea)').each(function (d) {
     const [x, y] = T.apply([d.x, d.y]); const fs = GEO_FS[d.k] || 12;
     const w = d.t.length * fs * (d.k === 'mtn' ? 0.95 : 0.55); const box = [x - w / 2, y - fs, x + w / 2, y + 3];
@@ -325,8 +337,8 @@ function eraNear(country, y) {
 async function showWorldYear() {
   const key = snapKey(), y = snapNum(key);
   $('#yearLbl').textContent = fmtYear(y);
-  const e = eraNear('india', y);
-  $('#yearNote').textContent = `Borders c. ${fmtYear(y)} · India: ${e.title}`;
+  const n = IDX.countries.filter(c => c.kind === 'main').length;
+  $('#yearNote').textContent = `Borders c. ${fmtYear(y)} · tap a land to explore`;
   setCart('The World', `as it stood c. ${fmtYear(y)}`, 'Drag the slider to travel in time');
   store.set('snap', state.snap);
   await drawPolities(`maps/world/${key}.json`, key);
@@ -337,22 +349,23 @@ async function showWorldYear() {
 function drawArcs(y) {
   gArcs.selectAll('*').remove();
   if (state.mode !== 'world') return;
-  const india = COUNTRY.india;
   const seen = new Set();
   for (const e of activeEras(y)) for (const l of e.links || []) {
+    const from = COUNTRY[e.country];
     const to = COUNTRY[l.to] || COUNTRY[ERA[l.to]?.country];
-    if (!to || to === india || seen.has(to.id)) continue;
-    seen.add(to.id);
-    const line = { type: 'LineString', coordinates: [india.at, to.at] };
+    const key = [from.id, to?.id].sort().join('|');
+    if (!to || to === from || seen.has(key)) continue;
+    seen.add(key);
+    const line = { type: 'LineString', coordinates: [from.at, to.at] };
     gArcs.append('path').datum(line).attr('class', 'arc').attr('d', path);
-    const mid = proj(d3.geoInterpolate(india.at, to.at)(0.5));
+    const mid = proj(d3.geoInterpolate(from.at, to.at)(0.5));
     if (mid) gArcs.append('text').attr('class', 'arclbl').attr('x', mid[0]).attr('y', mid[1] - 4).text(l.label).attr('paint-order', 'stroke').attr('stroke', '#0b1531');
   }
   deco();
 }
 
 function drawMarks() {
-  const data = state.mode === 'world' ? IDX.countries.map(c => ({ c, xy: proj(c.at) })).filter(d => d.xy) : [];
+  const data = state.mode === 'world' ? IDX.countries.map(c => ({ c, xy: proj(c.at) })).filter(d => d.xy).sort((a, b) => (a.c.kind === 'main' ? 0 : 1) - (b.c.kind === 'main' ? 0 : 1)) : [];
   const g = gMarks.selectAll('g.mark').data(data, d => d.c.id).join(en => {
     const g = en.append('g').attr('class', d => 'mark' + (d.c.kind === 'main' ? '' : ' minor')).style('cursor', 'pointer');
     g.append('circle').attr('class', 'hit').attr('r', 22).attr('fill', 'transparent');
@@ -380,7 +393,8 @@ function onPolity(d, ev) {
     const [mx, my] = d3.pointer(ev, root.node());
     const ll = proj.invert([mx, my]);
     const y = snapNum(snapKey());
-    const c = IDX.countries.find(c => c.kind === 'main' && inBox(ll, c.bbox)) || IDX.countries.find(c => inBox(ll, c.bbox));
+    const area = b => (b[2] - b[0]) * (b[3] - b[1]);
+    const c = IDX.countries.filter(c => c.kind === 'main' && inBox(ll, c.bbox)).sort((a, b) => area(a.bbox) - area(b.bbox))[0] || IDX.countries.find(c => inBox(ll, c.bbox));
     let html = `<h2>${esc(d.name)}</h2><p class="meta">Borders c. ${esc(fmtYear(y))} (approximate)</p>`;
     if (c && c.kind === 'main') {
       const e = eraNear(c.id, y);
@@ -389,7 +403,7 @@ function onPolity(d, ev) {
     } else if (c) {
       html += `<p>${esc(c.blurb)}</p><div class="btns">${c.eras.map(id => `<button class="btn" data-era="${esc(id)}">${esc(ERA[id].title)}</button>`).join('')}</div>`;
     } else {
-      html += `<p class="soon">Stories for this part of the world are still to be written. The library grows outward from India, starting with the lands most tied to its history.</p>`;
+      html += `<p class="soon">Stories for this part of the world are still to be written. The library is growing outward, starting with the lands with the longest recorded histories.</p>`;
     }
     openSheet(html);
   } else {
@@ -429,7 +443,7 @@ async function enterCountry(cid, eraId) {
   state.mode = 'country'; state.country = cid;
   $('#worldTime').hidden = true; $('#countryTime').hidden = false;
   gArcs.selectAll('*').remove(); drawMarks();
-  if (first) { buildRibbon(cid); await drawLand('maps/land-sa.json'); drawGeography(); }
+  if (first) { buildRibbon(cid); await drawLand(`maps/land-${regionOf(cid)}.json`); drawGeography(); }
   await selectEra(eraId || store.get('era:' + cid, c.start || c.eras[0]), first);
 }
 
@@ -446,7 +460,7 @@ async function selectEra(id, zoomIn = true) {
   setSheetBottom();
   setCart(e.title, fmtSpan(e.span), (e.mapNote || `Borders c. ${fmtYear(snapNum(e.map))}`).split(' · ')[0], [['World', ''], [COUNTRY[e.country].name, e.country]]);
   if (zoomIn) fitBox(e.focus || COUNTRY[e.country].bbox, 900);
-  await drawPolities(`maps/sa/${e.map}.json`, e.map, { highlight: e.polities });
+  await drawPolities(`maps/${regionOf(e.country)}/${e.map}.json`, e.map, { highlight: e.polities });
   await drawStates(!!e.states);
   drawPins(e);
   if (pendingPin != null) { const i = pendingPin; pendingPin = null; setTimeout(() => openPin(i), 950); }
@@ -622,7 +636,7 @@ function renderBody() {
     if (ch === chs.length - 1 && full.really) h += `<div class="note"><b class="h">What really happened</b>${md(full.really)}</div>`;
     h += `<div class="chapnav">${ch > 0 ? `<button class="btn" data-ch="${ch - 1}">‹ Chapter ${ch}<small>${esc(chs[ch - 1].title)}</small></button>` : ''}${ch < chs.length - 1 ? `<button class="btn main nx" data-ch="${ch + 1}">Chapter ${ch + 2} ›<small>${esc(chs[ch + 1].title)}</small></button>` : ''}</div>`;
   }
-  const links = (e.links || []).map(l => ({ l, t: ERA[l.to] || (COUNTRY[l.to] && ERA[COUNTRY[l.to].eras[0]]) })).filter(x => x.t);
+  const links = (e.links || []).map(l => ({ l, t: ERA[l.to] || (COUNTRY[l.to] && eraNear(l.to, (e.span[0] + Math.min(e.span[1], 2025)) / 2)) })).filter(x => x.t);
   if (links.length) h += `<h2>Connections</h2><div class="links">${links.map(({ l, t }) => `<button class="link" data-era="${esc(t.id)}"><b>${esc(l.label)}</b><span>${esc(l.text)} · <i>${esc(t.title)}</i></span></button>`).join('')}</div>`;
   if (c.kind === 'main') h += `<div class="btns"><button class="btn onmap" data-onmap="${esc(e.id)}">Show this era on the map</button></div>`;
   const list = c.eras, i = list.indexOf(e.id);
@@ -634,8 +648,8 @@ function renderBody() {
 
 async function miniMap(e) {
   const f = e.focus || COUNTRY[e.country].bbox;
-  const inSA = f[0] >= 50 && f[2] <= 105 && f[1] >= -5 && f[3] <= 45;
-  const [pol, land] = await Promise.all([layer(inSA ? `maps/sa/${e.map}.json` : `maps/world/${e.map}.json`), layer(inSA ? 'maps/land-sa.json' : 'maps/land-world.json')]);
+  const reg = COUNTRY[e.country].kind === 'main' ? regionOf(e.country) : null;
+  const [pol, land] = await Promise.all([layer(reg ? `maps/${reg}/${e.map}.json` : `maps/world/${e.map}.json`), layer(reg ? `maps/land-${reg}.json` : 'maps/land-world.json')]);
   const w = 640, h = 380;
   const pts = [];
   for (let i = 0; i <= 8; i++) { const t = i / 8; pts.push([f[0] + (f[2] - f[0]) * t, f[1]], [f[0] + (f[2] - f[0]) * t, f[3]], [f[0], f[1] + (f[3] - f[1]) * t], [f[2], f[1] + (f[3] - f[1]) * t]); }
@@ -726,8 +740,10 @@ function renderLib() {
       h += `<div class="cont">${eraCardHtml(e, lbl, last.tab, last.ch)}${nx ? eraCardHtml(nx, 'Up next') : ''}</div>`;
     }
     const keep = e => libFilter === 'story' ? e.hasStory : libFilter === 'deep' ? e.hasDeep : libFilter === 'unread' ? !isRead(e) : true;
-    for (const c of IDX.countries.filter(c => c.kind === 'main')) {
-      h += `<h2>${esc(c.name)}</h2>`;
+    const mains = IDX.countries.filter(c => c.kind === 'main');
+    if (mains.length > 1) h += `<div class="filters jump">${mains.map(c => `<button data-jump="${esc(c.id)}">${esc(c.name)}</button>`).join('')}</div>`;
+    for (const c of mains) {
+      h += `<h2 id="lib-${esc(c.id)}">${esc(c.name)}</h2>`;
       let age = '', group = '';
       const flush = () => { if (group) h += `<div class="cards">${group}</div>`; group = ''; };
       for (const id of c.eras) {
@@ -754,8 +770,9 @@ $('#q').addEventListener('input', () => { clearTimeout(qT); qT = setTimeout(rend
 // ---------- events ----------
 let pendingTab = null, pendingSelect = null, pendingPin = null, pendingCh = null;
 document.addEventListener('click', ev => {
-  const b = ev.target.closest('[data-era],[data-chip],[data-explore],[data-tab-switch],[data-goto],[data-ch],[data-f],[data-go],[data-nav],[data-place],[data-onmap],[data-theme-set]');
+  const b = ev.target.closest('[data-jump],[data-era],[data-chip],[data-explore],[data-tab-switch],[data-goto],[data-ch],[data-f],[data-go],[data-nav],[data-place],[data-onmap],[data-theme-set]');
   if (!b || b.disabled) return;
+  if (b.dataset.jump) { document.getElementById('lib-' + b.dataset.jump)?.scrollIntoView({ behavior: 'smooth' }); return; }
   if (b.dataset.themeSet) { store.set('theme', b.dataset.themeSet); applyTheme(); return; }
   if (b.dataset.nav) { nav(b.dataset.nav); return; }
   if (b.dataset.go != null && b.closest('#crumbs')) { if (state.mode === 'country' && b.dataset.go === state.country) { closeSheet(); fitBox(COUNTRY[state.country].bbox, 700); } else go(b.dataset.go); return; }

@@ -1,0 +1,516 @@
+{
+ "persia": {
+  "bbox": [
+   43,
+   24,
+   64,
+   40.5
+  ],
+  "skip": "Salt Ra|WESTERN GHATS|PUNJAB|THAR",
+  "seas": [
+   [
+    "Caspian Sea",
+    [
+     50.6,
+     41.2
+    ]
+   ],
+   [
+    "Persian Gulf",
+    [
+     51.6,
+     26.9
+    ]
+   ],
+   [
+    "Gulf of Oman",
+    [
+     58.6,
+     24.1
+    ]
+   ]
+  ]
+ },
+ "china": {
+  "bbox": [
+   73,
+   18,
+   135,
+   54
+  ],
+  "skip": "WESTERN GHATS|EASTERN GHATS|Satpura|Vindhya|DECCAN|INDIA|GANGES|Southern Ghats|PUNJAB|THAR|Salt Ra|Chin Hills|Naga|Khasi|Arakan|Siwalik|Stanovoy|STANOVOY|Aldan|YABLONOVYY|EASTERN SAYAN|SIKHOTE|Lesser Khingan|Khorat|SHAN PLATEAU|ANNAMITIQUE|Central Highlands|Tarbagatay|QIZILQUM|HINDU KUSH|PAMIRS|Western Sayan|Abakanskiy|Tannu|Hangayn|D\u00e2ngr\u00eak|INDOCHINA|MALAY|ISTHMUS|Hamgyong|Dabie|Wuyi|Fergana|BETPAQDALA|Shandong",
+  "seas": [
+   [
+    "East China Sea",
+    [
+     125.5,
+     28.5
+    ]
+   ],
+   [
+    "South China Sea",
+    [
+     115,
+     16
+    ]
+   ],
+   [
+    "Yellow Sea",
+    [
+     123.3,
+     35.6
+    ]
+   ],
+   [
+    "Sea of Japan",
+    [
+     134.5,
+     40.5
+    ]
+   ]
+  ],
+  "extra": [
+   [
+    "Loess Plateau",
+    [
+     108.5,
+     37.2
+    ]
+   ]
+  ]
+ },
+ "egypt": {
+  "bbox": [
+   24,
+   21,
+   37,
+   32
+  ],
+  "regionRank": 4,
+  "seas": [
+   [
+    "Mediterranean Sea",
+    [
+     27.5,
+     33.3
+    ]
+   ],
+   [
+    "Red Sea",
+    [
+     36.6,
+     23.2
+    ]
+   ]
+  ],
+  "skip": "Sar\u00efr|Idh\u00e4n|T\u00e9n\u00e9r\u00e9|TIBESTI|HEJAZ|ARABIAN",
+  "extra": [
+   [
+    "Sinai",
+    [
+     33.8,
+     29.4
+    ]
+   ],
+   [
+    "Eastern Desert",
+    [
+     33.3,
+     26.5
+    ]
+   ]
+  ]
+ },
+ "greece": {
+  "bbox": [
+   19,
+   34.5,
+   29.8,
+   42
+  ],
+  "regionRank": 4,
+  "seas": [
+   [
+    "Aegean Sea",
+    [
+     25.1,
+     38.9
+    ]
+   ],
+   [
+    "Ionian Sea",
+    [
+     19.3,
+     37.4
+    ]
+   ],
+   [
+    "Mediterranean Sea",
+    [
+     24.5,
+     34.6
+    ]
+   ]
+  ],
+  "extra": [
+   [
+    "Peloponnese",
+    [
+     22.2,
+     37.5
+    ]
+   ],
+   [
+    "Macedonia",
+    [
+     22.6,
+     40.8
+    ]
+   ],
+   [
+    "Thessaly",
+    [
+     22.1,
+     39.5
+    ]
+   ],
+   [
+    "Attica",
+    [
+     23.85,
+     38.1
+    ]
+   ],
+   [
+    "Crete",
+    [
+     24.9,
+     35.2
+    ]
+   ],
+   [
+    "Ionia",
+    [
+     27.6,
+     38.3
+    ]
+   ],
+   [
+    "Pindus",
+    [
+     21.3,
+     39.7
+    ],
+    "mtn"
+   ]
+  ]
+ },
+ "rome": {
+  "bbox": [
+   6,
+   36.5,
+   19,
+   47.2
+  ],
+  "regionRank": 4,
+  "seas": [
+   [
+    "Tyrrhenian Sea",
+    [
+     11.8,
+     39.8
+    ]
+   ],
+   [
+    "Adriatic Sea",
+    [
+     15.6,
+     42.9
+    ]
+   ],
+   [
+    "Ionian Sea",
+    [
+     18.3,
+     38.2
+    ]
+   ]
+  ],
+  "rankMax": 3,
+  "extra": [
+   [
+    "Latium",
+    [
+     12.7,
+     41.8
+    ]
+   ],
+   [
+    "Etruria",
+    [
+     11.4,
+     43.1
+    ]
+   ],
+   [
+    "Sicily",
+    [
+     14.2,
+     37.5
+    ]
+   ],
+   [
+    "Po Valley",
+    [
+     10.4,
+     45.1
+    ]
+   ]
+  ]
+ },
+ "britain": {
+  "bbox": [
+   -10.6,
+   49.8,
+   2,
+   59
+  ],
+  "regionRank": 4,
+  "seas": [
+   [
+    "North Sea",
+    [
+     1.9,
+     56.3
+    ]
+   ],
+   [
+    "Atlantic Ocean",
+    [
+     -10.5,
+     54.5
+    ]
+   ],
+   [
+    "English Channel",
+    [
+     -2.5,
+     50.1
+    ]
+   ],
+   [
+    "Irish Sea",
+    [
+     -5.1,
+     53.9
+    ]
+   ]
+  ],
+  "extra": [
+   [
+    "Highlands",
+    [
+     -4.6,
+     57.2
+    ],
+    "mtn"
+   ],
+   [
+    "Pennines",
+    [
+     -2.2,
+     54.3
+    ],
+    "mtn"
+   ],
+   [
+    "Wales",
+    [
+     -3.7,
+     52.3
+    ]
+   ],
+   [
+    "Scotland",
+    [
+     -3.6,
+     56.2
+    ]
+   ],
+   [
+    "Ireland",
+    [
+     -7.9,
+     53.2
+    ]
+   ]
+  ]
+ },
+ "japan": {
+  "bbox": [
+   128.5,
+   30.5,
+   146,
+   45.6
+  ],
+  "skip": "KOREA|Hamgyong|Liaodong|SIKHOTE",
+  "seas": [
+   [
+    "Sea of Japan",
+    [
+     135,
+     40.3
+    ]
+   ],
+   [
+    "Pacific Ocean",
+    [
+     143,
+     33.5
+    ]
+   ],
+   [
+    "East China Sea",
+    [
+     127.4,
+     30.4
+    ]
+   ]
+  ],
+  "extra": [
+   [
+    "Kanto Plain",
+    [
+     139.7,
+     36.1
+    ]
+   ],
+   [
+    "Kyushu",
+    [
+     130.9,
+     32.6
+    ]
+   ],
+   [
+    "Hokkaido",
+    [
+     142.8,
+     43.4
+    ]
+   ],
+   [
+    "Kinai",
+    [
+     135.8,
+     34.8
+    ]
+   ]
+  ]
+ },
+ "turkey": {
+  "bbox": [
+   25.5,
+   35.5,
+   45,
+   42.5
+  ],
+  "regionRank": 3,
+  "seas": [
+   [
+    "Black Sea",
+    [
+     34.5,
+     43.1
+    ]
+   ],
+   [
+    "Mediterranean Sea",
+    [
+     31.5,
+     35.2
+    ]
+   ],
+   [
+    "Aegean Sea",
+    [
+     25.3,
+     38.6
+    ]
+   ]
+  ],
+  "extra": [
+   [
+    "Taurus",
+    [
+     33.5,
+     37.3
+    ],
+    "mtn"
+   ],
+   [
+    "Cappadocia",
+    [
+     34.9,
+     38.6
+    ]
+   ],
+   [
+    "Thrace",
+    [
+     27.1,
+     41.4
+    ]
+   ]
+  ]
+ },
+ "mesopotamia": {
+  "bbox": [
+   38,
+   29,
+   49,
+   38
+  ],
+  "regionRank": 4,
+  "seas": [
+   [
+    "Persian Gulf",
+    [
+     49.4,
+     28.6
+    ]
+   ]
+  ],
+  "extra": [
+   [
+    "Zagros",
+    [
+     46.4,
+     34.2
+    ],
+    "mtn"
+   ],
+   [
+    "Sumer",
+    [
+     46.1,
+     31.1
+    ]
+   ],
+   [
+    "Akkad",
+    [
+     44.4,
+     33.1
+    ]
+   ],
+   [
+    "Assyria",
+    [
+     43.3,
+     36.2
+    ]
+   ]
+  ]
+ }
+}

@@ -1,8 +1,8 @@
 ---
 id: safavids
 country: persia
-age: Connected worlds
-order: 1
+age: Islamic Persia
+order: 8
 title: Safavid Persia
 span: [1501, 1736]
 map: '1600'
@@ -42,6 +42,9 @@ links:
   - to: peshwas
     label: Nader Shah's raid
     text: After the Safavids fell, Nader Shah sacked Delhi in 1739
+  - to: ottoman-zenith
+    label: Ottoman wars
+    text: Sunni Ottomans and Shia Safavids fought for over a century, from Chaldiran in 1514 to the Treaty of Zuhab in 1639
 ---
 # Quick
 

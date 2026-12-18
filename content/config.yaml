@@ -16,6 +16,14 @@ renames:
     Indus valley civilization: Indus Valley Civilisation
     Gandhāra: Gandhara
     British East India Company: East India Company
+    Manchu Empire: Qing Empire
+    Ming Chinese Empire: Ming Empire
+  bc1000: { Zhoa: Zhou }
+  '700': { Sui Empire: Tang Empire }
+  '1279': { Great Khanate: Yuan Empire }
+  '1914': { Manchu Empire: Republic of China }
+  '1920': { Chinese Warlords: Republic of China }
+  '1938': { Chinese warlords: Republic of China }
   '300': { Satavahanihara: Vakatakas }
   '400': { Satavahanihara: Vakatakas }
   '1783':
@@ -33,6 +41,7 @@ renames:
     Tibet: Tibet
   '1960':
     Sri Lanka: Ceylon
+    Tibet: China
 
 hide:
   '1900': [India]
@@ -46,6 +55,15 @@ countries:
     bbox: [66, 6, 98, 37.5]
     start: mughals-rise
     blurb: Five thousand years of cities, empires, faiths and politics on the subcontinent.
+  - id: china
+    name: China
+    short: The Middle Kingdom
+    kind: main
+    region: ea
+    at: [112, 33]
+    bbox: [73, 18, 135, 54]
+    start: tang
+    blurb: Over three thousand years of written history, from oracle bones to the world's second-largest economy.
   - id: central-asia
     name: Central Asia
     short: Samarkand, Ferghana and the steppe
@@ -56,10 +74,12 @@ countries:
   - id: persia
     name: Persia
     short: Iran
-    kind: linked
-    at: [51.67, 32.65]
-    bbox: [44, 25, 63, 40]
-    blurb: India's great western neighbour, which gave the Mughal court its language, painting and poetry.
+    kind: main
+    region: wa
+    at: [53, 32.5]
+    bbox: [43, 24, 64, 40.5]
+    start: achaemenids
+    blurb: Five thousand years on the Iranian plateau, from Elam and the first world empire to the Islamic Republic.
   - id: afghanistan
     name: Afghanistan
     short: Kabul and Kandahar
