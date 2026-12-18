@@ -31,3 +31,46 @@ Fear of another native uprising made Peru's Creole elite cautious when independe
 # Debate
 
 How far did the colonial order destroy Andean society, and how far did Andean people shape it? Older histories told a story of conquest and collapse. More recent historians stress that native lords, communities and individuals used Spanish courts, religion and markets to defend their interests, and that much of Andean culture, from the Quechua language to farming and community life, survived. They also stress the enormous human cost of the epidemics, the mit'a and the mines.
+
+# Story
+
+title: The mountain that eats men
+narrator: Told by **Mama Ocllo**, an imagined Aymara woman of 30 from a village near Lake Titicaca, who follows her husband to the silver mines of Potosí for his year of *mita* labour, in 1600. The events are real; Mama Ocllo and her family are invented.
+
+## The draft
+
+Every year, the Spanish corregidor comes to our village with the list. One man in every seven must go to Potosí for a year, to work in the mines of the Cerro Rico, the rich mountain. The Spanish call it the *mita*. It was our word once: in the time of the Inca, everyone owed the Inca a turn of labour, building roads, carrying, farming his fields, fighting in his armies, and the Inca fed them while they worked and gave them cloth and chicha. The viceroy Toledo took the word and made it into this.
+
+This year, my husband Apaza's name was called. We are not rich enough to pay another man to go in his place, as some do. So we went: my husband, me, our two children, our llamas carrying food, potatoes and dried meat and maize, because the wages at Potosí do not pay for food. Two months on the road, with hundreds of others from the villages around the lake. The priest blessed us before we left, as if we were going to die.
+
+## The city
+
+Potosí is the richest city in the world, they say, and the highest. Nothing grows here. It is too cold and too high; even the wind is thin. Everything must be brought on the backs of llamas and mules: food, wood, cloth, wine. And still there are more people here than in Seville, the Spaniards say. Churches with silver altars. Houses with carpets from Persia and silks from China, come across the sea from Manila. Spaniards who eat from silver plates and shoe their horses with silver. Gambling houses, bullfights, fights with swords in the street. Thirteen thousand Indians come for the mita every year.
+
+Above it all is the mountain. Red, and enormous, and full of holes.
+
+## The mine
+
+My husband goes into the mountain on Monday and comes out on Saturday. For a week, he does not see the sun. The mine shafts go down hundreds of feet, and the men climb down on ladders made of rawhide, with a candle tied to their foreheads, in the dark, in the cold, through narrow passages where they must crawl. They break the ore with iron bars. Then they must carry it up on their backs, in sacks of fifty or a hundred pounds, up the same ladders. If a man slips, he falls and knocks off the men below him. Every week, someone dies.
+
+When they come up, sweating, from the hot depths into the freezing air at the top, they catch pneumonia. They chew coca leaves all the time, to keep going without food or sleep. The Spaniards used to say coca was the work of the devil. Now they sell it in the market, and the Church takes a tithe on it.
+
+## The mercury
+
+The ore is crushed in mills, driven by water from great lakes the Spaniards built in the hills, and mixed with mercury from the mine at Huancavelica, which draws the silver out. The men who tread the mixture with their bare feet, in the cold, in the patios, breathe the mercury. Their teeth fall out, their hands shake, they go mad. The miners at Huancavelica, they say, are worse; there, the dust gets into their lungs, and they die within a few years, their bones full of mercury.
+
+## Tío
+
+Inside the mountain, the miners say, there is a god. Not the Christian God; he does not go underground. A god of the mines, with horns, and a big belly, made of clay, sitting in the dark of the tunnels. They call him Tío, uncle. On Fridays, the men give him coca and alcohol and cigarettes, so that he will give them silver and let them come out alive. On Sunday, they go to Mass. Both, to be safe.
+
+## The silver road
+
+All the silver goes down to the coast on mule trains, to Arica, and by ship to Lima, and then to Panama, and across, and to Spain, in great fleets, to pay for the king's wars in Flanders and Italy. Or west to Acapulco and Manila and China. A man in the market told me that in China the silver from our mountain is used to pay taxes, and that the Chinese do not even know where it comes from.
+
+My husband's year is over next month. He coughs at night. Our village is not what it was: more men leave every year, and many do not come back. Some run away to other villages, to escape the list, and then the village must send more. The corregidor says it is the king's will.
+
+I pray to the Virgin of Copacabana, by the lake, and to Pachamama, the earth mother, that we will go home.
+
+# Really
+
+Viceroy Francisco de Toledo organised the *mita* draft in the 1570s, requiring about one-seventh of adult men from a large area of the southern Andes to work for a year in the silver mines of Potosí, about 13,000 a year; families often accompanied them and brought their own food. Mitayos climbed rawhide ladders with candles, carried heavy loads of ore, chewed coca, and suffered high mortality; silver was refined by amalgamation with mercury from Huancavelica, causing poisoning. Potosí, at about 4,000 metres, had perhaps 160,000 people around 1600, and its silver flowed to Spain and, via Manila, to China. Miners' offerings to the Tío, a devil-like spirit of the mines, are a later documented tradition. Mama Ocllo is invented.
