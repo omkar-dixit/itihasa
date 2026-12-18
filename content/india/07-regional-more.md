@@ -35,3 +35,42 @@ In the north, after the Pratiharas declined, Rajput clans such as the Chauhans o
 # Debate
 
 Was this an age of 'Indian feudalism'? Historians such as R. S. Sharma argued that after the Guptas, the growing practice of granting land and revenue to Brahmins, temples and military chiefs, the decline of trade and towns, and the fragmentation of political power created a feudal society like medieval Europe's. Others, such as B. D. Chattopadhyaya and Burton Stein, argue that this period saw the growth of new regional states, agriculture spreading into new areas, temples as economic centres, and flourishing trade, especially in the south.
+
+# Story
+
+title: The dancer's name in stone
+narrator: Told by **Paravai**, an imagined dancer of the Brihadeeswara temple at Thanjavur, aged 22 in 1010 and in her thirties by 1025, during the reigns of the Chola kings Rajaraja and Rajendra. The events and people around her are real; Paravai is invented.
+
+## Four hundred names
+
+When the king brought us to Thanjavur, there were four hundred of us, women who served in the temples of the Chola country, taken from the temples of the towns and villages and given to the great new temple of Rajarajeshvaram. The king gave each of us a house in the streets around the temple, and a share of land, so that we and our children would be fed forever. Our names were carved on the walls of the temple, each with the number of her house, and the street where she lived. My name is there, with my house number, on the north wall. I cannot read it, but my brother showed me where it is.
+
+The inscriptions also list the dance masters, the singers, the drummers, the conch blowers, the lamp lighters, the washermen, the barbers, the astrologers, the accountants, even the tailors. Each one has his share. The king thinks of everything.
+
+## The tower
+
+The temple took years to build. When I came, the tower over the shrine was rising, layer upon layer of granite, until it stood higher than anything I had ever seen, higher than any temple in the world, people said. There is no granite for many miles around Thanjavur. They brought it by ox-cart and by river. At the top they set a capstone, a single block of stone, and the workers say it took a ramp of earth miles long to drag it up. I do not know if that is true. I know the shadow of the tower at noon does not fall outside its base. That is what the priests say, anyway.
+
+Inside, in the darkness, is Shiva as a great lingam, so tall that the priests climb a ladder to bathe it.
+
+## Consecration
+
+The temple was consecrated in the twenty-fifth year of the king's reign. There were thousands of people, priests chanting, drums so loud that my chest shook. The king, Rajaraja, came on his elephant, an old man by then, with his sister Kundavai, who everyone says is the cleverest person in the kingdom, and his son Rajendra. We danced before the god for the whole night, until our feet bled. The king gave gold, jewels, bronze images and villages to the temple. The clerks wrote it all on the walls: so many gold flowers, so many rubies, so many pearls.
+
+He did not give us our names. We already had them. But he carved them in stone, and that is a kind of gift.
+
+## The river Ganga
+
+The old king died, and his son Rajendra became king. He was a greater warrior even than his father. In the tenth year of his reign his army marched north, all the way to the river Ganga, defeating the kings of the north on the way. The soldiers came back with golden pots of Ganga water, which were carried by the defeated kings on their heads, so the story goes. Rajendra built a new capital and a new temple, as tall as ours, almost, and called it Gangaikonda Cholapuram, the city of the Chola who took the Ganga. He poured the Ganga water into a great tank there and called it the liquid pillar of victory.
+
+Some of us were sent to dance at the new temple. I stayed at Thanjavur. My name is here.
+
+## The ships
+
+A few years later, there was news from the sea. The king sent ships across the great water to the east, to the lands of the Srivijaya king, who had been troubling our merchants. The fleet attacked his ports one after another, Kadaram and many others, with names that sound like spells. They brought back treasure and the jewelled gate of the enemy's city, and they captured the king himself.
+
+My brother is a merchant in the guild of the Five Hundred, and he trades in those ports, in pepper and cloth and camphor. He says the Chinese ships come there too. He says the king did it for the merchants, so that the sea road would be safe. He says that in the ports across the sea, there are temples to our gods, with our names on the walls.
+
+# Really
+
+Rajaraja I's inscriptions on the Brihadeeswara temple at Thanjavur, consecrated around 1010, list about 400 women transferred from other temples to serve there, each with a house and a share of land, recorded with their names and house numbers, along with musicians, artisans and other temple servants. The temple's tower is about 66 metres high, and the capstone is traditionally said to have been raised by a long ramp. Rajendra I sent an expedition to the Ganga around 1019–23, brought back its water and founded Gangaikonda Cholapuram, and in 1025 sent a naval expedition against Srivijaya, sacking Kadaram and other ports. Paravai and her brother are invented.
