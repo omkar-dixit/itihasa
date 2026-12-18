@@ -29,3 +29,46 @@ The economy was devastated by war. The state built railways and, in the 1930s, s
 # Debate
 
 How should Atatürk's reforms be judged? For his admirers, in Turkey and abroad, he was a visionary who saved his country from partition and created a modern secular state, and he remains revered; insulting his memory is a crime in Turkey. Critics point to the authoritarian methods, the suppression of the Kurds and of religious expression, and argue that the reforms were imposed from above by an elite on a largely rural and religious population, creating a division between secular and religious Turks that still shapes politics.
+
+# Story
+
+title: The new letters
+narrator: Told by **Fatma Öztürk**, an imagined village schoolteacher in central Anatolia, aged 23, in 1928 and 1929, during the alphabet reform. The events are real; Fatma is invented, and her surname, like everyone's, was chosen after 1934.
+
+## The old letters
+
+My father taught me to read the old way, in the Arabic letters, from the Quran and from the newspapers. The Arabic alphabet is beautiful, but it is hard for Turkish. It has too many letters for some sounds and not enough for the vowels, so the same word can be read four ways, and you have to know it already to read it. It takes years to learn. In our village, near Kırşehir, perhaps one person in ten could read. Most of the women, none.
+
+## Sarayburnu
+
+In August 1928, the President, Gazi Mustafa Kemal Pasha, spoke at a festival in the park at Sarayburnu, in Istanbul, at night. He held up a paper, and spoke about the new Turkish letters, which a commission of scholars had prepared. Latin letters, like the Europeans', but changed for Turkish, with ç and ş and ğ and ı and ö and ü, so that every sound has one letter and every letter one sound. He said that our rich and harmonious language would be able to express itself with new Turkish letters, and that we must free ourselves from incomprehensible signs that for centuries had held our minds in an iron vice.
+
+From the first of November, the new letters would be used everywhere: newspapers, books, signs, government papers. From the new year, nothing could be printed in the old letters.
+
+## The blackboard
+
+Then the Gazi went around the country himself, with a blackboard and chalk, teaching the new letters in town squares, to farmers and governors and old women. People called him the Head Teacher. There are photographs of him in a white suit, with a pointer, in front of a crowd, in Kayseri, in Sivas.
+
+The government opened the Nation's Schools, for every citizen between sixteen and forty, free, in the evenings. In every village, every coffee house, every barracks. I was sent to teach in ours.
+
+## The class
+
+On the first night, twenty-six people came to the schoolroom. Farmers in their work clothes, smelling of the fields. A shepherd. The miller. The imam, who was suspicious. Five women, in headscarves, sitting together at the back, who had never been allowed in a classroom in their lives.
+
+I wrote on the board: A. B. C. Ç. And the sounds. Within a week, they could read their names. Within a month, they could read the newspaper, slowly, with their fingers on the words. The miller, Hasan Ağa, sixty years old, read a whole column out loud, and then sat back and laughed, and laughed, with tears coming down his face. I will never forget it.
+
+The imam came every night and learned fastest of all. He said the Quran would still be read in Arabic, and it is.
+
+## The women
+
+The women were the best students. Ayşe, the shepherd's wife, who was thirty, had been married at fourteen and had seven children, came every night after putting them to bed. In three months, she could write a letter. She wrote to her brother, who was doing his military service in Erzurum. It was the first letter anyone in her family had ever written.
+
+## What was lost
+
+Not everyone was happy. My father could no longer read the newspaper and had to learn again like a child. My grandfather's books, the poetry of Fuzuli and Baki, histories, his prayer books, all in the old letters, became unreadable to my children. The old men in the coffee house said that the young would be cut off from six hundred years of their own history, and from Islam. Perhaps they were right.
+
+But in our village now, more than half of the young people can read. Ayşe's daughter wants to be a teacher. In my class, nobody's name was written down before. Now they can write it themselves.
+
+# Really
+
+On 9 August 1928, at Sarayburnu park in Istanbul, Mustafa Kemal announced a new Latin-based Turkish alphabet devised by a language commission; the law adopting it passed on 1 November 1928, with Arabic script banned from publications from 1929. Kemal toured the country teaching the letters at a blackboard and was called the 'Head Teacher'. 'Nation's Schools' (*Millet Mektepleri*) offered free classes to adults, and literacy, estimated at around ten per cent or less in the 1920s, rose steadily. Critics have argued that the reform cut later generations off from Ottoman literature. The Surname Law came in 1934. Fatma and her students are invented.

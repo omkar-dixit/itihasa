@@ -27,3 +27,50 @@ Turkey hosts more refugees than any other country, over three million Syrians at
 # Debate
 
 Is Turkey becoming less secular and less democratic? Critics argue that under Erdoğan, Turkey has moved towards authoritarian rule, with jailed journalists, a weakened judiciary and the persecution of opponents. Supporters argue that he has given a voice to the pious majority long excluded by a secular elite and the army, and that elections remain competitive, as the opposition's victories in big cities in 2019 and 2024 showed.
+
+# Story
+
+title: Forty-five seconds
+narrator: Told by **Emre Kaya**, an imagined engineering student of 21 in Gölcük, near İzmit, on 17 August 1999 and the weeks after, during the Marmara earthquake. The events are real; Emre and his family are invented.
+
+## 3.02 in the morning
+
+It was a hot night in August. I was home from university in Istanbul for the summer, sleeping in my parents' apartment in Gölcük, on the shore of the Gulf of İzmit, on the fourth floor. At two minutes past three in the morning, the bed began to jump.
+
+It was not like shaking. It was like being inside a drum that someone was beating. The noise was the worst: a roar from the ground, and the building groaning and cracking, glass breaking everywhere, things falling. It lasted forty-five seconds. I know because they said so later. It felt like an hour.
+
+Then the building fell.
+
+## The rubble
+
+I do not remember it falling. I remember lying in the dark, on my side, with something heavy on my legs and dust in my mouth. I could not see anything. I could hear people screaming, all around, inside the rubble and outside. I shouted for my mother, my father, my sister. My sister answered, from somewhere below me. My parents did not answer.
+
+I was under the rubble for eleven hours. Neighbours dug me out with their hands and a car jack, in the afternoon. My sister, Zeynep, was pulled out the next day. My parents were found three days later, together, in their bed.
+
+## The city
+
+When I came out, Gölcük was gone. Whole streets of apartment buildings had collapsed, like pancakes, floor on floor. Others were leaning, half standing. The naval base on the shore was smashed; hundreds of sailors died in their barracks. Part of the town had slid into the sea. At the Tüpraş oil refinery in İzmit, the tanks were burning, black smoke over everything, and fire was spreading.
+
+The epicentre was here. The magnitude was 7.6. More than seventeen thousand people died, perhaps many more. Hundreds of thousands were left homeless.
+
+## Who helped
+
+The state was slow. For the first days, there was nothing: no army, no machines, no water, no tents. People dug with their hands and their spoons. Then the rescue teams came, from everywhere. From Germany, Israel, Russia, America, Japan. And from Greece.
+
+The Greeks came on the first day. Greek rescue teams pulled a boy out of the rubble in İzmit, and the cameras showed the Greek rescuers crying and hugging the Turkish families. Turks and Greeks have been enemies all my life. Three years ago, they almost went to war over a rock in the sea. And here they were, digging. People in Turkey did not know what to say. A few weeks later, an earthquake struck Athens, and Turkish rescuers went there. The foreign ministers, İsmail Cem and George Papandreou, started talking to each other. People called it earthquake diplomacy.
+
+## The contractors
+
+Then came the anger. Why had so many buildings collapsed, when others, next door, stood? Because the contractors had used sea sand in the concrete, too little steel, illegal extra floors, no proper foundations. Because the inspectors were bribed, or did not inspect. Because the government had given amnesties to illegal buildings to win votes. A few contractors were arrested. Most were not.
+
+The government introduced an earthquake tax and new building rules. People said: now it will be different.
+
+## Afterwards
+
+I finished my studies. I became a structural engineer. I check buildings for earthquake safety, in Istanbul, which sits on the same fault, and is waiting for its turn. Most of the buildings I inspect would not survive.
+
+In February 2023, two earthquakes struck the south-east, near Kahramanmaraş and Hatay. More than fifty thousand people died in Turkey. Thousands of buildings collapsed, many built after 1999, after the new rules, after the earthquake tax. I watched it on television with my sister. We did not speak. We had both heard the same roar before.
+
+# Really
+
+The İzmit or Marmara earthquake struck at 3.02 am on 17 August 1999 with a magnitude of 7.6, centred near Gölcük, killing over 17,000 people officially, damaging the Gölcük naval base and setting the Tüpraş refinery on fire. Many apartment blocks collapsed due to poor construction and lax enforcement. Greek rescue teams were among the first to arrive, and after an earthquake in Athens on 7 September 1999 Turkish teams helped there, contributing to the rapprochement led by foreign ministers İsmail Cem and George Papandreou after the 1996 Imia/Kardak crisis. An earthquake tax and new building codes followed. The February 2023 Kahramanmaraş earthquakes killed over 50,000 people in Turkey. Emre and his family are invented.
