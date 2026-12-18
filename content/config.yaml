@@ -93,6 +93,15 @@ countries:
     bbox: [6, 36.5, 19, 47.2]
     start: rome-empire
     blurb: Three thousand years from Rome's kings and emperors to the Renaissance, unification and the modern republic.
+  - id: japan
+    name: Japan
+    short: The islands of the rising sun
+    kind: main
+    region: ea
+    at: [138, 36.5]
+    bbox: [128.5, 30.5, 146, 45.6]
+    start: edo
+    blurb: From the Jomon potters and the Heian court to samurai, shoguns, empire and the modern economic giant.
   - id: central-asia
     name: Central Asia
     short: Samarkand, Ferghana and the steppe
