@@ -33,3 +33,46 @@ Iran built a network of allied forces across the Middle East: Hezbollah in Leban
 # Debate
 
 How stable is the Islamic Republic? Some analysts point to its resilience: it has survived war, sanctions, mass protests and assassinations, and controls powerful security forces. Others point to a young, educated population increasingly alienated from clerical rule, a battered economy, and the question of who will succeed the ageing Supreme Leader, Ali Khamenei, as signs of a coming crisis. How Iran's future will unfold is uncertain.
+
+# Story
+
+title: The war of the cities
+narrator: Told by **Maryam Karimi**, an imagined primary school teacher in Tehran, aged 34, in the spring and summer of 1988, during the last months of the Iran-Iraq War. The events and public figures around her are real; Maryam and her family are invented.
+
+## Eight years
+
+The war has lasted almost eight years. When it began, in September 1980, my younger brother Reza was fifteen. He went to the front at seventeen, as a volunteer with the Basij, against our father's wishes. He came back two years later with one lung burned by Iraqi gas, from the marshes near Basra. He coughs at night. He is twenty-three and walks like an old man.
+
+On the wall of every school there are photographs of the martyrs. At my school there are fourteen, older brothers of my pupils, and one teacher. Every Thursday, the cemetery of Behesht-e Zahra is full of families, picnicking among the graves, where the Fountain of Blood runs red-dyed water for the martyrs.
+
+## The missiles
+
+In February 1988, the Scuds began to fall on Tehran. Iraq had long-range missiles now, from the Russians, modified to reach the capital. They came without warning, any time of day or night. You heard a whistle and a thunderclap, and the windows shook, and somewhere a building was gone.
+
+Within weeks, half of Tehran had left. People drove north to the mountains, to the Caspian, to villages where their grandparents lived, and camped in gardens and mosques. The roads were jammed. The schools closed. I stayed, because my father would not leave his house, and Reza could not travel far.
+
+## The nights
+
+At night, we listened to the radio for the siren. When it came, we went down to the basement with a lamp and a thermos of tea and the Quran. My mother recited prayers. My father, who fought in no war, sat with his radio, listening to the BBC Persian service, which the government says lies. The neighbours' children slept in our basement, because their house had no cellar.
+
+One night in March, a missile hit an apartment building three streets away. In the morning, I went to see. There was a crater full of water from the broken pipes, and people digging in the rubble with their hands, and a man sitting on the curb, holding a child's shoe.
+
+## Halabja
+
+In March, too, the newspapers printed photographs from Halabja, a Kurdish town in Iraq, which our forces had taken. The Iraqis had bombed it with poison gas. Thousands of people had died in a day, in the streets, in their houses, mothers holding their babies. They were Iraqi citizens, Kurds, but Saddam did not care. The pictures went all over the world. Reza looked at them for a long time and went out of the room.
+
+## The cruiser
+
+In July, the Americans, whose warships were in the Persian Gulf to protect the oil tankers, shot down one of our passenger planes, an Iran Air Airbus flying from Bandar Abbas to Dubai. Two hundred and ninety people died, sixty-six of them children. The Americans said it was an accident, that they thought it was a fighter. People here did not believe them. We believed that the whole world was against us.
+
+## The poison
+
+On 20 July 1988, the radio read a message from the Imam. Iran had accepted the United Nations ceasefire resolution. He said that accepting it was more deadly for him than drinking poison, but that he submitted to God's will.
+
+My father wept. My mother wept. I did not know if we were weeping because of the defeat or the peace. Reza did not say anything. He went up onto the roof and sat there for a long time, coughing, looking at the city, at all the lights coming on, one by one, in the houses where people were coming home.
+
+The school reopens in the autumn. There will be new photographs on the wall. But no new ones after this. I hope.
+
+# Really
+
+In early 1988, during the 'War of the Cities', Iraq fired modified Scud missiles at Tehran and other Iranian cities, causing many residents to flee the capital. On 16 March 1988 Iraqi forces attacked the Kurdish town of Halabja with chemical weapons, killing about 5,000 people. On 3 July 1988 the USS *Vincennes* shot down Iran Air Flight 655, killing 290 people, including 66 children; the United States called it a mistake. On 20 July 1988 Ayatollah Khomeini announced Iran's acceptance of UN Security Council Resolution 598, comparing it to drinking poison. Iraq had used chemical weapons against Iranian troops repeatedly during the war. Maryam and her family are invented.

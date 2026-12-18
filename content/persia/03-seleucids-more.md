@@ -29,3 +29,52 @@ His son Antiochus IV tried to impose Greek religion on Jerusalem, placing an alt
 # Debate
 
 Did Hellenistic rule transform Iran? Older historians, influenced by the Greek sources, imagined that Alexander and the Seleucids brought Greek civilisation to the east. Historians now emphasise continuity: the Seleucids kept much of the Achaemenid system of satrapies, roads and taxes, adopted Near Eastern ideas of kingship, and ruled a population that remained overwhelmingly Iranian, Babylonian and Aramaic in language and culture. Greek influence was real, especially in art and cities, but it was one thread among many.
+
+# Story
+
+title: The night Persepolis burned
+narrator: Told by **Artakhshaya**, an imagined Persian storeroom keeper at Persepolis, aged 50, in the winter and spring of 330 BCE. The events and people around him are real; Artakhshaya is invented.
+
+## The treasury
+
+I kept the records of the treasury, as my father did, and his father, since the days of Darius the Great. On clay tablets, in Elamite, we wrote everything: so many sheep to the king's table, so much wine to the workers, so much silver to the craftsmen from Egypt and Lydia and Babylon. The treasury of Persepolis held the wealth of the whole world, gathered over two hundred years. Gold and silver in bars and coins, purple cloth, ivory, jewels, the gifts of every nation that climbed the great stairs at the New Year.
+
+When the news came that the Macedonian, Alexander, had beaten the Great King Darius at Gaugamela, and that Babylon and Susa had opened their gates to him, we did not believe he would come here. Persepolis is the heart. It is not a city for merchants, it is the house of the kings.
+
+## The pass
+
+He came anyway, in the middle of winter, through the mountains. The satrap Ariobarzanes held the Persian Gates, a narrow pass, with a small army, and for a month the Macedonians could not break through. Then a shepherd, a Lycian, showed Alexander a path around the mountain, through the snow, and they came down behind our men and killed them all.
+
+The garrison commander at Persepolis, Tiridates, sent a message to Alexander to hurry, before the people could plunder the treasury. He wanted to hand it over intact. He did.
+
+## The plunder
+
+Alexander gave the city to his soldiers. Not the palaces, the town below, where people lived. For a whole day they killed the men and took the women and looted the houses. Some people threw themselves from the walls with their families rather than be taken. I hid in the treasury vaults with my tablets.
+
+Then the treasure was carried away. Twenty thousand mules and five thousand camels, they said, to take it to Susa and Ecbatana. Gold and silver that had been sleeping for two hundred years went into the hands of soldiers, who spent it on wine and whores.
+
+## The feast
+
+Alexander stayed through the spring. He used the palace of Xerxes, and sat on the throne of the Great King under the golden canopy. I saw a Macedonian officer weep when he saw it, I do not know from joy or grief. Alexander's soldiers broke the arms off the statues and hacked at the faces of the Persian guards on the stairway reliefs.
+
+One night in the spring, there was a great feast in the palace. They drank, as Macedonians drink, without water. There was a woman there, a Greek courtesan from Athens, Thaïs, the mistress of the general Ptolemy. They say she stood up, drunk, and said that it would be the finest thing of all, after all the Persians had done to Greece, if she could set fire to the house of Xerxes, who had burned Athens, and that the women of Alexander's camp should punish the Persians more than all his generals.
+
+They say Alexander jumped up with a torch in his hand and led them, singing and dancing, to the palace.
+
+## The fire
+
+I saw the flames from my house. The roofs of cedar from Lebanon caught first, then the great beams, then the columns, then everything. The Hall of a Hundred Columns burned. The treasury burned. The palace of Xerxes burned. The fire was so hot that the stone cracked. The roofs fell in on everything.
+
+My tablets survived. Clay does not burn. It bakes. Thousands of them are lying under the ash, in the rooms where they were stored, records of sheep and wine and silver, and they are harder now than they ever were.
+
+## After
+
+Some say Alexander regretted it the next morning and ordered the fire put out. It was too late. Others say he did it on purpose, to tell the Greeks that their revenge was complete, and to tell the Persians that the empire of the Achaemenids was finished. He went north to chase Darius, and Darius was killed by his own satraps.
+
+Now we are ruled by Macedonians. Alexander dresses like a Persian king and makes his officers marry Persian women, and they hate it. In the countryside, the priests of the fire temples curse his name. They call him *gizistag*, the accursed, who burned the holy books.
+
+I go up sometimes to the ruins. Grass grows between the stones. But the stairs are still there, with the carved nations climbing them, bringing gifts to a king who is no longer there.
+
+# Really
+
+After defeating Darius III at Gaugamela in 331 BCE, Alexander took Babylon and Susa, forced the Persian Gates, where Ariobarzanes resisted until a local guide showed the Macedonians a mountain path, and captured Persepolis in early 330, where the commander Tiridates handed over the treasury; ancient writers say thousands of mules and camels carried away its wealth and the town was plundered. In spring 330 the palace complex burned; Diodorus, Plutarch and Curtius say the Athenian courtesan Thaïs urged the burning at a drunken feast, while Arrian presents it as deliberate revenge for Xerxes' burning of Athens. Thousands of Elamite administrative tablets were baked and preserved by the fire. Later Zoroastrian texts call Alexander 'accursed'. Artakhshaya is invented.

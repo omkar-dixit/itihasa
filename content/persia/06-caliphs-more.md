@@ -29,3 +29,42 @@ Over these centuries Middle Persian, the language of the Sasanians, written in a
 # Debate
 
 Did Iran become Arab? Unlike Egypt, Syria and Iraq, which adopted Arabic, Iran kept its own language, now written in Arabic script. Historians have debated why: some point to Iran's strong literary and imperial traditions and its large population; others to the role of the Persian-speaking eastern dynasties such as the Samanids, who deliberately promoted Persian. Most stress that Iranians shaped Islamic civilisation as much as Islam shaped Iran.
+
+# Story
+
+title: Sugar in the milk
+narrator: Told by **Mahyar**, an imagined Zoroastrian boy of 14 among the refugees who sailed from Iran to Gujarat, and settled at Sanjan, perhaps in the eighth to tenth centuries. The story follows the Parsi tradition of the *Qissa-i Sanjan*; Mahyar is invented, and the tradition may not be literal history.
+
+## Leaving
+
+Our family has kept the sacred fire for generations. My father is a *mobed*, a priest, in the mountains of Khorasan. When the Arabs came, our grandfathers' grandfathers thought it would pass. It did not. Year by year, more of our neighbours became Muslims. Some because they believed. Some because of the tax, the jizya, that unbelievers must pay. Some because a Muslim can marry where he likes and rise where he likes, and we cannot. The great fire temples became mosques.
+
+My father says that a people that cannot keep its fire is not a people. So our community decided to leave. We went first to the mountains of Kohistan, and stayed there a hundred years, the old men say. Then to the island of Hormuz, in the gulf, for fifteen years. And then, when even there it became too hard, our elders, reading the stars, decided to go to Hind, to India, where there are many religions and the kings are tolerant.
+
+## The storm
+
+We sailed on a ship of the gulf, with our families and our sacred things. On the way, a terrible storm caught us. The waves were as high as the mast, and the ship rolled until we thought we would drown. My father and the other priests prayed to Ahura Mazda, and promised that if we were saved, we would light a great fire of victory, an *Atash Bahram*, in the new land. The storm passed. We landed first at Diu, an island off Kathiawar, and lived there for nineteen years. Then we sailed again, to the coast of Gujarat, to a place called Sanjan.
+
+## The king
+
+The king of that country, the Rana Jadi Rana, sent for our elders. He looked at us, strange people with strange clothes and a strange language, and he was suspicious. Why have you come? he asked. What do you believe? How will you live here?
+
+The story is that he sent us a bowl full to the brim with milk, to say: my country is full; there is no room for you. Our high priest took a spoonful of sugar and stirred it into the milk, so that not a drop spilled over, and sent it back. To say: we will dissolve into your land like sugar, and make it sweeter, and not make it overflow.
+
+The king understood. He said we could stay, on conditions. We must explain our religion to him. We must give up our own language and speak Gujarati. Our women must wear the sari, like the women of the country. We must lay down our weapons. And our weddings must be held at night, as is the custom there.
+
+## Our answer
+
+Our priests wrote sixteen verses, *shlokas*, explaining our faith in a way that the king could understand: that we worship the one God, that we revere fire, water and earth, that we keep the sacred thread and the sacred shirt, and that we keep ourselves pure. The king was satisfied.
+
+He gave us land. We cleared it and built houses. And we kept our promise. We lit the fire of victory, and it has never gone out. The priests carried it from Sanjan when the Muslim armies came there too, centuries later, and hid it in the hills, and carried it from place to place, until it came to Udvada on the coast, where it still burns.
+
+## Now
+
+I am an old man now. My grandchildren speak Gujarati and dress like Gujaratis. They call themselves Parsis, people from Pars, from Persia. They farm, they trade, they weave, they distil toddy. They have never seen Iran. When they ask me what it was like, I tell them about the mountains of Khorasan, and the fire temples, and my father's voice reading the Avesta.
+
+Then I tell them about the milk and the sugar.
+
+# Really
+
+The *Qissa-i Sanjan*, written by a Parsi priest, Bahman Kaikobad, around 1600, tells how Zoroastrians left Iran after the Arab conquest, lived in Kohistan, Hormuz and Diu, survived a storm, and were received at Sanjan in Gujarat by a ruler called Jadi Rana, who imposed conditions including the adoption of the local language and women's dress and night-time weddings; the milk-and-sugar story is a later popular addition. The date of the arrival is uncertain, perhaps the eighth to tenth centuries. The Iranshah Atash Behram fire, said to have been consecrated by the refugees, has burned at Udvada since 1742. Excavations at Sanjan have found evidence of a medieval Zoroastrian settlement. Mahyar is invented.
