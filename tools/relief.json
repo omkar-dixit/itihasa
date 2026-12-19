@@ -1009,5 +1009,63 @@
     ]
    ]
   ]
+ },
+ "germany": {
+  "bbox": [
+   5.5,
+   47,
+   15.5,
+   55.2
+  ],
+  "skip": "Massif|MASSIF|Carpathian|CARPATHIAN|Apennin|APENNIN|Dinaric|DINARIC|Jura",
+  "seas": [
+   [
+    "North Sea",
+    [
+     5.2,
+     54.6
+    ]
+   ],
+   [
+    "Baltic Sea",
+    [
+     14.6,
+     55.0
+    ]
+   ]
+  ],
+  "extra": [
+   [
+    "Black Forest",
+    [
+     8.2,
+     48.2
+    ],
+    "mtn"
+   ],
+   [
+    "Harz",
+    [
+     10.6,
+     51.75
+    ],
+    "mtn"
+   ],
+   [
+    "North German Plain",
+    [
+     10.2,
+     52.9
+    ]
+   ],
+   [
+    "Bavarian Alps",
+    [
+     11.4,
+     47.55
+    ],
+    "mtn"
+   ]
+  ]
  }
 }

@@ -219,6 +219,15 @@ countries:
     bbox: [-9.8, 35.8, 3.5, 43.9]
     start: al-andalus
     blurb: From Phoenician Cádiz and Roman Hispania to al-Andalus, the Reconquista, a world empire, civil war, Franco and democracy.
+  - id: germany
+    name: Germany
+    short: The German lands
+    kind: main
+    region: eu
+    at: [10.4, 51.2]
+    bbox: [5.5, 47, 15.5, 55.2]
+    start: german-empire
+    blurb: From the tribes beyond the Rhine and the Holy Roman Empire to Luther, Prussia, Bismarck, the Nazi catastrophe, division and reunification.
   - id: central-asia
     name: Central Asia
     short: Samarkand, Ferghana and the steppe
