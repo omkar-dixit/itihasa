@@ -219,7 +219,8 @@ function checkGlobeLand() {
   const want = globeLandUrl();
   if (want === state.landUrl || landSwap === want) return;
   landSwap = want;
-  drawLand(want).then(() => { landSwap = null; if (G.on && globeLandUrl() !== want) checkGlobeLand(); });
+  drawLand(want).then(() => { landSwap = null; if (G.on && globeLandUrl() !== want) checkGlobeLand(); })
+    .catch(() => { landSwap = null; });   // offline before the detailed coast was saved: keep the coarse one
 }
 function renderGlobe(moving) {
   if (!G.on) return;
@@ -269,8 +270,22 @@ function useGlobe(on) {
 svg.call(zoom).on('dblclick.zoom', null);
 svg.on('click', ev => { if (ev.target === svg.node()) closeSheet(); });
 
+// The window can report a size of zero, or a stale size, when iOS starts or restores the app in
+// the background, which happens most when it loads instantly from its offline copy. So the size is
+// read from the map itself when the window gives nothing, and the map is re-fitted when it changes.
+function viewSize() {
+  const r = $('#map').getBoundingClientRect();
+  return [Math.round(innerWidth || r.width || 0), Math.round(innerHeight || r.height || 0)];
+}
+function sizeReady(maxMs = 3000) {
+  const t0 = performance.now();
+  return new Promise(res => {
+    const tick = () => { const [w, h] = viewSize(); if ((w > 100 && h > 100) || performance.now() - t0 > maxMs) res(); else requestAnimationFrame(tick); };
+    tick();
+  });
+}
 function fitProj() {
-  W = innerWidth; H = innerHeight;
+  [W, H] = viewSize();
   flat.fitExtent([[6, 70], [W - 6, H - 40]], SPHERE);
   fitGlobe();
 }
@@ -1101,7 +1116,20 @@ addEventListener('keydown', ev => {
   }
 });
 let rz;
-addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { fitProj(); redraw(); setSheetBottom(); if (state.mode === 'country' && state.era) fitBox(ERA[state.era].focus || COUNTRY[state.country].bbox, 0); else if (state.mode === 'world') renderGlobe(false); }, 150); });
+function refit() {
+  if (!IDX) return;
+  fitProj(); redraw(); setSheetBottom();
+  if (state.mode === 'country' && state.era) fitBox(ERA[state.era].focus || COUNTRY[state.country].bbox, 0);
+  else if (state.mode === 'world') renderGlobe(false);
+}
+function refitSoon(ms = 150) { clearTimeout(rz); rz = setTimeout(refit, ms); }
+// re-fit only when the real size differs from the one the map was drawn for
+function checkSize() { const [w, h] = viewSize(); if (w > 100 && h > 100 && (Math.abs(w - W) > 1 || Math.abs(h - H) > 1)) refitSoon(30); }
+addEventListener('resize', () => refitSoon());
+addEventListener('orientationchange', () => refitSoon(300));
+addEventListener('pageshow', () => { setTimeout(checkSize, 60); setTimeout(checkSize, 700); });
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { setTimeout(checkSize, 60); setTimeout(checkSize, 700); } });
+if ('ResizeObserver' in window) new ResizeObserver(checkSize).observe($('#map'));
 
 // ---------- router ----------
 function go(h) { if (location.hash.slice(1) === h) route(); else location.hash = h; }
@@ -1135,14 +1163,16 @@ async function boot() {
   const ticks = ['bc3000', '1000', '1500', '1800', '2010'];
   $('#ticks').innerHTML = ticks.map(t => { const i = IDX.snapshots.indexOf(t); return i < 0 ? '' : `<span style="left:${(i / (n - 1)) * 100}%">${esc(fmtYear(snapNum(t)))}</span>`; }).join('');
   foldTime(store.get('timeFolded', false), false);
+  await sizeReady();
   fitProj();
   useGlobe(true);
   await drawLand(globeLandUrl());
   drawGeography();
   setSheetBottom();
   await showWorldYear();
-  fitGlobe(); renderGlobe(false);
+  fitProj(); fitGlobe(); renderGlobe(false);
   $('#load').classList.add('done');
+  setTimeout(checkSize, 1000); setTimeout(checkSize, 3000);
   if (location.hash.length > 1) route();
   else {
     const last = store.get('last', null);
@@ -1191,6 +1221,8 @@ try {
       $('#toast').hidden = false;
     }
     async function hardRefresh() {
+      // never throw away the offline copy without a connection to fetch a new one
+      if (!navigator.onLine) { $('#toastGo').innerHTML = 'You are offline<small>Connect to the internet, then tap again.</small>'; return; }
       $('#toastGo').innerHTML = 'Updating…<small>One moment</small>';
       try { for (const r of await navigator.serviceWorker.getRegistrations()) await r.unregister(); } catch {}
       try { for (const k of await caches.keys()) await caches.delete(k); } catch {}
