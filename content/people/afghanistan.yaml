@@ -1,0 +1,65 @@
+# People of Afghanistan (see india.yaml for the format)
+ahmad-shah:
+  n: Ahmad Shah Durrani
+  y: c. 1722–1772
+  r: Founder of the Afghan Durrani Empire
+  a: A young commander of Nader Shah's Afghan cavalry who was chosen king at Kandahar in 1747. He raided India again and again and crushed the Marathas at Panipat in 1761.
+  c: {nader-shah: his old master, sadashivrao: his enemy at Panipat, timur-shah: son}
+  k: [Ahmad Shah Abdali, Ahmad Khan Abdali, Abdali, Ahmad Shah@durrani|peshwas, Ahmad Khan@durrani]
+  w: [india]
+timur-shah:
+  n: Timur Shah Durrani
+  y: 1746–1793
+  r: Durrani king
+  a: Ahmad Shah's son, who moved the capital to Kabul and held the empire together less firmly.
+  c: {ahmad-shah: father, zaman-shah: son, shah-shuja: son}
+  k: [Timur Shah]
+zaman-shah:
+  n: Zaman Shah
+  y: 1770–1844
+  r: Durrani king
+  a: Timur Shah's son, who threatened India in the 1790s until he was overthrown and blinded by a brother.
+  c: {timur-shah: father, shah-shuja: brother}
+shah-shuja:
+  n: Shah Shuja Durrani
+  y: 1785–1842
+  r: Durrani king
+  a: Timur Shah's son, who lost his throne in 1809, gave the Koh-i-Noor to Ranjit Singh in Lahore, and was put back by a British army in 1839, only to be killed in 1842.
+  c: {wafa-begum: wife, ranjit-singh: took the Koh-i-Noor from him, dost-mohammad: rival, timur-shah: father}
+  k: [Shah Shuja@durrani|company, Shuja@durrani]
+  w: [india]
+wafa-begum:
+  n: Wafa Begum
+  y: died 1838
+  r: Afghan queen
+  a: Shah Shuja's chief wife, who kept the Koh-i-Noor safe through his exile and bargained for his release from Kashmir.
+  c: {shah-shuja: husband, ranjit-singh: negotiated with him}
+dost-mohammad:
+  n: Dost Mohammad Khan
+  y: 1793–1863
+  r: Amir of Afghanistan
+  a: The Barakzai amir whom the British drove out in 1839 to put Shah Shuja back. After the disaster of 1842 he returned and ruled for twenty more years.
+  c: {shah-shuja: rival, akbar-khan: son}
+  k: [Dost Mohammad]
+akbar-khan:
+  n: Wazir Akbar Khan
+  y: 1816–1845
+  r: Afghan commander
+  a: Dost Mohammad's son, who led the rising in Kabul in 1841 and killed the British envoy Macnaghten.
+  c: {dost-mohammad: father, macnaghten: killed him}
+  k: [Akbar Khan]
+macnaghten:
+  n: William Macnaghten
+  y: 1793–1841
+  r: British envoy
+  a: The envoy who ran Afghanistan for the British behind Shah Shuja and was killed at a meeting with Akbar Khan.
+  c: {akbar-khan: his killer, shah-shuja: the king he propped up}
+  k: [Macnaghten]
+  w: [britain]
+brydon:
+  n: William Brydon
+  y: 1811–1873
+  r: Army surgeon
+  a: Famous as the only European to reach Jalalabad from the army that retreated from Kabul in January 1842.
+  k: [Brydon]
+  w: [britain]

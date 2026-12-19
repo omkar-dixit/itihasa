@@ -1,0 +1,298 @@
+# People of France (see india.yaml for the format)
+vercingetorix:
+  n: Vercingetorix
+  y: c. 82–46 BCE
+  r: Gaulish leader
+  a: A young noble of the Arverni who united the Gauls against Caesar in 52 BCE, won at Gergovia and surrendered at Alesia. He was executed in Rome after Caesar's triumph.
+  c: {caesar: his conqueror, critognatus: fellow chief at Alesia}
+critognatus:
+  n: Critognatus
+  y: died 52 BCE
+  r: Gaulish noble
+  a: A chief at the siege of Alesia who, in Caesar's telling, urged the starving defenders to eat the bodies of those unfit to fight rather than surrender.
+  c: {vercingetorix: his leader}
+clovis:
+  n: Clovis
+  y: c. 466–511
+  r: King of the Franks
+  a: The Merovingian king who united the Franks, beat the Visigoths and was baptised a Catholic at Reims, making Paris his capital.
+gregory-tours:
+  n: Gregory of Tours
+  y: c. 538–594
+  r: Bishop and historian
+  a: A bishop whose History of the Franks is our main source for Clovis and his descendants.
+charles-martel:
+  n: Charles Martel
+  y: c. 688–741
+  r: Frankish leader
+  a: ‘The Hammer’, mayor of the palace, who beat an Arab army near Poitiers in 732.
+  c: {pepin: son, charlemagne: grandson}
+pepin:
+  n: Pepin the Short
+  y: c. 714–768
+  r: King of the Franks
+  a: Charles Martel's son, who deposed the last Merovingian with the pope's blessing and gave the pope lands in Italy.
+  c: {charles-martel: father, charlemagne: son}
+  k: [Pepin@franks|italy-medieval]
+  w: [rome]
+charlemagne:
+  n: Charlemagne
+  y: c. 747–814
+  r: King of the Franks and emperor
+  a: Charles the Great, who conquered most of western Europe and was crowned emperor in Rome on Christmas Day 800. He ruled from Aachen, encouraged learning and received an elephant from Harun al-Rashid.
+  c: {pepin: father, leo-iii: crowned him, harun: exchanged embassies, einhard: biographer}
+  k: [Charles the Great, Karl der Grosse]
+  w: [germany, rome, spain, britain, mesopotamia]
+einhard:
+  n: Einhard
+  y: c. 775–840
+  r: Courtier and biographer
+  a: A scholar at Charlemagne's court who wrote his life.
+  c: {charlemagne: his king}
+hugh-capet:
+  n: Hugh Capet
+  y: c. 940–996
+  r: King of France
+  a: Count of Paris, elected king in 987, whose descendants ruled France for eight centuries.
+philip-augustus:
+  n: Philip Augustus
+  y: 1165–1223
+  r: King of France
+  a: Philip II, who took Normandy from King John of England and won at Bouvines in 1214.
+  c: {king-john: beat him}
+louis-ix:
+  n: Louis IX
+  y: 1214–1270
+  r: King of France
+  a: Saint Louis, famous for justice and piety, who led two crusades. He was captured in Egypt in 1250 and died at Tunis.
+  k: [Saint Louis, St Louis]
+  w: [egypt]
+philip-iv-fair:
+  n: Philip IV the Fair
+  y: 1268–1314
+  r: King of France
+  a: A cold, able king who destroyed the Knights Templar and bullied the papacy to Avignon.
+  k: [Philip IV@capetians, Philip the Fair]
+joan-of-arc:
+  n: Joan of Arc
+  y: c. 1412–1431
+  r: French heroine
+  a: A peasant girl from Lorraine who heard voices, led the army that raised the siege of Orléans in 1429 and had Charles VII crowned at Reims. Captured, she was burned as a heretic at Rouen.
+  c: {charles-vii: the king she crowned}
+  k: [Joan@capetians, Jeanne d'Arc, the Maid of Orléans]
+  w: [britain]
+charles-vii:
+  n: Charles VII
+  y: 1403–1461
+  r: King of France
+  a: The uncrowned dauphin whom Joan of Arc took to Reims. He went on to win the Hundred Years War.
+  c: {joan-of-arc: crowned him}
+francis-i:
+  n: Francis I
+  y: 1494–1547
+  r: King of France
+  a: A Renaissance king who built Chambord, brought Leonardo to France and made an alliance with Suleiman against Charles V.
+  c: {leonardo: his guest, suleiman: ally}
+  k: [Francis I@ancien-regime|ottoman-zenith]
+  w: [turkey]
+henry-iv-france:
+  n: Henry IV of France
+  y: 1553–1610
+  r: King of France
+  a: A Protestant leader who became Catholic to win Paris (‘Paris is worth a mass’), ended the wars of religion with the Edict of Nantes and was murdered by a fanatic.
+  k: [Henry IV@ancien-regime, Henry of Navarre]
+catherine-medici:
+  n: Catherine de' Medici
+  y: 1519–1589
+  r: Queen of France
+  a: A Florentine queen mother who ruled through her sons during the wars of religion, blamed for the St Bartholomew's Day massacre.
+richelieu:
+  n: Cardinal Richelieu
+  y: 1585–1642
+  r: Chief minister
+  a: Louis XIII's chief minister, who crushed the Huguenots' military power and the great nobles, and fought the Habsburgs.
+  k: [Richelieu]
+mazarin:
+  n: Cardinal Mazarin
+  y: 1602–1661
+  r: Chief minister
+  a: An Italian cardinal who ruled for the boy Louis XIV and survived the Fronde revolts.
+  k: [Mazarin]
+louis-xiv:
+  n: Louis XIV
+  y: 1638–1715
+  r: King of France
+  a: The Sun King, who ruled for 72 years, built Versailles to tame the nobles, fought many wars and revoked the Edict of Nantes in 1685.
+  c: {mazarin: minister in his youth, colbert: minister, maintenon: secret wife}
+  w: [germany, spain]
+colbert:
+  n: Jean-Baptiste Colbert
+  y: 1619–1683
+  r: Finance minister
+  a: Louis XIV's tireless minister, who built roads, canals, a navy and state-run industries.
+  c: {louis-xiv: his king}
+  k: [Colbert]
+maintenon:
+  n: Madame de Maintenon
+  y: 1635–1719
+  r: Wife of Louis XIV
+  a: A pious governess who secretly married Louis XIV after the queen's death.
+  c: {louis-xiv: husband}
+  k: [Maintenon]
+voltaire:
+  n: Voltaire
+  y: 1694–1778
+  r: Writer
+  a: The sharpest wit of the Enlightenment, who mocked the Church and intolerance and was a guest of Frederick the Great.
+  c: {frederick-great: friend and correspondent, catherine-great: correspondent}
+  w: [germany, russia]
+montesquieu:
+  n: Montesquieu
+  y: 1689–1755
+  r: Political thinker
+  a: The author of The Spirit of the Laws, which argued for separating the powers of government.
+rousseau:
+  n: Jean-Jacques Rousseau
+  y: 1712–1778
+  r: Philosopher
+  a: A Genevan writer who argued that people are born good and corrupted by society, and that the people should make the law.
+  k: [Rousseau]
+diderot:
+  n: Denis Diderot
+  y: 1713–1784
+  r: Philosopher
+  a: The editor of the Encyclopédie, a vast summary of knowledge and Enlightenment ideas.
+  k: [Diderot]
+  w: [russia]
+louis-xvi:
+  n: Louis XVI
+  y: 1754–1793
+  r: King of France
+  a: A shy, well-meaning king who called the Estates-General in 1789, was brought from Versailles to Paris by the crowd, tried to flee and was guillotined.
+  c: {marie-antoinette: wife}
+  w: [india]
+marie-antoinette:
+  n: Marie Antoinette
+  y: 1755–1793
+  r: Queen of France
+  a: The Austrian-born queen, hated for her spending and blamed for much she did not do, guillotined in October 1793.
+  c: {louis-xvi: husband}
+lafayette:
+  n: Lafayette
+  y: 1757–1834
+  r: General
+  a: A young noble who fought in the American Revolution and commanded the National Guard in Paris in 1789.
+sieyes:
+  n: Abbé Sieyès
+  y: 1748–1836
+  r: Revolutionary
+  a: A priest whose pamphlet asked ‘What is the Third Estate?’ and answered ‘Everything’.
+  k: [Sieyès]
+robespierre:
+  n: Robespierre
+  y: 1758–1794
+  r: Revolutionary leader
+  a: The incorruptible lawyer who led the Committee of Public Safety during the Terror and was guillotined himself.
+louis-philippe:
+  n: Louis-Philippe
+  y: 1773–1850
+  r: King of the French
+  a: The ‘citizen king’ who came to the throne in 1830 and was driven out in 1848.
+napoleon-iii:
+  n: Napoleon III
+  y: 1808–1873
+  r: Emperor of the French
+  a: Napoleon's nephew, elected president in 1848, who made himself emperor, rebuilt Paris and was captured by the Prussians at Sedan in 1870.
+  c: {napoleon: uncle, haussmann: rebuilt Paris for him, bismarck: his enemy}
+  k: [Louis-Napoleon, Louis-Napoleon Bonaparte]
+  w: [mexico, germany, rome]
+haussmann:
+  n: Baron Haussmann
+  y: 1809–1891
+  r: Prefect of Paris
+  a: The official who tore down old Paris and built its wide boulevards for Napoleon III.
+  k: [Haussmann]
+thiers:
+  n: Adolphe Thiers
+  y: 1797–1877
+  r: Head of government
+  a: The veteran politician whose army crushed the Paris Commune in May 1871.
+  k: [Thiers]
+louise-michel:
+  n: Louise Michel
+  y: 1830–1905
+  r: Revolutionary teacher
+  a: A schoolteacher who fought for the Paris Commune and was deported to New Caledonia.
+victor-hugo:
+  n: Victor Hugo
+  y: 1802–1885
+  r: Writer
+  a: The author of Les Misérables, who spent nearly twenty years in exile for opposing Napoleon III.
+  w: [india]
+zola:
+  n: Émile Zola
+  y: 1840–1902
+  r: Novelist
+  a: The novelist who accused the army of framing Dreyfus in his open letter 'J'accuse'.
+  c: {dreyfus: defended him}
+  k: [Zola]
+dreyfus:
+  n: Alfred Dreyfus
+  y: 1859–1935
+  r: Army officer
+  a: A Jewish officer falsely convicted of spying in 1894. The affair split France until he was cleared.
+  k: [Dreyfus]
+monet:
+  n: Claude Monet
+  y: 1840–1926
+  r: Painter
+  a: The leading Impressionist, whose picture Impression, Sunrise gave the movement its name.
+  k: [Monet]
+marie-curie:
+  n: Marie Curie
+  y: 1867–1934
+  r: Scientist
+  a: A Polish-born physicist in Paris who discovered radium and polonium and won two Nobel Prizes.
+clemenceau:
+  n: Georges Clemenceau
+  y: 1841–1929
+  r: Prime minister of France
+  a: ‘The Tiger’, who led France to victory in 1918 and pressed for a harsh peace.
+  k: [Clemenceau]
+petain:
+  n: Philippe Pétain
+  y: 1856–1951
+  r: General and head of Vichy France
+  a: The hero of Verdun in 1916, who in 1940 signed the armistice with Hitler and led the collaborating Vichy regime.
+  c: {de-gaulle: former protégé turned opponent}
+  k: [Pétain]
+jean-moulin:
+  n: Jean Moulin
+  y: 1899–1943
+  r: Resistance leader
+  a: The prefect who united the French Resistance for de Gaulle and died after torture by the Gestapo.
+de-gaulle:
+  n: Charles de Gaulle
+  y: 1890–1970
+  r: Leader of Free France and president
+  a: The general who refused the armistice in 1940 and led Free France from London, then founded the Fifth Republic in 1958 and faced the revolt of May 1968.
+  c: {petain: former mentor}
+  k: [de Gaulle, De Gaulle]
+  w: [britain]
+simone-de-beauvoir:
+  n: Simone de Beauvoir
+  y: 1908–1986
+  r: Writer
+  a: The philosopher whose book The Second Sex helped launch modern feminism.
+mitterrand:
+  n: François Mitterrand
+  y: 1916–1996
+  r: President of France
+  a: The first Socialist president of the Fifth Republic, from 1981 to 1995.
+  k: [Mitterrand]
+macron:
+  n: Emmanuel Macron
+  y: born 1977
+  r: President of France
+  a: A former banker elected president in 2017 at 39 with a new centrist party.
+  k: [Macron]

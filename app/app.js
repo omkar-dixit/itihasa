@@ -783,7 +783,7 @@ $('#fsDown').onclick = () => { fsi = Math.max(0, fsi - 1); applyFs(); };
 applyFs();
 function applyTheme() {
   const t = store.get('theme', 'auto');
-  for (const el of [$('#reader'), $('#lib'), $('#shelf')]) { if (t === 'auto') el.removeAttribute('data-read'); else el.setAttribute('data-read', t); }
+  for (const el of [$('#reader'), $('#lib'), $('#shelf'), $('#glp')]) { if (t === 'auto') el.removeAttribute('data-read'); else el.setAttribute('data-read', t); }
   document.querySelectorAll('#themeRow button').forEach(b => b.classList.toggle('on', b.dataset.themeSet === t));
 }
 applyTheme();
@@ -874,6 +874,8 @@ function renderBody() {
   h += `<div class="pager">${prev ? `<button class="btn" data-era="${esc(prev.id)}" data-tab="${tab}">‹ Previous era<small>${esc(prev.title)}</small></button>` : ''}${next ? `<button class="btn nx" data-era="${esc(next.id)}" data-tab="${tab}">Next era ›<small>${esc(next.title)}</small></button>` : ''}</div>`;
   if (!TTS.keep) ttsStop();
   $('#rbody').innerHTML = h;
+  glClose();
+  if (linkify($('#rbody'), full.gl) && !store.get('tips:gl')) $('#rbody .dates')?.insertAdjacentHTML('afterend', `<p class="glhint"><span>Names with a dotted underline, like <span class="gl gp">this person</span> or <span class="gl gq">this place</span>, can be tapped to see who they were or where it is today.</span><button data-glhint aria-label="Hide tip">×</button></p>`);
   if ($('#mini')) miniMap(e).then(s => { const m = $('#mini'); if (m && cur?.e === e) m.insertAdjacentHTML('afterbegin', s); }).catch(() => {});
 }
 
@@ -904,6 +906,176 @@ async function miniMap(e) {
   return s + '</svg>';
 }
 
+// ---------- tappable names: people and places ----------
+// Each era's file carries `gl`, the names in its text that have an entry, chosen by the build so
+// that two people with one name are told apart. Only the first mention in each section is linked,
+// so a page shows a handful of quiet underlines rather than a sea of them.
+const GL_SKIP = 'nav, .links, .chapnav, .pager, figure, .btns, .listen, .tagline, .dates, .chapno, h1, h2, h3, .glhint, .gl';
+const GL_ROMAN = /^\s+(?:I{1,3}|IV|V|VI{1,3}|IX|X|XI{1,3}|XIV|XV|XVI)\b/;
+const reEsc = x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+function linkify(root, gl) {
+  const keys = Object.keys(gl || {}).sort((a, b) => b.length - a.length);
+  if (!keys.length) return 0;
+  const re = new RegExp(`(?<![\\p{L}\\p{N}])(?<![\\p{L}\\p{N}][-‑])(?:${keys.map(reEsc).join('|')})(?![\\p{L}\\p{N}])(?![-‑][\\p{L}\\p{N}])`, 'gu');
+  let seen = new Set(), sec = root, key = null, n = 0;
+  for (const el of root.querySelectorAll('h2, p, li, blockquote')) {
+    if (el.tagName === 'H2' && !el.closest('.note')) { sec = el; continue; }
+    if (el.closest(GL_SKIP) || el.parentElement.closest('p, li, blockquote')) continue;
+    const note = el.closest('.note');
+    const k = note || sec;
+    if (k !== key) { key = k; seen = new Set(); }
+    const nodes = [];
+    const tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    while (tw.nextNode()) if (!tw.currentNode.parentElement.closest('a, button, code, .gl')) nodes.push(tw.currentNode);
+    for (const node of nodes) {
+      const t = node.nodeValue; let last = 0, frag = null;
+      for (const m of t.matchAll(re)) {
+        const a = m[0], ref = gl[a];
+        if (!ref || seen.has(ref) || GL_ROMAN.test(t.slice(m.index + a.length, m.index + a.length + 6))) continue;
+        if (ref.startsWith('p:nar-') && note?.classList.contains('imagined')) continue;
+        if (m.index === 0 && el.classList.contains('lead') && node === nodes[0]) continue;
+        seen.add(ref);
+        frag ||= document.createDocumentFragment();
+        frag.append(t.slice(last, m.index));
+        const sp = document.createElement('span');
+        sp.className = 'gl ' + (ref[0] === 'p' ? 'gp' : 'gq');
+        sp.dataset.gl = ref; sp.tabIndex = 0; sp.setAttribute('role', 'button');
+        sp.textContent = a;
+        frag.append(sp); last = m.index + a.length; n++;
+      }
+      if (frag) { frag.append(t.slice(last)); node.replaceWith(frag); }
+    }
+  }
+  return n;
+}
+
+let GLD = null, glStack = [], glAnchor = null;
+function glData() {
+  return GLD ||= getJSON('content/glossary.json').then(g => {
+    g.back = {};
+    for (const [id, p] of Object.entries(g.p)) for (const k of Object.keys(p.c || {})) (g.back[k] ||= []).push(id);
+    return g;
+  }).catch(err => { GLD = null; throw err; });
+}
+const glBtn = (ref, name) => `<span class="gl ${ref[0] === 'p' ? 'gp' : 'gq'}" role="button" tabindex="0" data-glx="${esc(ref)}">${esc(name)}</span>`;
+function glEras(list) {
+  const eras = (list || []).filter(x => x !== cur?.e.id && ERA[x]);
+  if (!eras.length) return '';
+  const more = eras.length - 8;
+  return `<h4>${cur && list.includes(cur.e.id) ? 'Also appears in' : 'Appears in'}</h4><div class="glchips">${eras.slice(0, 8).map(x => `<button data-era="${esc(x)}">${esc(ERA[x].title)}<small>${esc(COUNTRY[ERA[x].country].name)} · ${esc(fmtSpan(ERA[x].span))}</small></button>`).join('')}${more > 0 ? `<button disabled>and ${more} more</button>` : ''}</div>`;
+}
+function glPerson(g, id) {
+  const p = g.p[id]; if (!p) return '';
+  let h = `<div class="glt"><b>${esc(p.n)}</b><span>${esc([p.y, p.r].filter(Boolean).join(' · '))}</span></div>`;
+  if (p.inv) h += `<span class="glinv">Imagined character</span>`;
+  h += `<p>${esc(p.a)}</p>`;
+  const cs = Object.entries(p.c || {}).filter(([k]) => g.p[k]);
+  const back = (g.back[id] || []).filter(k => !(p.c || {})[k] && g.p[k]);
+  if (cs.length || back.length) h += `<h4>Connections</h4><ul class="glc">${cs.map(([k, r]) => `<li>${glBtn('p:' + k, g.p[k].n)} <i>· ${esc(r)}</i></li>`).join('')}${back.map(k => `<li>${glBtn('p:' + k, g.p[k].n)} <i>· ${esc(g.p[k].r || '')}</i></li>`).join('')}</ul>`;
+  return h + glEras(p.e);
+}
+function glPlace(g, id, alias) {
+  const l = g.l[id]; if (!l) return '';
+  const title = alias || l.n;
+  const also = [...new Set([l.n, ...(l.k || [])])].filter(x => x !== title);
+  const pin = (l.p || []).find(([e]) => e === cur?.e.id) || (l.p || [])[0];
+  const pd = pin && ERA[pin[0]]?.places?.[pin[1]];
+  const here = pin && pin[0] === cur?.e.id;
+  let h = `<div class="glt"><b>${esc(title)}</b><span>${esc([here ? KINDS[pd?.kind] || 'Place' : '', also.length ? 'also called ' + also.join(', ') : ''].filter(Boolean).join(' · '))}</span></div>`;
+  h += `<div class="glnow"><span>Today</span><b>${esc(l.now || l.w || 'Not known for certain')}</b></div>`;
+  h += `<figure class="glmap" id="glMap"></figure>`;
+  if (pd) {
+    h += `<p class="glsub">${esc([pd.year != null ? fmtYear(pd.year) : '', ERA[pin[0]].title].filter(Boolean).join(' · '))}</p>${md(pd.text)}`;
+  } else if (l.a) h += `<p>${esc(l.a)}</p>`;
+  h += glEras(l.e);
+  if (pd && COUNTRY[ERA[pin[0]].country]?.kind === 'main') h += `<div class="btns"><button class="btn" data-place="${esc(pin[0])}|${pin[1]}">Show on the big map</button></div>`;
+  return h;
+}
+async function glMap(at, name) {
+  const [land, modern] = await Promise.all([layer('maps/land-50.json'), layer('maps/countries.json')]);
+  const w = 340, h = 190, dx = 6.5, dy = 3.6;
+  const p = d3.geoMercator().fitExtent([[0, 0], [w, h]], { type: 'MultiPoint', coordinates: [[at[0] - dx, at[1] - dy], [at[0] + dx, at[1] + dy]] }).clipExtent([[-4, -4], [w + 4, h + 4]]);
+  const gp = d3.geoPath(p);
+  const home = modern.features.find(f => d3.geoContains(f, at));
+  let s = `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Map showing ${esc(name)}"><rect width="${w}" height="${h}" fill="#cfddd5"/>`;
+  s += land.features.map(x => { const d = gp(x); return d ? `<path d="${d}" fill="#f2e7c9" stroke="#5a4628" stroke-width=".7"/>` : ''; }).join('');
+  if (home) s += `<path d="${gp(home)}" fill="#e6cf95" fill-opacity=".75"/>`;
+  s += modern.features.map(x => { const d = gp(x); return d ? `<path d="${d}" fill="none" stroke="#5a4628" stroke-width=".8" stroke-opacity=".6" stroke-dasharray="3 2"/>` : ''; }).join('');
+  const c = p(at);
+  if (home) {
+    const hc = p(d3.geoCentroid(home)); const lab = home.properties.NAME;
+    if (hc && hc[0] > 30 && hc[0] < w - 30 && hc[1] > 14 && hc[1] < h - 10 && Math.hypot(hc[0] - c[0], hc[1] - c[1]) > 34)
+      s += `<text x="${hc[0]}" y="${hc[1]}" text-anchor="middle" font-family="Cormorant,Georgia,serif" font-weight="600" font-size="15" letter-spacing="1.5" fill="#5a4628" stroke="#f6efdc" stroke-width="3" paint-order="stroke">${esc(String(lab).toUpperCase())}</text>`;
+  }
+  const right = c[0] < w * 0.62;
+  s += `<circle cx="${c[0]}" cy="${c[1]}" r="9" fill="#b0302a" fill-opacity=".18"/><circle cx="${c[0]}" cy="${c[1]}" r="4.6" fill="#b0302a" stroke="#fff8e8" stroke-width="1.8"/>`;
+  s += `<text x="${c[0] + (right ? 10 : -10)}" y="${c[1] + 5}" text-anchor="${right ? 'start' : 'end'}" font-family="Cormorant,Georgia,serif" font-weight="700" font-size="16" fill="#2a1d0c" stroke="#f6efdc" stroke-width="3.5" paint-order="stroke">${esc(name)}</text>`;
+  return s + '</svg>';
+}
+function glPosition() {
+  const box = $('#glp');
+  const wide = innerWidth >= 720 && glAnchor && document.contains(glAnchor);
+  box.classList.toggle('pop', wide);
+  $('#glScrim').hidden = wide;
+  if (!wide) { box.style.left = box.style.top = ''; return; }
+  const r = glAnchor.getBoundingClientRect(), bw = 360, bh = box.offsetHeight;
+  const pr = (glAnchor.closest('#reader') || document.body).getBoundingClientRect();
+  const lo = Math.max(12, pr.left + 12), hi = Math.min(innerWidth, pr.right) - bw - 12;
+  const left = Math.max(lo, Math.min(hi, r.left + r.width / 2 - bw / 2));
+  const below = r.bottom + 8 + bh < innerHeight - 12 || r.top - 8 - bh < 12;
+  box.style.left = left + 'px';
+  box.style.top = Math.max(12, below ? r.bottom + 8 : r.top - 8 - bh) + 'px';
+}
+async function glRender() {
+  const g = await glData().catch(() => null);
+  const top = glStack[glStack.length - 1];
+  if (!g || !top) return;
+  const [t, id] = [top.ref.slice(0, 1), top.ref.slice(2)];
+  const html = t === 'p' ? glPerson(g, id) : glPlace(g, id, top.alias);
+  if (!html) return;
+  $('#glBody').innerHTML = html;
+  $('#glBack').hidden = glStack.length < 2;
+  const box = $('#glp');
+  box.hidden = false;
+  $('#glBody').scrollTop = 0;
+  glPosition();
+  if (t === 'l') {
+    const l = g.l[id];
+    glMap(l.at, top.alias || l.n).then(svg => { const m = $('#glMap'); if (m && glStack[glStack.length - 1] === top) { m.innerHTML = svg; glPosition(); } }).catch(() => { $('#glMap')?.remove(); });
+  }
+  if (!store.get('tips:gl')) { store.set('tips:gl', true); $('#rbody .glhint')?.remove(); }
+}
+function glOpen(ref, alias, anchor, push) {
+  if (!push) { glStack = []; document.querySelectorAll('.gl.on').forEach(x => x.classList.remove('on')); glAnchor = anchor || null; anchor?.classList.add('on'); }
+  glStack.push({ ref, alias });
+  glRender();
+}
+function glClose() {
+  if ($('#glp').hidden) return;
+  $('#glp').hidden = true; $('#glScrim').hidden = true; glStack = [];
+  document.querySelectorAll('.gl.on').forEach(x => x.classList.remove('on'));
+  if (glAnchor && document.contains(glAnchor)) glAnchor.focus({ preventScroll: true });
+  glAnchor = null;
+}
+document.addEventListener('click', ev => {
+  const hint = ev.target.closest('[data-glhint]');
+  if (hint) { store.set('tips:gl', true); hint.closest('.glhint').remove(); return; }
+  const inner = ev.target.closest('#glp [data-glx]');
+  if (inner) { glOpen(inner.dataset.glx, null, null, true); return; }
+  const s = ev.target.closest('#rbody .gl[data-gl]');
+  if (s) { ev.preventDefault(); glOpen(s.dataset.gl, s.textContent, s, false); return; }
+  if (ev.target.closest('#glp [data-era], #glp [data-place]')) { glClose(); return; }
+});
+// a tap anywhere else closes it, even on the map, which stops its own clicks from bubbling
+document.addEventListener('pointerdown', ev => { if (!$('#glp').hidden && !ev.target.closest('#glp, .gl[data-gl]')) glClose(); }, true);
+document.addEventListener('keydown', ev => {
+  if ((ev.key === 'Enter' || ev.key === ' ') && ev.target.matches?.('.gl[data-gl], .gl[data-glx]')) { ev.preventDefault(); ev.target.click(); }
+});
+$('#glX').onclick = glClose;
+$('#glBack').onclick = () => { if (glStack.length > 1) { glStack.pop(); glRender(); } };
+$('#reader').addEventListener('scroll', () => { if (!$('#glp').hidden && $('#glp').classList.contains('pop')) glClose(); }, { passive: true });
+addEventListener('resize', () => { if (!$('#glp').hidden) glPosition(); });
+
 function onReaderScroll() {
   const r = $('#reader'); if (!cur) return;
   const max = r.scrollHeight - r.clientHeight;
@@ -921,7 +1093,7 @@ function onReaderScroll() {
 $('#reader').addEventListener('scroll', onReaderScroll, { passive: true });
 
 function closeReader(toMap) {
-  ttsStop();
+  ttsStop(); glClose();
   $('#reader').classList.remove('open');
   const e = cur?.e;
   cur = null;
@@ -1120,7 +1292,7 @@ $('#toastNo').onclick = closeToast;
 swipeAway($('#toast'), closeToast);
 $('#toastGo').onclick = () => { $('#toast').hidden = true; openLast(); };
 addEventListener('keydown', ev => {
-  if (ev.key === 'Escape') { if (!$('#viewer').hidden) closeViewer(); else if ($('#reader').classList.contains('open')) closeReader(false); else if ($('#lib').classList.contains('open') || $('#shelf').classList.contains('open')) go(state.country || ''); else goBack(); }
+  if (ev.key === 'Escape') { if (!$('#glp').hidden) glClose(); else if (!$('#viewer').hidden) closeViewer(); else if ($('#reader').classList.contains('open')) closeReader(false); else if ($('#lib').classList.contains('open') || $('#shelf').classList.contains('open')) go(state.country || ''); else goBack(); }
   if (state.mode === 'world' && !$('#reader').classList.contains('open') && !$('#lib').classList.contains('open') && (ev.key === 'ArrowLeft' || ev.key === 'ArrowRight') && document.activeElement !== $('#yr')) {
     state.snap = Math.max(0, Math.min(IDX.snapshots.length - 1, state.snap + (ev.key === 'ArrowRight' ? 1 : -1)));
     $('#yr').value = state.snap; showWorldYear();
@@ -1252,7 +1424,7 @@ $('#voiceSel').onchange = ev => { store.set('ttsVoice', ev.target.value); if (TT
 $('#aaBtn').addEventListener('click', fillVoices);
 function ttsBlocks() {
   return [...$('#rbody').querySelectorAll('h1, h2, p, li, blockquote')]
-    .filter(el => !el.closest('nav.contents, .links, .chapnav, .pager, figure, .btns, .listen') && el.textContent.trim());
+    .filter(el => !el.closest('nav.contents, .links, .chapnav, .pager, figure, .btns, .listen, .glhint') && el.textContent.trim());
 }
 function ttsUI() {
   $('#tts').hidden = !TTS.on;

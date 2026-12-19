@@ -1,0 +1,184 @@
+# People of Peru (see india.yaml for the format)
+maria-reiche:
+  n: Maria Reiche
+  y: 1903–1998
+  r: Researcher
+  a: A German mathematician who spent fifty years mapping and protecting the Nazca Lines, sweeping them by hand.
+tello:
+  n: Julio C. Tello
+  y: 1880–1947
+  r: Archaeologist
+  a: The father of Peruvian archaeology, who studied Chavín and Paracas.
+  k: [Tello@caral-chavin]
+pachacuti:
+  n: Pachacuti
+  y: r. 1438–1471
+  r: Inca emperor
+  a: The ruler who beat the Chanka, rebuilt Cusco and turned the Inca kingdom into an empire. Machu Picchu was probably his estate.
+  c: {topa-inca: son}
+topa-inca:
+  n: Topa Inca Yupanqui
+  y: r. 1471–1493
+  r: Inca emperor
+  a: Pachacuti's son, who conquered the Chimú and pushed the empire south into Chile.
+  c: {pachacuti: father, huayna-capac: son}
+  k: [Topa Inca]
+huayna-capac:
+  n: Huayna Capac
+  y: r. 1493–c. 1527
+  r: Inca emperor
+  a: The emperor who ruled from Quito and died of smallpox, which arrived before the Spaniards, leaving his sons to fight.
+  c: {topa-inca: father, atahualpa: son, huascar: son}
+huascar:
+  n: Huáscar
+  y: died 1532
+  r: Inca emperor
+  a: Huayna Capac's son, who ruled from Cusco and lost the civil war to his half-brother Atahualpa, who had him killed.
+  c: {atahualpa: half-brother and rival}
+atahualpa:
+  n: Atahualpa
+  y: c. 1502–1533
+  r: Last Inca emperor
+  a: The victor of the civil war, captured by Pizarro at Cajamarca in 1532. He filled a room with gold for his release and was executed anyway.
+  c: {huascar: half-brother, pizarro: his captor, huayna-capac: father}
+  w: [spain]
+manco-inca:
+  n: Manco Inca
+  y: 1516–1544
+  r: Inca ruler
+  a: A son of Huayna Capac, set up as puppet by the Spaniards, who rebelled in 1536, besieged Cusco and founded a free Inca state at Vilcabamba.
+  k: [Manco@inca|viceroyalty-peru]
+pizarro:
+  n: Francisco Pizarro
+  y: c. 1478–1541
+  r: Spanish conquistador
+  a: An illegitimate swineherd's son from Trujillo who with fewer than 200 men captured Atahualpa and conquered the Inca. He founded Lima and was killed by Almagro's followers.
+  c: {atahualpa: his captive, almagro: partner turned enemy}
+  k: [Pizarro]
+  w: [spain]
+almagro:
+  n: Diego de Almagro
+  y: c. 1475–1538
+  r: Spanish conquistador
+  a: Pizarro's partner, who quarrelled with him over Cusco and was executed.
+  c: {pizarro: partner and enemy}
+  k: [Almagro]
+toledo-viceroy:
+  n: Francisco de Toledo
+  y: 1515–1582
+  r: Viceroy of Peru
+  a: The viceroy who forced Andean peoples into new towns, organised the mita labour draft for the silver mines of Potosí and executed the last Inca, Túpac Amaru, in 1572.
+  c: {tupac-amaru: had him executed}
+  k: [Toledo@viceroyalty-peru]
+tupac-amaru:
+  n: Túpac Amaru
+  y: c. 1545–1572
+  r: Last Inca of Vilcabamba
+  a: The last Inca ruler, captured in the jungle and beheaded in Cusco's main square in 1572.
+  c: {toledo-viceroy: had him executed}
+  k: [Túpac Amaru@viceroyalty-peru|inca, Tupac Amaru]
+guaman-poma:
+  n: Felipe Guaman Poma de Ayala
+  y: c. 1535–1616
+  r: Andean chronicler
+  a: An Andean noble who wrote and drew a 1,200-page letter to the king of Spain describing Inca life and colonial abuse.
+  k: [Guaman Poma]
+garcilaso:
+  n: Inca Garcilaso de la Vega
+  y: 1539–1616
+  r: Writer
+  a: The son of a conquistador and an Inca princess, whose Royal Commentaries told the Inca story to Europe.
+  k: [Garcilaso]
+tupac-amaru-ii:
+  n: Túpac Amaru II
+  y: 1738–1781
+  r: Rebel leader
+  a: José Gabriel Condorcanqui, a mule-train owner of Inca descent who led a great Andean rising in 1780 and was executed with his wife Micaela Bastidas.
+  c: {micaela-bastidas: wife, tupac-amaru: ancestor whose name he took}
+  k: [José Gabriel Condorcanqui]
+micaela-bastidas:
+  n: Micaela Bastidas
+  y: 1744–1781
+  r: Rebel leader
+  a: Túpac Amaru II's wife and partner in command, executed with him in Cusco.
+  c: {tupac-amaru-ii: husband}
+san-martin:
+  n: José de San Martín
+  y: 1778–1850
+  r: Liberator
+  a: The Argentine general who crossed the Andes, freed Chile and declared Peru independent in 1821.
+  c: {bolivar: fellow liberator}
+  k: [San Martín]
+  w: [spain]
+bolivar:
+  n: Simón Bolívar
+  y: 1783–1830
+  r: Liberator
+  a: The Venezuelan who freed northern South America from Spain and finished the war in Peru in 1824.
+  c: {san-martin: fellow liberator, sucre: his general}
+  k: [Bolívar]
+  w: [spain]
+sucre:
+  n: Antonio José de Sucre
+  y: 1795–1830
+  r: General
+  a: Bolívar's general, who won the final battle of Ayacucho in 1824.
+  c: {bolivar: his leader}
+  k: [Sucre]
+bingham:
+  n: Hiram Bingham
+  y: 1875–1956
+  r: Explorer
+  a: A Yale lecturer who was led to Machu Picchu by local farmers on 24 July 1911 and made it world famous.
+  c: {arteaga: led him up the mountain, pablo-richarte: guided him to the ruins}
+  k: [Bingham]
+arteaga:
+  n: Melchor Arteaga
+  y: 20th century
+  r: Farmer
+  a: The local farmer who, for a fee, led Bingham up to Machu Picchu in 1911.
+  c: {bingham: the explorer he guided}
+  k: [Melchor Arteaga, Arteaga]
+pablo-richarte:
+  n: Pablo Richarte
+  y: early 20th century
+  r: Farm boy
+  a: The young son of one of the families farming on the Machu Picchu ridge, who led Bingham through the ruins in 1911.
+  c: {bingham: whom he guided}
+  k: [Pablo@modern-peru, Pablito]
+lizarraga:
+  n: Agustín Lizárraga
+  y: died 1912
+  r: Farmer
+  a: A local tenant farmer who had reached Machu Picchu years before Bingham and wrote his name on a wall there in 1902.
+  k: [Lizárraga, Agustín Lizárraga]
+haya:
+  n: Víctor Raúl Haya de la Torre
+  y: 1895–1979
+  r: Political leader
+  a: The founder of APRA, a mass party that was kept from power for decades.
+  k: [Haya de la Torre]
+mariategui:
+  n: José Carlos Mariátegui
+  y: 1894–1930
+  r: Writer
+  a: A Marxist thinker who argued that Andean community traditions could be the base of a new socialism.
+  k: [Mariátegui]
+velasco:
+  n: Juan Velasco Alvarado
+  y: 1910–1977
+  r: Military ruler
+  a: A general who seized power in 1968 and carried out a sweeping land reform.
+  k: [Velasco@modern-peru]
+fujimori:
+  n: Alberto Fujimori
+  y: 1938–2024
+  r: President of Peru
+  a: The president who beat hyperinflation and the Shining Path, shut down Congress in 1992 and was later jailed for corruption and killings.
+  k: [Fujimori]
+guzman:
+  n: Abimael Guzmán
+  y: 1934–2021
+  r: Shining Path leader
+  a: A philosophy professor who led the Shining Path's war from 1980, in which some 70,000 people died, until his capture in 1992.
+  k: [Guzmán@modern-peru]

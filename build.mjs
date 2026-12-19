@@ -112,3 +112,6 @@ const tot = eras.reduce((a, e) => a + e.quickWords + e.deepWords + e.storyWords,
 console.log(`${eras.length} eras, ${tot.toLocaleString()} words, index ${(fs.statSync(path.join(OUT, 'index.json')).size / 1024).toFixed(0)} KB`);
 for (const e of eras) console.log(`  ${e.country.padEnd(12)} ${e.id.padEnd(22)} q${e.quickWords} d${e.deepWords} s${e.storyWords} pins${e.places.length}`);
 if (problems.length) { console.log('PROBLEMS:\n  ' + problems.join('\n  ')); process.exitCode = 1; }
+
+// people and places for the reader's tappable names (needs the era files written above)
+await import('./tools/glossary.mjs');

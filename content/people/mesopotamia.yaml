@@ -1,0 +1,216 @@
+# People of Mesopotamia / Iraq (see india.yaml for the format)
+gilgamesh:
+  n: Gilgamesh
+  y: c. 2700 BCE?
+  r: King of Uruk and epic hero
+  a: Probably a real early king of Uruk, he became the hero of the Epic of Gilgamesh, who seeks immortality after the death of his friend Enkidu and fails.
+  c: {enkidu: friend}
+enkidu:
+  n: Enkidu
+  y: legend
+  r: Gilgamesh's companion
+  a: In the epic, a wild man created by the gods to match Gilgamesh, who becomes his friend. His death sends Gilgamesh in search of eternal life.
+  c: {gilgamesh: friend}
+sargon:
+  n: Sargon of Akkad
+  y: r. c. 2334–2279 BCE
+  r: Founder of the Akkadian Empire
+  a: A cupbearer who, by legend, was found as a baby in a basket on the river. He conquered the Sumerian cities and made the first empire in Mesopotamia.
+  c: {enheduanna: daughter, naram-sin: grandson}
+  k: [Sargon@sumer|akkad-babylon|elam]
+enheduanna:
+  n: Enheduanna
+  y: c. 2285–2250 BCE
+  r: High priestess and poet
+  a: Sargon's daughter, high priestess of the moon god Nanna at Ur. Hymns credited to her make her the first author in history known by name.
+  c: {sargon: father, naram-sin: nephew}
+naram-sin:
+  n: Naram-Sin
+  y: r. c. 2254–2218 BCE
+  r: King of Akkad
+  a: Sargon's grandson, who called himself ‘king of the four quarters’ and a god. His victory stele, carried off to Susa by the Elamites, is now in the Louvre.
+  c: {sargon: grandfather, enheduanna: aunt}
+ur-nammu:
+  n: Ur-Nammu
+  y: r. c. 2112–2095 BCE
+  r: King of Ur
+  a: Founder of the Third Dynasty of Ur, who built the great ziggurat and issued the oldest surviving law code.
+  c: {shulgi: son}
+shulgi:
+  n: Shulgi
+  y: r. c. 2094–2047 BCE
+  r: King of Ur
+  a: Ur-Nammu's son, who ruled for nearly fifty years, built roads and rest houses and boasted of running from Nippur to Ur and back in a single day.
+  c: {ur-nammu: father}
+hammurabi:
+  n: Hammurabi
+  y: r. c. 1792–1750 BCE
+  r: King of Babylon
+  a: The king who made Babylon the leading power of Mesopotamia and set up his famous law code on a stone stele, with its ‘eye for an eye’.
+  w: [persia]
+ashurnasirpal:
+  n: Ashurnasirpal II
+  y: r. 883–859 BCE
+  r: King of Assyria
+  a: A fierce warrior king who built a new capital at Nimrud and opened it with a banquet for 69,574 guests.
+  k: [Ashurnasirpal]
+sennacherib:
+  n: Sennacherib
+  y: r. 705–681 BCE
+  r: King of Assyria
+  a: The king who besieged Lachish and Jerusalem in 701 BCE, destroyed Babylon and built a palace at Nineveh with gardens watered by aqueducts. He was murdered by his sons.
+  c: {hezekiah: king of Judah he besieged, esarhaddon: son}
+esarhaddon:
+  n: Esarhaddon
+  y: r. 681–669 BCE
+  r: King of Assyria
+  a: Sennacherib's son, who rebuilt Babylon and conquered Egypt.
+  c: {sennacherib: father, ashurbanipal: son}
+ashurbanipal:
+  n: Ashurbanipal
+  y: r. 669–c. 631 BCE
+  r: King of Assyria
+  a: The last great Assyrian king, who sacked Susa in Elam and built a library at Nineveh whose tablets preserve the Epic of Gilgamesh.
+  c: {esarhaddon: father}
+  w: [persia, egypt]
+hezekiah:
+  n: Hezekiah
+  y: r. c. 715–686 BCE
+  r: King of Judah
+  a: The king who rebelled against Assyria and held Jerusalem when Sennacherib besieged it, after cutting a water tunnel under the city.
+  c: {sennacherib: his enemy, isaiah: prophet at his court}
+isaiah:
+  n: Isaiah
+  y: 8th century BCE
+  r: Hebrew prophet
+  a: A prophet of Jerusalem in Hezekiah's reign, whose words are in the Book of Isaiah.
+  c: {hezekiah: his king}
+nebuchadnezzar:
+  n: Nebuchadnezzar II
+  y: r. 605–562 BCE
+  r: King of Babylon
+  a: He rebuilt Babylon with the Ishtar Gate, destroyed Jerusalem in 587 BCE and carried its people into exile.
+  k: [Nebuchadnezzar]
+nabonidus:
+  n: Nabonidus
+  y: r. 556–539 BCE
+  r: Last king of Babylon
+  a: A devotee of the moon god who spent ten years in Arabia and lost Babylon to Cyrus.
+  c: {cyrus: took Babylon from him}
+woolley:
+  n: Leonard Woolley
+  y: 1880–1960
+  r: Archaeologist
+  a: The British archaeologist who excavated Ur in the 1920s and 30s and found its royal tombs.
+  k: [Woolley]
+mansur:
+  n: al-Mansur
+  y: r. 754–775
+  r: Abbasid caliph
+  a: The caliph who founded Baghdad in 762 as a round city on the Tigris, and had the revolutionary Abu Muslim murdered.
+  c: {abu-muslim: had him killed, harun: grandson}
+  k: [al-Mansur@abbasid-baghdad|caliphs, Mansur@abbasid-baghdad|caliphs]
+  w: [persia]
+harun:
+  n: Harun al-Rashid
+  y: r. 786–809
+  r: Abbasid caliph
+  a: The caliph of the Thousand and One Nights, under whom Baghdad was at its richest. He sent Charlemagne an elephant.
+  c: {zubayda: wife, mamun: son, charlemagne: exchanged embassies, mansur: grandfather}
+  k: [Harun@franks|abbasid-baghdad|caliphs|arabia-caliphates]
+  w: [france, persia, arabia]
+mamun:
+  n: al-Ma'mun
+  y: r. 813–833
+  r: Abbasid caliph
+  a: Harun's son, who won a civil war against his brother, backed the translation of Greek science and held debates at his court.
+  c: {harun: father, hunayn: translator in his day}
+  k: [Ma'mun, Al-Ma'mun]
+mutawakkil:
+  n: al-Mutawakkil
+  y: r. 847–861
+  r: Abbasid caliph
+  a: The caliph who ended the rationalist inquisition and employed Hunayn as his physician. He was killed by his Turkish guards.
+  c: {hunayn: his physician}
+  k: [Mutawakkil]
+hunayn:
+  n: Hunayn ibn Ishaq
+  y: 809–873
+  r: Translator and physician
+  a: A Nestorian Christian from Hira who translated Galen, Hippocrates and Aristotle into Arabic and Syriac, the greatest of the Baghdad translators.
+  c: {ibn-masawayh: his teacher, mutawakkil: caliph he served, galen: whom he translated, hubaysh: nephew and pupil}
+  k: [Hunayn]
+hubaysh:
+  n: Hubaysh
+  y: 9th century
+  r: Translator
+  a: Hunayn's nephew and assistant, who translated many medical works.
+  c: {hunayn: uncle}
+ibn-masawayh:
+  n: Yuhanna ibn Masawayh
+  y: c. 777–857
+  r: Physician
+  a: A Christian court doctor in Baghdad, by tradition Hunayn's teacher, who once threw him out of his class.
+  c: {hunayn: student}
+  k: [Ibn Masawayh]
+khwarizmi:
+  n: al-Khwarizmi
+  y: c. 780–850
+  r: Mathematician
+  a: A scholar of Baghdad whose book on equations gave us the word ‘algebra’, and whose name gave us ‘algorithm’.
+  k: [Khwarizmi, Al-Khwarizmi]
+  w: [persia, spain]
+kindi:
+  n: al-Kindi
+  y: c. 801–873
+  r: Philosopher
+  a: The ‘philosopher of the Arabs’, who wrote on Aristotle, music, optics and code-breaking.
+  k: [Kindi]
+maude:
+  n: Stanley Maude
+  y: 1864–1917
+  r: British general
+  a: He took Baghdad in March 1917 and promised its people liberation, not conquest. He died of cholera months later.
+  k: [Maude, General Maude]
+  w: [britain]
+gertrude-bell:
+  n: Gertrude Bell
+  y: 1868–1926
+  r: Traveller and official
+  a: An English explorer and archaeologist who helped draw Iraq's borders, choose Faisal as its king and found the Iraq Museum.
+  c: {faisal-i: helped make him king}
+  w: [britain]
+faisal-i:
+  n: Faisal I
+  y: 1885–1933
+  r: King of Iraq
+  a: A son of Sharif Hussein of Mecca who led the Arab Revolt with T. E. Lawrence, was thrown out of Syria by the French and made king of Iraq by Britain in 1921.
+  c: {sharif-hussein: father, lawrence: comrade in the Arab Revolt, faisal-ii: grandson}
+  k: [Faisal@ottoman-iraq|modern-iraq]
+  w: [arabia, turkey]
+faisal-ii:
+  n: Faisal II
+  y: 1935–1958
+  r: Last king of Iraq
+  a: Faisal I's grandson, shot with his family in the palace courtyard in the revolution of 1958.
+  c: {faisal-i: grandfather}
+  k: [King Faisal II]
+nuri:
+  n: Nuri al-Said
+  y: 1888–1958
+  r: Prime minister of Iraq
+  a: A veteran of the Arab Revolt and prime minister many times, killed by a crowd in the 1958 revolution.
+  k: [Nuri]
+qasim:
+  n: Abd al-Karim Qasim
+  y: 1914–1963
+  r: Leader of Iraq
+  a: The officer who overthrew the monarchy in 1958 and was killed in a Ba'athist coup.
+  k: [Qasim@modern-iraq]
+saddam:
+  n: Saddam Hussein
+  y: 1937–2006
+  r: President of Iraq
+  a: The Ba'athist who ruled Iraq from 1979 by terror, invaded Iran in 1980 and Kuwait in 1990, and was overthrown by the US-led invasion of 2003 and hanged.
+  k: [Saddam]
+  w: [persia, arabia]

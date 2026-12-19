@@ -28,11 +28,11 @@ In September 2022 Mahsa Amini, a 22-year-old Kurdish woman, died in the custody 
 
 ## War
 
-Iran built a network of allied forces across the Middle East: Hezbollah in Lebanon, militias in Iraq, the Assad regime in Syria and the Houthis in Yemen. After Hamas's attack on Israel in October 2023, the shadow conflict between Iran and Israel became open. In 2024 they exchanged direct missile strikes. Assad's regime fell in December 2024. In June 2025 Israel attacked Iran's nuclear sites, military leaders and scientists, and the United States bombed the nuclear facilities at Fordow, Natanz and Isfahan; Iran fired hundreds of missiles at Israel before a ceasefire twelve days later.
+Iran built a network of allied forces across the Middle East: Hezbollah in Lebanon, militias in Iraq, the Assad regime in Syria and the Houthis in Yemen. After Hamas's attack on Israel in October 2023, the shadow conflict between Iran and Israel became open. In 2024 they exchanged direct missile strikes. Assad's regime fell in December 2024. In June 2025 Israel attacked Iran's nuclear sites, military leaders and scientists, and the United States bombed the nuclear facilities at Fordow, Natanz and Isfahan; Iran fired hundreds of missiles at Israel before a ceasefire twelve days later. On 28 February 2026 Israeli and American airstrikes killed Ali Khamenei himself. Days later the Assembly of Experts chose his son, Mojtaba Khamenei, a cleric with close ties to the Revolutionary Guards, as Supreme Leader.
 
 # Debate
 
-How stable is the Islamic Republic? Some analysts point to its resilience: it has survived war, sanctions, mass protests and assassinations, and controls powerful security forces. Others point to a young, educated population increasingly alienated from clerical rule, a battered economy, and the question of who will succeed the ageing Supreme Leader, Ali Khamenei, as signs of a coming crisis. How Iran's future will unfold is uncertain.
+How stable is the Islamic Republic? Some analysts point to its resilience: it has survived war, sanctions, mass protests and assassinations, and controls powerful security forces. Others point to a young, educated population increasingly alienated from clerical rule, a battered economy, and the killing of Ali Khamenei and the untested rule of his son as signs of a coming crisis. How Iran's future will unfold is uncertain.
 
 # Story
 

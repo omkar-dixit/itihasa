@@ -1,0 +1,266 @@
+# People of Russia (see india.yaml for the format)
+rurik:
+  n: Rurik
+  y: died c. 879
+  r: Varangian chief
+  a: A Viking leader who, by the Primary Chronicle, was invited to rule Novgorod in 862, founding the dynasty that ruled Rus until 1598.
+oleg:
+  n: Oleg
+  y: died c. 912
+  r: Prince of Kyiv
+  a: Rurik's kinsman, who took Kyiv and made it the capital of Rus, and attacked Constantinople.
+  k: [Oleg@kievan-rus]
+olga:
+  n: Olga of Kyiv
+  y: c. 890–969
+  r: Princess of Kyiv
+  a: The widow of Prince Igor, who took terrible revenge on his killers and was baptised in Constantinople.
+  c: {sviatoslav: son, volodymyr: grandson}
+  k: [Olga@kievan-rus]
+sviatoslav:
+  n: Sviatoslav
+  y: c. 942–972
+  r: Prince of Kyiv
+  a: A warrior prince who destroyed the Khazars and was killed by the Pechenegs, who made a cup from his skull.
+  c: {olga: mother, volodymyr: son}
+volodymyr:
+  n: Volodymyr the Great
+  y: c. 958–1015
+  r: Prince of Kyiv
+  a: The prince of Kyiv who in 988 was baptised, married the Byzantine princess Anna and had his people baptised in the Dnieper, bringing Orthodox Christianity to Rus.
+  c: {sviatoslav: father, anna-porphyrogenita: wife, basil-ii: brother-in-law, yaroslav: son}
+  k: [Volodymyr, Vladimir the Great, Prince Volodymyr]
+anna-porphyrogenita:
+  n: Anna Porphyrogenita
+  y: 963–1011
+  r: Byzantine princess
+  a: The emperor Basil II's sister, sent to marry Volodymyr as the price of his conversion.
+  c: {basil-ii: brother, volodymyr: husband}
+  k: [Anna@kievan-rus]
+yaroslav:
+  n: Yaroslav the Wise
+  y: c. 978–1054
+  r: Prince of Kyiv
+  a: Volodymyr's son, who built St Sophia in Kyiv, issued the first law code and married his daughters to the kings of France, Norway and Hungary.
+  c: {volodymyr: father}
+  k: [Yaroslav]
+batu:
+  n: Batu Khan
+  y: c. 1205–1255
+  r: Mongol khan
+  a: Genghis Khan's grandson, who destroyed Kyiv in 1240 and founded the Golden Horde on the Volga.
+  c: {genghis: grandfather}
+  k: [Batu]
+alexander-nevsky:
+  n: Alexander Nevsky
+  y: 1221–1263
+  r: Prince of Novgorod
+  a: The prince who beat the Swedes on the Neva and the Teutonic Knights on the ice of Lake Peipus, while submitting to the Mongols.
+dmitry-donskoy:
+  n: Dmitry Donskoy
+  y: 1350–1389
+  r: Grand Prince of Moscow
+  a: The prince who beat the Mongol army at Kulikovo Field in 1380 with the blessing of Sergius of Radonezh.
+  c: {sergius: blessed him}
+  k: [Dmitry@moscow-rise]
+sergius:
+  n: Sergius of Radonezh
+  y: c. 1314–1392
+  r: Monk and saint
+  a: A hermit who founded the Trinity Monastery in the forest north of Moscow, the most loved saint of Russia.
+  c: {dmitry-donskoy: blessed him before Kulikovo, rublev: monk of his monastery}
+  k: [Sergius@moscow-rise|muscovy, St Sergius]
+rublev:
+  n: Andrei Rublev
+  y: c. 1360–1430
+  r: Icon painter
+  a: The greatest Russian icon painter, a monk whose Trinity icon was painted for the Trinity Monastery.
+  c: {sergius: whose monastery he painted for, daniil: fellow painter}
+  k: [Rublev]
+daniil:
+  n: Daniil Chorny
+  y: c. 1360–1430
+  r: Icon painter
+  a: Rublev's friend and fellow painter, who worked with him on the churches of the Trinity Monastery.
+  c: {rublev: friend}
+  k: [Daniil@moscow-rise]
+ivan-iii:
+  n: Ivan III
+  y: 1440–1505
+  r: Grand Prince of Moscow
+  a: Ivan the Great, who threw off the Mongol yoke in 1480, took Novgorod and rebuilt the Kremlin with Italian architects.
+ivan-iv:
+  n: Ivan IV
+  y: 1530–1584
+  r: First tsar of Russia
+  a: Ivan the Terrible, crowned tsar in 1547, who took Kazan, built St Basil's and turned to terror, killing his own son.
+  k: [Ivan the Terrible]
+godunov:
+  n: Boris Godunov
+  y: c. 1552–1605
+  r: Tsar of Russia
+  a: A regent turned tsar whose reign collapsed into famine and the Time of Troubles.
+  k: [Godunov]
+minin:
+  n: Kuzma Minin
+  y: died 1616
+  r: Butcher and leader
+  a: A butcher of Nizhny Novgorod who raised the money and men for the army that freed Moscow from the Poles in 1612.
+  c: {pozharsky: his commander}
+  k: [Minin]
+pozharsky:
+  n: Dmitry Pozharsky
+  y: 1578–1642
+  r: Prince and commander
+  a: The prince who led the people's army raised by Minin and drove the Poles out of Moscow.
+  c: {minin: his partner}
+  k: [Pozharsky]
+michael-romanov:
+  n: Michael Romanov
+  y: 1596–1645
+  r: Tsar of Russia
+  a: A 16-year-old chosen tsar in 1613, founding the Romanov dynasty that ruled until 1917.
+peter-great:
+  n: Peter the Great
+  y: 1672–1725
+  r: Tsar and emperor of Russia
+  a: A giant reformer who worked in Dutch shipyards, beat Sweden at Poltava, built St Petersburg on a marsh and forced Russia's nobles to shave and dress like Europeans.
+  k: [Peter I@russian-empire|muscovy]
+catherine-great:
+  n: Catherine the Great
+  y: 1729–1796
+  r: Empress of Russia
+  a: A German princess who overthrew her husband, corresponded with Voltaire and Diderot, crushed Pugachev's revolt and took Crimea.
+  c: {voltaire: correspondent, diderot: guest, pugachev: crushed his revolt}
+  k: [Catherine II]
+  w: [turkey]
+pugachev:
+  n: Yemelyan Pugachev
+  y: c. 1742–1775
+  r: Cossack rebel
+  a: A Cossack who claimed to be the murdered Peter III and led a huge peasant revolt.
+  c: {catherine-great: crushed him}
+  k: [Pugachev]
+alexander-i:
+  n: Alexander I
+  y: 1777–1825
+  r: Emperor of Russia
+  a: The tsar whose armies beat Napoleon in 1812 and marched into Paris.
+  c: {napoleon: his enemy}
+kutuzov:
+  n: Mikhail Kutuzov
+  y: 1745–1813
+  r: General
+  a: The one-eyed field marshal who fought at Borodino and let Napoleon take Moscow, then harried him to destruction.
+  k: [Kutuzov]
+alexander-ii:
+  n: Alexander II
+  y: 1818–1881
+  r: Emperor of Russia
+  a: The ‘Tsar Liberator’, who freed the serfs in 1861 and was killed by a revolutionary bomb.
+nicholas-ii:
+  n: Nicholas II
+  y: 1868–1918
+  r: Last emperor of Russia
+  a: The last tsar, who abdicated in 1917 and was shot with his family by the Bolsheviks.
+pushkin:
+  n: Alexander Pushkin
+  y: 1799–1837
+  r: Poet
+  a: The founder of modern Russian literature, killed in a duel at 37.
+  k: [Pushkin]
+tolstoy:
+  n: Leo Tolstoy
+  y: 1828–1910
+  r: Novelist
+  a: The author of War and Peace, who ran a school for peasant children at Yasnaya Polyana and preached non-violence. Gandhi wrote to him.
+  c: {gandhi: correspondent}
+  k: [Tolstoy]
+dostoevsky:
+  n: Fyodor Dostoevsky
+  y: 1821–1881
+  r: Novelist
+  a: The author of Crime and Punishment, who faced a mock execution and four years in Siberia.
+  k: [Dostoevsky]
+lenin:
+  n: Vladimir Lenin
+  y: 1870–1924
+  r: Leader of the Bolshevik revolution
+  a: The Marxist who led the Bolshevik seizure of power in October 1917 and founded the Soviet state.
+  c: {trotsky: comrade, stalin: successor}
+  k: [Lenin@soviet-union|russia-today]
+trotsky:
+  n: Leon Trotsky
+  y: 1879–1940
+  r: Revolutionary
+  a: The organiser of the October revolution and the Red Army, expelled by Stalin and murdered in Mexico.
+  c: {lenin: comrade, stalin: his killer}
+  k: [Trotsky]
+  w: [mexico]
+stalin:
+  n: Joseph Stalin
+  y: 1878–1953
+  r: Soviet dictator
+  a: A Georgian revolutionary who won the struggle after Lenin, forced collective farming and industry at the cost of millions of lives, and led the USSR to victory over Hitler.
+  c: {lenin: predecessor, trotsky: rival, hitler: ally then enemy}
+  k: [Stalin]
+  w: [korea, china, germany]
+khrushchev:
+  n: Nikita Khrushchev
+  y: 1894–1971
+  r: Soviet leader
+  a: The leader who denounced Stalin's crimes in 1956 and nearly went to nuclear war over Cuba.
+  k: [Khrushchev]
+  w: [china]
+brezhnev:
+  n: Leonid Brezhnev
+  y: 1906–1982
+  r: Soviet leader
+  a: The leader of the long ‘stagnation’ from 1964 to 1982.
+  k: [Brezhnev]
+gagarin:
+  n: Yuri Gagarin
+  y: 1934–1968
+  r: Cosmonaut
+  a: The first human in space, on 12 April 1961.
+  k: [Gagarin]
+shostakovich:
+  n: Dmitri Shostakovich
+  y: 1906–1975
+  r: Composer
+  a: The composer whose Seventh Symphony was played in besieged Leningrad in August 1942.
+  k: [Shostakovich]
+gorbachev:
+  n: Mikhail Gorbachev
+  y: 1931–2022
+  r: Last Soviet leader
+  a: The reformer whose glasnost and perestroika loosened the Soviet system, let eastern Europe go and ended in the break-up of the USSR in 1991.
+  c: {yeltsin: rival}
+  k: [Gorbachev]
+  w: [germany]
+yeltsin:
+  n: Boris Yeltsin
+  y: 1931–2007
+  r: President of Russia
+  a: The leader who stood on a tank to defy the coup of 1991, became Russia's first president and handed power to Putin.
+  c: {gorbachev: rival, putin: chosen successor}
+  k: [Yeltsin]
+putin:
+  n: Vladimir Putin
+  y: born 1952
+  r: President of Russia
+  a: A former KGB officer who has ruled Russia since 2000 and launched the full-scale invasion of Ukraine in 2022.
+  c: {yeltsin: chose him}
+  k: [Putin]
+navalny:
+  n: Alexei Navalny
+  y: 1976–2024
+  r: Opposition leader
+  a: An anti-corruption campaigner who survived poisoning, returned to Russia and died in an Arctic prison.
+  k: [Navalny]
+solzhenitsyn:
+  n: Aleksandr Solzhenitsyn
+  y: 1918–2008
+  r: Writer
+  a: A survivor of the labour camps whose Gulag Archipelago exposed the system.
+  k: [Solzhenitsyn]

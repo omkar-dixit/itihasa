@@ -1,0 +1,361 @@
+# People of Egypt (see india.yaml for the format)
+narmer:
+  n: Narmer
+  y: c. 3100 BCE
+  r: King of Egypt
+  a: An early king shown on the Narmer Palette wearing the crowns of both Upper and Lower Egypt, often seen as the unifier of the country.
+  c: {menes: perhaps the same man}
+menes:
+  n: Menes
+  y: c. 3100 BCE
+  r: Legendary first king
+  a: The founder of Egypt and of Memphis in later tradition, perhaps the same as Narmer.
+  c: {narmer: perhaps the same man}
+djoser:
+  n: Djoser
+  y: c. 2650 BCE
+  r: King of Egypt
+  a: The king for whom Imhotep built the Step Pyramid at Saqqara, the first great stone building.
+  c: {imhotep: his architect}
+imhotep:
+  n: Imhotep
+  y: c. 2650 BCE
+  r: Architect
+  a: Djoser's chief minister and the builder of the Step Pyramid. Later Egyptians worshipped him as a god of medicine.
+  c: {djoser: his king}
+sneferu:
+  n: Sneferu
+  y: c. 2600 BCE
+  r: King of Egypt
+  a: Khufu's father, who built three pyramids, including the Bent Pyramid, and learned how to make a true pyramid.
+  c: {khufu: son}
+khufu:
+  n: Khufu
+  y: c. 2589–2566 BCE
+  r: King of Egypt
+  a: The king who built the Great Pyramid of Giza, the tallest building in the world for nearly 4,000 years.
+  c: {sneferu: father, merer: inspector who hauled stone for his pyramid}
+  k: [Cheops]
+merer:
+  n: Merer
+  y: c. 2560 BCE
+  r: Inspector
+  a: A mid-ranking official whose logbook, found in 2013 at Wadi al-Jarf, records his crew shipping limestone to Giza for Khufu's pyramid. It is the oldest inscribed papyrus known.
+  c: {khufu: his king}
+senusret:
+  n: Senusret III
+  y: r. c. 1878–1839 BCE
+  r: King of Egypt
+  a: A warrior king who pushed the frontier south into Nubia and built a chain of great forts on the Nile.
+  c: {amenemhat: son}
+  k: [Senusret]
+amenemhat:
+  n: Amenemhat III
+  y: r. c. 1831–1786 BCE
+  r: King of Egypt
+  a: Senusret's son, whose long, prosperous reign saw land reclaimed in the Faiyum.
+  c: {senusret: father}
+  k: [Amenemhat]
+ahmose:
+  n: Ahmose I
+  y: r. c. 1550–1525 BCE
+  r: King of Egypt
+  a: The king who drove the Hyksos out of Egypt and founded the New Kingdom.
+  k: [Ahmose@egypt-middle|egypt-new]
+hatshepsut:
+  n: Hatshepsut
+  y: r. c. 1479–1458 BCE
+  r: King of Egypt
+  a: A queen who ruled as king for about twenty years, sent an expedition to Punt and built a terraced temple at Deir el-Bahri. Her stepson later had her name erased.
+  c: {thutmose-iii: stepson and co-ruler}
+thutmose-iii:
+  n: Thutmose III
+  y: r. c. 1479–1425 BCE
+  r: King of Egypt
+  a: Egypt's greatest conqueror, who won at Megiddo and campaigned to the Euphrates.
+  c: {hatshepsut: stepmother}
+akhenaten:
+  n: Akhenaten
+  y: r. c. 1353–1336 BCE
+  r: King of Egypt
+  a: The king who abandoned the old gods for the sun disc, the Aten, and built a new capital at Amarna.
+  c: {nefertiti: wife, tutankhamun: probably son}
+nefertiti:
+  n: Nefertiti
+  y: c. 1370–1330 BCE
+  r: Queen of Egypt
+  a: Akhenaten's wife, who shared in his new religion. Her painted bust in Berlin is one of the most famous works of ancient art.
+  c: {akhenaten: husband}
+tutankhamun:
+  n: Tutankhamun
+  y: r. c. 1332–1323 BCE
+  r: King of Egypt
+  a: A boy king who restored the old gods and died at about 19. His nearly untouched tomb was found by Howard Carter in 1922.
+  c: {akhenaten: probably father, howard-carter: found his tomb}
+howard-carter:
+  n: Howard Carter
+  y: 1874–1939
+  r: Archaeologist
+  a: The British Egyptologist who found Tutankhamun's tomb in the Valley of the Kings in November 1922.
+  c: {tutankhamun: whose tomb he found}
+  k: [Carter@egypt-new]
+  w: [britain]
+ramesses:
+  n: Ramesses II
+  y: r. c. 1279–1213 BCE
+  r: King of Egypt
+  a: The great builder king of Abu Simbel, who fought the Hittites at Kadesh and later made peace with them, marrying a Hittite princess.
+  c: {muwatalli: enemy at Kadesh, hattusili: made peace with him, puduhepa: mother-in-law}
+  k: [Ramesses@hittites|egypt-new|egypt-late, Ramesses the Great]
+  w: [turkey]
+piye:
+  n: Piye
+  y: r. c. 744–714 BCE
+  r: King of Kush and Egypt
+  a: A Nubian king from Napata who conquered Egypt and recorded it on a great stele, scolding defeated rulers for starving their horses.
+  c: {nimlot: besieged him at Hermopolis}
+nimlot:
+  n: Nimlot
+  y: 8th century BCE
+  r: King of Hermopolis
+  a: A local king of Middle Egypt who surrendered to Piye after a siege. Piye was angrier at the state of his horses than at his rebellion.
+  c: {piye: his conqueror}
+taharqa:
+  n: Taharqa
+  y: r. 690–664 BCE
+  r: King of Kush and Egypt
+  a: A Kushite pharaoh who built across Egypt and Nubia and was driven out by the Assyrians.
+psamtik:
+  n: Psamtik I
+  y: r. 664–610 BCE
+  r: King of Egypt
+  a: He reunited Egypt after the Assyrians, using Greek mercenaries, and opened it to Greek traders.
+  k: [Psamtik]
+ptolemy-i:
+  n: Ptolemy I Soter
+  y: c. 367–282 BCE
+  r: King of Egypt
+  a: A boyhood friend and general of Alexander who took Egypt after his death, seized his body for Alexandria and founded the Museum and Library.
+  c: {alexander: his king, ptolemy-ii: son, thais: lover}
+  k: [Ptolemy I, Ptolemy@seleucids]
+  w: [greece, persia]
+ptolemy-ii:
+  n: Ptolemy II
+  y: r. 283–246 BCE
+  r: King of Egypt
+  a: The king who built the Pharos lighthouse and greatly enlarged the Library.
+  c: {ptolemy-i: father}
+  k: [Ptolemy II Philadelphus, Ptolemy@maurya]
+  w: [india]
+eratosthenes:
+  n: Eratosthenes
+  y: c. 276–194 BCE
+  r: Scholar
+  a: The chief librarian at Alexandria who measured the circumference of the Earth from the angle of shadows at Syene and Alexandria.
+  w: [greece]
+cleopatra:
+  n: Cleopatra VII
+  y: 69–30 BCE
+  r: Last queen of Egypt
+  a: The last Ptolemaic ruler, clever and multilingual, who allied with Julius Caesar and then Mark Antony. After losing at Actium she took her own life.
+  c: {caesar: lover, mark-antony: husband, caesarion: son, augustus: her conqueror}
+  k: [Cleopatra]
+  w: [rome, greece]
+caesarion:
+  n: Caesarion
+  y: 47–30 BCE
+  r: King of Egypt
+  a: Cleopatra's son, perhaps by Julius Caesar, killed on Octavian's orders after his mother's death.
+  c: {cleopatra: mother, caesar: probably father}
+theon:
+  n: Theon of Alexandria
+  y: c. 335–405
+  r: Mathematician
+  a: A scholar who edited Euclid and Ptolemy and taught his daughter Hypatia.
+  c: {hypatia: daughter}
+  k: [Theon]
+hypatia:
+  n: Hypatia
+  y: c. 360–415
+  r: Philosopher and mathematician
+  a: The leading philosopher of Alexandria, who was dragged from her carriage and murdered by a Christian mob in 415.
+  c: {theon: father, cyril: bishop blamed for the climate of her murder}
+cyril:
+  n: Cyril of Alexandria
+  y: c. 376–444
+  r: Bishop
+  a: The forceful bishop of Alexandria in Hypatia's time, later a saint.
+  c: {hypatia: murdered by his supporters}
+  k: [Cyril@roman-egypt]
+athanasius:
+  n: Athanasius
+  y: c. 296–373
+  r: Bishop
+  a: A bishop of Alexandria who fought for the creed of Nicaea and wrote the life of St Anthony, the first monk.
+amr:
+  n: Amr ibn al-As
+  y: c. 573–664
+  r: Arab general
+  a: The general who conquered Egypt in 640–642 and founded Fustat. Earlier, as a Meccan envoy, he had tried to get the first Muslim refugees sent back from Aksum.
+  k: [Amr@aksum|roman-egypt|islamic-egypt]
+  w: [ethiopia, arabia]
+jawhar:
+  n: Jawhar
+  y: died 992
+  r: Fatimid general
+  a: A former slave from Sicily who conquered Egypt for the Fatimids in 969 and founded Cairo and al-Azhar.
+  c: {muizz: his caliph}
+muizz:
+  n: al-Mu'izz
+  y: r. 953–975
+  r: Fatimid caliph
+  a: The Fatimid caliph who moved his court from Tunisia to the new city of Cairo in 973.
+  c: {jawhar: his general}
+  k: [Mu'izz]
+hakim:
+  n: al-Hakim
+  y: r. 996–1021
+  r: Fatimid caliph
+  a: An unpredictable caliph who banned certain foods, destroyed the Holy Sepulchre and vanished in the hills near Cairo.
+  k: [al-Hakim@islamic-egypt]
+saladin:
+  n: Saladin
+  y: 1137–1193
+  r: Sultan of Egypt and Syria
+  a: A Kurdish officer who ended the Fatimid caliphate, founded the Ayyubid dynasty, built the Cairo Citadel and retook Jerusalem from the crusaders in 1187.
+  w: [arabia, ethiopia]
+shajar-al-durr:
+  n: Shajar al-Durr
+  y: died 1257
+  r: Sultana of Egypt
+  a: The widow of the last Ayyubid sultan, who hid his death during a crusade and briefly ruled Egypt herself.
+qutuz:
+  n: Qutuz
+  y: died 1260
+  r: Mamluk sultan
+  a: The sultan who beat the Mongols at Ain Jalut in 1260, the first great defeat of their armies, and was murdered weeks later.
+  c: {baybars: his general and killer, hulegu: whose army he beat}
+baybars:
+  n: Baybars
+  y: c. 1223–1277
+  r: Mamluk sultan
+  a: A Kipchak slave soldier who fought at Ain Jalut, killed Qutuz, became sultan and drove the crusaders from much of Syria.
+  c: {qutuz: his sultan and victim}
+kitbuqa:
+  n: Kitbuqa
+  y: died 1260
+  r: Mongol general
+  a: A Christian Mongol commander, killed at Ain Jalut.
+  c: {hulegu: his khan}
+napoleon:
+  n: Napoleon Bonaparte
+  y: 1769–1821
+  r: Emperor of the French
+  a: A Corsican artillery officer who rose through the Revolution, invaded Egypt, crowned himself emperor in 1804 and conquered much of Europe before defeat at Waterloo in 1815.
+  c: {arthur-wellesley: beat him at Waterloo}
+  k: [Napoleon, Bonaparte, Napoleon I]
+  w: [france, spain, germany, rome, russia, mexico, britain]
+champollion:
+  n: Jean-François Champollion
+  y: 1790–1832
+  r: Decipherer of hieroglyphs
+  a: A French scholar who used the Rosetta Stone to crack Egyptian hieroglyphs in 1822.
+  k: [Champollion]
+muhammad-ali:
+  n: Muhammad Ali
+  y: 1769–1849
+  r: Ruler of Egypt
+  a: An Albanian Ottoman officer who became pasha of Egypt in 1805, massacred the Mamluks, built a modern army and industry, and nearly toppled the sultan.
+  c: {ibrahim-pasha: son, ismail-khedive: grandson}
+  k: [Muhammad Ali Pasha, Muhammad Ali@mamluks|ottoman-arabia|ottoman-egypt|ottoman-decline|greek-independence|british-egypt]
+  w: [arabia, turkey, greece]
+ibrahim-pasha:
+  n: Ibrahim Pasha
+  y: 1789–1848
+  r: Egyptian general
+  a: Muhammad Ali's son, who razed Diriyah in 1818, fought the Greeks in the Peloponnese and nearly reached Istanbul in 1833.
+  c: {muhammad-ali: father}
+  k: [Ibrahim Pasha@ottoman-arabia|greek-independence|ottoman-egypt, Ibrahim@ottoman-arabia|greek-independence]
+  w: [arabia, greece]
+lesseps:
+  n: Ferdinand de Lesseps
+  y: 1805–1894
+  r: Builder of the Suez Canal
+  a: A French diplomat who won the concession and raised the money to dig the Suez Canal, opened in 1869.
+  k: [Lesseps]
+  w: [france]
+ismail-khedive:
+  n: Khedive Ismail
+  y: 1830–1895
+  r: Ruler of Egypt
+  a: Muhammad Ali's grandson, who rebuilt Cairo on Parisian lines and opened the Suez Canal, but borrowed so much that Egypt fell under European control.
+  c: {muhammad-ali: grandfather}
+  k: [Ismail@ottoman-egypt|british-egypt]
+urabi:
+  n: Ahmed Urabi
+  y: 1841–1911
+  r: Army officer
+  a: An Egyptian officer who led a revolt against foreign control in 1881–82 and was defeated by the British at Tel el-Kebir.
+  k: [Urabi]
+cromer:
+  n: Lord Cromer
+  y: 1841–1917
+  r: British consul-general
+  a: The man who ran Egypt for Britain from 1883 to 1907.
+  k: [Cromer]
+  w: [britain]
+zaghlul:
+  n: Saad Zaghlul
+  y: c. 1859–1927
+  r: Nationalist leader
+  a: The leader of the Wafd, whose arrest and exile by the British in March 1919 set off a national revolution.
+  k: [Zaghlul]
+huda-shaarawi:
+  n: Huda Shaarawi
+  y: 1879–1947
+  r: Feminist
+  a: A leader of women in the 1919 revolution who in 1923 publicly took off her face veil at Cairo station and founded the Egyptian Feminist Union.
+umm-kulthum:
+  n: Umm Kulthum
+  y: c. 1904–1975
+  r: Singer
+  a: The voice of the Arab world, whose monthly concerts emptied the streets from Cairo to Baghdad.
+hassan-al-banna:
+  n: Hassan al-Banna
+  y: 1906–1949
+  r: Founder of the Muslim Brotherhood
+  a: A schoolteacher who founded the Muslim Brotherhood in 1928. He was assassinated in 1949.
+nasser:
+  n: Gamal Abdel Nasser
+  y: 1918–1970
+  r: President of Egypt
+  a: The officer who led the 1952 revolution, nationalised the Suez Canal in 1956 and became the hero of Arab nationalism, until defeat by Israel in 1967.
+  c: {sadat: successor}
+  k: [Nasser]
+  w: [arabia, india, southeast-asia]
+sadat:
+  n: Anwar Sadat
+  y: 1918–1981
+  r: President of Egypt
+  a: Nasser's successor, who launched the 1973 war and then made peace with Israel at Camp David. He was assassinated in 1981.
+  c: {nasser: predecessor, mubarak: successor}
+  k: [Sadat]
+mubarak:
+  n: Hosni Mubarak
+  y: 1928–2020
+  r: President of Egypt
+  a: The president for thirty years, until the protests in Tahrir Square drove him out in 2011.
+  c: {sadat: predecessor}
+  k: [Mubarak@modern-egypt]
+morsi:
+  n: Mohamed Morsi
+  y: 1951–2019
+  r: President of Egypt
+  a: The Muslim Brotherhood candidate elected president in 2012 and removed by the army a year later.
+  k: [Morsi]
+sisi:
+  n: Abdel Fattah el-Sisi
+  y: born 1954
+  r: President of Egypt
+  a: The general who removed Morsi in 2013 and has ruled since.
+  k: [Sisi, el-Sisi]

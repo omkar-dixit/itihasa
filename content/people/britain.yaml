@@ -1,0 +1,411 @@
+# People of Britain (see india.yaml for the format)
+boudica:
+  n: Boudica
+  y: died c. 61
+  r: Queen of the Iceni
+  a: A British queen who, flogged by Roman officials, led a revolt that burned Colchester, London and St Albans before her army was crushed.
+agricola:
+  n: Agricola
+  y: 40–93
+  r: Roman governor of Britain
+  a: The governor who pushed Roman rule into Scotland. His son-in-law Tacitus wrote his life.
+  c: {tacitus: son-in-law}
+severus:
+  n: Septimius Severus
+  y: 145–211
+  r: Roman emperor
+  a: An emperor from Libya who campaigned in Scotland and died at York.
+  k: [Severus@britain-early]
+augustine-canterbury:
+  n: Augustine of Canterbury
+  y: died c. 604
+  r: Missionary
+  a: A monk sent by Pope Gregory in 597 to convert the English. He baptised King Ethelbert of Kent and became the first archbishop of Canterbury.
+  c: {gregory-great: sent him}
+  k: [Augustine@anglo-saxons]
+augustine-hippo:
+  n: Augustine of Hippo
+  y: 354–430
+  r: Theologian
+  a: The North African bishop whose City of God, written after the sack of Rome, shaped Christian thought.
+  k: [Augustine@rome-late]
+  w: [rome]
+bede:
+  n: Bede
+  y: c. 673–735
+  r: Monk and historian
+  a: A monk of Jarrow whose Ecclesiastical History of the English People is the first history of England.
+alfred:
+  n: Alfred the Great
+  y: 849–899
+  r: King of Wessex
+  a: The king who hid in the marshes of Athelney in 878, then beat the Danes at Edington. He built fortified towns and a navy and had books translated into English.
+  c: {guthrum: beat him and had him baptised, athelstan: grandson}
+  k: [Alfred@anglo-saxons, King Alfred]
+guthrum:
+  n: Guthrum
+  y: died 890
+  r: Danish king
+  a: The Viking leader who surprised Alfred at Chippenham, was beaten at Edington and baptised, and ruled East Anglia.
+  c: {alfred: his enemy and godfather}
+athelstan:
+  n: Athelstan
+  y: c. 894–939
+  r: King of the English
+  a: Alfred's grandson, the first king to rule all England.
+  c: {alfred: grandfather}
+cnut:
+  n: Cnut
+  y: c. 995–1035
+  r: King of England, Denmark and Norway
+  a: A Danish king who ruled a North Sea empire. The legend has him showing his courtiers that he could not stop the tide.
+  k: [Canute]
+harold:
+  n: Harold Godwinson
+  y: c. 1022–1066
+  r: King of England
+  a: The last Anglo-Saxon king, who beat the Norwegians at Stamford Bridge and was killed at Hastings weeks later.
+  c: {william-conqueror: killed him at Hastings}
+  k: [Harold II, Harold@anglo-saxons|plantagenets]
+william-conqueror:
+  n: William the Conqueror
+  y: c. 1028–1087
+  r: King of England
+  a: The Duke of Normandy who won at Hastings in 1066, built castles across England and ordered the Domesday Book.
+  c: {harold: beat him at Hastings}
+  k: [William of Normandy, Duke William, William@plantagenets]
+  w: [france]
+henry-ii:
+  n: Henry II
+  y: 1133–1189
+  r: King of England
+  a: The first Plantagenet king, who ruled from Scotland to the Pyrenees, reformed the law and quarrelled fatally with Thomas Becket.
+  c: {becket: friend turned enemy, richard-i: son, king-john: son}
+  k: [Henry II@plantagenets]
+becket:
+  n: Thomas Becket
+  y: c. 1119–1170
+  r: Archbishop of Canterbury
+  a: Henry II's friend and chancellor who as archbishop defended the Church against him and was murdered in Canterbury Cathedral by four knights.
+  c: {henry-ii: his king}
+  k: [Becket]
+richard-i:
+  n: Richard the Lionheart
+  y: 1157–1199
+  r: King of England
+  a: Richard I, a crusader who spent only months of his reign in England.
+  c: {henry-ii: father, king-john: brother}
+  k: [Richard I]
+king-john:
+  n: King John
+  y: 1166–1216
+  r: King of England
+  a: Henry II's son, who lost Normandy and was forced by his barons to seal Magna Carta at Runnymede in 1215.
+  c: {henry-ii: father, richard-i: brother, philip-augustus: took Normandy from him}
+edward-i:
+  n: Edward I
+  y: 1239–1307
+  r: King of England
+  a: A tall, ruthless king who conquered Wales and tried to conquer Scotland.
+edward-iii:
+  n: Edward III
+  y: 1312–1377
+  r: King of England
+  a: The king who claimed the French throne and began the Hundred Years War, winning at Crécy.
+wat-tyler:
+  n: Wat Tyler
+  y: died 1381
+  r: Rebel leader
+  a: The leader of the Peasants' Revolt of 1381, who led the rebels into London and was killed at a meeting with the boy king Richard II.
+  c: {john-ball: fellow rebel, richard-ii: the king he met}
+john-ball:
+  n: John Ball
+  y: c. 1338–1381
+  r: Radical priest
+  a: A preacher who asked ‘When Adam delved and Eve span, who was then the gentleman?’ He was executed after the revolt.
+  c: {wat-tyler: fellow rebel}
+richard-ii:
+  n: Richard II
+  y: 1367–1400
+  r: King of England
+  a: The 14-year-old king who faced the rebels in 1381. He was later deposed and died in prison.
+  c: {wat-tyler: rebel he faced}
+henry-v:
+  n: Henry V
+  y: 1386–1422
+  r: King of England
+  a: The king who won at Agincourt in 1415 and was named heir to the French throne, but died young.
+  w: [france]
+richard-iii:
+  n: Richard III
+  y: 1452–1485
+  r: King of England
+  a: The last Plantagenet king, accused of murdering his nephews in the Tower, killed at Bosworth. His bones were found under a car park in Leicester in 2012.
+  c: {henry-vii: beat him at Bosworth}
+henry-vii:
+  n: Henry VII
+  y: 1457–1509
+  r: King of England
+  a: Henry Tudor, who won at Bosworth in 1485, married Elizabeth of York and founded the Tudor dynasty.
+  c: {richard-iii: beaten at Bosworth, henry-viii: son}
+  k: [Henry Tudor]
+henry-viii:
+  n: Henry VIII
+  y: 1491–1547
+  r: King of England
+  a: The king of six wives, who broke with Rome to end his marriage to Catherine of Aragon and closed the monasteries.
+  c: {henry-vii: father, catherine-aragon: first wife, anne-boleyn: second wife, elizabeth-i: daughter, mary-i: daughter, edward-vi: son, thomas-cromwell: chief minister}
+catherine-aragon:
+  n: Catherine of Aragon
+  y: 1485–1536
+  r: Queen of England
+  a: The daughter of Ferdinand and Isabella, Henry VIII's first wife, whose failure to bear a son led him to break with Rome.
+  c: {henry-viii: husband, mary-i: daughter, isabella: mother}
+  w: [spain]
+anne-boleyn:
+  n: Anne Boleyn
+  y: c. 1501–1536
+  r: Queen of England
+  a: Henry VIII's second wife and Elizabeth I's mother, beheaded on false charges.
+  c: {henry-viii: husband, elizabeth-i: daughter}
+thomas-more:
+  n: Thomas More
+  y: 1478–1535
+  r: Lord Chancellor
+  a: The author of Utopia, executed for refusing to accept Henry VIII as head of the Church.
+thomas-cromwell:
+  n: Thomas Cromwell
+  y: c. 1485–1540
+  r: Chief minister
+  a: A blacksmith's son who ran Henry VIII's break with Rome and the closing of the monasteries, and was beheaded.
+  c: {henry-viii: his king}
+  k: [Cromwell@tudors]
+edward-vi:
+  n: Edward VI
+  y: 1537–1553
+  r: King of England
+  a: Henry VIII's son, a boy king under whom England became firmly Protestant.
+mary-i:
+  n: Mary I
+  y: 1516–1558
+  r: Queen of England
+  a: Catherine of Aragon's daughter, who restored Catholicism and burned about 280 Protestants. She married Philip II of Spain.
+  c: {philip-ii-spain: husband, elizabeth-i: half-sister}
+elizabeth-i:
+  n: Elizabeth I
+  y: 1533–1603
+  r: Queen of England
+  a: Anne Boleyn's daughter, who ruled for 45 years, never married, kept a moderate Protestant Church and saw off the Spanish Armada in 1588.
+  c: {henry-viii: father, anne-boleyn: mother, drake: her sea captain, philip-ii-spain: her enemy, mary-i: half-sister}
+  k: [Elizabeth@tudors|east-india-company, Queen Elizabeth@tudors]
+drake:
+  n: Francis Drake
+  y: c. 1540–1596
+  r: Sea captain
+  a: A privateer who sailed around the world, raided Spanish ships and ports, and helped beat the Armada.
+  c: {elizabeth-i: his queen}
+  k: [Drake, Sir Francis Drake]
+shakespeare:
+  n: William Shakespeare
+  y: 1564–1616
+  r: Playwright
+  a: The poet and actor from Stratford whose plays at the Globe made him the most famous writer in English.
+  k: [Shakespeare]
+james-i:
+  n: James I
+  y: 1566–1625
+  r: King of England and Scotland
+  a: Mary Queen of Scots' son, James VI of Scotland, who also became king of England in 1603.
+  c: {charles-i: son}
+  k: [James VI, James I@east-india-company|stuarts]
+charles-i:
+  n: Charles I
+  y: 1600–1649
+  r: King of England
+  a: A king who ruled without Parliament, lost the civil war and was beheaded outside the Banqueting House in 1649.
+  c: {james-i: father, oliver-cromwell: his enemy, charles-ii: son}
+  k: [Charles I@stuarts]
+oliver-cromwell:
+  n: Oliver Cromwell
+  y: 1599–1658
+  r: Lord Protector
+  a: A gentleman farmer who built Parliament's New Model Army, signed the king's death warrant, crushed Ireland brutally and ruled as Lord Protector.
+  c: {charles-i: the king he had executed}
+  k: [Cromwell@stuarts]
+charles-ii:
+  n: Charles II
+  y: 1630–1685
+  r: King of England
+  a: The ‘merry monarch’ restored in 1660. Bombay came to England as part of his Portuguese wife's dowry.
+  c: {charles-i: father}
+  k: [Charles II@stuarts|east-india-company|estado-da-india]
+newton:
+  n: Isaac Newton
+  y: 1643–1727
+  r: Scientist
+  a: The Cambridge mathematician who explained gravity and motion in his Principia of 1687.
+  k: [Newton]
+walpole:
+  n: Robert Walpole
+  y: 1676–1745
+  r: Prime minister
+  a: Britain's first prime minister, who ran the country for over twenty years.
+  k: [Walpole]
+george-iii:
+  n: George III
+  y: 1738–1820
+  r: King of Great Britain
+  a: The king who lost the American colonies and suffered bouts of madness. Lord Macartney carried his letter to the Qianlong emperor.
+  c: {qianlong: received his embassy}
+  w: [china]
+pitt:
+  n: William Pitt the Younger
+  y: 1759–1806
+  r: Prime minister
+  a: Prime minister at 24, he passed the India Act of 1784 and led Britain against revolutionary France.
+  k: [Pitt]
+  w: [india]
+wilberforce:
+  n: William Wilberforce
+  y: 1759–1833
+  r: Campaigner
+  a: The MP who led the campaign that abolished the British slave trade in 1807.
+  k: [Wilberforce]
+nelson:
+  n: Horatio Nelson
+  y: 1758–1805
+  r: Admiral
+  a: The admiral who destroyed Napoleon's fleet at the Nile in 1798 and the French and Spanish at Trafalgar in 1805, where he was killed.
+  k: [Nelson@ottoman-egypt|georgian, Lord Nelson]
+  w: [egypt]
+henry-hunt:
+  n: Henry Hunt
+  y: 1773–1835
+  r: Radical speaker
+  a: ‘Orator Hunt’, who was about to speak at St Peter's Field in 1819 when the yeomanry charged.
+  k: [Hunt@georgian]
+mary-fildes:
+  n: Mary Fildes
+  y: 1789–1876
+  r: Radical campaigner
+  a: The president of the Manchester Female Reform Society, who stood on the platform at Peterloo and was wounded.
+victoria:
+  n: Queen Victoria
+  y: 1819–1901
+  r: Queen of the United Kingdom
+  a: The queen for 63 years, Empress of India from 1877, whose reign saw railways, the Great Exhibition and the height of the empire.
+  c: {albert: husband}
+  k: [Victoria@gondar|company|victorian|opium-wars|adwa|revolt-1857|raj]
+  w: [india, ethiopia, china]
+albert:
+  n: Prince Albert
+  y: 1819–1861
+  r: Victoria's husband
+  a: A German prince, earnest and modern-minded, who organised the Great Exhibition of 1851.
+  c: {victoria: wife}
+  k: [Albert@victorian]
+paxton:
+  n: Joseph Paxton
+  y: 1803–1865
+  r: Gardener and designer
+  a: The gardener who designed the Crystal Palace for the Great Exhibition, inspired by a giant water lily.
+  k: [Paxton@victorian]
+darwin:
+  n: Charles Darwin
+  y: 1809–1882
+  r: Naturalist
+  a: The naturalist whose On the Origin of Species of 1859 explained evolution by natural selection.
+  k: [Darwin]
+dickens:
+  n: Charles Dickens
+  y: 1812–1870
+  r: Novelist
+  a: The novelist of Oliver Twist and Bleak House, who wrote about poverty in industrial England.
+  k: [Dickens]
+disraeli:
+  n: Benjamin Disraeli
+  y: 1804–1881
+  r: Prime minister
+  a: A novelist turned Conservative prime minister who bought the Suez Canal shares and made Victoria Empress of India.
+  k: [Disraeli]
+gladstone:
+  n: William Gladstone
+  y: 1809–1898
+  r: Prime minister
+  a: The Liberal prime minister four times, rival of Disraeli.
+  k: [Gladstone]
+nightingale:
+  n: Florence Nightingale
+  y: 1820–1910
+  r: Nurse
+  a: The nurse who reformed army hospitals in the Crimean War and founded modern nursing.
+pankhurst:
+  n: Emmeline Pankhurst
+  y: 1858–1928
+  r: Suffragette leader
+  a: The leader of the militant campaign for women's votes.
+  k: [Pankhurst]
+lawrence:
+  n: T. E. Lawrence
+  y: 1888–1935
+  r: British officer
+  a: ‘Lawrence of Arabia’, a young archaeologist turned officer who fought alongside Faisal in the Arab Revolt.
+  c: {faisal-i: comrade, sharif-hussein: leader of the revolt}
+  k: [Lawrence of Arabia]
+  w: [arabia, turkey, mesopotamia]
+churchill:
+  n: Winston Churchill
+  y: 1874–1965
+  r: Prime minister
+  a: The prime minister who refused to make peace with Hitler in 1940 and led Britain through the Second World War.
+  k: [Churchill]
+  w: [india, mesopotamia]
+attlee:
+  n: Clement Attlee
+  y: 1883–1967
+  r: Prime minister
+  a: The quiet Labour prime minister of 1945–51 who founded the National Health Service and granted India independence.
+  k: [Attlee]
+  w: [india]
+bevan:
+  n: Aneurin Bevan
+  y: 1897–1960
+  r: Health minister
+  a: A Welsh miner's son who created the National Health Service in 1948.
+  k: [Bevan]
+thatcher:
+  n: Margaret Thatcher
+  y: 1925–2013
+  r: Prime minister
+  a: Britain's first woman prime minister, from 1979 to 1990, who broke the miners' strike and sold off state industries.
+  k: [Thatcher]
+blair:
+  n: Tony Blair
+  y: born 1953
+  r: Prime minister
+  a: The Labour prime minister from 1997 to 2007 who made peace in Northern Ireland and joined the invasion of Iraq.
+  k: [Blair]
+elizabeth-ii:
+  n: Elizabeth II
+  y: 1926–2022
+  r: Queen of the United Kingdom
+  a: The longest-reigning British monarch, queen for seventy years.
+david-cameron:
+  n: David Cameron
+  y: born 1966
+  r: Prime minister
+  a: The Conservative prime minister who called the 2016 referendum on leaving the European Union and resigned after losing it.
+  k: [Cameron@postwar-britain]
+starmer:
+  n: Keir Starmer
+  y: born 1962
+  r: Prime minister
+  a: The Labour leader who won a large majority in 2024 and resigned two years later after heavy election losses.
+  c: {burnham: successor}
+  k: [Starmer]
+burnham:
+  n: Andy Burnham
+  y: born 1970
+  r: Prime minister
+  a: The former mayor of Greater Manchester, who became Labour leader unopposed and prime minister on 20 July 2026.
+  c: {starmer: predecessor}

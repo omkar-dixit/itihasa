@@ -1,0 +1,82 @@
+# People of Central Asia and the Mongols (see india.yaml for the format)
+genghis:
+  n: Genghis Khan
+  y: c. 1162–1227
+  r: Founder of the Mongol Empire
+  a: Temüjin, a Mongol chief's son who united the steppe tribes in 1206 and conquered northern China, Central Asia and eastern Iran, leaving the largest land empire in history to his sons.
+  c: {kublai: grandson, hulegu: grandson}
+  k: [Chinggis Khan, Temüjin, Genghis]
+  w: [china, persia, india, russia, mesopotamia]
+timur:
+  n: Timur
+  y: 1336–1405
+  r: Conqueror
+  a: Tamerlane, a Turkic emir from near Samarkand who claimed Genghis Khan's legacy and devastated lands from Delhi to Ankara, building splendid monuments at home with captured craftsmen.
+  c: {shah-rukh: son, ulugh-beg: grandson, bayezid-i: beaten and captured at Ankara, tokhtamysh: former protégé turned enemy, babur: descendant}
+  k: [Tamerlane, Timur the Lame, Timur@timurids|mughals-rise|sultanate|turks-mongols|ottoman-rise|ottoman-iraq|mamluks]
+  w: [india, persia, turkey, mesopotamia, russia]
+tokhtamysh:
+  n: Tokhtamysh
+  y: died 1406
+  r: Khan of the Golden Horde
+  a: A khan who burned Moscow in 1382, two years after Kulikovo, then turned against his patron Timur and was crushed.
+  c: {timur: patron then enemy}
+  w: [russia]
+shah-rukh:
+  n: Shah Rukh
+  y: 1377–1447
+  r: Timurid ruler
+  a: Timur's youngest son, who ruled from Herat in peace and let his son Ulugh Beg govern Samarkand.
+  c: {timur: father, ulugh-beg: son, gawhar-shad: wife}
+gawhar-shad:
+  n: Gawhar Shad
+  y: 1378–1457
+  r: Timurid queen
+  a: Shah Rukh's wife, a great patron of architecture at Herat and Mashhad.
+  c: {shah-rukh: husband, ulugh-beg: son}
+ulugh-beg:
+  n: Ulugh Beg
+  y: 1394–1449
+  r: Ruler and astronomer
+  a: Timur's grandson, governor of Samarkand, who built a great observatory and star catalogue. He was killed on the orders of his own son.
+  c: {timur: grandfather, shah-rukh: father, abd-al-latif: son and killer, ali-qushji: student, qadi-zada: teacher}
+abd-al-latif:
+  n: Abd al-Latif
+  y: died 1450
+  r: Timurid prince
+  a: Ulugh Beg's son, who rebelled, had his father killed and was murdered himself six months later.
+  c: {ulugh-beg: father}
+qadi-zada:
+  n: Qadi Zada al-Rumi
+  y: c. 1364–1436
+  r: Astronomer
+  a: A mathematician from Bursa who taught Ulugh Beg and led the Samarkand observatory in its early years.
+  c: {ulugh-beg: student}
+  k: [Qadi Zada]
+ali-qushji:
+  n: Ali Qushji
+  y: 1403–1474
+  r: Astronomer
+  a: Ulugh Beg's student and falconer's son, who finished the star tables and later took them to Istanbul.
+  c: {ulugh-beg: teacher, mehmed-ii: patron}
+  w: [turkey]
+husayn-bayqara:
+  n: Husayn Bayqara
+  y: 1438–1506
+  r: Timurid sultan of Herat
+  a: The last great Timurid ruler, whose court at Herat was the cultural centre of the Persian world.
+  c: {jami: poet at his court, bihzad: painter at his court}
+  k: [Sultan Husayn Bayqara]
+jami:
+  n: Jami
+  y: 1414–1492
+  r: Poet and Sufi
+  a: The last great classical Persian poet, a Sufi of Herat.
+  c: {husayn-bayqara: patron}
+  k: [Jami@timurids]
+bihzad:
+  n: Bihzad
+  y: c. 1450–1535
+  r: Painter
+  a: The master of Persian miniature painting at Herat, and later head of the royal library at Tabriz.
+  c: {husayn-bayqara: patron}

@@ -1,0 +1,315 @@
+# People of Greece (see india.yaml for the format)
+minos:
+  n: Minos
+  y: legend
+  r: Legendary king of Crete
+  a: The king of Knossos in Greek myth, owner of the labyrinth of the Minotaur. Arthur Evans named the Bronze Age ‘Minoans’ after him.
+  c: {arthur-evans: named a civilisation after him}
+arthur-evans:
+  n: Arthur Evans
+  y: 1851–1941
+  r: Archaeologist
+  a: The British archaeologist who dug up the palace of Knossos from 1900 and boldly rebuilt parts of it in concrete.
+  k: [Evans@greece-bronze]
+  w: [britain]
+schliemann:
+  n: Heinrich Schliemann
+  y: 1822–1890
+  r: Archaeologist
+  a: A German businessman who set out to prove Homer true, dug at Troy and Mycenae, and found gold he called the ‘mask of Agamemnon’.
+  k: [Schliemann]
+  w: [turkey, germany]
+ventris:
+  n: Michael Ventris
+  y: 1922–1956
+  r: Decipherer of Linear B
+  a: An English architect who in 1952 showed that Linear B was an early form of Greek.
+  k: [Ventris]
+  w: [britain]
+agamemnon:
+  n: Agamemnon
+  y: legend
+  r: King of Mycenae in Homer
+  a: The leader of the Greeks at Troy in the Iliad, murdered by his wife on his return.
+homer:
+  n: Homer
+  y: c. 8th century BCE
+  r: Poet
+  a: The poet to whom the Greeks credited the Iliad and the Odyssey, the founding works of their literature. Nothing certain is known about him.
+hesiod:
+  n: Hesiod
+  y: c. 700 BCE
+  r: Poet
+  a: A farmer-poet of Boeotia whose Works and Days gives advice on farming and justice, and whose Theogony tells of the birth of the gods.
+sappho:
+  n: Sappho
+  y: c. 630–570 BCE
+  r: Poet
+  a: A poet of Lesbos whose love poems survive mostly in fragments, some found on papyrus scraps in Egypt.
+  w: [egypt]
+solon:
+  n: Solon
+  y: c. 630–560 BCE
+  r: Athenian lawgiver
+  a: Chosen in 594 BCE to end a crisis in Athens, he cancelled debts, freed citizens enslaved for debt and divided citizens into classes by wealth.
+peisistratus:
+  n: Peisistratus
+  y: died 527 BCE
+  r: Tyrant of Athens
+  a: A popular strongman who seized power in Athens and built temples and festivals.
+  k: [Peisistratos]
+cleisthenes:
+  n: Cleisthenes
+  y: c. 570–508 BCE
+  r: Athenian reformer
+  a: The aristocrat whose reforms of 508 BCE reorganised Athens into ten tribes and founded its democracy.
+themistocles:
+  n: Themistocles
+  y: c. 524–459 BCE
+  r: Athenian general
+  a: He persuaded Athens to build a fleet with its silver and lured the Persian navy into defeat at Salamis in 480 BCE, then died in exile in Persia.
+  c: {xerxes: his enemy at Salamis}
+leonidas:
+  n: Leonidas
+  y: died 480 BCE
+  r: King of Sparta
+  a: The king who held the pass of Thermopylae against Xerxes and died there with his 300 Spartans and their allies.
+  c: {xerxes: his enemy}
+  k: [Leonidas@greece-classical]
+pericles:
+  n: Pericles
+  y: c. 495–429 BCE
+  r: Athenian statesman
+  a: The leading man of democratic Athens in its golden age, who built the Parthenon and led the city into the war with Sparta. He died of the plague.
+  k: [Pericles@greece-classical]
+socrates:
+  n: Socrates
+  y: c. 470–399 BCE
+  r: Philosopher
+  a: An Athenian stonemason's son who questioned everyone about justice and virtue, wrote nothing and was condemned to death by the city.
+  c: {plato: student}
+plato:
+  n: Plato
+  y: c. 427–347 BCE
+  r: Philosopher
+  a: Socrates' student, whose dialogues founded Western philosophy. He set up the Academy in Athens.
+  c: {socrates: teacher, aristotle: student}
+aristotle:
+  n: Aristotle
+  y: 384–322 BCE
+  r: Philosopher
+  a: Plato's student and Alexander's tutor, who wrote on logic, nature, ethics and politics. His works shaped Islamic and Christian learning for two thousand years.
+  c: {plato: teacher, alexander: pupil}
+  w: [mesopotamia, spain, mexico, rome]
+herodotus:
+  n: Herodotus
+  y: c. 484–425 BCE
+  r: Historian
+  a: The ‘father of history’, from Halicarnassus, who travelled widely and wrote the story of the Persian Wars, full of tales from Egypt and Persia.
+  w: [egypt, persia, spain]
+thucydides:
+  n: Thucydides
+  y: c. 460–400 BCE
+  r: Historian
+  a: An Athenian general who wrote a hard-headed history of the war between Athens and Sparta.
+aeschylus:
+  n: Aeschylus
+  y: c. 525–456 BCE
+  r: Playwright
+  a: The first great writer of Greek tragedy, who fought at Marathon.
+  w: [egypt]
+sophocles:
+  n: Sophocles
+  y: c. 497–406 BCE
+  r: Playwright
+  a: The tragic poet of Oedipus the King and Antigone.
+  w: [egypt]
+euripides:
+  n: Euripides
+  y: c. 480–406 BCE
+  r: Playwright
+  a: The most daring of the three great tragedians, whose plays gave voice to women and the defeated.
+  w: [egypt, persia]
+aristophanes:
+  n: Aristophanes
+  y: c. 446–386 BCE
+  r: Comic playwright
+  a: The writer of Athenian comedy who mocked politicians, philosophers and the war.
+hippocrates:
+  n: Hippocrates
+  y: c. 460–370 BCE
+  r: Physician
+  a: The physician of Kos regarded as the father of medicine, for seeking natural causes of disease.
+  w: [mesopotamia]
+philip-ii-macedon:
+  n: Philip II of Macedon
+  y: 382–336 BCE
+  r: King of Macedon
+  a: Alexander's father, who built the Macedonian army with its long pikes and beat Athens and Thebes at Chaeronea in 338 BCE. He was murdered at a wedding.
+  c: {alexander: son}
+  k: [Philip II@greece-classical|hellenistic|roman-greece, Philip@greece-classical|hellenistic]
+alexander:
+  n: Alexander the Great
+  y: 356–323 BCE
+  r: King of Macedon
+  a: Philip's son, taught by Aristotle, who conquered the Persian Empire from Egypt to the Punjab in eleven years and died in Babylon at 32.
+  c: {philip-ii-macedon: father, aristotle: tutor, darius-iii: his defeated enemy, porus: Indian king he fought then restored, roxana: wife, seleucus: general, ptolemy-i: general}
+  k: [Alexander of Macedon, Alexander@egypt-late|mahajanapadas|achaemenids|hellenistic|ptolemies|seleucids|maurya|classical|durrani|ottoman-egypt]
+  w: [persia, egypt, india, afghanistan]
+roxana:
+  n: Roxana
+  y: died c. 310 BCE
+  r: Alexander's wife
+  a: The daughter of a Bactrian noble, married to Alexander in 327 BCE. She and her son were later killed in the wars of his successors.
+  c: {alexander: husband}
+porus:
+  n: Porus
+  y: died c. 317 BCE
+  r: Indian king
+  a: A king of the Punjab who fought Alexander at the Hydaspes in 326 BCE. Beaten, he asked to be treated ‘like a king’, and Alexander gave him back his kingdom.
+  c: {alexander: enemy then ally}
+  w: [india]
+koinos:
+  n: Koinos
+  y: died 326 BCE
+  r: Macedonian general
+  a: The officer who spoke for the exhausted army at the river Beas, persuading Alexander to turn back. He died soon after.
+  c: {alexander: his king}
+  k: [Coenus]
+archimedes:
+  n: Archimedes
+  y: c. 287–212 BCE
+  r: Mathematician and engineer
+  a: The genius of Syracuse who worked out the lever and the volume of a sphere, and was killed when the Romans took his city.
+euclid:
+  n: Euclid
+  y: c. 300 BCE
+  r: Mathematician
+  a: A teacher at Alexandria whose Elements set out geometry from first principles and was studied for over two thousand years.
+  w: [egypt, mesopotamia, spain]
+epicurus:
+  n: Epicurus
+  y: 341–270 BCE
+  r: Philosopher
+  a: He taught that the aim of life is peace of mind, free from fear of the gods and of death.
+plutarch:
+  n: Plutarch
+  y: c. 46–120
+  r: Biographer
+  a: A Greek priest at Delphi who wrote the Parallel Lives of famous Greeks and Romans, a main source for Alexander, Caesar and many others.
+  w: [rome, france, egypt, persia, india]
+pausanias:
+  n: Pausanias
+  y: 2nd century
+  r: Travel writer
+  a: The author of a guidebook to Greece, describing its temples and monuments as they stood under Roman rule.
+paul:
+  n: Paul the Apostle
+  y: c. 5–64/67
+  r: Christian missionary
+  a: A Jewish tentmaker from Tarsus who became Christianity's great missionary, founding churches in Greece and Asia Minor and writing letters now in the New Testament. He was executed in Rome.
+  k: [Paul@roman-greece|rome-empire|rome-late, St Paul, Saint Paul, apostle Paul]
+  w: [rome]
+ptolemy-astronomer:
+  n: Ptolemy
+  y: c. 100–170
+  r: Astronomer
+  a: Claudius Ptolemy of Alexandria, whose Almagest, with the Earth at the centre, was the standard astronomy book until Copernicus.
+  k: [Ptolemy@abbasid-baghdad|reconquista|timurids|italy-baroque]
+  w: [mesopotamia, spain, central-asia, rome, egypt]
+galen:
+  n: Galen
+  y: 129–c. 216
+  r: Physician
+  a: A Greek doctor from Pergamon who served Roman emperors. His many books ruled medicine for some 1,400 years.
+  w: [mesopotamia, egypt, spain]
+morosini:
+  n: Francesco Morosini
+  y: 1619–1694
+  r: Venetian commander
+  a: The general whose artillery hit the Parthenon in 1687, blowing up the Ottoman gunpowder store inside.
+  k: [Morosini]
+  w: [rome]
+rigas:
+  n: Rigas Feraios
+  y: 1757–1798
+  r: Revolutionary poet
+  a: A poet who called for a Balkan rising against Ottoman rule and was strangled by the Ottomans in Belgrade.
+  k: [Rigas]
+ypsilantis:
+  n: Alexandros Ypsilantis
+  y: 1792–1828
+  r: Revolutionary
+  a: A Greek officer in the Russian army who started the war of independence in 1821.
+  k: [Ypsilantis]
+kapodistrias:
+  n: Ioannis Kapodistrias
+  y: 1776–1831
+  r: First governor of Greece
+  a: A former Russian foreign minister who led the new state until he was murdered in 1831.
+  k: [Kapodistrias]
+byron:
+  n: Lord Byron
+  y: 1788–1824
+  r: Poet
+  a: The English poet who gave his fortune and his life to the Greek cause, dying of fever at Missolonghi in 1824.
+  k: [Byron]
+  w: [britain]
+delacroix:
+  n: Eugène Delacroix
+  y: 1798–1863
+  r: Painter
+  a: The French painter whose Massacre at Chios and Liberty Leading the People stirred Europe.
+  k: [Delacroix]
+  w: [france]
+king-otto:
+  n: Otto of Greece
+  y: 1815–1867
+  r: First king of Greece
+  a: A Bavarian prince made king of Greece at 17 in 1832, and deposed in 1862.
+  k: [Otto@greek-independence, King Otto]
+venizelos:
+  n: Eleftherios Venizelos
+  y: 1864–1936
+  r: Prime minister of Greece
+  a: A Cretan statesman who doubled Greece's territory, but whose dream of a greater Greece ended in the disaster of 1922.
+  k: [Venizelos]
+metaxas:
+  n: Ioannis Metaxas
+  y: 1871–1941
+  r: Dictator of Greece
+  a: The dictator who in October 1940 said ‘no’ to Mussolini's demand to enter Greece.
+  c: {mussolini: whose ultimatum he rejected}
+  k: [Metaxas]
+glezos:
+  n: Manolis Glezos
+  y: 1922–2020
+  r: Resistance fighter
+  a: One of the two students who climbed the Acropolis on 30 May 1941 and tore down the Nazi flag.
+  c: {santas: his companion on the Acropolis}
+  k: [Glezos]
+santas:
+  n: Apostolos Santas
+  y: 1922–2011
+  r: Resistance fighter
+  a: Glezos's companion on the night they took down the swastika from the Acropolis.
+  c: {glezos: his companion}
+  k: [Santas]
+papandreou:
+  n: Andreas Papandreou
+  y: 1919–1996
+  r: Prime minister of Greece
+  a: The founder of the socialist PASOK, prime minister in the 1980s and 90s.
+  k: [Papandreou@modern-greece]
+karamanlis:
+  n: Konstantinos Karamanlis
+  y: 1907–1998
+  r: Prime minister and president
+  a: He returned from exile in 1974 to restore democracy after the colonels and took Greece into the European Community.
+  k: [Karamanlis]
+tsipras:
+  n: Alexis Tsipras
+  y: born 1974
+  r: Prime minister of Greece
+  a: The left-wing prime minister who fought the creditors in 2015 and then accepted a third bailout.
+  k: [Tsipras]

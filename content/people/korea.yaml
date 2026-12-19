@@ -1,0 +1,171 @@
+# People of Korea (see india.yaml for the format)
+dangun:
+  n: Dangun
+  y: legend
+  r: Mythical founder of Korea
+  a: The son of the heavenly prince Hwanung and a bear who became a woman, said to have founded Gojoseon in 2333 BCE.
+  c: {hwanung: father}
+hwanung:
+  n: Hwanung
+  y: legend
+  r: Heavenly prince
+  a: In the founding myth, the son of the lord of heaven who came down to Mount Taebaek and fathered Dangun.
+  c: {dangun: son}
+jumong:
+  n: Jumong
+  y: legend
+  r: Founder of Goguryeo
+  a: A legendary archer said to have been born from an egg and to have founded the kingdom of Goguryeo.
+gwanggaeto:
+  n: Gwanggaeto the Great
+  y: 374–413
+  r: King of Goguryeo
+  a: The conqueror who extended Goguryeo across Manchuria. His deeds are carved on a six-metre stele.
+  k: [Gwanggaeto]
+seondeok:
+  n: Queen Seondeok
+  y: r. 632–647
+  r: Queen of Silla
+  a: Silla's first ruling queen, who built the Cheomseongdae observatory and the nine-storey pagoda of Hwangnyongsa. Her reign ended amid a rebellion by the noble Bidam.
+  c: {kim-yu-sin: her general, kim-chunchu: kinsman and later king}
+  k: [Seondeok]
+kim-yu-sin:
+  n: Kim Yu-sin
+  y: 595–673
+  r: General of Silla
+  a: The general who crushed Bidam's revolt and led Silla's armies, with Tang help, in conquering Baekje and Goguryeo.
+  c: {seondeok: his queen, kim-chunchu: brother-in-law}
+kim-chunchu:
+  n: Kim Chunchu
+  y: 603–661
+  r: King of Silla
+  a: A diplomat who won the Tang alliance and became King Muyeol, starting the unification of Korea.
+  c: {kim-yu-sin: brother-in-law, seondeok: kinswoman}
+wang-geon:
+  n: Wang Geon
+  y: 877–943
+  r: Founder of Goryeo
+  a: A merchant-family general who founded Goryeo in 918 and reunified the peninsula, giving Korea its name.
+choe:
+  n: Choe Chung-heon
+  y: 1149–1219
+  r: Military ruler
+  a: The general whose family ruled Goryeo as military dictators for sixty years, through the Mongol invasions.
+  k: [Choe@goryeo]
+yi-seong-gye:
+  n: Yi Seong-gye
+  y: 1335–1408
+  r: Founder of Joseon
+  a: A general who turned his army back from an invasion of Ming China in 1388, seized power and founded the Joseon dynasty in 1392.
+  c: {sejong: grandson}
+sejong:
+  n: Sejong the Great
+  y: 1397–1450
+  r: King of Joseon
+  a: The king who, with the scholars of his Hall of Worthies, created the Korean alphabet, Hangul, announced in 1446 so that ordinary people could read and write.
+  c: {seong-sam-mun: scholar of his Hall of Worthies, choe-malli: opposed his alphabet, yi-seong-gye: grandfather}
+  k: [Sejong, King Sejong]
+seong-sam-mun:
+  n: Seong Sam-mun
+  y: 1418–1456
+  r: Scholar
+  a: One of the young scholars who helped create Hangul. He was executed for plotting to restore Sejong's deposed grandson, one of the ‘six martyred ministers’.
+  c: {sejong: his king}
+choe-malli:
+  n: Choe Malli
+  y: died 1445
+  r: Scholar
+  a: A senior scholar who petitioned against the new alphabet, arguing it would cut Korea off from Chinese learning.
+  c: {sejong: his king}
+yi-sun-sin:
+  n: Yi Sun-sin
+  y: 1545–1598
+  r: Admiral
+  a: The admiral who beat Hideyoshi's fleets with his armoured turtle ships and was killed in the last battle of the war.
+  c: {hideyoshi: his enemy}
+  k: [Admiral Yi]
+  w: [japan]
+gojong:
+  n: Gojong
+  y: 1852–1919
+  r: King and emperor of Korea
+  a: The last king of Joseon, who declared the Korean Empire in 1897 and was forced to abdicate by Japan in 1907. His funeral in 1919 became the moment of the March First movement.
+  c: {queen-min: wife, daewongun: father}
+  k: [Gojong@joseon|korea-colony-war, King Gojong@joseon|korea-colony-war, Emperor Gojong]
+queen-min:
+  n: Queen Min
+  y: 1851–1895
+  r: Queen of Korea
+  a: Gojong's strong-willed queen, who leaned on Russia against Japan and was murdered by Japanese agents in her palace.
+  c: {gojong: husband, daewongun: father-in-law and rival}
+  k: [Empress Myeongseong]
+daewongun:
+  n: Heungseon Daewongun
+  y: 1820–1898
+  r: Regent
+  a: Gojong's father, who ruled for his son and fought off French and American ships.
+  c: {gojong: son, queen-min: daughter-in-law and rival}
+  k: [Daewongun]
+an-jung-geun:
+  n: An Jung-geun
+  y: 1879–1910
+  r: Independence fighter
+  a: The patriot who shot Itō Hirobumi at Harbin station in 1909 and was hanged.
+  c: {ito: his target}
+yu-gwan-sun:
+  n: Yu Gwan-sun
+  y: 1902–1920
+  r: Independence activist
+  a: A 16-year-old Ewha schoolgirl who led a March First demonstration in her home town and died in Seodaemun prison.
+syngman-rhee:
+  n: Syngman Rhee
+  y: 1875–1965
+  r: First president of South Korea
+  a: An exile leader who became South Korea's president in 1948 and was driven out by students in 1960.
+  k: [Rhee]
+kim-il-sung:
+  n: Kim Il-sung
+  y: 1912–1994
+  r: Founder of North Korea
+  a: A former guerrilla put in power by the Soviets, who invaded the South in 1950 and founded a family dynasty.
+  c: {kim-jong-il: son, stalin: backer, mao: backer}
+kim-jong-il:
+  n: Kim Jong-il
+  y: 1941–2011
+  r: Leader of North Korea
+  a: Kim Il-sung's son, who ruled through the famine of the 1990s and built nuclear weapons.
+  c: {kim-il-sung: father, kim-jong-un: son}
+kim-jong-un:
+  n: Kim Jong-un
+  y: born c. 1984
+  r: Leader of North Korea
+  a: Kim Jong-il's son, leader since 2011.
+  c: {kim-jong-il: father}
+park-chung-hee:
+  n: Park Chung-hee
+  y: 1917–1979
+  r: President of South Korea
+  a: The general who seized power in 1961 and drove fast industrial growth under harsh rule, until his spy chief shot him.
+  c: {park-geun-hye: daughter}
+  k: [Park@two-koreas]
+park-geun-hye:
+  n: Park Geun-hye
+  y: born 1952
+  r: President of South Korea
+  a: Park Chung-hee's daughter, the first woman president, impeached and removed in 2017.
+  c: {park-chung-hee: father}
+chun-doo-hwan:
+  n: Chun Doo-hwan
+  y: 1931–2021
+  r: President of South Korea
+  a: The general who took power in 1979–80 and crushed the Gwangju uprising.
+kim-dae-jung:
+  n: Kim Dae-jung
+  y: 1924–2009
+  r: President of South Korea
+  a: A democracy campaigner who survived kidnapping and a death sentence, became president in 1998 and won the Nobel Peace Prize for his ‘sunshine policy’.
+yoon:
+  n: Yoon Suk Yeol
+  y: born 1960
+  r: President of South Korea
+  a: The president who declared martial law in December 2024 and was impeached and removed.

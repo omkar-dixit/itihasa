@@ -1,0 +1,351 @@
+# People of Germany (see india.yaml for the format)
+arminius:
+  n: Arminius
+  y: c. 18 BCE–21 CE
+  r: Chief of the Cherusci
+  a: A German prince raised as a Roman officer who led Varus's three legions into an ambush in the Teutoburg Forest in 9 CE. He was later murdered by his own kin.
+  c: {varus: the general he betrayed, segestes: father-in-law and enemy, maroboduus: rival king, germanicus: Roman general who fought him}
+  k: [Hermann]
+varus:
+  n: Publius Quinctilius Varus
+  y: c. 46 BCE–9 CE
+  r: Roman general
+  a: The governor who trusted Arminius and lost three legions in the Teutoburg Forest, then fell on his sword. Augustus is said to have cried ‘Varus, give me back my legions!’
+  c: {arminius: betrayed him, augustus: his emperor}
+  k: [Varus]
+segestes:
+  n: Segestes
+  y: 1st century
+  r: Cherusci noble
+  a: A pro-Roman chief who warned Varus of the plot. His daughter Thusnelda married Arminius against his will.
+  c: {arminius: son-in-law and enemy, varus: whom he warned}
+germanicus:
+  n: Germanicus
+  y: 15 BCE–19 CE
+  r: Roman general
+  a: Augustus's grandson by adoption, who led campaigns into Germany, buried the dead of Varus's legions and recovered two of the lost eagles.
+  c: {arminius: his enemy}
+maroboduus:
+  n: Maroboduus
+  y: died 37
+  r: King of the Marcomanni
+  a: A German king in Bohemia who refused to join Arminius and was later driven out by him.
+  c: {arminius: rival}
+otto-i:
+  n: Otto the Great
+  y: 912–973
+  r: King of Germany and emperor
+  a: Otto I, who beat the Magyars at the Lechfeld in 955 and was crowned emperor in Rome in 962, founding the Holy Roman Empire's line of German emperors.
+  k: [Otto I, Otto@holy-roman|italy-medieval]
+  w: [rome]
+henry-iv-hre:
+  n: Henry IV
+  y: 1050–1106
+  r: King of Germany and emperor
+  a: The king who tried to depose Pope Gregory VII, was excommunicated and crossed the Alps in winter to stand barefoot in the snow at Canossa in 1077 to be forgiven.
+  c: {gregory-vii: his enemy, matilda: hostess at Canossa, bertha: wife}
+  k: [Henry IV@italy-medieval|holy-roman, King Henry IV@holy-roman]
+  w: [rome]
+bertha:
+  n: Bertha of Savoy
+  y: 1051–1087
+  r: Queen of Germany
+  a: Henry IV's wife, who went with him and their small son across the Alps to Canossa in the winter of 1076–77.
+  c: {henry-iv-hre: husband}
+  k: [Bertha@holy-roman|italy-medieval, Queen Bertha]
+barbarossa:
+  n: Frederick Barbarossa
+  y: c. 1122–1190
+  r: Holy Roman Emperor
+  a: Frederick I, ‘Redbeard’, who fought the Italian cities and the pope for decades and drowned in a river in Anatolia on crusade.
+  c: {frederick-ii-hre: grandson}
+  k: [Frederick I, Barbarossa@holy-roman|italy-medieval]
+frederick-ii-hre:
+  n: Frederick II
+  y: 1194–1250
+  r: Holy Roman Emperor
+  a: Barbarossa's grandson, raised in Sicily, who spoke six languages, regained Jerusalem by treaty and was excommunicated several times. Called the ‘wonder of the world’.
+  c: {barbarossa: grandfather}
+  k: [Frederick II@italy-medieval|holy-roman]
+  w: [rome]
+charles-iv-hre:
+  n: Charles IV
+  y: 1316–1378
+  r: Holy Roman Emperor
+  a: The emperor who ruled from Prague, founded its university and issued the Golden Bull of 1356, fixing how emperors were elected.
+  k: [Charles IV@holy-roman]
+gutenberg:
+  n: Johannes Gutenberg
+  y: c. 1400–1468
+  r: Printer
+  a: A goldsmith of Mainz who invented printing with movable metal type in Europe and printed the Gutenberg Bible around 1455.
+  k: [Gutenberg]
+  w: [korea]
+luther:
+  n: Martin Luther
+  y: 1483–1546
+  r: Reformer
+  a: A monk and professor at Wittenberg whose Ninety-five Theses of 1517 against the sale of indulgences began the Reformation. He translated the Bible into German.
+  c: {melanchthon: colleague, frederick-wise: protector, cranach: friend, charles-v: emperor who condemned him at Worms}
+  k: [Luther]
+  w: [rome]
+melanchthon:
+  n: Philipp Melanchthon
+  y: 1497–1560
+  r: Reformer
+  a: Luther's brilliant colleague at Wittenberg, who helped with his translation and set out Lutheran teaching.
+  c: {luther: colleague}
+  k: [Melanchthon]
+frederick-wise:
+  n: Frederick the Wise
+  y: 1463–1525
+  r: Elector of Saxony
+  a: Luther's prince, who hid him at the Wartburg castle after he was outlawed.
+  c: {luther: protected him}
+cranach:
+  n: Lucas Cranach the Elder
+  y: c. 1472–1553
+  r: Painter
+  a: A painter and businessman of Wittenberg, Luther's friend, whose portraits and woodcuts spread the Reformation's image.
+  c: {luther: friend}
+  k: [Lucas Cranach, Cranach]
+lotter:
+  n: Melchior Lotter
+  y: c. 1490–1542
+  r: Printer
+  a: The Wittenberg printer who printed Luther's German New Testament in September 1522.
+  c: {luther: whose book he printed}
+  k: [Melchior Lotter]
+muntzer:
+  n: Thomas Müntzer
+  y: c. 1489–1525
+  r: Radical preacher
+  a: A preacher who led peasants in the war of 1525 and was executed after their defeat at Frankenhausen.
+  k: [Müntzer]
+tetzel:
+  n: Johann Tetzel
+  y: c. 1465–1519
+  r: Preacher
+  a: The friar whose sale of indulgences provoked Luther's protest.
+  k: [Tetzel]
+wallenstein:
+  n: Albrecht von Wallenstein
+  y: 1583–1634
+  r: General
+  a: A Bohemian warlord who raised huge armies for the emperor in the Thirty Years War and was murdered on his orders.
+  k: [Wallenstein]
+tilly:
+  n: Count Tilly
+  y: 1559–1632
+  r: General
+  a: The Catholic commander whose army sacked Magdeburg in 1631.
+  k: [Tilly@reformation]
+gustavus-adolphus:
+  n: Gustavus Adolphus
+  y: 1594–1632
+  r: King of Sweden
+  a: The soldier king who entered the Thirty Years War for the Protestants and was killed at Lützen.
+  k: [Gustavus@reformation]
+great-elector:
+  n: Frederick William, the Great Elector
+  y: 1620–1688
+  r: Elector of Brandenburg
+  a: The ruler who rebuilt Brandenburg-Prussia after the Thirty Years War, with a standing army and a welcome for Huguenot refugees.
+  k: [Great Elector]
+frederick-great:
+  n: Frederick the Great
+  y: 1712–1786
+  r: King of Prussia
+  a: Frederick II, a flute-playing philosopher-king and ruthless general who seized Silesia and survived the Seven Years War against much larger powers.
+  c: {voltaire: friend, bach: received him at Potsdam, cpe-bach: his harpsichordist, quantz: flute teacher}
+  k: [Frederick II@prussia, Frederick@prussia]
+bach:
+  n: Johann Sebastian Bach
+  y: 1685–1750
+  r: Composer
+  a: The organist and cantor of Leipzig, the great master of Baroque music, who visited Frederick the Great in 1747 and improvised on the king's theme, later the Musical Offering.
+  c: {cpe-bach: son, frederick-great: royal host}
+  k: [Bach@prussia]
+cpe-bach:
+  n: Carl Philipp Emanuel Bach
+  y: 1714–1788
+  r: Composer
+  a: J. S. Bach's son and Frederick the Great's harpsichordist.
+  c: {bach: father, frederick-great: his king}
+  k: [Carl Philipp Emanuel]
+quantz:
+  n: Johann Joachim Quantz
+  y: 1697–1773
+  r: Flautist and composer
+  a: Frederick the Great's flute teacher, who wrote some 300 flute concertos for him.
+  c: {frederick-great: pupil}
+  k: [Quantz]
+kant:
+  n: Immanuel Kant
+  y: 1724–1804
+  r: Philosopher
+  a: A professor at Königsberg who asked what we can know and what we ought to do, and defined Enlightenment as daring to think for yourself.
+  k: [Kant]
+goethe:
+  n: Johann Wolfgang von Goethe
+  y: 1749–1832
+  r: Writer
+  a: Germany's greatest poet, author of Faust, who served as a minister at Weimar.
+  k: [Goethe]
+schiller:
+  n: Friedrich Schiller
+  y: 1759–1805
+  r: Poet and playwright
+  a: Goethe's friend at Weimar, whose Ode to Joy Beethoven set in his Ninth Symphony.
+  k: [Schiller]
+beethoven:
+  n: Ludwig van Beethoven
+  y: 1770–1827
+  r: Composer
+  a: A composer from Bonn who kept writing after he went deaf, bridging the Classical and Romantic ages.
+  k: [Beethoven]
+humboldt:
+  n: Alexander von Humboldt
+  y: 1769–1859
+  r: Explorer and scientist
+  a: A Prussian naturalist who explored Latin America from 1799 to 1804 and wrote about nature as one connected system.
+  k: [Humboldt]
+  w: [mexico, peru]
+metternich:
+  n: Klemens von Metternich
+  y: 1773–1859
+  r: Austrian chancellor
+  a: The statesman who rebuilt Europe after Napoleon at the Congress of Vienna and fought liberalism and nationalism until 1848.
+  k: [Metternich]
+  w: [rome]
+bismarck:
+  n: Otto von Bismarck
+  y: 1815–1898
+  r: Chancellor of Germany
+  a: The Prussian minister who united Germany through three wars, ‘by iron and blood’, and proclaimed the German Empire at Versailles in 1871.
+  c: {wilhelm-i: his king, napoleon-iii: his enemy in 1870, wilhelm-ii: dismissed him}
+  k: [Bismarck]
+  w: [france]
+wilhelm-i:
+  n: Wilhelm I
+  y: 1797–1888
+  r: King of Prussia and German emperor
+  a: The king who let Bismarck govern and was proclaimed emperor in the Hall of Mirrors in 1871.
+  c: {bismarck: his chancellor, wilhelm-ii: grandson}
+  w: [france]
+wilhelm-ii:
+  n: Wilhelm II
+  y: 1859–1941
+  r: German emperor
+  a: The restless, boastful Kaiser who dropped Bismarck, built a navy to rival Britain's and led Germany into the First World War. He fled to the Netherlands in 1918.
+  c: {wilhelm-i: grandfather, victoria: grandmother}
+  k: [Kaiser Wilhelm]
+marx:
+  n: Karl Marx
+  y: 1818–1883
+  r: Philosopher
+  a: A German thinker who lived in London and wrote, with Engels, the Communist Manifesto and Capital.
+  c: {engels: partner}
+  k: [Marx@revolt-1857|freedom|victorian]
+  w: [india, britain, russia]
+engels:
+  n: Friedrich Engels
+  y: 1820–1895
+  r: Writer
+  a: A factory owner's son who described the misery of Manchester's workers and became Marx's partner.
+  c: {marx: partner}
+  k: [Engels]
+  w: [britain]
+wagner:
+  n: Richard Wagner
+  y: 1813–1883
+  r: Composer
+  a: The composer of the Ring cycle, who built his own festival theatre at Bayreuth.
+  k: [Wagner@german-empire]
+einstein:
+  n: Albert Einstein
+  y: 1879–1955
+  r: Physicist
+  a: The physicist of relativity, who worked in Berlin until he left Germany when Hitler came to power.
+  k: [Einstein]
+ebert:
+  n: Friedrich Ebert
+  y: 1871–1925
+  r: President of Germany
+  a: The Social Democrat saddler who became the Weimar Republic's first president.
+  k: [Ebert]
+rosa-luxemburg:
+  n: Rosa Luxemburg
+  y: 1871–1919
+  r: Revolutionary
+  a: A Polish-born Marxist who was murdered by soldiers after the failed Spartacist rising in Berlin.
+stresemann:
+  n: Gustav Stresemann
+  y: 1878–1929
+  r: Foreign minister
+  a: The statesman who steadied the Weimar Republic and made peace with France.
+  k: [Stresemann]
+hindenburg:
+  n: Paul von Hindenburg
+  y: 1847–1934
+  r: Field marshal and president
+  a: A First World War commander who, as president, appointed Hitler chancellor in January 1933.
+  c: {hitler: appointed him}
+  k: [Hindenburg]
+hitler:
+  n: Adolf Hitler
+  y: 1889–1945
+  r: Nazi dictator of Germany
+  a: An Austrian-born veteran who led the Nazi party to power in 1933, began the Second World War and ordered the murder of Europe's Jews. He killed himself in Berlin in April 1945.
+  c: {mussolini: ally, hindenburg: appointed him, stalin: ally then enemy}
+  k: [Hitler]
+  w: [britain, russia, rome, spain, france]
+himmler:
+  n: Heinrich Himmler
+  y: 1900–1945
+  r: Head of the SS
+  a: The organiser of the SS, the police state and the death camps.
+  k: [Himmler]
+adenauer:
+  n: Konrad Adenauer
+  y: 1876–1967
+  r: Chancellor of West Germany
+  a: A former mayor of Cologne who led West Germany from 1949 to 1963 and tied it to the West.
+  k: [Adenauer]
+brandt:
+  n: Willy Brandt
+  y: 1913–1992
+  r: Chancellor of West Germany
+  a: The mayor of West Berlin when the Wall went up, and later the chancellor who knelt at the Warsaw ghetto memorial.
+  k: [Brandt@two-germanies]
+ulbricht:
+  n: Walter Ulbricht
+  y: 1893–1973
+  r: Leader of East Germany
+  a: The communist leader who built the Berlin Wall in 1961.
+  k: [Ulbricht]
+honecker:
+  n: Erich Honecker
+  y: 1912–1994
+  r: Leader of East Germany
+  a: The East German leader from 1971, forced out in October 1989.
+  k: [Honecker]
+schabowski:
+  n: Günter Schabowski
+  y: 1929–2015
+  r: East German official
+  a: The spokesman who, at a press conference on 9 November 1989, mistakenly announced that the borders were open ‘immediately’.
+  k: [Schabowski]
+kohl:
+  n: Helmut Kohl
+  y: 1930–2017
+  r: Chancellor of Germany
+  a: The chancellor who reunited Germany in 1990.
+  k: [Kohl]
+  w: [france]
+merkel:
+  n: Angela Merkel
+  y: born 1954
+  r: Chancellor of Germany
+  a: A physicist from East Germany who was chancellor from 2005 to 2021.
+  k: [Merkel]

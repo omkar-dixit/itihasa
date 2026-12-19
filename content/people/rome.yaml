@@ -1,0 +1,502 @@
+# People of Rome and Italy (see india.yaml for the format)
+romulus:
+  n: Romulus
+  y: legend
+  r: Founder of Rome in legend
+  a: With his twin Remus, suckled by a she-wolf. By tradition he founded Rome in 753 BCE and killed his brother in a quarrel.
+  c: {remus: twin brother}
+  k: [Romulus@rome-kings-republic]
+remus:
+  n: Remus
+  y: legend
+  r: Twin of Romulus
+  a: Romulus's twin, killed by him for jumping over the new city's wall.
+  c: {romulus: twin brother}
+tarquin:
+  n: Tarquin the Proud
+  y: 6th century BCE
+  r: Last king of Rome
+  a: The last king, whose son's rape of Lucretia led to his expulsion and the founding of the Republic around 509 BCE.
+  k: [Tarquin, Tarquinius Superbus]
+brennus:
+  n: Brennus
+  y: 4th century BCE
+  r: Gaulish chief
+  a: The leader of the Gauls who sacked Rome around 390 BCE and, by legend, threw his sword on the scales crying ‘woe to the conquered’.
+  c: {camillus: saved Rome from him in legend}
+camillus:
+  n: Camillus
+  y: died c. 365 BCE
+  r: Roman general
+  a: The hero who, in legend, arrived to drive the Gauls from Rome. He was hailed as its second founder.
+  c: {brennus: his enemy}
+hannibal:
+  n: Hannibal
+  y: 247–183 BCE
+  r: Carthaginian general
+  a: He led an army with elephants from Spain across the Alps in 218 BCE and crushed the Romans at Cannae, but could not take Rome and was beaten by Scipio at Zama.
+  c: {scipio-africanus: beat him at Zama}
+  w: [spain, greece]
+scipio-africanus:
+  n: Scipio Africanus
+  y: 236–183 BCE
+  r: Roman general
+  a: The general who took Carthago Nova in Spain and beat Hannibal at Zama in 202 BCE.
+  c: {hannibal: his enemy, scipio-aemilianus: adoptive grandson}
+  k: [Africanus, Scipio@rome-republic]
+  w: [spain]
+scipio-aemilianus:
+  n: Scipio Aemilianus
+  y: 185–129 BCE
+  r: Roman general
+  a: The general who destroyed Carthage in 146 BCE and starved Numantia into surrender in 133 BCE.
+  c: {scipio-africanus: adoptive grandfather}
+  w: [spain]
+gracchus:
+  n: Tiberius Gracchus
+  y: c. 163–133 BCE
+  r: Tribune
+  a: A reformer who tried to give public land to poor citizens and was clubbed to death by senators. His brother Gaius met a similar end.
+  k: [Gracchus, the Gracchi]
+marius:
+  n: Gaius Marius
+  y: 157–86 BCE
+  r: Roman general
+  a: A self-made general, consul seven times, who opened the legions to the poor.
+  c: {sulla: rival}
+  k: [Marius]
+sulla:
+  n: Sulla
+  y: 138–78 BCE
+  r: Roman dictator
+  a: The general who marched on Rome, sacked Athens in 86 BCE and made himself dictator, killing thousands of enemies.
+  c: {marius: rival}
+  w: [greece]
+spartacus:
+  n: Spartacus
+  y: died 71 BCE
+  r: Gladiator
+  a: A Thracian gladiator who led a slave army that beat Roman forces for two years before Crassus crushed it.
+  c: {crassus: crushed his revolt}
+crassus:
+  n: Crassus
+  y: c. 115–53 BCE
+  r: Roman general
+  a: The richest man in Rome, partner of Caesar and Pompey, who crushed Spartacus and was killed with his army by the Parthians at Carrhae.
+  c: {caesar: ally, pompey: ally and rival, surena: destroyed his army at Carrhae, spartacus: crushed his revolt}
+  w: [persia]
+pompey:
+  n: Pompey
+  y: 106–48 BCE
+  r: Roman general
+  a: Pompey the Great, conqueror of the east, who allied with Caesar, then fought him and lost, and was murdered in Egypt.
+  c: {caesar: father-in-law and enemy, crassus: ally and rival}
+  k: [Pompey the Great]
+  w: [persia, spain, egypt]
+caesar:
+  n: Julius Caesar
+  y: 100–44 BCE
+  r: Roman general and dictator
+  a: He conquered Gaul, crossed the Rubicon to win a civil war and made himself dictator for life, until senators stabbed him on the Ides of March, 44 BCE.
+  c: {pompey: rival, crassus: ally, cleopatra: lover, augustus: great-nephew and heir, brutus: one of his killers, vercingetorix: Gaulish leader he beat, mark-antony: lieutenant}
+  k: [Caesar@gaul|britain-early|hispania|ptolemies|rome-republic|parthians|germania|rome-empire]
+  w: [france, britain, egypt, spain, germany]
+brutus:
+  n: Marcus Brutus
+  y: 85–42 BCE
+  r: One of Caesar's killers
+  a: A senator Caesar had pardoned and favoured, who led the plot to kill him and took his own life after defeat at Philippi.
+  c: {caesar: his victim, cassius: fellow conspirator}
+  k: [Brutus@rome-republic]
+cassius:
+  n: Cassius
+  y: died 42 BCE
+  r: One of Caesar's killers
+  a: The organiser of the plot against Caesar, who killed himself at Philippi.
+  c: {brutus: fellow conspirator, caesar: his victim}
+  k: [Cassius@rome-republic]
+cicero:
+  n: Cicero
+  y: 106–43 BCE
+  r: Orator and statesman
+  a: Rome's greatest speaker and letter writer, killed on Mark Antony's orders.
+  c: {mark-antony: had him killed}
+mark-antony:
+  n: Mark Antony
+  y: 83–30 BCE
+  r: Roman general
+  a: Caesar's lieutenant, who shared power with Octavian, ruled the east with Cleopatra, lost at Actium and took his own life in Alexandria.
+  c: {caesar: his commander, cleopatra: wife, augustus: rival}
+  k: [Antony@ptolemies|rome-republic|parthians|roman-egypt]
+  w: [egypt, persia]
+augustus:
+  n: Augustus
+  y: 63 BCE–14 CE
+  r: First Roman emperor
+  a: Octavian, Caesar's great-nephew and heir, who beat Antony and Cleopatra, ended the civil wars and ruled as first citizen for 41 years, the founder of the empire.
+  c: {caesar: great-uncle and adoptive father, mark-antony: rival, cleopatra: his conquered enemy, tiberius: stepson and successor}
+  k: [Octavian, Augustus@arabia-ancient|hispania|rome-kings-republic|ptolemies|rome-republic|parthians|classical|germania|roman-egypt|rome-empire]
+  w: [egypt, spain, germany, arabia, india]
+tiberius:
+  n: Tiberius
+  y: 42 BCE–37 CE
+  r: Roman emperor
+  a: Augustus's stepson, a fine general who became a gloomy emperor and withdrew to Capri.
+  c: {augustus: stepfather}
+  k: [Tiberius@germania|rome-empire]
+caligula:
+  n: Caligula
+  y: 12–41
+  r: Roman emperor
+  a: An emperor remembered for cruelty and madness, killed by his own guard after four years.
+claudius:
+  n: Claudius
+  y: 10 BCE–54 CE
+  r: Roman emperor
+  a: An unlikely emperor, scholarly and limping, who invaded Britain in 43 CE.
+  w: [britain]
+nero:
+  n: Nero
+  y: 37–68
+  r: Roman emperor
+  a: An emperor who fancied himself a singer, blamed the Christians for the fire of Rome in 64 and took his own life as rebels closed in.
+pliny-elder:
+  n: Pliny the Elder
+  y: 23–79
+  r: Naturalist
+  a: The author of the Natural History, an encyclopaedia of the known world, who died sailing to help at the eruption of Vesuvius.
+  c: {pliny-younger: nephew}
+  k: [Pliny@arabia-ancient|classical]
+  w: [arabia, india]
+pliny-younger:
+  n: Pliny the Younger
+  y: c. 61–113
+  r: Letter writer
+  a: Pliny the Elder's nephew, whose letters describe the eruption of Vesuvius and his uncle's death.
+  c: {pliny-elder: uncle}
+trajan:
+  n: Trajan
+  y: 53–117
+  r: Roman emperor
+  a: The first emperor born outside Italy, in Spain, under whom the empire reached its greatest size.
+  w: [spain, arabia, persia]
+hadrian:
+  n: Hadrian
+  y: 76–138
+  r: Roman emperor
+  a: Trajan's successor, from a Spanish family, who toured the empire, built a wall across Britain and loved all things Greek.
+  c: {trajan: predecessor}
+  w: [britain, spain, greece]
+marcus-aurelius:
+  n: Marcus Aurelius
+  y: 121–180
+  r: Roman emperor
+  a: A philosopher emperor who wrote his Meditations in camp on the Danube during plague and war.
+valerian:
+  n: Valerian
+  y: r. 253–260
+  r: Roman emperor
+  a: The only Roman emperor captured by an enemy, taken by Shapur I near Edessa in 260. He died in Persia.
+  c: {shapur: his captor}
+  w: [persia]
+aurelian:
+  n: Aurelian
+  y: r. 270–275
+  r: Roman emperor
+  a: A tough soldier who reunited the broken empire and built the walls around Rome.
+diocletian:
+  n: Diocletian
+  y: r. 284–305
+  r: Roman emperor
+  a: He split the empire among four rulers, doubled the army and persecuted the Christians, then retired to grow cabbages at Split.
+  w: [egypt]
+alaric:
+  n: Alaric
+  y: c. 370–410
+  r: King of the Visigoths
+  a: The Gothic leader who sacked Rome in August 410, the first time in 800 years an enemy had taken the city.
+odoacer:
+  n: Odoacer
+  y: 433–493
+  r: King of Italy
+  a: A Germanic general who deposed the last western emperor, the boy Romulus Augustulus, in 476.
+  c: {theodoric: killed him}
+  w: [germany]
+theodoric:
+  n: Theodoric the Great
+  y: 454–526
+  r: King of the Ostrogoths
+  a: He killed Odoacer and ruled Italy from Ravenna with Roman officials.
+  c: {odoacer: killed him}
+  k: [Theodoric]
+jerome:
+  n: Jerome
+  y: c. 347–420
+  r: Scholar and saint
+  a: The scholar who translated the Bible into Latin, and a friend of the widow Marcella.
+  c: {marcella: friend}
+  k: [St Jerome]
+marcella:
+  n: Marcella
+  y: 325–410
+  r: Roman widow and scholar
+  a: A rich widow of the Aventine who turned her house into a centre of prayer and Bible study. She died after the Goths beat her in the sack of 410.
+  c: {jerome: friend, principia: her companion}
+principia:
+  n: Principia
+  k: [Principia@rome-late]
+  y: died c. 420
+  r: Companion of Marcella
+  a: A young woman of Marcella's household who survived the sack of Rome in 410. Jerome's letter about Marcella's death is addressed to her.
+  c: {marcella: her mentor, jerome: wrote to her}
+gregory-great:
+  n: Gregory the Great
+  y: c. 540–604
+  r: Pope
+  a: A Roman aristocrat turned monk and pope, who sent Augustine to convert the English.
+  c: {augustine-canterbury: his missionary}
+  k: [Gregory@anglo-saxons, Pope Gregory I]
+  w: [britain]
+leo-iii:
+  n: Pope Leo III
+  y: r. 795–816
+  r: Pope
+  a: The pope who crowned Charlemagne emperor in St Peter's on Christmas Day 800.
+  c: {charlemagne: crowned him}
+  k: [Leo III]
+  w: [france]
+gregory-vii:
+  n: Pope Gregory VII
+  y: r. 1073–1085
+  r: Pope
+  a: Hildebrand, a fierce reformer who claimed the pope could depose emperors, excommunicated Henry IV and made him wait in the snow at Canossa.
+  c: {henry-iv-hre: his enemy, matilda: his protector}
+  k: [Gregory VII, Hildebrand, Gregory@italy-medieval|holy-roman]
+  w: [germany]
+matilda:
+  n: Matilda of Tuscany
+  y: 1046–1115
+  r: Countess of Tuscany
+  a: The most powerful woman in Italy, a soldier and supporter of the pope, at whose castle of Canossa Henry IV begged forgiveness in 1077.
+  c: {gregory-vii: ally, henry-iv-hre: enemy}
+  k: [Matilda@italy-medieval|holy-roman, Countess Matilda]
+  w: [germany]
+dante:
+  n: Dante Alighieri
+  y: 1265–1321
+  r: Poet
+  a: The Florentine poet of the Divine Comedy, written in Italian during his long exile.
+  k: [Dante]
+giotto:
+  n: Giotto
+  y: c. 1267–1337
+  r: Painter
+  a: The Florentine painter whose solid, feeling figures broke with the flat style of the past.
+petrarch:
+  n: Petrarch
+  y: 1304–1374
+  r: Poet and scholar
+  a: A poet who hunted for lost Roman texts and is called the father of humanism.
+boccaccio:
+  n: Boccaccio
+  y: 1313–1375
+  r: Writer
+  a: The Florentine author of the Decameron, stories told by young people escaping the plague.
+brunelleschi:
+  n: Filippo Brunelleschi
+  y: 1377–1446
+  r: Architect
+  a: The goldsmith turned architect who built the great dome of Florence cathedral and worked out perspective.
+  k: [Brunelleschi]
+donatello:
+  n: Donatello
+  y: c. 1386–1466
+  r: Sculptor
+  a: The Florentine sculptor whose bronze David was the first free-standing nude statue since antiquity.
+cosimo:
+  n: Cosimo de' Medici
+  y: 1389–1464
+  r: Banker and ruler of Florence
+  a: The banker who ruled Florence from behind the scenes and paid for buildings, books and the study of Plato.
+  c: {lorenzo: grandson}
+  k: [Cosimo@renaissance|roman-greece]
+lorenzo:
+  n: Lorenzo de' Medici
+  y: 1449–1492
+  r: Ruler of Florence
+  a: Lorenzo the Magnificent, poet and patron, who took the young Michelangelo into his household.
+  c: {cosimo: grandfather, michelangelo: protégé}
+  k: [Lorenzo the Magnificent, Lorenzo@renaissance]
+machiavelli:
+  n: Niccolò Machiavelli
+  y: 1469–1527
+  r: Political writer
+  a: A Florentine official whose book The Prince advised rulers on how to win and keep power.
+  k: [Machiavelli]
+  w: [india]
+savonarola:
+  n: Savonarola
+  y: 1452–1498
+  r: Preacher
+  a: A Dominican friar who ruled Florence through his sermons, burned ‘vanities’ and was himself burned.
+leonardo:
+  n: Leonardo da Vinci
+  y: 1452–1519
+  r: Artist and inventor
+  a: The painter of the Mona Lisa and the Last Supper, whose notebooks are full of machines and anatomy. He died in France as Francis I's guest.
+  k: [Leonardo@renaissance|ancien-regime]
+  w: [france]
+michelangelo:
+  n: Michelangelo
+  y: 1475–1564
+  r: Sculptor, painter and architect
+  a: The Florentine who carved the David at 26, painted the Sistine Chapel ceiling and designed the dome of St Peter's.
+  c: {lorenzo: early patron}
+raphael:
+  n: Raphael
+  y: 1483–1520
+  r: Painter
+  a: The painter of the School of Athens in the Vatican, who died at 37.
+galileo:
+  n: Galileo Galilei
+  y: 1564–1642
+  r: Scientist
+  a: The astronomer who turned a telescope to the sky, backed Copernicus and was forced by the Inquisition in 1633 to deny that the Earth moves. He spent his last years under house arrest near Florence.
+  c: {maria-celeste: daughter, urban-viii: pope who had him tried}
+  k: [Galileo]
+maria-celeste:
+  n: Suor Maria Celeste
+  y: 1600–1634
+  r: Nun
+  a: Galileo's eldest daughter, a nun at San Matteo near Arcetri, whose letters to her father survive.
+  c: {galileo: father}
+  k: [Maria Celeste]
+urban-viii:
+  n: Pope Urban VIII
+  y: r. 1623–1644
+  r: Pope
+  a: A former friend of Galileo who felt mocked by his book and had him tried.
+  c: {galileo: former friend}
+  k: [Urban VIII]
+bernini:
+  n: Gian Lorenzo Bernini
+  y: 1598–1680
+  r: Sculptor and architect
+  a: The genius of Baroque Rome, who designed St Peter's square.
+  k: [Bernini]
+caravaggio:
+  n: Caravaggio
+  y: 1571–1610
+  r: Painter
+  a: A violent, brilliant painter of dramatic light and dark.
+mazzini:
+  n: Giuseppe Mazzini
+  y: 1805–1872
+  r: Revolutionary
+  a: The prophet of a united, republican Italy, who spent most of his life in exile.
+  k: [Mazzini]
+garibaldi:
+  n: Giuseppe Garibaldi
+  y: 1807–1882
+  r: Revolutionary general
+  a: The red-shirted guerrilla leader who in 1860 took Sicily and Naples with a thousand volunteers and handed them to King Victor Emmanuel.
+  c: {victor-emmanuel-ii: the king he gave the south to, cavour: uneasy partner}
+  k: [Garibaldi]
+cavour:
+  n: Count Cavour
+  y: 1810–1861
+  r: Prime minister of Piedmont
+  a: The shrewd minister who unified northern Italy with French help and outmanoeuvred Garibaldi.
+  c: {victor-emmanuel-ii: his king, garibaldi: rival}
+  k: [Cavour]
+victor-emmanuel-ii:
+  n: Victor Emmanuel II
+  y: 1820–1878
+  r: First king of Italy
+  a: The king of Piedmont-Sardinia who became king of Italy in 1861.
+  c: {cavour: his minister, garibaldi: handed him the south}
+  k: [Victor Emmanuel@risorgimento]
+victor-emmanuel-iii:
+  n: Victor Emmanuel III
+  y: 1869–1947
+  r: King of Italy
+  a: The king who made Mussolini prime minister in 1922 and dismissed him in 1943.
+  c: {mussolini: his prime minister}
+mussolini:
+  n: Benito Mussolini
+  y: 1883–1945
+  r: Fascist dictator of Italy
+  a: A socialist turned nationalist who founded Fascism, took power in 1922, invaded Ethiopia and joined Hitler. He was shot by partisans in 1945.
+  c: {hitler: ally, victor-emmanuel-iii: his king}
+  k: [Mussolini]
+  w: [ethiopia, greece, spain]
+matteotti:
+  n: Giacomo Matteotti
+  y: 1885–1924
+  r: Socialist leader
+  a: A deputy who denounced Fascist violence in parliament and was murdered by Fascist thugs days later.
+  k: [Matteotti]
+primo-levi:
+  n: Primo Levi
+  y: 1919–1987
+  r: Writer
+  a: A Jewish chemist from Turin who survived Auschwitz and wrote If This Is a Man.
+de-gasperi:
+  n: Alcide De Gasperi
+  y: 1881–1954
+  r: Prime minister of Italy
+  a: The Christian Democrat who led Italy's recovery after the war.
+  k: [De Gasperi]
+aldo-moro:
+  n: Aldo Moro
+  y: 1916–1978
+  r: Prime minister of Italy
+  a: A Christian Democrat leader kidnapped and killed by the Red Brigades in 1978.
+  k: [Moro@italian-republic]
+falcone:
+  n: Giovanni Falcone
+  y: 1939–1992
+  r: Judge
+  a: The anti-Mafia judge killed by a bomb at Capaci in 1992.
+  c: {borsellino: friend and colleague}
+  k: [Falcone]
+borsellino:
+  n: Paolo Borsellino
+  y: 1940–1992
+  r: Judge
+  a: Falcone's friend and colleague, killed by a car bomb two months after him.
+  c: {falcone: friend}
+  k: [Borsellino]
+berlusconi:
+  n: Silvio Berlusconi
+  y: 1936–2023
+  r: Prime minister of Italy
+  a: A media tycoon who led four governments between 1994 and 2011.
+  k: [Berlusconi]
+meloni:
+  n: Giorgia Meloni
+  y: born 1977
+  r: Prime minister of Italy
+  a: Italy's first woman prime minister, from 2022.
+  k: [Meloni]
+livy:
+  n: Livy
+  y: c. 59 BCE–17 CE
+  r: Historian
+  a: The historian who told the story of Rome from its founding, full of legends of early heroes.
+virgil:
+  n: Virgil
+  y: 70–19 BCE
+  r: Poet
+  a: The poet of the Aeneid, the epic of Rome's mythical Trojan founders.
+horace:
+  n: Horace
+  y: 65–8 BCE
+  r: Poet
+  a: The poet of the Odes, who wrote that ‘captive Greece took captive her rough conqueror’.
+tacitus:
+  n: Tacitus
+  y: c. 56–120
+  r: Historian
+  a: The sharpest Roman historian, who wrote of the early emperors and of Britain and Germany.
+  w: [britain, germany]

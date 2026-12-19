@@ -1,0 +1,284 @@
+# People of Japan (see india.yaml for the format)
+himiko:
+  n: Himiko
+  y: died c. 248
+  r: Queen of Wa
+  a: A shaman queen described in Chinese records, who ruled the land of Yamatai and sent envoys to the Wei court.
+shotoku:
+  n: Prince Shōtoku
+  y: 574–622
+  r: Regent
+  a: A regent credited with Japan's first constitution, of seventeen articles, and with spreading Buddhism. Many legends grew around him.
+  k: [Shōtoku]
+shomu:
+  n: Emperor Shōmu
+  y: 701–756
+  r: Emperor of Japan
+  a: A devout Buddhist emperor who ordered temples in every province and the Great Buddha of Tōdai-ji at Nara, dedicated in 752.
+  c: {komyo: empress, gyoki: monk who raised support for the Buddha, bodhisena: Indian monk who opened its eyes}
+  k: [Shōmu]
+komyo:
+  n: Empress Kōmyō
+  y: 701–760
+  r: Empress of Japan
+  a: The first empress from outside the royal family, who founded hospitals and gave Shōmu's treasures to Tōdai-ji, where they still lie in the Shōsōin.
+  c: {shomu: husband}
+  k: [Kōmyō]
+gyoki:
+  n: Gyōki
+  y: 668–749
+  r: Buddhist monk
+  a: A monk of the people who built bridges and ponds, and was asked to raise support for the Great Buddha.
+  c: {shomu: his emperor}
+  k: [Gyōki]
+bodhisena:
+  n: Bodhisena
+  y: 704–760
+  r: Indian monk
+  a: A Brahmin from India who travelled to Japan and painted in the eyes of the Great Buddha at its dedication in 752.
+  c: {shomu: his patron}
+  w: [india]
+kuninaka:
+  n: Kuninaka no Kimimaro
+  y: died 774
+  r: Sculptor
+  a: The grandson of a Korean immigrant who directed the casting of the Great Buddha at Nara.
+  k: [Kuninaka]
+kukai:
+  n: Kūkai
+  y: 774–835
+  r: Monk
+  a: The founder of Shingon Buddhism, who studied in China and built a monastery on Mount Kōya.
+  k: [Kūkai]
+saicho:
+  n: Saichō
+  y: 767–822
+  r: Monk
+  a: The founder of the Tendai school on Mount Hiei near Kyoto.
+  k: [Saichō]
+michinaga:
+  n: Fujiwara no Michinaga
+  y: 966–1028
+  r: Regent
+  a: The most powerful Fujiwara, who married four daughters to emperors and ruled through them.
+  c: {shoshi: daughter, murasaki: in his daughter's service}
+  k: [Michinaga]
+shoshi:
+  n: Empress Shōshi
+  y: 988–1074
+  r: Empress of Japan
+  a: Michinaga's daughter and empress, whose court included Murasaki Shikibu.
+  c: {michinaga: father, murasaki: lady-in-waiting}
+  k: [Shōshi]
+murasaki:
+  n: Murasaki Shikibu
+  y: c. 973–c. 1014
+  r: Writer
+  a: A lady-in-waiting to Empress Shōshi who wrote The Tale of Genji, often called the world's first novel.
+  c: {shoshi: her empress, sei-shonagon: rival writer}
+  k: [Murasaki@heian, Lady Murasaki]
+sei-shonagon:
+  n: Sei Shōnagon
+  y: c. 966–1025
+  r: Writer
+  a: A lady-in-waiting to a rival empress, whose witty Pillow Book is full of lists of things she loved and hated.
+  c: {murasaki: rival}
+kiyomori:
+  n: Taira no Kiyomori
+  y: 1118–1181
+  r: Warlord
+  a: The Taira leader who dominated the court until the Minamoto rose against his clan.
+  k: [Kiyomori]
+yoritomo:
+  n: Minamoto no Yoritomo
+  y: 1147–1199
+  r: First shogun of Kamakura
+  a: The Minamoto leader who destroyed the Taira and set up a warrior government at Kamakura, becoming shogun in 1192. He turned against his brilliant brother Yoshitsune.
+  c: {yoshitsune: half-brother}
+  k: [Yoritomo]
+yoshitsune:
+  n: Minamoto no Yoshitsune
+  y: 1159–1189
+  r: General
+  a: The brilliant young general who won the war against the Taira and was hunted down by his jealous brother, a tragic hero of Japanese legend.
+  c: {yoritomo: half-brother}
+  k: [Yoshitsune]
+tokimune:
+  n: Hōjō Tokimune
+  y: 1251–1284
+  r: Regent of the shogunate
+  a: The regent who refused Kublai's demands and organised the defence against both Mongol invasions.
+  c: {kublai: his enemy}
+  k: [Tokimune]
+suenaga:
+  n: Takezaki Suenaga
+  y: 1246–after 1314
+  r: Samurai
+  a: A samurai of Kyushu who fought both Mongol invasions and had a picture scroll made of his deeds to prove his claim to a reward.
+  c: {tokimune: the regent}
+go-daigo:
+  n: Emperor Go-Daigo
+  y: 1288–1339
+  r: Emperor of Japan
+  a: The emperor who overthrew the Kamakura shogunate in 1333 and was then driven out by Ashikaga Takauji.
+  c: {takauji: his betrayer}
+  k: [Go-Daigo]
+takauji:
+  n: Ashikaga Takauji
+  y: 1305–1358
+  r: Shogun
+  a: The general who turned against Go-Daigo and founded the Ashikaga shogunate.
+yoshimitsu:
+  n: Ashikaga Yoshimitsu
+  y: 1358–1408
+  r: Shogun
+  a: The shogun who built the Golden Pavilion in Kyoto and traded with Ming China.
+  k: [Yoshimitsu]
+nichiren:
+  n: Nichiren
+  y: 1222–1282
+  r: Buddhist teacher
+  a: A fiery monk who taught that chanting the name of the Lotus Sutra was the only way, and predicted foreign invasion.
+shinran:
+  n: Shinran
+  y: 1173–1263
+  r: Buddhist teacher
+  a: The founder of True Pure Land Buddhism, who taught salvation by faith in Amida alone.
+nobunaga:
+  n: Oda Nobunaga
+  y: 1534–1582
+  r: Warlord
+  a: The ruthless lord who began the unification of Japan, used massed muskets at Nagashino and was trapped and killed in a temple by one of his generals.
+  c: {hideyoshi: his general, ieyasu: ally}
+  k: [Nobunaga]
+hideyoshi:
+  n: Toyotomi Hideyoshi
+  y: 1537–1598
+  r: Unifier of Japan
+  a: A peasant's son who rose under Nobunaga, completed the unification of Japan and invaded Korea in 1592.
+  c: {nobunaga: his lord, ieyasu: rival and successor}
+  k: [Hideyoshi]
+  w: [korea]
+ieyasu:
+  n: Tokugawa Ieyasu
+  y: 1543–1616
+  r: Shogun
+  a: The patient lord who won at Sekigahara in 1600 and founded the Tokugawa shogunate, which ruled from Edo for over 250 years.
+  c: {nobunaga: ally, hideyoshi: rival}
+  k: [Ieyasu]
+yaita-kinbei:
+  n: Yaita Kinbei
+  y: 16th century
+  r: Swordsmith
+  a: The swordsmith of Tanegashima who copied the first Portuguese muskets in 1543. Island tradition says he gave his daughter Wakasa in marriage to a Portuguese to learn how to make the screw.
+  c: {wakasa: daughter}
+wakasa:
+  n: Wakasa
+  y: 16th century
+  r: Daughter of Yaita Kinbei
+  a: The swordsmith's daughter who, in Tanegashima's tradition, married a Portuguese sailor so her father could learn the secret of the musket. Her story is legend rather than record.
+  c: {yaita-kinbei: father}
+  k: [Wakasa@sengoku]
+asano:
+  n: Asano Naganori
+  y: 1667–1701
+  r: Lord of Akō
+  a: A young lord who drew his sword on the official Kira in the shogun's castle and was ordered to kill himself, leading to the revenge of the 47 rōnin.
+  c: {kira: his enemy, oishi: his chief retainer}
+  k: [Asano, Lord Asano]
+kira:
+  n: Kira Yoshinaka
+  y: 1641–1703
+  r: Court official
+  a: The master of ceremonies Asano attacked, killed by Asano's 47 masterless samurai in December 1702.
+  c: {asano: his enemy}
+  k: [Kira@edo]
+oishi:
+  n: Ōishi Kuranosuke
+  y: 1659–1703
+  r: Samurai
+  a: Asano's chief retainer, who planned the revenge of the 47 rōnin and then, with them, committed ritual suicide.
+  c: {asano: his lord}
+  k: [Oishi, Ōishi]
+perry:
+  n: Matthew Perry
+  y: 1794–1858
+  r: American naval officer
+  a: The commodore whose ‘black ships’ forced Japan to open its ports in 1853–54.
+  k: [Perry@edo|meiji]
+emperor-meiji:
+  n: Emperor Meiji
+  y: 1852–1912
+  r: Emperor of Japan
+  a: The young emperor in whose name the shogunate was overthrown in 1868 and Japan was modernised.
+iwakura:
+  n: Iwakura Tomomi
+  y: 1825–1883
+  r: Statesman
+  a: The court noble who led the mission of 1871–73 to America and Europe, with five girls sent to study in America.
+  k: [Iwakura]
+kido:
+  n: Kido Takayoshi
+  y: 1833–1877
+  r: Statesman
+  a: A leader of Chōshū and one of the main architects of the Meiji restoration.
+saigo:
+  n: Saigō Takamori
+  y: 1828–1877
+  r: Samurai leader
+  a: A hero of the restoration who led the last samurai rising at Satsuma in 1877 and died in it.
+  k: [Saigo Takamori]
+okubo:
+  n: Ōkubo Toshimichi
+  y: 1830–1878
+  r: Statesman
+  a: A Satsuma leader of the new government, assassinated in 1878.
+  k: [Ōkubo]
+ume:
+  n: Tsuda Umeko
+  y: 1864–1929
+  r: Educator
+  a: The youngest of the girls sent to America in 1871, at six. She later founded a women's college in Tokyo.
+  c: {sutematsu: fellow student, shigeko: fellow student}
+  k: [Ume@meiji]
+sutematsu:
+  n: Ōyama Sutematsu
+  y: 1860–1919
+  r: Educator
+  a: One of the girls sent to America in 1871, who graduated from Vassar and married a general.
+  c: {ume: friend, shigeko: friend}
+  k: [Sutematsu, Yamakawa Sutematsu]
+shigeko:
+  n: Uryū Shigeko
+  y: 1862–1928
+  r: Musician
+  a: One of the girls sent to America in 1871, who studied music at Vassar and became one of Japan's first women college teachers.
+  c: {ume: friend, sutematsu: friend}
+  k: [Shigeko, Nagai Shigeko]
+ito:
+  n: Itō Hirobumi
+  y: 1841–1909
+  r: Prime minister of Japan
+  a: The statesman who wrote Japan's constitution and was its first prime minister. As resident-general of Korea he was shot by a Korean patriot in 1909.
+  k: [Ito Hirobumi]
+  w: [korea]
+hirohito:
+  n: Hirohito
+  y: 1901–1989
+  r: Emperor of Japan
+  a: The emperor in whose name Japan fought from 1937 to 1945. His radio broadcast of surrender in August 1945 was the first time his people heard his voice.
+  k: [Emperor Hirohito]
+  w: [china]
+macarthur:
+  n: Douglas MacArthur
+  y: 1880–1964
+  r: American general
+  a: The general who ran the occupation of Japan and led the UN forces in Korea until he was dismissed.
+  k: [MacArthur]
+  w: [korea]
+abe:
+  n: Shinzo Abe
+  y: 1954–2022
+  r: Prime minister of Japan
+  a: Japan's longest-serving prime minister, shot dead while campaigning in 2022.
+  k: [Abe@japan-postwar]

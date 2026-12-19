@@ -1,0 +1,208 @@
+# People of Mexico (see india.yaml for the format)
+spearthrower-owl:
+  n: Spearthrower Owl
+  y: died 439
+  r: Ruler of Teotihuacan?
+  a: A mysterious lord, probably of Teotihuacan, whose son Yax Nuun Ahiin was put on the throne of Tikal in 379.
+  c: {yax-nuun-ahiin: son, sihyaj-kahk: his general}
+sihyaj-kahk:
+  n: Sihyaj K'ahk'
+  y: 4th century
+  r: Teotihuacan general
+  a: ‘Fire is Born’, a warlord from Teotihuacan who arrived at Tikal on 16 January 378, the day its king Chak Tok Ich'aak died, and installed a new dynasty.
+  c: {chak-tok-ichaak: king who died the day he arrived, spearthrower-owl: his lord, yax-nuun-ahiin: the boy he made king}
+chak-tok-ichaak:
+  n: Chak Tok Ich'aak
+  y: died 378
+  r: King of Tikal
+  a: The Maya king of Tikal who ‘entered the water’, that is died, on the day Sihyaj K'ahk' arrived in 378.
+  c: {sihyaj-kahk: arrived the day he died}
+yax-nuun-ahiin:
+  n: Yax Nuun Ahiin
+  y: r. 379–404
+  r: King of Tikal
+  a: A boy, son of Spearthrower Owl, made king of Tikal by the Teotihuacan newcomers. His tomb was found at Tikal.
+  c: {spearthrower-owl: father, sihyaj-kahk: put him on the throne}
+pakal:
+  n: K'inich Janaab Pakal
+  y: 603–683
+  r: King of Palenque
+  a: A king who ruled Palenque for 68 years and was buried in a carved sarcophagus inside the Temple of the Inscriptions.
+  k: [Pakal]
+itzcoatl:
+  n: Itzcoatl
+  y: r. 1427–1440
+  r: Aztec ruler
+  a: The ruler who led the Triple Alliance that broke the Tepanec empire and founded Aztec power, then burned older books to rewrite history.
+  c: {nezahualcoyotl: ally}
+nezahualcoyotl:
+  n: Nezahualcoyotl
+  y: 1402–1472
+  r: King of Texcoco
+  a: The poet-king of Texcoco, ally of the Mexica, famous for his laws, gardens and poems.
+  c: {itzcoatl: ally}
+moctezuma:
+  n: Moctezuma II
+  y: c. 1466–1520
+  r: Aztec emperor
+  a: The ruler of Tenochtitlan who welcomed Cortés into the city in 1519, was taken hostage and died during the fighting in 1520.
+  c: {cortes: his captor, malintzin: interpreter between them}
+  k: [Moctezuma@aztecs|toltecs, Montezuma]
+cortes:
+  n: Hernán Cortés
+  y: 1485–1547
+  r: Spanish conquistador
+  a: A Spanish settler of Cuba who landed in Mexico in 1519, allied with the Tlaxcalans and others against the Aztecs, and took Tenochtitlan in 1521.
+  c: {moctezuma: his hostage, malintzin: interpreter and mother of his son, aguilar: interpreter, charles-v: his king}
+  k: [Cortés]
+  w: [spain]
+malintzin:
+  n: Malintzin
+  y: c. 1500–c. 1529
+  r: Interpreter
+  a: A Nahua noblewoman sold into slavery among the Maya, given to Cortés in 1519. She became his interpreter and adviser, and is remembered both as a traitor and as a mother of Mexico.
+  c: {cortes: whom she served, aguilar: fellow interpreter, moctezuma: whom she interpreted for}
+  k: [La Malinche, Doña Marina, Marina@aztecs]
+aguilar:
+  n: Jerónimo de Aguilar
+  y: 1489–c. 1531
+  r: Interpreter
+  a: A Spanish priest shipwrecked in Yucatán who spent eight years among the Maya and translated Maya to Spanish for Cortés.
+  c: {malintzin: fellow interpreter, cortes: his commander}
+  k: [Aguilar@aztecs]
+sahagun:
+  n: Bernardino de Sahagún
+  y: c. 1499–1590
+  r: Friar and scholar
+  a: A Franciscan who worked with Nahua scholars to record Aztec life and the conquest from their side in the Florentine Codex.
+  k: [Sahagún]
+sor-juana:
+  n: Sor Juana Inés de la Cruz
+  y: 1648–1695
+  r: Poet and nun
+  a: A brilliant self-taught poet who became a nun to be free to study. She defended women's right to learn, but was forced to give up her books.
+  k: [Sor Juana]
+hidalgo:
+  n: Miguel Hidalgo
+  y: 1753–1811
+  r: Priest and rebel
+  a: The parish priest of Dolores who rang his church bell on 16 September 1810 and called his people to rise, starting the war of independence. He was captured and shot.
+  c: {allende: fellow leader, morelos: successor}
+  k: [Father Hidalgo, Hidalgo@mexico-independence|spain-bourbons]
+allende:
+  n: Ignacio Allende
+  y: 1769–1811
+  r: Army officer and rebel
+  a: A Creole officer who planned the rising with Hidalgo and was executed with him.
+  c: {hidalgo: fellow leader}
+  k: [Allende]
+morelos:
+  n: José María Morelos
+  y: 1765–1815
+  r: Priest and rebel
+  a: A priest who took over the struggle after Hidalgo's death and called for an end to slavery and caste.
+  c: {hidalgo: his predecessor}
+  k: [Morelos]
+iturbide:
+  n: Agustín de Iturbide
+  y: 1783–1824
+  r: Emperor of Mexico
+  a: A royalist officer who switched sides, won independence in 1821 and made himself emperor. He was shot after returning from exile.
+  k: [Iturbide]
+santa-anna:
+  n: Antonio López de Santa Anna
+  y: 1794–1876
+  r: President of Mexico
+  a: A general who was president eleven times, took the Alamo and lost half of Mexico to the United States.
+  k: [Santa Anna]
+juarez:
+  n: Benito Juárez
+  y: 1806–1872
+  r: President of Mexico
+  a: A Zapotec orphan who became a lawyer and president, separated church and state and beat the French-backed emperor Maximilian.
+  c: {maximilian: had him shot}
+  k: [Juárez]
+maximilian:
+  n: Maximilian
+  y: 1832–1867
+  r: Emperor of Mexico
+  a: An Austrian archduke made emperor of Mexico by Napoleon III, abandoned by the French and shot by Juárez's men at Querétaro.
+  c: {napoleon-iii: his sponsor, juarez: his enemy}
+  k: [Maximilian@mexico-independence|france-19th]
+  w: [france]
+porfirio-diaz:
+  n: Porfirio Díaz
+  y: 1830–1915
+  r: President of Mexico
+  a: A general who ruled for over thirty years, building railways for foreign investors while peasants lost their land, until the revolution of 1910 drove him out.
+  c: {madero: overthrew him}
+  k: [Díaz@mexico-independence]
+madero:
+  n: Francisco Madero
+  y: 1873–1913
+  r: President of Mexico
+  a: A wealthy liberal who called the revolution of 1910 against Díaz, became president and was murdered in a coup.
+  k: [Madero]
+zapata:
+  n: Emiliano Zapata
+  y: 1879–1919
+  r: Revolutionary
+  a: The peasant leader of Morelos whose cry was ‘land and liberty’. He was ambushed and killed in 1919.
+  c: {villa: fellow revolutionary}
+  k: [Zapata]
+villa:
+  n: Pancho Villa
+  y: 1878–1923
+  r: Revolutionary
+  a: A former bandit who led the great army of the north in the revolution and raided the United States in 1916.
+  c: {zapata: fellow revolutionary}
+  k: [Villa@mexico-independence]
+carranza:
+  n: Venustiano Carranza
+  y: 1859–1920
+  r: President of Mexico
+  a: The revolutionary leader under whom the constitution of 1917 was written.
+  k: [Carranza]
+cardenas:
+  n: Lázaro Cárdenas
+  y: 1895–1970
+  r: President of Mexico
+  a: The president who handed out land to millions of peasants and nationalised the oil industry in 1938.
+  k: [Cárdenas]
+frida:
+  n: Frida Kahlo
+  y: 1907–1954
+  r: Painter
+  a: A painter of vivid self-portraits, married to Diego Rivera.
+  c: {diego-rivera: husband}
+  k: [Frida]
+diego-rivera:
+  n: Diego Rivera
+  y: 1886–1957
+  r: Painter
+  a: The muralist who painted Mexico's history on public walls.
+  c: {frida: wife}
+  k: [Rivera@modern-mexico]
+octavio-paz:
+  n: Octavio Paz
+  y: 1914–1998
+  r: Poet
+  a: The poet and essayist who resigned as ambassador to India after the Tlatelolco massacre of 1968, and won the Nobel Prize in 1990.
+fox:
+  n: Vicente Fox
+  y: born 1942
+  r: President of Mexico
+  a: The president elected in 2000, ending 71 years of rule by the PRI.
+  k: [Fox@modern-mexico]
+amlo:
+  n: Andrés Manuel López Obrador
+  y: born 1953
+  r: President of Mexico
+  a: A left-wing populist president from 2018 to 2024.
+  k: [López Obrador]
+sheinbaum:
+  n: Claudia Sheinbaum
+  y: born 1962
+  r: President of Mexico
+  a: A climate scientist and Mexico's first woman president, elected in 2024.
+  k: [Sheinbaum]

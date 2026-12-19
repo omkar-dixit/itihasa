@@ -1,0 +1,243 @@
+# People of Southeast Asia (see india.yaml for the format)
+kaundinya:
+  n: Kaundinya
+  y: legend
+  r: Founder of Funan in legend
+  a: A Brahmin from India said to have married the local queen Liuye and founded the kingdom of Funan.
+  c: {liuye: wife in legend}
+liuye:
+  n: Liuye
+  y: legend
+  r: Queen of Funan in legend
+  a: The local queen of Funan who, in Chinese accounts, fought and then married the Indian Kaundinya.
+  c: {kaundinya: husband in legend}
+fan-xun:
+  n: Fan Xun
+  y: 3rd century
+  r: King of Funan
+  a: The king who received the Chinese envoys Kang Tai and Zhu Ying around 245.
+  c: {kang-tai: Chinese envoy, zhu-ying: Chinese envoy}
+kang-tai:
+  n: Kang Tai
+  y: 3rd century
+  r: Chinese envoy
+  a: An envoy of the Wu kingdom whose report on Funan, quoted in later books, is our best description of it.
+  c: {zhu-ying: fellow envoy, fan-xun: the king he met}
+  w: [china]
+zhu-ying:
+  n: Zhu Ying
+  y: 3rd century
+  r: Chinese envoy
+  a: Kang Tai's fellow envoy to Funan.
+  c: {kang-tai: fellow envoy}
+yijing:
+  n: Yijing
+  y: 635–713
+  r: Chinese Buddhist pilgrim
+  a: A monk who studied in Srivijaya and at Nalanda, and advised Chinese pilgrims to learn Sanskrit at Palembang first.
+  k: [Yijing@srivijaya]
+  w: [china, india]
+balaputra:
+  n: Balaputra
+  y: 9th century
+  r: King of Srivijaya
+  a: A Sailendra prince who lost Java and became king of Srivijaya, building a monastery at Nalanda.
+jayavarman-ii:
+  n: Jayavarman II
+  y: c. 770–835
+  r: Founder of Angkor
+  a: The king who in 802 declared himself universal monarch on Phnom Kulen, freeing Cambodia from Java and founding the Khmer empire.
+suryavarman-ii:
+  n: Suryavarman II
+  y: r. 1113–c. 1150
+  r: Khmer king
+  a: The king who built Angkor Wat as his temple to Vishnu and tomb.
+jayavarman-vii:
+  n: Jayavarman VII
+  y: c. 1122–1218
+  r: Khmer king
+  a: A Buddhist king who drove out the Cham invaders, built Angkor Thom with the smiling faces of the Bayon and over a hundred hospitals.
+zhou-daguan:
+  n: Zhou Daguan
+  y: c. 1270–1346
+  r: Chinese envoy
+  a: A member of a Yuan embassy who lived in Angkor in 1296–97 and wrote the only eyewitness description of the city.
+  w: [china]
+anawrahta:
+  n: Anawrahta
+  y: 1015–1078
+  r: King of Pagan
+  a: The founder of the first Burmese empire, who made Theravada Buddhism its faith.
+ngo-quyen:
+  n: Ngo Quyen
+  y: 897–944
+  r: Vietnamese king
+  a: The general who won independence from China in 938 by planting stakes in the Bach Dang river to wreck the enemy fleet.
+kertanagara:
+  n: Kertanagara
+  y: died 1292
+  r: King of Singhasari
+  a: A Javanese king who humiliated Kublai Khan's envoy and was killed by a rival before the Mongol fleet arrived.
+  c: {kublai: whose envoy he insulted, raden-wijaya: son-in-law}
+raden-wijaya:
+  n: Raden Wijaya
+  y: died 1309
+  r: Founder of Majapahit
+  a: Kertanagara's son-in-law, who used the Mongol invaders to defeat his enemy, then turned on them and founded Majapahit.
+  c: {kertanagara: father-in-law}
+gajah-mada:
+  n: Gajah Mada
+  y: died 1364
+  r: Chief minister of Majapahit
+  a: The minister who swore not to taste spice until he had united the archipelago, and built Majapahit's empire.
+  c: {hayam-wuruk: his king}
+hayam-wuruk:
+  n: Hayam Wuruk
+  y: 1334–1389
+  r: King of Majapahit
+  a: The king of Majapahit at its height, whose tours are described in the poem Nagarakretagama.
+  c: {gajah-mada: chief minister}
+parameswara:
+  n: Parameswara
+  y: c. 1344–1414
+  r: Founder of Malacca
+  a: A prince from Palembang who founded Malacca around 1400, sought Ming protection and, by tradition, became a Muslim.
+  c: {zheng-he: visited his port}
+albuquerque:
+  n: Afonso de Albuquerque
+  y: 1453–1515
+  r: Portuguese governor
+  a: The commander who built Portugal's sea empire in Asia, taking Goa in 1510, Malacca in 1511 and Hormuz in 1515.
+  k: [Albuquerque]
+  w: [portugal, india, arabia]
+tome-pires:
+  n: Tomé Pires
+  y: c. 1465–1540
+  r: Portuguese apothecary
+  a: An apothecary in Malacca whose Suma Oriental describes the trade of all Asia. He said whoever is lord of Malacca has his hand on the throat of Venice.
+  k: [Tomé Pires]
+magellan:
+  n: Ferdinand Magellan
+  y: c. 1480–1521
+  r: Navigator
+  a: A Portuguese captain who led a Spanish fleet around South America and across the Pacific, and was killed at Mactan by Lapu-Lapu's warriors.
+  c: {lapu-lapu: killed him}
+  k: [Magellan]
+  w: [spain, portugal]
+lapu-lapu:
+  n: Lapu-Lapu
+  y: died c. 1542
+  r: Chief of Mactan
+  a: The chief whose warriors killed Magellan in 1521, honoured in the Philippines as the first to resist Europeans.
+  c: {magellan: killed in battle with his men}
+coen:
+  n: Jan Pieterszoon Coen
+  y: 1587–1629
+  r: Dutch governor-general
+  a: The VOC chief who founded Batavia and massacred the people of the Banda Islands to control the nutmeg trade.
+  k: [Coen]
+raffles:
+  n: Stamford Raffles
+  y: 1781–1826
+  r: British colonial official
+  a: The official who founded Singapore as a British port in 1819.
+  k: [Raffles]
+  w: [britain]
+mongkut:
+  n: King Mongkut
+  y: 1804–1868
+  r: King of Siam
+  a: A former monk and scholar who opened Siam to the West while keeping it independent.
+  c: {chulalongkorn: son}
+  k: [Mongkut]
+chulalongkorn:
+  n: King Chulalongkorn
+  y: 1853–1910
+  r: King of Siam
+  a: Mongkut's son, who abolished slavery and modernised Siam, the only state in the region never colonised.
+  c: {mongkut: father}
+  k: [Chulalongkorn]
+thibaw:
+  n: King Thibaw
+  y: 1859–1916
+  r: Last king of Burma
+  a: The last king of Burma, deposed by the British in 1885 and exiled to India with Queen Supayalat.
+  c: {supayalat: wife}
+  k: [Thibaw]
+supayalat:
+  n: Queen Supayalat
+  y: 1859–1925
+  r: Last queen of Burma
+  a: Thibaw's strong-willed queen, who went with him into exile at Ratnagiri in India.
+  c: {thibaw: husband}
+  k: [Supayalat]
+rizal:
+  n: José Rizal
+  y: 1861–1896
+  r: Writer and patriot
+  a: A Filipino doctor and novelist whose books exposed Spanish rule. His execution in 1896 fired the revolution.
+  k: [Rizal]
+aguinaldo:
+  n: Emilio Aguinaldo
+  y: 1869–1964
+  r: Revolutionary leader
+  a: The general who declared the Philippines independent in 1898 and fought the Americans.
+  k: [Aguinaldo]
+ho-chi-minh:
+  n: Ho Chi Minh
+  y: 1890–1969
+  r: Leader of Vietnam
+  a: A revolutionary who worked in Paris and Moscow, declared Vietnam independent in 1945 and led the wars against France and the United States.
+  w: [france]
+sukarno:
+  n: Sukarno
+  y: 1901–1970
+  r: First president of Indonesia
+  a: The nationalist who declared Indonesia independent in 1945 and hosted the Bandung conference of 1955.
+  c: {hatta: vice-president, suharto: pushed him aside}
+hatta:
+  n: Mohammad Hatta
+  y: 1902–1980
+  r: Vice-president of Indonesia
+  a: Sukarno's partner in declaring independence.
+  k: [Hatta]
+suharto:
+  n: Suharto
+  y: 1921–2008
+  r: President of Indonesia
+  a: The general who took power in 1965–67 amid mass killings of communists and ruled until 1998.
+  c: {sukarno: pushed him aside}
+aung-san:
+  n: Aung San
+  y: 1915–1947
+  r: Burmese leader
+  a: The founder of Burma's army, who won independence from Britain and was assassinated months before it came.
+  c: {aung-san-suu-kyi: daughter}
+aung-san-suu-kyi:
+  n: Aung San Suu Kyi
+  y: born 1945
+  r: Burmese leader
+  a: Aung San's daughter, a democracy leader held for years by the army, who led the government from 2016 until the coup of 2021.
+  c: {aung-san: father}
+pol-pot:
+  n: Pol Pot
+  y: 1925–1998
+  r: Khmer Rouge leader
+  a: The leader whose regime emptied Cambodia's cities and killed about a quarter of its people in 1975–79.
+lee-kuan-yew:
+  n: Lee Kuan Yew
+  y: 1923–2015
+  r: Prime minister of Singapore
+  a: The founder of modern Singapore, who led it from 1959 to 1990.
+marcos:
+  n: Ferdinand Marcos
+  y: 1917–1989
+  r: President of the Philippines
+  a: The president who ruled under martial law and was driven out by the ‘People Power’ protests of 1986.
+  k: [Marcos@modern-sea]
+mahathir:
+  n: Mahathir Mohamad
+  y: born 1925
+  r: Prime minister of Malaysia
+  a: The prime minister who drove Malaysia's industrial boom.
+  k: [Mahathir]

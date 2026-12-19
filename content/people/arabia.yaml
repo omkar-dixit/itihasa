@@ -1,0 +1,244 @@
+# People of Arabia (see india.yaml for the format)
+aelius-gallus:
+  n: Aelius Gallus
+  y: 1st century BCE
+  r: Roman governor of Egypt
+  a: The prefect Augustus sent to conquer the incense lands of southern Arabia in 26–25 BCE. Misled, sick and thirsty, his army turned back.
+  c: {augustus: his emperor, syllaeus: his guide, strabo: his friend who wrote the story}
+syllaeus:
+  n: Syllaeus
+  y: died 6 BCE
+  r: Nabataean minister
+  a: The chief minister of the Nabataean king, who guided the Roman army into Arabia and was blamed for leading it astray. He was later executed in Rome.
+  c: {aelius-gallus: the general he guided}
+strabo:
+  n: Strabo
+  y: c. 64 BCE–24 CE
+  r: Greek geographer
+  a: The author of the Geography, who described the Arabian expedition of his friend Aelius Gallus.
+  c: {aelius-gallus: friend}
+dhu-nuwas:
+  n: Dhu Nuwas
+  y: died c. 525
+  r: King of Himyar
+  a: A Jewish king of Yemen who massacred the Christians of Najran, bringing an invasion from Aksum.
+  c: {kaleb: invaded his kingdom}
+  w: [ethiopia]
+abraha:
+  n: Abraha
+  y: 6th century
+  r: Ruler of Yemen
+  a: An Aksumite general who made himself ruler of Yemen. Tradition says he marched on Mecca with an elephant in the ‘Year of the Elephant’, about 570.
+  c: {kaleb: his former king}
+  w: [ethiopia]
+muhammad:
+  n: The Prophet Muhammad
+  y: c. 570–632
+  r: Prophet of Islam
+  a: A merchant of Mecca who from about 610 preached the revelations collected in the Quran. Driven out in 622, he built a community at Medina and returned to Mecca in triumph in 630.
+  c: {khadija: first wife, ali: cousin and son-in-law, fatima: daughter, abu-bakr: friend and father-in-law, umar: companion and father-in-law, abu-talib: uncle and protector, aisha: wife}
+  k: [Prophet Muhammad, the Prophet Muhammad, Muhammad@prophet|aksum|arabia-ancient, the Prophet@prophet|arabia-caliphates|aksum|caliphs|abbasid-baghdad|islamic-egypt|arabia-ancient]
+  w: [ethiopia, persia, mesopotamia, egypt]
+khadija:
+  n: Khadija
+  y: c. 555–619
+  r: First wife of the Prophet
+  a: A wealthy widow of Mecca who employed the young Muhammad, proposed marriage to him and was the first to believe in his message.
+  c: {muhammad: husband, fatima: daughter}
+abu-talib:
+  n: Abu Talib
+  y: died c. 619
+  r: Muhammad's uncle
+  a: The head of the clan of Hashim who raised and protected his nephew Muhammad, though he never accepted Islam.
+  c: {muhammad: nephew, ali: son}
+abu-bakr:
+  n: Abu Bakr
+  y: c. 573–634
+  r: First caliph
+  a: Muhammad's closest friend and father-in-law, who led the community after his death and won back the breakaway tribes in the Ridda wars.
+  c: {muhammad: friend and son-in-law, aisha: daughter, umar: successor}
+  k: [Abu Bakr@prophet|arabia-caliphates|aksum]
+umar:
+  n: Umar
+  y: c. 584–644
+  r: Second caliph
+  a: A forceful companion of the Prophet under whom the Arabs conquered Syria, Iraq, Egypt and Iran. He was murdered in the mosque of Medina.
+  c: {abu-bakr: predecessor, hafsa: daughter, uthman: successor}
+  k: [Umar@prophet|arabia-caliphates, Umar ibn al-Khattab]
+uthman:
+  n: Uthman
+  y: c. 576–656
+  r: Third caliph
+  a: A rich merchant of the Umayyad clan who had the standard text of the Quran prepared and other copies burned. He was murdered by rebels in Medina.
+  c: {umar: predecessor, ali: successor, zayd-ibn-thabit: led his committee on the Quran}
+  k: [Uthman@prophet|aksum|arabia-caliphates]
+ali:
+  n: Ali ibn Abi Talib
+  y: c. 600–661
+  r: Fourth caliph
+  a: The Prophet's cousin and son-in-law, the first imam of the Shia. He ruled from Kufa during a civil war and was murdered there.
+  c: {muhammad: cousin and father-in-law, fatima: wife, husayn: son, abu-talib: father, muawiya: rival}
+  k: [Ali@prophet|abbasid-baghdad|arabia-caliphates]
+  w: [mesopotamia]
+fatima:
+  n: Fatima
+  y: c. 605–632
+  r: The Prophet's daughter
+  a: Muhammad's daughter by Khadija and Ali's wife, mother of Hasan and Husayn. The Fatimid caliphs claimed descent from her.
+  c: {muhammad: father, ali: husband, husayn: son, khadija: mother}
+  k: [Fatima@prophet|islamic-egypt]
+  w: [egypt]
+aisha:
+  n: Aisha
+  y: c. 613–678
+  r: Wife of the Prophet
+  a: Abu Bakr's daughter, a much-quoted source of the Prophet's sayings, who fought against Ali in the Battle of the Camel.
+  c: {muhammad: husband, abu-bakr: father}
+  k: [Aisha@prophet]
+hafsa:
+  n: Hafsa
+  y: c. 605–665
+  r: Wife of the Prophet
+  a: Umar's daughter, who kept the sheets of the Quran collected under Abu Bakr. Uthman's committee used them for the standard copy.
+  c: {umar: father, muhammad: husband}
+zayd-ibn-thabit:
+  n: Zayd ibn Thabit
+  y: c. 610–660
+  r: Scribe of the Prophet
+  a: A young man of Medina who wrote down the revelations for Muhammad and led the committees that gathered and standardised the Quran.
+  c: {uthman: the caliph he worked for, muhammad: wrote for him}
+ibn-masud:
+  n: Abdullah ibn Mas'ud
+  y: died c. 653
+  r: Companion of the Prophet
+  a: An early convert who learned much of the Quran from the Prophet himself and at first refused to give up his own copy in Kufa.
+  c: {uthman: whose order he resisted}
+khalid:
+  n: Khalid ibn al-Walid
+  y: died 642
+  r: General
+  a: ‘The Sword of God’, a Meccan general who won the Ridda wars and the battle of the Yarmuk against the Byzantines.
+  c: {abu-bakr: his caliph}
+muawiya:
+  n: Mu'awiya
+  y: r. 661–680
+  r: First Umayyad caliph
+  a: Governor of Syria who fought Ali and founded the Umayyad dynasty, ruling from Damascus. He made his son Yazid his heir.
+  c: {ali: rival, yazid: son}
+  w: [mesopotamia]
+yazid:
+  n: Yazid I
+  y: r. 680–683
+  r: Umayyad caliph
+  a: Mu'awiya's son, whose army killed Husayn at Karbala and besieged Mecca.
+  c: {muawiya: father, husayn: killed by his army}
+  k: [Yazid@arabia-caliphates|abbasid-baghdad]
+husayn:
+  n: Husayn ibn Ali
+  y: 626–680
+  r: Grandson of the Prophet
+  a: Ali's son, who refused to accept Yazid as caliph and was killed with his family and followers at Karbala. His martyrdom is mourned every year by Shia Muslims at Ashura.
+  c: {ali: father, fatima: mother, muhammad: grandfather, yazid: his army killed him}
+  k: [Husayn@abbasid-baghdad|arabia-caliphates|ottoman-iraq|ottoman-arabia]
+  w: [mesopotamia, persia]
+ibn-zubayr:
+  n: Abdullah ibn al-Zubayr
+  y: 624–692
+  r: Rival caliph
+  a: The son of a companion of the Prophet who ruled as caliph from Mecca for nine years until the Umayyads stormed the city.
+zubayda:
+  n: Zubayda
+  y: died 831
+  r: Abbasid queen
+  a: Harun al-Rashid's wife, who paid for wells, cisterns and rest stops along the pilgrim road from Kufa to Mecca, still called Darb Zubayda.
+  c: {harun: husband}
+  w: [mesopotamia]
+abu-tahir:
+  n: Abu Tahir al-Jannabi
+  y: c. 906–944
+  r: Qarmatian leader
+  a: The young leader of the radical Qarmatians of Bahrain who raided Mecca in 930, killed pilgrims and carried off the Black Stone for over twenty years.
+  k: [Abu Tahir]
+ibn-abd-al-wahhab:
+  n: Muhammad ibn Abd al-Wahhab
+  y: 1703–1792
+  r: Preacher
+  a: A preacher of Nejd who called for a strict return to the oneness of God and allied with Muhammad ibn Saud in 1744, founding the Saudi-Wahhabi alliance.
+  c: {muhammad-ibn-saud: his ally}
+  k: [Ibn Abd al-Wahhab]
+muhammad-ibn-saud:
+  n: Muhammad ibn Saud
+  y: died 1765
+  r: Ruler of Diriyah
+  a: The local emir who made a pact with Ibn Abd al-Wahhab and founded the first Saudi state.
+  c: {ibn-abd-al-wahhab: his ally}
+abdullah-ibn-saud:
+  n: Abdullah ibn Saud
+  y: died 1818
+  r: Last ruler of the first Saudi state
+  a: He surrendered Diriyah to Ibrahim Pasha in 1818 and was taken to Istanbul and beheaded.
+  c: {ibrahim-pasha: took Diriyah from him}
+ibn-saud:
+  n: Ibn Saud
+  y: 1875–1953
+  r: Founder of Saudi Arabia
+  a: Abdulaziz ibn Saud, an exile in Kuwait who retook Riyadh with a few dozen men in 1902, conquered most of Arabia and proclaimed the Kingdom of Saudi Arabia in 1932. Oil was struck in his reign.
+  c: {sharif-hussein: rival, king-faisal: son}
+  k: [Abdulaziz ibn Saud, Abdulaziz@saudi-kingdom]
+sharif-hussein:
+  n: Sharif Hussein
+  y: 1854–1931
+  r: Sharif of Mecca
+  a: The guardian of Mecca who launched the Arab Revolt against the Ottomans in 1916 on British promises of an Arab kingdom. Ibn Saud drove him out of the Hejaz.
+  c: {faisal-i: son, lawrence: British officer in the revolt, ibn-saud: rival}
+  k: [Hussein@saudi-kingdom, Sharif Hussein of Mecca]
+  w: [turkey, mesopotamia]
+king-faisal:
+  n: King Faisal
+  y: 1906–1975
+  r: King of Saudi Arabia
+  a: Ibn Saud's son, king from 1964, who abolished slavery, opened schools for girls and led the oil embargo of 1973. He was shot by a nephew.
+  c: {ibn-saud: father}
+  k: [Faisal ibn Abdulaziz]
+fahd:
+  n: King Fahd
+  y: 1921–2005
+  r: King of Saudi Arabia
+  a: The king who invited US troops to defend the kingdom after Iraq invaded Kuwait in 1990.
+  k: [Fahd]
+king-abdullah:
+  n: King Abdullah
+  y: 1924–2015
+  r: King of Saudi Arabia
+  a: A cautious reformer who sent tens of thousands of Saudis abroad to study.
+salman:
+  n: King Salman
+  y: born 1935
+  r: King of Saudi Arabia
+  a: King since 2015, who made his son Mohammed crown prince.
+  c: {mbs: son}
+  k: [Salman@gulf-today]
+mbs:
+  n: Mohammed bin Salman
+  y: born 1985
+  r: Crown prince of Saudi Arabia
+  a: King Salman's son, the kingdom's ruler in practice, who has let women drive and opened cinemas while crushing dissent and leading the war in Yemen.
+  c: {salman: father}
+  k: [MBS]
+juhayman:
+  n: Juhayman al-Otaybi
+  y: 1936–1980
+  r: Rebel leader
+  a: A former soldier who seized the Grand Mosque of Mecca in 1979 with hundreds of followers, proclaiming one of them the Mahdi.
+  k: [Juhayman]
+qaboos:
+  n: Sultan Qaboos
+  y: 1940–2020
+  r: Sultan of Oman
+  a: He overthrew his father in 1970 and modernised Oman over half a century.
+  k: [Qaboos]
+patricia-crone:
+  n: Patricia Crone
+  y: 1945–2015
+  r: Historian
+  a: A Danish-born historian of early Islam who questioned traditional accounts of Mecca's trade.

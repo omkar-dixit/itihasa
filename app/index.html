@@ -120,6 +120,50 @@ html.globe .cart{display:none}
 .vsel{width:100%;min-height:38px;font:15px var(--serif);background:var(--r2);color:var(--ri);border:1px solid var(--rl);border-radius:6px;padding:4px 6px}
 /* picture viewer */
 .pic img{cursor:zoom-in}
+/* tappable names: a quiet dotted underline, people warm, places cool */
+.reader,.lib,.glp{--gpu:color-mix(in srgb,var(--ra) 62%,transparent);--gqu:#2f7a76}
+[data-read=night]{--gqu:#7cc4bc}
+@media (prefers-color-scheme:dark){.reader:not([data-read=paper]):not([data-read=sepia]),.glp:not([data-read=paper]):not([data-read=sepia]){--gqu:#7cc4bc}}
+.gl{cursor:pointer;text-decoration-line:underline;text-decoration-style:dotted;text-decoration-thickness:1.6px;text-underline-offset:.22em;text-decoration-skip-ink:auto;border-radius:2px;-webkit-tap-highlight-color:transparent;transition:background .15s}
+.gl.gp{text-decoration-color:var(--gpu)}
+.gl.gq{text-decoration-color:color-mix(in srgb,var(--gqu) 75%,transparent)}
+.gl:hover,.gl:focus-visible,.gl.on{background:color-mix(in srgb,var(--ra) 11%,transparent);outline:none}
+.gl.gq:hover,.gl.gq:focus-visible,.gl.gq.on{background:color-mix(in srgb,var(--gqu) 14%,transparent)}
+.glhint{display:flex;gap:8px;align-items:flex-start;font-size:.82em;line-height:1.45;color:var(--rm);border:1px dashed var(--rl);border-radius:8px;padding:8px 10px;margin:4px 0 14px}
+.glhint .gl{pointer-events:none}
+.glhint button{margin-left:auto;background:none;border:0;color:var(--rm);font-size:20px;line-height:1;padding:0 2px;cursor:pointer}
+.glscrim{position:fixed;inset:0;z-index:28;background:#1d150a40}
+.glscrim[hidden]{display:none}
+.glp{position:fixed;z-index:29;left:8px;right:8px;bottom:calc(var(--tabH,0px) + 8px);max-height:min(70vh,560px);display:flex;flex-direction:column;background:var(--rp);color:var(--ri);border:1px solid var(--rl);border-radius:14px;box-shadow:0 10px 40px #2a1d0c55;font-family:var(--serif);overflow:hidden;animation:glin .18s ease-out}
+.glp[hidden]{display:none}
+@keyframes glin{from{transform:translateY(12px);opacity:0}}
+.glp.pop{left:auto;right:auto;bottom:auto;width:360px;max-height:min(70vh,520px)}
+.glbar{display:flex;align-items:center;justify-content:space-between;padding:4px 4px 0;min-height:34px}
+.glgrip{width:38px;height:4px;border-radius:2px;background:var(--rl)}
+.glp.pop .glgrip{visibility:hidden}
+.glback,.glx{min-width:40px;min-height:36px;background:none;border:0;color:var(--rm);font-size:26px;line-height:1;cursor:pointer;border-radius:8px}
+.glback[hidden]{visibility:hidden;display:block}
+.glbody{overflow-y:auto;overscroll-behavior:contain;padding:0 18px 16px;-webkit-overflow-scrolling:touch}
+.glt b{display:block;font:600 25px/1.15 var(--display);color:var(--ri)}
+.glt span{display:block;font-size:14.5px;color:var(--rm);margin-top:3px}
+.glinv{display:inline-block;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--ra);border:1px solid color-mix(in srgb,var(--ra) 45%,transparent);border-radius:999px;padding:1px 9px;margin:8px 0 0}
+.glbody p{font-size:16.5px;line-height:1.5;margin:10px 0}
+.glbody h4{font:600 12.5px/1 var(--serif);letter-spacing:.08em;text-transform:uppercase;color:var(--rm);margin:16px 0 6px}
+.glc{list-style:none;margin:0;padding:0}
+.glc li{padding:5px 0;border-bottom:1px solid var(--rl);font-size:16px;line-height:1.35}
+.glc li:last-child{border-bottom:0}
+.glc i{color:var(--rm);font-size:14.5px}
+.glc .gl{font-weight:600}
+.glnow{display:flex;gap:10px;align-items:baseline;margin:12px 0 8px;padding:9px 12px;background:var(--r2);border:1px solid var(--rl);border-radius:8px}
+.glnow span{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--gqu);font-weight:600;flex:none}
+.glnow b{font-weight:600;font-size:16px;line-height:1.35}
+.glmap{margin:0;border:1px solid var(--rl);border-radius:8px;overflow:hidden;line-height:0;min-height:60px;background:#cfddd5}
+.glmap svg{width:100%;height:auto;display:block}
+.glsub{font-size:14px!important;color:var(--rm);margin:12px 0 -4px!important}
+.glchips{display:flex;flex-wrap:wrap;gap:6px}
+.glchips button{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:1px;background:var(--r2);border:1px solid var(--rl);border-radius:8px;padding:6px 10px;color:var(--ri);font:600 14.5px/1.2 var(--serif);cursor:pointer;max-width:100%}
+.glchips small{font-weight:400;font-size:12.5px;color:var(--rm)}
+.glbody .btns{margin-top:14px}
 .viewer{position:fixed;inset:0;z-index:40;background:#0d0a06f2;color:#f4ead0;display:flex;flex-direction:column;touch-action:none}
 .viewer[hidden]{display:none}
 .vstage{flex:1;min-height:0;overflow:hidden;display:grid;place-items:center;touch-action:none}
@@ -264,7 +308,7 @@ html.globe #map .land{stroke:none}
 <div class="toast" id="toast" hidden><button class="go" id="toastGo"></button><button class="no" id="toastNo" aria-label="Dismiss">×</button></div>
 
 <style>
-.reader,.lib{--rp:var(--paper);--ri:var(--ink);--rm:var(--muted);--ra:var(--accent);--rl:var(--line);--r2:var(--paper2)}
+.reader,.lib,.glp{--rp:var(--paper);--ri:var(--ink);--rm:var(--muted);--ra:var(--accent);--rl:var(--line);--r2:var(--paper2)}
 [data-read=paper]{color-scheme:light;--rp:#fbf6ea;--ri:#23190d;--rm:#6b5d48;--ra:#7a2418;--rl:#e2d6bd;--r2:#f3ead6}
 [data-read=sepia]{color-scheme:light;--rp:#f1e3c4;--ri:#3a2a14;--rm:#6e5a3a;--ra:#7a2e14;--rl:#dcc9a2;--r2:#e8d7b3}
 [data-read=night]{color-scheme:dark;--rp:#15120d;--ri:#e9dfca;--rm:#a89b84;--ra:#e9b39a;--rl:#33291c;--r2:#1f1a12}
@@ -428,6 +472,8 @@ html.globe #map .land{stroke:none}
 
 <button class="keybtn" id="keyBtn" aria-label="Map key">Key</button>
 <div class="tips" id="tips" hidden role="dialog" aria-label="How to use the map"><div class="tipcard" id="tipCard"></div></div>
+<div class="glscrim" id="glScrim" hidden></div>
+<aside class="glp" id="glp" hidden role="dialog" aria-label="Who or where"><div class="glbar"><button class="glback" id="glBack" aria-label="Back" hidden>‹</button><span class="glgrip"></span><button class="glx" id="glX" aria-label="Close">×</button></div><div class="glbody" id="glBody"></div></aside>
 
 <style>
 .load{position:fixed;inset:0;display:grid;place-items:center;z-index:20;background:#f2e7c9;color:#3b2d18;font:italic 500 22px var(--display);transition:opacity .4s}
@@ -437,6 +483,6 @@ html.globe #map .land{stroke:none}
 
 <script src="lib/d3.min.js"></script>
 <script src="lib/topojson-client.min.js"></script>
-<script src="app.js?v=9abbc6e694"></script>
+<script src="app.js?v=1032f8b897"></script>
 </body>
 </html>

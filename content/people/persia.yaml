@@ -1,0 +1,358 @@
+# People of Persia / Iran (see india.yaml for the format)
+cyrus:
+  n: Cyrus the Great
+  y: c. 600–530 BCE
+  r: Founder of the Persian Empire
+  a: A Persian king of Anshan who overthrew the Medes, took Lydia and Babylon and built the largest empire the world had yet seen. He let the exiled Jews go home to Jerusalem.
+  c: {cambyses: son, darius: later successor}
+  k: [Cyrus@elam|assyria|greece-archaic|achaemenids|seleucids|mesopotamia|persia|greece, Cyrus II]
+  w: [mesopotamia, greece]
+cambyses:
+  n: Cambyses II
+  y: r. 530–522 BCE
+  r: King of Persia
+  a: Cyrus's son, who conquered Egypt in 525 BCE. Herodotus painted him as a mad tyrant, but Egyptian records are more mixed.
+  c: {cyrus: father}
+  k: [Cambyses]
+  w: [egypt]
+darius:
+  n: Darius I
+  y: r. 522–486 BCE
+  r: King of Persia
+  a: Darius the Great seized the throne in a coup, organised the empire into satrapies, built Persepolis and a royal road, and sent the army that lost at Marathon.
+  c: {xerxes: son, cyrus: earlier king}
+  k: [Darius the Great, Darius@achaemenids|greece-archaic|greece-classical|egypt-late|mahajanapadas|elam]
+  w: [greece, egypt, india]
+xerxes:
+  n: Xerxes I
+  y: r. 486–465 BCE
+  r: King of Persia
+  a: Darius's son, who led the great invasion of Greece in 480 BCE, won at Thermopylae and burned Athens, but lost his fleet at Salamis.
+  c: {darius: father, leonidas: Spartan king who held Thermopylae against him, themistocles: Athenian who beat him at Salamis}
+  k: [Xerxes]
+  w: [greece]
+zoroaster:
+  n: Zoroaster
+  y: date uncertain
+  r: Prophet
+  a: Zarathustra, the prophet of Zoroastrianism, who taught a struggle between truth and the lie and worship of the wise lord Ahura Mazda. His dates are very uncertain.
+  k: [Zarathustra]
+darius-iii:
+  n: Darius III
+  y: r. 336–330 BCE
+  r: Last Achaemenid king
+  a: The king who lost to Alexander at Issus and Gaugamela and was murdered by his own satrap Bessus while fleeing.
+  c: {alexander: his conqueror, bessus: his murderer}
+  k: [Darius@hellenistic]
+  w: [greece]
+bessus:
+  n: Bessus
+  y: died 329 BCE
+  r: Persian satrap of Bactria
+  a: He killed Darius III and claimed the throne, but was caught and executed on Alexander's orders.
+  c: {darius-iii: his king and victim, alexander: had him executed}
+thais:
+  n: Thaïs
+  y: 4th century BCE
+  r: Athenian courtesan
+  a: A companion of Alexander's officers who, according to later writers, urged the drunken king to burn the palace at Persepolis.
+  c: {alexander: by legend she urged him to burn Persepolis, ptolemy-i: her lover}
+seleucus:
+  n: Seleucus I Nicator
+  y: c. 358–281 BCE
+  r: Founder of the Seleucid Empire
+  a: One of Alexander's generals, who won the eastern half of the empire, gave up the Indus lands to Chandragupta for 500 elephants and founded Seleucia and Antioch.
+  c: {alexander: his commander, chandragupta: treaty partner, antiochus-i: son, apama: wife}
+  k: [Seleucus]
+  w: [india, greece, mesopotamia]
+apama:
+  n: Apama
+  y: 4th–3rd century BCE
+  r: Seleucid queen
+  a: The daughter of a Sogdian noble, married to Seleucus at Susa in 324 BCE. He was one of few Macedonians to keep his Persian wife.
+  c: {seleucus: husband, antiochus-i: son}
+antiochus-i:
+  n: Antiochus I
+  y: r. 281–261 BCE
+  r: Seleucid king
+  a: The son of Seleucus and Apama, half Macedonian and half Iranian, who ruled from Antioch and Seleucia.
+  c: {seleucus: father, apama: mother}
+  k: [Antiochus@seleucids]
+antiochus-iii:
+  n: Antiochus III
+  y: r. 222–187 BCE
+  r: Seleucid king
+  a: Called the Great for his campaigns east to India, he was beaten by Rome in 190 BCE and forced to give up Asia Minor.
+mithridates-i:
+  n: Mithridates I
+  y: c. 171–132 BCE
+  r: King of Parthia
+  a: The king who turned Parthia into an empire, taking Media and Babylonia from the Seleucids.
+  k: [Mithridates@parthians|seleucids]
+artabanus:
+  n: Artabanus IV
+  y: died 224
+  r: Last Parthian king
+  a: He was defeated and killed by Ardashir, ending nearly five centuries of Parthian rule.
+  c: {ardashir: overthrew him}
+  k: [Artabanus]
+surena:
+  n: Surena
+  y: c. 84–53 BCE
+  r: Parthian general
+  a: A young nobleman of the house of Suren who destroyed Crassus's legions at Carrhae with horse archers and camel-borne arrows. His jealous king had him killed soon afterwards.
+  c: {crassus: beat him at Carrhae}
+ardashir:
+  n: Ardashir I
+  y: r. 224–242
+  r: Founder of the Sasanian Empire
+  a: A local king of Fars who overthrew the Parthians and founded the Sasanian dynasty, which ruled Iran for over 400 years.
+  c: {artabanus: overthrew him, shapur: son}
+  k: [Ardashir]
+shapur:
+  n: Shapur I
+  y: r. 240–270
+  r: Sasanian king
+  a: He beat three Roman emperors, capturing Valerian in 260, and recorded it in rock reliefs at Naqsh-e Rostam. Roman prisoners built his dams and bridges.
+  c: {ardashir: father, valerian: captured him}
+  k: [Shapur]
+mani:
+  n: Mani
+  y: 216–274
+  r: Prophet
+  k: [Mani@sasanians|aksum]
+  a: A Persian prophet whose religion, Manichaeism, mixed Zoroastrian, Christian and Buddhist ideas. It spread from Rome to China before he was put to death.
+khosrow-i:
+  n: Khosrow I
+  y: r. 531–579
+  r: Sasanian king
+  a: Khosrow Anushirvan, ‘of the immortal soul’, reformed the tax system and welcomed philosophers. Chess and the Panchatantra reached Persia in his reign.
+  k: [Khosrow I Anushirvan, Anushirvan]
+khosrow-ii:
+  n: Khosrow II
+  y: r. 590–628
+  r: Sasanian king
+  a: He nearly destroyed the Eastern Roman Empire, taking Jerusalem in 614 and Egypt in 619, but Heraclius struck back and his own nobles killed him.
+  c: {heraclius: his great enemy, khosrow-i: grandfather}
+yazdegerd:
+  n: Yazdegerd III
+  y: r. 632–651
+  r: Last Sasanian king
+  a: The young king who lost Iran to the Arab armies and was killed near Merv while on the run.
+  k: [Yazdegerd]
+abu-muslim:
+  n: Abu Muslim
+  y: c. 718–755
+  r: Revolutionary leader
+  a: A man of obscure origins who raised the black banners in Khorasan and won the revolution that brought the Abbasids to power, then was murdered by the caliph al-Mansur.
+  c: {mansur: had him murdered}
+  w: [mesopotamia]
+ferdowsi:
+  n: Ferdowsi
+  y: c. 940–1020
+  r: Poet
+  a: The poet of Tus who spent some 30 years writing the Shahnameh, the Book of Kings, the national epic of Iran, in a Persian with few Arabic words.
+  c: {mahmud-ghazni: patron who disappointed him, rostam: his greatest hero}
+rostam:
+  n: Rostam
+  y: legend
+  r: Hero of the Shahnameh
+  a: The mightiest hero of Iranian legend, who in Ferdowsi's epic tragically kills his own son Sohrab in single combat.
+  c: {ferdowsi: told his story}
+avicenna:
+  n: Avicenna
+  y: 980–1037
+  r: Philosopher and physician
+  a: Ibn Sina of Bukhara, whose Canon of Medicine was a standard textbook in Europe and the Islamic world for six centuries.
+  k: [Ibn Sina]
+  w: [spain]
+tughril:
+  n: Tughril Beg
+  y: r. 1037–1063
+  r: Seljuk sultan
+  a: The founder of the Seljuk empire, who entered Baghdad in 1055 as protector of the caliph.
+  c: {alp-arslan: nephew}
+  k: [Tughril]
+nizam-al-mulk:
+  n: Nizam al-Mulk
+  y: 1018–1092
+  r: Seljuk vizier
+  a: The great Persian minister of the Seljuk sultans, who founded colleges called Nizamiyya and wrote a book of advice for kings. He was killed by an Assassin.
+  c: {alp-arslan: his sultan, hasan-sabbah: his enemy}
+  k: [Nizam al-Mulk]
+omar-khayyam:
+  n: Omar Khayyam
+  y: 1048–1131
+  r: Mathematician, astronomer and poet
+  a: He reformed the calendar and solved cubic equations, but is best known in the West for the quatrains, rubaiyat, credited to him.
+  k: [Khayyam]
+hasan-sabbah:
+  n: Hasan-i Sabbah
+  y: c. 1050–1124
+  r: Leader of the Assassins
+  a: An Ismaili missionary who seized the castle of Alamut in 1090 and led the Nizari order, whose agents killed powerful enemies.
+  c: {nizam-al-mulk: his enemy}
+hulegu:
+  n: Hülegü
+  y: c. 1217–1265
+  r: Mongol prince
+  a: A grandson of Genghis Khan, founder of the Ilkhanate in Iran, who destroyed Alamut and sacked Baghdad in 1258, killing the last Abbasid caliph.
+  c: {genghis: grandfather, kublai: brother, qutuz: beaten at Ain Jalut by his army}
+  k: [Hulagu, Hulegu]
+  w: [mesopotamia, egypt]
+ghazan:
+  n: Ghazan
+  y: r. 1295–1304
+  r: Ilkhan of Iran
+  a: The Mongol ruler who converted to Islam and reformed taxes with his vizier, the historian Rashid al-Din.
+  c: {rashid-al-din: vizier}
+rashid-al-din:
+  n: Rashid al-Din
+  y: 1247–1318
+  r: Vizier and historian
+  a: A Jewish-born physician who became Ghazan's vizier and wrote the Compendium of Chronicles, a history of the known world.
+  c: {ghazan: his ruler}
+  w: [china]
+rudaki:
+  n: Rudaki
+  y: 858–941
+  r: Poet
+  a: A poet at the Samanid court of Bukhara, often called the father of Persian poetry.
+saadi:
+  n: Saadi
+  y: c. 1210–1291
+  r: Poet
+  a: The poet of Shiraz whose Gulistan, the Rose Garden, mixes prose and verse on wisdom and is still learned by heart.
+hafez:
+  n: Hafez
+  y: c. 1315–1390
+  r: Poet
+  a: The poet of Shiraz whose ghazals of love and wine are found in nearly every Iranian home and used for fortune telling.
+ismail:
+  n: Ismail I
+  y: 1487–1524
+  r: Founder of the Safavid Empire
+  a: The teenage head of a Sufi order, crowned at Tabriz in 1501, who made Shia Islam the religion of Iran. He lost to the Ottomans at Chaldiran in 1514.
+  c: {tahmasp: son, selim: beat him at Chaldiran}
+  k: [Shah Ismail, Ismail@safavids|ottoman-rise|turks-mongols|ottoman-iraq]
+  w: [turkey, mesopotamia]
+tahmasp:
+  n: Tahmasp I
+  y: r. 1524–1576
+  r: Safavid shah
+  a: Ismail's son, who ruled for half a century, sheltered the exiled Mughal Humayun and patronised great painting before turning pious.
+  c: {ismail: father, humayun: his guest in exile}
+  k: [Tahmasp, Shah Tahmasp]
+  w: [india]
+abbas:
+  n: Abbas I
+  y: r. 1588–1629
+  r: Safavid shah
+  a: Shah Abbas the Great, who rebuilt the army, retook lands from the Ottomans and Uzbeks and made Isfahan one of the world's most beautiful cities. He brought Armenians to New Julfa to run the silk trade.
+  c: {tahmasp: grandfather}
+  k: [Shah Abbas, Shah Abbas I, Abbas the Great, Abbas@safavids|ottoman-iraq]
+  w: [mesopotamia]
+nader-shah:
+  n: Nader Shah
+  y: 1688–1747
+  r: Shah of Iran
+  a: A soldier from Khorasan who drove out the Afghans, made himself shah and in 1739 sacked Delhi, carrying off the Peacock Throne and the Koh-i-Noor. He was murdered by his own officers.
+  c: {ahmad-shah: commander in his army}
+  k: [Nader]
+  w: [india, afghanistan]
+karim-khan:
+  n: Karim Khan Zand
+  y: c. 1705–1779
+  r: Ruler of Iran
+  a: A gentle ruler from Shiraz who refused the title of shah and called himself the people's deputy.
+  k: [Karim Khan]
+agha-mohammad:
+  n: Agha Mohammad Khan
+  y: 1742–1797
+  r: Founder of the Qajar dynasty
+  a: A eunuch prince of the Qajar tribe who reunited Iran by brutal campaigns and made Tehran his capital.
+  k: [Agha Mohammad Khan Qajar, Agha Mohammad]
+naser-al-din:
+  n: Naser al-Din Shah
+  y: 1831–1896
+  r: Qajar shah
+  a: He ruled for nearly fifty years, travelled to Europe, loved photography and sold concessions to foreigners, sparking the tobacco protest of 1891–92. He was shot by an assassin.
+  c: {amir-kabir: his reforming minister whom he had killed}
+  k: [Naser al-Din]
+amir-kabir:
+  n: Amir Kabir
+  y: 1807–1852
+  r: Chief minister
+  a: Naser al-Din Shah's first chief minister, who founded the Dar ul-Funun college and fought corruption until the shah had him killed.
+  c: {naser-al-din: his shah}
+reza-shah:
+  n: Reza Shah
+  y: 1878–1944
+  r: Shah of Iran
+  a: An army officer who took power in 1921 and crowned himself in 1925, founding the Pahlavi dynasty. He forced modernisation, including unveiling women, and was made to abdicate by Britain and the USSR in 1941.
+  c: {mohammad-reza: son}
+  k: [Reza Khan, Reza Shah Pahlavi]
+mohammad-reza:
+  n: Mohammad Reza Shah
+  y: 1919–1980
+  r: Last shah of Iran
+  a: Reza Shah's son, restored after a coup against Mosaddegh in 1953. His White Revolution, secret police and wealth gap fed the revolution that drove him out in 1979.
+  c: {reza-shah: father, mosaddegh: his prime minister overthrown in 1953, khomeini: his great opponent}
+  k: [Mohammad Reza Pahlavi, Mohammad Reza]
+mosaddegh:
+  n: Mohammad Mosaddegh
+  y: 1882–1967
+  r: Prime minister of Iran
+  a: The prime minister who nationalised Iran's oil in 1951 and was overthrown in a coup backed by the CIA and Britain in 1953.
+  c: {mohammad-reza: his shah}
+  k: [Mosaddegh]
+khomeini:
+  n: Ayatollah Khomeini
+  y: 1902–1989
+  r: Leader of the Islamic Revolution
+  a: A cleric exiled for opposing the shah, whose taped sermons inspired the revolution of 1979. He became Supreme Leader of the Islamic Republic.
+  c: {mohammad-reza: the shah he opposed, khamenei: successor}
+  k: [Khomeini, Ruhollah Khomeini]
+khamenei:
+  n: Ali Khamenei
+  y: 1939–2026
+  r: Supreme Leader of Iran, 1989–2026
+  a: Khomeini's successor as Supreme Leader after serving as president. He ruled for 36 years until he was killed in Israeli and American airstrikes on 28 February 2026.
+  c: {khomeini: predecessor, mojtaba: son and successor}
+  k: [Khamenei]
+mojtaba:
+  n: Mojtaba Khamenei
+  y: born 1969
+  r: Supreme Leader of Iran
+  a: Ali Khamenei's son, a cleric close to the Revolutionary Guards, chosen Supreme Leader by the Assembly of Experts in March 2026 after his father was killed.
+  c: {khamenei: father}
+rafsanjani:
+  n: Akbar Hashemi Rafsanjani
+  y: 1934–2017
+  r: President of Iran
+  a: A powerful cleric and businessman who was president from 1989 to 1997 and pushed rebuilding after the war with Iraq.
+  k: [Rafsanjani]
+khatami:
+  n: Mohammad Khatami
+  y: born 1943
+  r: President of Iran
+  a: A reformist cleric elected by a landslide in 1997, who called for a dialogue of civilisations but was blocked by hardliners.
+  k: [Khatami]
+ahmadinejad:
+  n: Mahmoud Ahmadinejad
+  y: born 1956
+  r: President of Iran
+  a: A hardline populist president from 2005 to 2013, whose disputed re-election in 2009 brought huge protests.
+  k: [Ahmadinejad]
+rouhani:
+  n: Hassan Rouhani
+  y: born 1948
+  r: President of Iran
+  a: The president from 2013 to 2021 who agreed the 2015 nuclear deal with the world powers.
+  k: [Rouhani]
+mahsa-amini:
+  n: Mahsa Amini
+  y: 2000–2022
+  r: Kurdish Iranian woman
+  a: A 22-year-old who died in the custody of the morality police in 2022 after being arrested over her headscarf, setting off months of protests under the slogan ‘Woman, Life, Freedom’.
+  k: [Mahsa Amini]

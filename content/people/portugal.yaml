@@ -1,0 +1,31 @@
+# People of Portugal (see india.yaml for the format)
+vasco-da-gama:
+  n: Vasco da Gama
+  y: c. 1469–1524
+  r: Navigator
+  a: The captain who sailed around Africa and reached Calicut in May 1498, opening the sea route from Europe to India. He returned in 1502 with great violence.
+  c: {zamorin: ruler of Calicut, cristovao-da-gama: son}
+  k: [Gama@estado-da-india]
+  w: [india, ethiopia]
+zamorin:
+  n: The Zamorin of Calicut
+  y: 15th–16th century
+  r: Ruler of Calicut
+  a: The title of the Hindu kings of Calicut on the Malabar coast, rich from the pepper trade, who received Vasco da Gama in 1498 and were unimpressed by his gifts.
+  c: {vasco-da-gama: his visitor}
+  k: [Zamorin]
+  w: [india]
+catherine-braganza:
+  n: Catherine of Braganza
+  y: 1638–1705
+  r: Queen of England
+  a: A Portuguese princess who married Charles II. Bombay was part of her dowry.
+  c: {charles-ii: husband}
+  w: [britain, india]
+salazar:
+  n: António de Oliveira Salazar
+  y: 1889–1970
+  r: Dictator of Portugal
+  a: The dictator who refused to give up Goa until India took it by force in 1961.
+  k: [Salazar]
+  w: [india]

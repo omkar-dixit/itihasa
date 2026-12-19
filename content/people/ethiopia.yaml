@@ -1,0 +1,186 @@
+# People of Ethiopia (see india.yaml for the format)
+queen-of-sheba:
+  n: The Queen of Sheba
+  y: legend
+  r: Queen in legend
+  a: The queen who visited Solomon in the Bible. Ethiopian tradition in the Kebra Nagast calls her Makeda and makes her the mother of Menelik I.
+  c: {menelik-i: son in legend}
+  k: [Queen of Sheba, Makeda]
+  w: [arabia]
+menelik-i:
+  n: Menelik I
+  y: legend
+  r: Legendary first king of Ethiopia
+  a: In the Kebra Nagast, the son of Solomon and the Queen of Sheba, who brought the Ark of the Covenant to Aksum. The Solomonic kings claimed descent from him.
+  c: {queen-of-sheba: mother in legend}
+  k: [Menelik@aksum|lalibela-solomonic]
+ezana:
+  n: Ezana
+  y: r. c. 330–360
+  r: King of Aksum
+  a: The king who became a Christian around 340, one of the first rulers anywhere to do so, as his coins show by changing from the moon to the cross.
+  c: {frumentius: his tutor and bishop}
+frumentius:
+  n: Frumentius
+  y: died c. 383
+  r: First bishop of Aksum
+  a: A Syrian Christian captured as a boy, who became tutor to the young Ezana and later the first bishop of Ethiopia.
+  c: {ezana: his pupil}
+kaleb:
+  n: Kaleb
+  y: r. c. 510–540
+  r: King of Aksum
+  a: The king who invaded Yemen around 525 to punish Dhu Nuwas for massacring Christians.
+  c: {dhu-nuwas: his enemy, abraha: his general}
+  w: [arabia]
+lalibela:
+  n: Lalibela
+  y: r. c. 1181–1221
+  r: Zagwe king
+  a: The king who, by tradition, had eleven churches cut down into the living rock at Roha, now named after him, as a new Jerusalem.
+  k: [King Lalibela, Lalibela@x-none]
+yekuno-amlak:
+  n: Yekuno Amlak
+  y: r. 1270–1285
+  r: Emperor of Ethiopia
+  a: The founder of the Solomonic dynasty, who overthrew the Zagwe and claimed descent from Solomon and Sheba.
+amda-seyon:
+  n: Amda Seyon
+  y: r. 1314–1344
+  r: Emperor of Ethiopia
+  a: A warrior emperor who greatly expanded the Christian kingdom.
+zara-yaqob:
+  n: Zara Yaqob
+  y: r. 1434–1468
+  r: Emperor of Ethiopia
+  a: A reforming, fiercely religious emperor who strengthened the Church and the throne.
+lebna-dengel:
+  n: Lebna Dengel
+  y: r. 1508–1540
+  r: Emperor of Ethiopia
+  a: The emperor who lost most of his kingdom to Ahmad Gragn and appealed to Portugal for help.
+  c: {gragn: his enemy}
+gragn:
+  n: Ahmad Gragn
+  y: c. 1506–1543
+  r: Imam of Adal
+  a: Ahmad ibn Ibrahim, ‘the left-handed’, who conquered most of Christian Ethiopia from 1529 and was killed in battle with Ethiopian and Portuguese troops.
+  c: {lebna-dengel: his enemy, cristovao-da-gama: killed by his army}
+  k: [Gragn]
+cristovao-da-gama:
+  n: Cristóvão da Gama
+  y: 1516–1542
+  r: Portuguese commander
+  a: Vasco da Gama's son, who led 400 Portuguese musketeers to help Ethiopia and was captured and beheaded by Gragn.
+  c: {vasco-da-gama: father, gragn: his killer}
+  w: [portugal]
+susenyos:
+  n: Susenyos
+  y: r. 1607–1632
+  r: Emperor of Ethiopia
+  a: The emperor who converted to Catholicism under the Jesuits, sparking civil war, and abdicated in favour of his son Fasilides.
+  c: {fasilides: son}
+fasilides:
+  n: Fasilides
+  y: r. 1632–1667
+  r: Emperor of Ethiopia
+  a: Susenyos's son, who expelled the Jesuits, restored the Orthodox faith and built the castles of Gondar.
+  c: {susenyos: father}
+iyasu:
+  n: Iyasu I
+  y: r. 1682–1706
+  r: Emperor of Ethiopia
+  a: Iyasu the Great, the last strong emperor of Gondar.
+  k: [Iyasu@gondar]
+james-bruce:
+  n: James Bruce
+  y: 1730–1794
+  r: Explorer
+  a: A Scottish traveller who reached Gondar and the source of the Blue Nile in 1770.
+  w: [britain]
+tewodros:
+  n: Tewodros II
+  y: c. 1818–1868
+  r: Emperor of Ethiopia
+  a: Kassa Hailu, a frontier warlord who reunited Ethiopia and was crowned in 1855. He grew violent, imprisoned British envoys when Queen Victoria failed to reply to his letter, and shot himself as Magdala fell.
+  c: {tiruwork: wife, alemayehu: son, victoria: unanswered correspondent, napier: stormed Magdala}
+  k: [Tewodros, Kassa Hailu]
+tiruwork:
+  n: Empress Tiruwork
+  y: died 1868
+  r: Empress of Ethiopia
+  a: Tewodros's wife, who died soon after the fall of Magdala on the way to Britain.
+  c: {tewodros: husband, alemayehu: son}
+  k: [Tiruwork]
+alemayehu:
+  n: Prince Alemayehu
+  y: 1861–1879
+  r: Ethiopian prince
+  a: Tewodros's son, taken to England at seven, educated at Rugby and Sandhurst, who died at 18. He is buried at Windsor.
+  c: {tewodros: father, tiruwork: mother, victoria: took an interest in him}
+  k: [Alemayehu]
+napier:
+  n: Robert Napier
+  y: 1810–1890
+  r: British general
+  a: The general who led the expedition of 1868 to Magdala.
+  c: {tewodros: his enemy}
+  k: [Napier@gondar]
+  w: [britain]
+yohannes-iv:
+  n: Yohannes IV
+  y: r. 1872–1889
+  r: Emperor of Ethiopia
+  a: An emperor from Tigray who beat Egyptian invasions and was killed fighting the Mahdists.
+menelik:
+  n: Menelik II
+  y: 1844–1913
+  r: Emperor of Ethiopia
+  a: The king of Shewa who became emperor in 1889, founded Addis Ababa, bought modern rifles and crushed the Italian invasion at Adwa in 1896.
+  c: {taytu: wife, baratieri: Italian general he beat}
+  k: [Menelik@adwa|modern-ethiopia|gondar]
+taytu:
+  n: Empress Taytu Betul
+  y: c. 1851–1918
+  r: Empress of Ethiopia
+  a: Menelik's shrewd, strong-willed wife, who chose the site of Addis Ababa, rejected the Treaty of Wuchale and commanded troops at Adwa.
+  c: {menelik: husband}
+  k: [Taytu]
+baratieri:
+  n: Oreste Baratieri
+  y: 1841–1901
+  r: Italian general
+  a: The commander beaten at Adwa in 1896, one of the worst defeats of a European army in Africa.
+  c: {menelik: beat him}
+  k: [Baratieri]
+haile-selassie:
+  n: Haile Selassie
+  y: 1892–1975
+  r: Emperor of Ethiopia
+  a: Ras Tafari, emperor from 1930, who appealed to the League of Nations against Italy's invasion, returned in 1941 and was deposed and killed by the Derg in 1974–75.
+  c: {menelik: great-uncle, mussolini: invaded his country}
+  k: [Ras Tafari]
+mengistu:
+  n: Mengistu Haile Mariam
+  y: born 1937
+  r: Leader of the Derg
+  a: The officer who led the Marxist military regime after 1974, whose Red Terror killed tens of thousands.
+  k: [Mengistu]
+abebe-bikila:
+  n: Abebe Bikila
+  y: 1932–1973
+  r: Marathon runner
+  a: A soldier of the Imperial Guard who won the Rome Olympic marathon barefoot in 1960, the first black African Olympic champion.
+  w: [rome]
+meles:
+  n: Meles Zenawi
+  y: 1955–2012
+  r: Prime minister of Ethiopia
+  a: The Tigrayan rebel leader who overthrew the Derg and ran Ethiopia from 1991 to 2012.
+  k: [Meles]
+abiy:
+  n: Abiy Ahmed
+  y: born 1976
+  r: Prime minister of Ethiopia
+  a: The prime minister since 2018, who won the Nobel Peace Prize for peace with Eritrea and then fought a devastating war in Tigray.
+  k: [Abiy]

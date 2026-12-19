@@ -1,0 +1,1755 @@
+# People of India. Each entry: n name, y dates, r role, a about (1–2 sentences),
+# c connections {id: what they were to this person}, k other names (Name@era-or-country limits a name),
+# w extra countries where they appear (this file's country is assumed).
+
+# ---- Ancient
+janaka:
+  n: Janaka
+  y: c. 8th–7th century BCE
+  r: King of Videha
+  a: A philosopher-king of the later Vedic age, remembered in the Upanishads for hosting great debates on the self and the universe at his court.
+  c: {yajnavalkya: sage at his court, gargi: questioned Yajnavalkya at his court}
+yajnavalkya:
+  n: Yajnavalkya
+  y: c. 8th–7th century BCE
+  r: Vedic sage
+  a: The sharpest debater of the Brihadaranyaka Upanishad, who taught that the true self, atman, cannot be grasped by the senses. He won King Janaka's prize of a thousand cows.
+  c: {janaka: his patron, gargi: his boldest questioner}
+gargi:
+  n: Gargi Vachaknavi
+  y: c. 8th–7th century BCE
+  r: Woman philosopher of the Upanishads
+  a: A learned woman who challenged Yajnavalkya twice in Janaka's great debate, pressing him on what everything is ultimately woven upon.
+  c: {yajnavalkya: whom she questioned, janaka: host of the debate}
+  k: [Gargi]
+buddha:
+  n: The Buddha
+  y: c. 480–400 BCE
+  r: Founder of Buddhism
+  a: Siddhartha Gautama, a prince of the Shakya clan who left home, found enlightenment at Bodh Gaya and taught the Middle Way across the Ganges plain for some forty years.
+  c: {bimbisara: royal patron, ajatashatru: king in his last years, ambapali: gave him her mango grove, ashoka: spread his teaching, mahavira: teacher of the same age}
+  k: [Buddha@india|southeast-asia|china|korea|japan-early|heian|kamakura, Gautama, Siddhartha Gautama, Shakyamuni]
+  w: [southeast-asia, china, korea, japan]
+mahavira:
+  n: Mahavira
+  y: c. 5th century BCE
+  r: Teacher of the Jains
+  a: The last of the Jain tirthankaras, an ascetic who taught strict non-violence and self-discipline, living at the same time as the Buddha.
+  c: {buddha: his contemporary}
+ambapali:
+  n: Ambapali
+  y: c. 5th century BCE
+  r: Courtesan of Vaishali
+  a: The famous courtesan of Vaishali, who invited the Buddha to a meal, gave his order her mango grove and later became a nun.
+  c: {buddha: her teacher}
+bimbisara:
+  n: Bimbisara
+  y: died c. 405 BCE
+  r: King of Magadha
+  a: The king who made Magadha a great power by war and marriage, and a friend and patron of the Buddha.
+  c: {ajatashatru: son who overthrew him, buddha: friend}
+ajatashatru:
+  n: Ajatashatru
+  y: c. 5th century BCE
+  r: King of Magadha
+  a: Bimbisara's son, who seized the throne, conquered Vaishali and began the fort that became Pataliputra.
+  c: {bimbisara: father, buddha: met him late in life}
+panini:
+  n: Panini
+  y: c. 4th century BCE
+  r: Grammarian
+  a: Author of the Ashtadhyayi, a grammar of Sanskrit in about 4,000 compact rules, one of the great intellectual works of the ancient world.
+chanakya:
+  n: Chanakya
+  y: c. 4th century BCE
+  r: Minister and strategist
+  a: The Brahmin adviser, also called Kautilya, who by tradition helped Chandragupta overthrow the Nandas. The Arthashastra, a manual of statecraft, is credited to him.
+  c: {chandragupta: the king he made}
+  k: [Kautilya]
+chandragupta:
+  n: Chandragupta Maurya
+  y: r. c. 321–297 BCE
+  r: Founder of the Maurya Empire
+  a: He overthrew the Nanda kings, took the north-west from Alexander's successors and made a treaty with Seleucus, building India's first great empire.
+  c: {chanakya: his minister, bindusara: son, ashoka: grandson, seleucus: rival then ally by treaty, megasthenes: Greek envoy at his court}
+  k: [Chandragupta@maurya|mahajanapadas|seleucids|hellenistic]
+  w: [persia]
+megasthenes:
+  n: Megasthenes
+  y: c. 350–290 BCE
+  r: Greek envoy
+  a: Seleucus's ambassador to Chandragupta's court at Pataliputra. His book Indica is lost, but quotations from it describe the city and Indian society.
+  c: {chandragupta: the king he visited, seleucus: sent him}
+bindusara:
+  n: Bindusara
+  y: r. c. 297–273 BCE
+  r: Maurya emperor
+  a: Chandragupta's son, who extended the empire deep into the south. Little is known of him beyond his friendly letters to Greek kings.
+  c: {chandragupta: father, ashoka: son}
+ashoka:
+  n: Ashoka
+  y: r. c. 268–232 BCE
+  r: Maurya emperor
+  a: Conqueror of Kalinga who, appalled by the slaughter, turned to Buddhism and to rule by dhamma. His edicts, carved on rocks and pillars across India, are the oldest readable Indian texts.
+  c: {bindusara: father, chandragupta: grandfather, buddha: whose teaching he spread}
+  k: [Asoka]
+kanishka:
+  n: Kanishka
+  y: r. c. 127–150
+  r: Kushan emperor
+  a: The greatest Kushan king, whose empire ran from Central Asia to the Ganges. A patron of Buddhism, he is linked with the Gandhara style of Buddha images.
+menander:
+  n: Menander I
+  y: r. c. 165–130 BCE
+  r: Indo-Greek king
+  a: A Greek king of the Punjab, remembered in the Buddhist dialogue the Milindapanha as King Milinda, questioning the monk Nagasena.
+  k: [Menander@classical, Milinda]
+kharavela:
+  n: Kharavela
+  y: 1st century BCE
+  r: King of Kalinga
+  a: A Jain king of Kalinga whose long inscription in the Hathigumpha cave near Bhubaneswar records his wars and building year by year.
+rudradaman:
+  n: Rudradaman I
+  y: r. c. 130–150
+  r: Saka ruler of western India
+  a: A Western Satrap king whose inscription at Junagadh, recording the repair of a great dam, is the earliest long inscription in Sanskrit.
+  k: [Rudradaman]
+chandragupta-i:
+  n: Chandragupta I
+  y: r. c. 320–335
+  r: Founder of the Gupta Empire
+  a: A Magadhan king who married a Licchavi princess and took the title ‘great king of kings’, starting the Gupta age.
+  c: {samudragupta: son}
+samudragupta:
+  n: Samudragupta
+  y: r. c. 335–375
+  r: Gupta emperor
+  a: A warrior king whose victories are listed on the Allahabad pillar. His coins show him playing the vina.
+  c: {chandragupta-i: father, chandragupta-ii: son}
+chandragupta-ii:
+  n: Chandragupta II
+  y: r. c. 375–415
+  r: Gupta emperor
+  a: Also called Vikramaditya, he conquered the Saka kings of the west. Faxian travelled through his peaceful, prosperous realm, and Kalidasa may have written at his court.
+  c: {samudragupta: father, faxian: Chinese pilgrim in his reign, kalidasa: court poet by tradition}
+  k: [Chandragupta@gupta, Vikramaditya@gupta]
+faxian:
+  n: Faxian
+  y: c. 337–422
+  r: Chinese Buddhist pilgrim
+  a: A monk who walked from China to India around 400 to find Buddhist texts, and wrote an account of the Gupta lands.
+  c: {chandragupta-ii: ruled India during his visit}
+  w: [china]
+kalidasa:
+  n: Kalidasa
+  y: c. 5th century
+  r: Poet and playwright
+  a: The greatest poet of classical Sanskrit, author of the play Shakuntala and the poem Meghaduta, the Cloud Messenger.
+  c: {chandragupta-ii: patron by tradition}
+aryabhata:
+  n: Aryabhata
+  y: 476–550
+  r: Mathematician and astronomer
+  a: He wrote at 23 a treatise that gave pi to four decimal places and argued that the Earth turns on its axis.
+varahamihira:
+  n: Varahamihira
+  y: c. 505–587
+  r: Astronomer
+  a: Author of an encyclopaedia of astronomy, astrology and natural knowledge, the Brihat Samhita.
+harsha:
+  n: Harsha
+  y: r. 606–647
+  r: King of Kanauj
+  a: The last great king of the north before the Turks, a poet himself and patron of Xuanzang. His court poet Bana wrote his life.
+  c: {xuanzang: Chinese guest, pulakeshin: beat him on the Narmada, bana: court poet}
+pulakeshin:
+  n: Pulakeshin II
+  y: r. 610–642
+  r: Chalukya king of Badami
+  a: The Deccan king who stopped Harsha at the Narmada. He was later killed when the Pallavas took his capital.
+  c: {harsha: rival}
+  k: [Pulakeshin]
+bana:
+  n: Banabhatta
+  y: 7th century
+  r: Poet
+  a: Harsha's court poet, whose Harshacharita, the Deeds of Harsha, is one of the first Indian biographies.
+  c: {harsha: his king}
+  k: [Bana@regional]
+amoghavarsha:
+  n: Amoghavarsha I
+  y: r. 814–878
+  r: Rashtrakuta king
+  a: A Deccan emperor who ruled for over sixty years, wrote on poetry in Kannada and was praised by an Arab traveller as one of the world's four great kings.
+  k: [Amoghavarsha]
+shankara:
+  n: Adi Shankara
+  y: c. 8th century
+  r: Philosopher
+  a: The teacher of Advaita, non-dualism, who argued that the self and the absolute are one, and by tradition founded monasteries in the four corners of India.
+  k: [Shankara@regional]
+rajaraja:
+  n: Rajaraja I
+  y: r. 985–1014
+  r: Chola emperor
+  a: He built the Chola navy and empire, conquered northern Sri Lanka and raised the great Brihadeeswara temple at Thanjavur.
+  c: {rajendra: son}
+  k: [Rajaraja]
+rajendra:
+  n: Rajendra I
+  y: r. 1014–1044
+  r: Chola emperor
+  a: Rajaraja's son, who marched to the Ganges and sent a fleet to raid Srivijaya, building a new capital, Gangaikonda Cholapuram.
+  c: {rajaraja: father}
+  k: [Rajendra@regional|srivijaya]
+  w: [southeast-asia]
+mahmud-ghazni:
+  n: Mahmud of Ghazni
+  y: 971–1030
+  r: Sultan of Ghazni
+  a: A Turkic sultan of Afghanistan who raided north India seventeen times, sacking Somnath in 1025, and filled his capital with scholars and poets such as al-Biruni and Ferdowsi.
+  c: {biruni: scholar at his court, ferdowsi: poet who dedicated the Shahnameh to him}
+  k: [Mahmud@turks-mongols|regional, Sultan Mahmud@turks-mongols|regional|sultanate]
+  w: [persia, afghanistan]
+biruni:
+  n: al-Biruni
+  y: 973–c. 1050
+  r: Scholar
+  a: A Persian-speaking polymath from Khwarazm who learned Sanskrit and wrote a remarkably fair-minded study of Indian science and religion.
+  c: {mahmud-ghazni: his patron}
+  k: [Biruni, Al-Biruni]
+  w: [persia]
+prithviraj:
+  n: Prithviraj Chauhan
+  y: c. 1166–1192
+  r: Rajput king of Ajmer and Delhi
+  a: He beat Muhammad of Ghor at Tarain in 1191 but lost to him there the next year, and became a hero of later legend.
+  c: {muhammad-ghor: his enemy}
+  k: [Prithviraj]
+muhammad-ghor:
+  n: Muhammad of Ghor
+  y: died 1206
+  r: Sultan of Ghor
+  a: An Afghan ruler whose victory at Tarain in 1192 opened north India to Turkic rule. His slave general Aibak founded the Delhi Sultanate.
+  c: {prithviraj: rival, aibak: his general}
+  w: [afghanistan]
+aibak:
+  n: Qutb-ud-din Aibak
+  y: died 1210
+  r: First sultan of Delhi
+  a: A former slave and general of Muhammad of Ghor who made Delhi his capital and began the Qutb Minar.
+  c: {muhammad-ghor: his master, iltutmish: son-in-law and successor}
+  k: [Aibak]
+iltutmish:
+  n: Iltutmish
+  y: r. 1211–1236
+  r: Sultan of Delhi
+  a: Aibak's successor, also once a slave, who secured the sultanate against the Mongols and named his daughter Razia as heir.
+  c: {aibak: father-in-law, razia: daughter}
+razia:
+  n: Razia Sultan
+  y: r. 1236–1240
+  r: Sultan of Delhi
+  a: The only woman to rule Delhi, who held court unveiled and led her army, until nobles turned against her.
+  c: {iltutmish: father}
+  k: [Razia]
+balban:
+  n: Balban
+  y: r. 1266–1287
+  r: Sultan of Delhi
+  a: A stern sultan who restored order, insisted on court ceremony and defended the north-west against the Mongols.
+alauddin:
+  n: Alauddin Khalji
+  y: r. 1296–1316
+  r: Sultan of Delhi
+  a: He beat back the Mongols, fixed market prices in Delhi and sent his general Malik Kafur to raid the far south.
+  c: {malik-kafur: his general}
+  k: [Ala-ud-din Khalji, Alauddin, Ala-ud-din@sultanate]
+malik-kafur:
+  n: Malik Kafur
+  y: died 1316
+  r: General
+  a: A slave who rose to command Alauddin Khalji's armies, raiding as far as Madurai.
+  c: {alauddin: his sultan}
+amir-khusrau:
+  n: Amir Khusrau
+  y: 1253–1325
+  r: Poet and musician
+  a: A Delhi poet in Persian and Hindavi and a disciple of the Sufi Nizamuddin Auliya, credited with shaping qawwali.
+  c: {nizamuddin: his Sufi master}
+nizamuddin:
+  n: Nizamuddin Auliya
+  y: 1238–1325
+  r: Sufi saint
+  a: A Chishti Sufi of Delhi whose open kitchen fed all comers. His shrine is still one of Delhi's busiest.
+  c: {amir-khusrau: disciple}
+  k: [Nizamuddin@sultanate|mughal-zenith]
+tughlaq:
+  n: Muhammad bin Tughlaq
+  y: r. 1325–1351
+  r: Sultan of Delhi
+  a: A brilliant but erratic ruler who moved his capital to Daulatabad and issued token copper coins. He employed Ibn Battuta as a judge.
+  c: {ibn-battuta: judge in his service, firuz-shah: cousin and successor}
+firuz-shah:
+  n: Firuz Shah Tughlaq
+  y: r. 1351–1388
+  r: Sultan of Delhi
+  a: A builder of canals, towns and gardens who moved two Ashokan pillars to Delhi.
+  c: {tughlaq: cousin}
+  k: [Firuz Shah]
+ibn-battuta:
+  n: Ibn Battuta
+  y: 1304–c. 1369
+  r: Moroccan traveller
+  a: He set out from Tangier on pilgrimage at 21 and travelled for nearly thirty years, to Mecca, Delhi, the Maldives, China and Mali, then dictated his Rihla.
+  c: {tughlaq: employed him in Delhi}
+  w: [arabia, china, southeast-asia]
+kabir:
+  n: Kabir
+  y: 15th century
+  r: Poet-saint
+  a: A weaver of Varanasi whose plain-spoken poems mocked the rituals of both Hindus and Muslims.
+  k: [Kabir@sultanate]
+nanak:
+  n: Guru Nanak
+  y: 1469–1539
+  r: Founder of Sikhism
+  a: A Punjabi teacher who taught devotion to one formless God and the equality of all, and founded the Sikh faith.
+harihara:
+  n: Harihara I
+  y: r. 1336–1356
+  r: Founder of Vijayanagara
+  a: With his brother Bukka, he founded the Vijayanagara kingdom on the Tungabhadra river.
+  c: {bukka: brother}
+  k: [Harihara]
+bukka:
+  n: Bukka I
+  y: r. 1356–1377
+  r: King of Vijayanagara
+  a: Harihara's brother and successor, who extended the new kingdom across the south.
+  c: {harihara: brother}
+  k: [Bukka]
+krishnadevaraya:
+  n: Krishnadevaraya
+  y: r. 1509–1529
+  r: Emperor of Vijayanagara
+  a: The greatest Vijayanagara king, a victorious general, a poet in Telugu and a lavish patron, described by the Portuguese visitor Domingo Paes.
+  c: {paes: Portuguese visitor}
+paes:
+  n: Domingo Paes
+  y: 16th century
+  r: Portuguese horse trader
+  a: A visitor to Vijayanagara around 1520 whose eyewitness description of the city and its festivals is one of the best we have.
+  c: {krishnadevaraya: the king he saw}
+  k: [Paes]
+  w: [portugal]
+
+# ---- Mughals
+ibrahim-lodi:
+  n: Ibrahim Lodi
+  y: died 1526
+  r: Last sultan of Delhi
+  a: The last Lodi sultan, who quarrelled with his nobles and died fighting Babur at Panipat.
+  c: {babur: defeated him}
+babur:
+  n: Babur
+  y: 1483–1530
+  r: Founder of the Mughal Empire
+  a: A Timurid prince from Ferghana who lost his homeland, took Kabul and won north India at Panipat in 1526. His frank memoir, the Baburnama, is one of the great autobiographies.
+  c: {humayun: son, gulbadan: daughter, kamran: son, timur: ancestor, ibrahim-lodi: beaten at Panipat, rana-sanga: beaten at Khanwa}
+  w: [central-asia, afghanistan]
+rana-sanga:
+  n: Rana Sanga
+  y: 1482–1528
+  r: Rana of Mewar
+  a: The leading Rajput king of his day, who led a great alliance against Babur and was beaten at Khanwa in 1527.
+  c: {babur: his enemy}
+humayun:
+  n: Humayun
+  y: 1508–1556
+  r: Mughal emperor
+  a: Babur's son, who lost his empire to Sher Shah, spent fifteen years in exile in Persia and won it back a year before he died after falling down his library stairs.
+  c: {babur: father, akbar: son, hamida: wife, gulbadan: half-sister, kamran: half-brother and rival, sher-shah: drove him out, tahmasp: sheltered him in Persia}
+  w: [persia]
+kamran:
+  n: Kamran Mirza
+  y: 1509–1557
+  r: Mughal prince
+  a: Humayun's half-brother, who held Kabul and fought him for years, until Humayun had him blinded.
+  c: {humayun: half-brother, babur: father}
+  k: [Kamran]
+hindal:
+  n: Hindal Mirza
+  y: 1519–1551
+  r: Mughal prince
+  a: Babur's youngest son, full brother of Gulbadan. He wavered between Humayun and their brothers and died fighting for Humayun.
+  c: {gulbadan: sister, humayun: half-brother}
+  k: [Hindal]
+askari:
+  n: Askari Mirza
+  y: 1516–1557
+  r: Mughal prince
+  a: Babur's son, who sided with Kamran against Humayun and was later sent away to Mecca.
+  c: {kamran: full brother, humayun: half-brother}
+  k: [Askari]
+hamida:
+  n: Hamida Banu Begum
+  y: 1527–1604
+  r: Mughal empress
+  a: A girl of fourteen when she married Humayun in exile. She gave birth to Akbar in the desert fort of Umarkot.
+  c: {humayun: husband, akbar: son}
+  k: [Hamida@mughals-rise, Hamida Banu]
+gulbadan:
+  n: Gulbadan Begum
+  y: c. 1523–1603
+  r: Mughal princess and memoirist
+  a: Babur's daughter, who at Akbar's request wrote the Humayun-nama, a family memoir and one of the very few works by a Mughal woman. She later led a group of royal women on a long pilgrimage to Mecca.
+  c: {babur: father, humayun: half-brother, akbar: nephew, hindal: brother}
+  k: [Gulbadan]
+sher-shah:
+  n: Sher Shah Suri
+  y: c. 1486–1545
+  r: Sultan of Delhi
+  a: An Afghan soldier who drove Humayun out of India and in five years built roads, rest houses and a coinage the Mughals kept.
+  c: {humayun: drove him out}
+  k: [Sher Shah]
+bairam-khan:
+  n: Bairam Khan
+  y: 1501–1561
+  r: Regent
+  a: Humayun's loyal general, who won the second battle of Panipat for the boy Akbar and ruled as his regent until he was dismissed.
+  c: {akbar: his ward, humayun: his master, hemu: beaten at Panipat}
+hemu:
+  n: Hemu
+  y: 1501–1556
+  r: General and king
+  a: A Hindu minister of the Suri sultans who won many battles, took Delhi and crowned himself, before losing to Akbar's army at Panipat in 1556.
+  c: {akbar: his enemy, bairam-khan: beat him at Panipat}
+maham-anga:
+  n: Maham Anga
+  y: died 1562
+  r: Akbar's foster mother
+  a: Akbar's wet nurse and a power at his early court, until her son Adham Khan was killed for murdering a minister.
+  c: {akbar: foster son, adham-khan: son}
+adham-khan:
+  n: Adham Khan
+  y: died 1562
+  r: Mughal general
+  a: Akbar's foster brother, who murdered a minister and was thrown from a palace terrace on Akbar's orders.
+  c: {maham-anga: mother, akbar: foster brother}
+akbar:
+  n: Akbar
+  y: 1542–1605
+  r: Mughal emperor, 1556–1605
+  a: Humayun's son, who came to the throne at 13 and built the empire on alliances with the Rajputs, a fair land tax and tolerance, holding debates on religion at Fatehpur Sikri.
+  c: {humayun: father, hamida: mother, babur: grandfather, jahangir: son, bairam-khan: regent, abul-fazl: friend and historian, todar-mal: finance minister, maharana-pratap: Rajput who never submitted}
+  k: [Akbar the Great, Jalal-ud-din Akbar]
+abul-fazl:
+  n: Abul Fazl
+  y: 1551–1602
+  r: Historian and minister
+  a: Akbar's closest adviser and author of the Akbarnama. He was murdered on Prince Salim's orders.
+  c: {akbar: his emperor, jahangir: had him killed}
+todar-mal:
+  n: Todar Mal
+  y: died 1589
+  r: Finance minister
+  a: A Hindu official who measured the land and set the revenue system that the Mughals used for a century.
+  c: {akbar: his emperor}
+tansen:
+  n: Tansen
+  y: c. 1500–1586
+  r: Musician
+  a: The most celebrated singer of Akbar's court, a founding figure of Hindustani classical music.
+  c: {akbar: patron}
+maharana-pratap:
+  n: Maharana Pratap
+  y: 1540–1597
+  r: Rana of Mewar
+  a: The Rajput king who refused to submit to Akbar, fought him at Haldighati in 1576 and kept up resistance from the hills.
+  c: {akbar: his enemy, rana-sanga: grandfather}
+  k: [Pratap, Rana Pratap]
+jahangir:
+  n: Jahangir
+  y: 1569–1627
+  r: Mughal emperor, 1605–1627
+  a: Akbar's son Salim, a lover of painting and nature, whose memoirs are full of birds and flowers. His wife Nur Jahan held real power.
+  c: {akbar: father, nur-jahan: wife, shah-jahan: son, thomas-roe: English envoy}
+  k: [Salim@mughals-rise|mughal-zenith]
+nur-jahan:
+  n: Nur Jahan
+  y: 1577–1645
+  r: Mughal empress
+  a: Jahangir's Persian wife, who issued coins and orders in her own name and dominated the court in his last years.
+  c: {jahangir: husband, mumtaz-mahal: niece}
+thomas-roe:
+  n: Sir Thomas Roe
+  y: c. 1581–1644
+  r: English ambassador
+  a: James I's envoy to Jahangir, who won trading rights for the East India Company and kept a vivid diary of the court.
+  c: {jahangir: the emperor he met}
+  k: [Thomas Roe]
+  w: [britain]
+shah-jahan:
+  n: Shah Jahan
+  y: 1592–1666
+  r: Mughal emperor, 1628–1658
+  a: Prince Khurram, builder of the Taj Mahal for his wife Mumtaz Mahal and of the Red Fort. His sons fought for the throne and Aurangzeb kept him prisoner at Agra.
+  c: {jahangir: father, mumtaz-mahal: wife, aurangzeb: son, dara-shikoh: son and heir, jahanara: daughter}
+  k: [Khurram]
+mumtaz-mahal:
+  n: Mumtaz Mahal
+  y: 1593–1631
+  r: Mughal empress
+  a: Arjumand Banu Begum, Shah Jahan's beloved wife, who died giving birth to her fourteenth child. The Taj Mahal is her tomb.
+  c: {shah-jahan: husband, jahanara: daughter, aurangzeb: son, nur-jahan: aunt}
+  k: [Arjumand, Arjumand Banu]
+jahanara:
+  n: Jahanara Begum
+  y: 1614–1681
+  r: Mughal princess
+  a: Shah Jahan's eldest daughter, First Lady of the empire at seventeen, rich in her own right, a Sufi and a builder. She shared her father's imprisonment at Agra.
+  c: {shah-jahan: father, mumtaz-mahal: mother, dara-shikoh: brother she supported, aurangzeb: brother}
+  k: [Jahanara]
+dara-shikoh:
+  n: Dara Shikoh
+  y: 1615–1659
+  r: Mughal crown prince
+  a: Shah Jahan's favourite son, a scholar who translated the Upanishads into Persian. Aurangzeb beat him in the war of succession and had him executed.
+  c: {shah-jahan: father, aurangzeb: brother and killer, jahanara: sister}
+  k: [Dara@mughal-zenith]
+murad-bakhsh:
+  n: Murad Bakhsh
+  y: 1624–1661
+  r: Mughal prince
+  a: Shah Jahan's youngest son, governor of Gujarat, who allied with Aurangzeb and was then arrested at a feast and executed.
+  c: {aurangzeb: ally then jailer, shah-jahan: father}
+  k: [Murad@mughal-zenith]
+shah-shuja-mughal:
+  n: Shah Shuja
+  y: 1616–1661
+  r: Mughal prince
+  a: Shah Jahan's second son, governor of Bengal, who crowned himself in 1657, lost to Aurangzeb and vanished in Arakan.
+  c: {shah-jahan: father, aurangzeb: brother}
+  k: [Shuja@mughal-zenith, Shah Shuja@mughal-zenith]
+aurangzeb:
+  n: Aurangzeb
+  y: 1618–1707
+  r: Mughal emperor, 1658–1707
+  a: Shah Jahan's son, who won the throne by war against his brothers, ruled the largest Mughal empire and spent his last 26 years fighting the Marathas in the Deccan.
+  c: {shah-jahan: father, dara-shikoh: brother he killed, jahanara: sister, shivaji: his great opponent, sambhaji: executed him, jai-singh: his general}
+  k: [Alamgir]
+jai-singh:
+  n: Mirza Raja Jai Singh
+  y: 1611–1667
+  r: Rajput general
+  a: The Kachwaha king of Amber and Aurangzeb's best general, who forced Shivaji into the Treaty of Purandar in 1665.
+  c: {shivaji: his opponent, aurangzeb: his emperor, ram-singh: son}
+  k: [Jai Singh@shivaji|mughal-zenith, Mirza Raja@shivaji]
+ram-singh:
+  n: Ram Singh
+  y: died 1688
+  r: Rajput prince
+  a: Jai Singh's son, who was made responsible for Shivaji's safety at Agra in 1666, and was blamed when he escaped.
+  c: {jai-singh: father, shivaji: his guest at Agra}
+  k: [Ram Singh@shivaji]
+jaswant-singh:
+  n: Jaswant Singh
+  y: 1626–1678
+  r: Maharaja of Marwar
+  a: A Rajput noble who fought for Dara against Aurangzeb, then served Aurangzeb, including in campaigns against Shivaji.
+  k: [Jaswant Singh@shivaji|mughal-zenith]
+
+# ---- Marathas
+shahaji:
+  n: Shahaji Bhonsle
+  y: 1594–1664
+  r: Maratha general
+  a: Shivaji's father, a commander who served the Deccan sultanates of Ahmadnagar and Bijapur and held the estate of Pune.
+  c: {shivaji: son, jijabai: wife}
+  k: [Shahaji]
+jijabai:
+  n: Jijabai
+  y: 1598–1674
+  r: Shivaji's mother
+  a: She brought up Shivaji at Pune on stories of the epics and justice, and ran his affairs while he was away. She died days after his coronation.
+  c: {shivaji: son, shahaji: husband}
+  k: [Jijamata]
+shivaji:
+  n: Shivaji
+  y: 1630–1680
+  r: Founder of the Maratha kingdom
+  a: He built a kingdom from hill forts round Pune, beat Afzal Khan, escaped Aurangzeb's court at Agra and was crowned Chhatrapati at Raigad in 1674.
+  c: {shahaji: father, jijabai: mother, sambhaji: son, rajaram: son, aurangzeb: his great enemy, afzal-khan: killed him at Pratapgad, jai-singh: forced the Treaty of Purandar, tanaji: commander}
+  k: [Shivaji Maharaj, Shivaji Bhonsle, Chhatrapati Shivaji]
+afzal-khan:
+  n: Afzal Khan
+  y: died 1659
+  r: Bijapur general
+  a: A giant of a commander sent by Bijapur to crush Shivaji. He was killed at their meeting below Pratapgad in 1659.
+  c: {shivaji: killed him}
+shaista-khan:
+  n: Shaista Khan
+  y: died 1694
+  r: Mughal governor
+  a: Aurangzeb's uncle, whose Pune house Shivaji raided at night in 1663; he escaped with the loss of his fingers.
+  c: {aurangzeb: nephew, shivaji: raided his camp}
+baji-prabhu:
+  n: Baji Prabhu Deshpande
+  y: died 1660
+  r: Maratha commander
+  a: He held the pass of Ghod Khind with a few hundred men so that Shivaji could escape to Vishalgad. It was renamed Pavan Khind, the holy pass.
+  c: {shivaji: his king}
+  k: [Baji Prabhu]
+tanaji:
+  n: Tanaji Malusare
+  y: died 1670
+  r: Maratha commander
+  a: Shivaji's friend, who scaled the cliffs of Kondhana fort by night and died taking it. The fort was renamed Sinhagad.
+  c: {shivaji: his king}
+  k: [Tanaji]
+sambhaji:
+  n: Sambhaji
+  y: 1657–1689
+  r: Maratha king
+  a: Shivaji's eldest son, who went with him to Agra as a boy and fought Aurangzeb for nine years before being captured and executed.
+  c: {shivaji: father, rajaram: half-brother, aurangzeb: had him executed, shahu: son}
+rajaram:
+  n: Rajaram
+  y: 1670–1700
+  r: Maratha king
+  a: Shivaji's younger son, who carried on the war from the fort of Jinji in the far south.
+  c: {shivaji: father, sambhaji: half-brother, tarabai: wife}
+tarabai:
+  n: Tarabai
+  y: 1675–1761
+  r: Maratha regent
+  a: Rajaram's widow, who led the war against Aurangzeb for her young son and later fought Shahu for the throne.
+  c: {rajaram: husband, shahu: rival}
+shahu:
+  n: Shahu
+  y: 1682–1749
+  r: Maratha king
+  a: Sambhaji's son, raised as a prisoner at the Mughal court. Released in 1707, he won the throne and gave power to his Peshwas.
+  c: {sambhaji: father, tarabai: rival, balaji-vishwanath: his first Peshwa, bajirao: his Peshwa}
+balaji-vishwanath:
+  n: Balaji Vishwanath
+  y: 1662–1720
+  r: Peshwa
+  a: The first of the Bhat family of Peshwas, who won Shahu the throne and the right to collect taxes across the Deccan.
+  c: {shahu: his king, bajirao: son}
+bajirao:
+  n: Bajirao I
+  y: 1700–1740
+  r: Peshwa
+  a: A brilliant cavalry general who never lost a battle, pushed Maratha power into Malwa and Bundelkhand and raided to the gates of Delhi in 1737.
+  c: {balaji-vishwanath: father, nanasaheb: son, shahu: his king}
+  k: [Bajirao, Baji Rao]
+nanasaheb:
+  n: Nanasaheb Peshwa
+  y: 1720–1761
+  r: Peshwa
+  a: Balaji Bajirao, Bajirao's son, under whom Maratha power reached Attock. He died months after the disaster at Panipat, where his son and cousin were killed.
+  c: {bajirao: father, vishwasrao: son, sadashivrao: cousin, madhavrao: son}
+  k: [Nanasaheb, Balaji Bajirao]
+sadashivrao:
+  n: Sadashivrao Bhau
+  y: 1730–1761
+  r: Maratha commander
+  a: The Peshwa's cousin and commander of the great army that marched north in 1760. He was killed at Panipat and his body never certainly found.
+  c: {nanasaheb: cousin, parvatibai: wife, vishwasrao: nephew, ahmad-shah: his enemy at Panipat}
+  k: [Bhau@peshwas|durrani, Sadashivrao Bhau]
+parvatibai:
+  n: Parvatibai
+  y: died 1783
+  r: Wife of Sadashivrao Bhau
+  a: She travelled north with the army in 1760 and escaped the slaughter at Panipat. She never accepted that her husband was dead.
+  c: {sadashivrao: husband}
+vishwasrao:
+  n: Vishwasrao
+  y: 1742–1761
+  r: Maratha heir
+  a: The Peshwa's eldest son and the army's nominal leader, killed by a bullet at Panipat aged 18.
+  c: {nanasaheb: father, sadashivrao: uncle}
+madhavrao:
+  n: Madhavrao I
+  y: 1745–1772
+  r: Peshwa
+  a: Nanasaheb's younger son, who became Peshwa at 16 and rebuilt Maratha power after Panipat, before dying of tuberculosis at 27.
+  c: {nanasaheb: father, raghunathrao: uncle and rival}
+  k: [Madhavrao]
+raghunathrao:
+  n: Raghunathrao
+  y: 1734–1783
+  r: Maratha general
+  a: Nanasaheb's brother, who led the raid to Attock in 1758 and later sided with the British to seize the Peshwa's seat.
+  c: {nanasaheb: brother, madhavrao: nephew}
+nana-phadnavis:
+  n: Nana Phadnavis
+  y: 1742–1800
+  r: Maratha minister
+  a: A survivor of Panipat who became the shrewd chief minister at Pune and held the Maratha confederacy together for a generation.
+suraj-mal:
+  n: Suraj Mal
+  y: 1707–1763
+  r: Jat king of Bharatpur
+  a: A powerful Jat ruler who joined the Marathas in 1760 but left after quarrelling with Bhau over strategy.
+  c: {sadashivrao: ally then estranged}
+malhar-holkar:
+  n: Malhar Rao Holkar
+  y: 1693–1766
+  r: Maratha chief
+  a: Founder of the Holkar house of Indore, a veteran cavalry commander who left the field at Panipat.
+  k: [Holkar@peshwas]
+
+# ---- Company and 1857
+siraj:
+  n: Siraj-ud-Daulah
+  y: 1733–1757
+  r: Nawab of Bengal
+  a: The young nawab who took Calcutta in 1756 and was beaten at Plassey the next year after his commander Mir Jafar changed sides.
+  c: {clive: beat him at Plassey, mir-jafar: betrayed him, alivardi: grandfather}
+  k: [Siraj, Siraj ud-Daulah]
+alivardi:
+  n: Alivardi Khan
+  y: 1671–1756
+  r: Nawab of Bengal
+  a: A strong nawab who kept the Marathas and the Europeans in check, and chose his grandson Siraj as heir.
+  c: {siraj: grandson}
+  k: [Alivardi]
+mir-jafar:
+  n: Mir Jafar
+  y: 1691–1765
+  r: Nawab of Bengal
+  a: Siraj's commander, who held back his troops at Plassey in return for the throne, and became a byword for betrayal.
+  c: {siraj: the nawab he betrayed, clive: his ally}
+mir-qasim:
+  n: Mir Qasim
+  y: died 1777
+  r: Nawab of Bengal
+  a: Mir Jafar's son-in-law, who tried to break free of the Company and was defeated at Buxar in 1764.
+  c: {mir-jafar: father-in-law}
+shah-alam:
+  n: Shah Alam II
+  y: 1728–1806
+  r: Mughal emperor
+  a: An emperor with little power, who after Buxar gave the Company the right to collect Bengal's revenue in 1765.
+  k: [Shah Alam]
+clive:
+  n: Robert Clive
+  y: 1725–1774
+  r: East India Company general
+  a: A clerk turned soldier who won Plassey in 1757 and made the Company the master of Bengal. Accused of plunder at home, he took his own life.
+  c: {siraj: beaten at Plassey, mir-jafar: ally}
+  k: [Clive]
+  w: [britain]
+dupleix:
+  n: Joseph-François Dupleix
+  y: 1697–1763
+  r: Governor of French India
+  a: The governor at Pondicherry who first used Indian troops trained in European style to back rival princes.
+  k: [Dupleix]
+  w: [france]
+warren-hastings:
+  n: Warren Hastings
+  y: 1732–1818
+  r: Governor-General of Bengal
+  a: The first Governor-General, a student of Persian and Sanskrit, impeached in London for corruption and acquitted after seven years.
+  w: [britain]
+cornwallis:
+  n: Lord Cornwallis
+  y: 1738–1805
+  r: Governor-General of India
+  a: The general who had surrendered at Yorktown, then reformed the Company's government in India and fought Tipu Sultan.
+  c: {tipu: his enemy}
+  k: [Cornwallis]
+  w: [britain]
+hyder-ali:
+  n: Hyder Ali
+  y: c. 1720–1782
+  r: Ruler of Mysore
+  a: A soldier of fortune who took over Mysore and twice fought the British.
+  c: {tipu: son}
+tipu:
+  n: Tipu Sultan
+  y: 1750–1799
+  r: Ruler of Mysore
+  a: Hyder Ali's son, the Tiger of Mysore, who used rockets, sought help from France and fought the British four times until he was killed at Seringapatam.
+  c: {hyder-ali: father, cornwallis: enemy, richard-wellesley: enemy}
+  k: [Tipu]
+richard-wellesley:
+  n: Richard Wellesley
+  y: 1760–1842
+  r: Governor-General of India
+  a: An ambitious Governor-General who destroyed Tipu and broke Maratha power, bringing most of India under the Company.
+  c: {tipu: his enemy, arthur-wellesley: younger brother}
+  k: [Wellesley@company|east-india-company, Lord Wellesley]
+  w: [britain]
+arthur-wellesley:
+  n: Arthur Wellesley
+  y: 1769–1852
+  r: General, later Duke of Wellington
+  a: Richard's younger brother, who learned his trade beating the Marathas at Assaye in 1803 and later beat Napoleon at Waterloo.
+  c: {richard-wellesley: elder brother, napoleon: beat him at Waterloo}
+  k: [Duke of Wellington, Wellington]
+  w: [britain, spain, france]
+bajirao-ii:
+  n: Bajirao II
+  y: 1775–1851
+  r: Last Peshwa
+  a: The last Peshwa, who signed away his independence to the British in 1802 and was pensioned off near Kanpur after losing in 1818.
+  c: {nana-sahib: adopted son}
+dalhousie:
+  n: Lord Dalhousie
+  y: 1812–1860
+  r: Governor-General of India
+  a: A forceful Governor-General who built railways and telegraphs and annexed states such as Awadh and Jhansi, fuelling the anger of 1857.
+  k: [Dalhousie]
+  w: [britain]
+ram-mohan-roy:
+  n: Ram Mohan Roy
+  y: 1772–1833
+  r: Reformer
+  a: A Bengali scholar who campaigned against sati, founded the Brahmo Samaj and argued for Western education alongside Indian learning.
+vidyasagar:
+  n: Ishwar Chandra Vidyasagar
+  y: 1820–1891
+  r: Reformer and educator
+  a: A Sanskrit scholar who campaigned for widows' remarriage and girls' schools, and simplified the Bengali alphabet.
+  k: [Vidyasagar]
+ranjit-singh:
+  n: Maharaja Ranjit Singh
+  y: 1780–1839
+  r: Ruler of the Sikh Empire
+  a: The one-eyed Lion of Punjab, who united the Sikh chiefs, took Lahore at 19 and built an empire from Kashmir to Peshawar. He took the Koh-i-Noor from Shah Shuja.
+  c: {shah-shuja: took the Koh-i-Noor from him, duleep-singh: son}
+  k: [Ranjit Singh]
+  w: [afghanistan]
+duleep-singh:
+  n: Duleep Singh
+  y: 1838–1893
+  r: Last Maharaja of the Sikh Empire
+  a: Ranjit Singh's youngest son, deposed by the British as a boy, taken to England and made to hand over the Koh-i-Noor.
+  c: {ranjit-singh: father, victoria: his guardian figure in England}
+  w: [afghanistan]
+bahadur-shah:
+  n: Bahadur Shah Zafar
+  y: 1775–1862
+  r: Last Mughal emperor
+  a: An old poet-king with power only inside the Red Fort, proclaimed leader of the rising in 1857. The British exiled him to Rangoon.
+  c: {}
+  k: [Bahadur Shah@revolt-1857, Zafar@revolt-1857]
+mangal-pandey:
+  n: Mangal Pandey
+  y: 1827–1857
+  r: Sepoy
+  a: A soldier who attacked his officers at Barrackpore in March 1857 and was hanged, an early spark of the rising.
+lakshmibai:
+  n: Rani Lakshmibai
+  y: c. 1828–1858
+  r: Rani of Jhansi
+  a: The widowed queen of Jhansi, whose state was annexed by the British. She fought them in 1857–58 and died in battle near Gwalior.
+  k: [Lakshmibai, Rani of Jhansi]
+nana-sahib:
+  n: Nana Sahib
+  y: 1824–c. 1859
+  r: Leader in 1857
+  a: The adopted son of the last Peshwa, refused his pension by the British, who led the rising at Kanpur and disappeared into Nepal.
+  c: {bajirao-ii: adoptive father}
+kunwar-singh:
+  n: Kunwar Singh
+  y: 1777–1858
+  r: Leader in 1857
+  a: A landholder of Jagdishpur in Bihar who led the revolt there at about 80.
+hazrat-mahal:
+  n: Begum Hazrat Mahal
+  y: c. 1820–1879
+  r: Leader in 1857
+  a: A wife of the deposed king of Awadh, who led the defence of Lucknow and refused British offers of a pension.
+  k: [Hazrat Mahal]
+
+# ---- Raj and freedom
+lytton:
+  n: Lord Lytton
+  y: 1831–1891
+  r: Viceroy of India
+  a: The viceroy who held a lavish durbar to proclaim Victoria Empress of India in 1877, during a terrible famine.
+  k: [Lytton]
+  w: [britain]
+curzon:
+  n: Lord Curzon
+  y: 1859–1925
+  r: Viceroy of India
+  a: A brilliant, arrogant viceroy who restored the Taj and partitioned Bengal in 1905, sparking the swadeshi movement.
+  k: [Curzon]
+  w: [britain, persia]
+naoroji:
+  n: Dadabhai Naoroji
+  y: 1825–1917
+  r: Nationalist and economist
+  a: The ‘Grand Old Man of India’, who argued that Britain was draining India's wealth and was the first Indian elected to the British Parliament.
+  k: [Naoroji]
+phule:
+  n: Jyotirao Phule
+  y: 1827–1890
+  r: Reformer
+  a: A Pune reformer from a gardener caste who attacked caste and, with his wife Savitribai, opened schools for girls and for the lowest castes.
+  c: {savitribai: wife}
+  k: [Phule, Jyotiba Phule]
+savitribai:
+  n: Savitribai Phule
+  y: 1831–1897
+  r: Teacher and reformer
+  a: India's first woman schoolteacher in modern times, who taught girls in Pune despite being pelted with mud.
+  c: {phule: husband}
+  k: [Savitribai]
+tilak:
+  n: Bal Gangadhar Tilak
+  y: 1856–1920
+  r: Nationalist leader
+  a: A Pune scholar and journalist who declared ‘Swaraj is my birthright’, revived festivals for Ganesh and Shivaji, and was jailed in Mandalay.
+  k: [Tilak]
+gokhale:
+  n: Gopal Krishna Gokhale
+  y: 1866–1915
+  r: Moderate nationalist
+  a: A Pune liberal who pressed for reform by argument, and whom Gandhi called his political guru.
+  c: {gandhi: his admirer}
+  k: [Gokhale]
+tagore:
+  n: Rabindranath Tagore
+  y: 1861–1941
+  r: Poet
+  a: A Bengali poet, songwriter and painter, the first non-European to win the Nobel Prize for Literature, in 1913, and founder of Santiniketan.
+  k: [Tagore]
+gandhi:
+  n: Mahatma Gandhi
+  y: 1869–1948
+  r: Leader of the freedom movement
+  a: A lawyer who learned non-violent resistance in South Africa, then led India's struggle through mass campaigns such as the Salt March. He was shot by a Hindu nationalist in 1948.
+  c: {nehru: chosen heir, patel: lieutenant, jinnah: rival, ambedkar: argued with him over caste, sarojini: close colleague, godse: his killer, gokhale: political guru}
+  k: [Mohandas Gandhi, Mohandas Karamchand Gandhi, Gandhiji, Gandhi@raj|freedom|partition|mahajanapadas|nehru]
+nehru:
+  n: Jawaharlal Nehru
+  y: 1889–1964
+  r: First prime minister of India
+  a: A Cambridge-educated leader of the Congress, Gandhi's heir, who led India for 17 years, built its democracy, dams and steel plants, and led the non-aligned nations.
+  c: {gandhi: mentor, motilal: father, indira: daughter, patel: deputy}
+  k: [Nehru, Jawaharlal]
+  w: [southeast-asia]
+motilal:
+  n: Motilal Nehru
+  y: 1861–1931
+  r: Congress leader
+  a: A wealthy Allahabad lawyer, Jawaharlal's father, who gave up his practice for the freedom movement.
+  c: {nehru: son}
+  k: [Motilal]
+patel:
+  n: Vallabhbhai Patel
+  y: 1875–1950
+  r: Deputy prime minister
+  a: The ‘Iron Man’ of the Congress, who brought over 500 princely states into India after 1947.
+  c: {gandhi: leader, nehru: colleague}
+  k: [Sardar Patel, Patel@freedom|partition|nehru]
+jinnah:
+  n: Muhammad Ali Jinnah
+  y: 1876–1948
+  r: Founder of Pakistan
+  a: A brilliant Bombay lawyer, once a Congress member, who led the Muslim League and won a separate Pakistan in 1947.
+  c: {gandhi: rival, nehru: rival}
+  k: [Jinnah]
+ambedkar:
+  n: B. R. Ambedkar
+  y: 1891–1956
+  r: Architect of the Constitution
+  a: Born into an ‘untouchable’ family, he earned doctorates in New York and London, chaired the drafting of the Constitution and in 1956 became a Buddhist with hundreds of thousands of followers.
+  c: {gandhi: argued with him over caste, nehru: law minister in his cabinet}
+  k: [Ambedkar, Babasaheb Ambedkar]
+sarojini:
+  n: Sarojini Naidu
+  y: 1879–1949
+  r: Poet and Congress leader
+  a: The ‘Nightingale of India’, a poet who became the first Indian woman president of the Congress in 1925 and walked with Gandhi on the salt campaign.
+  c: {gandhi: friend and leader}
+  k: [Sarojini, Naidu@freedom]
+bose:
+  n: Subhas Chandra Bose
+  y: 1897–1945
+  r: Nationalist leader
+  a: A Congress president who broke with Gandhi, escaped British India and led the Indian National Army with Japanese support. He died after a plane crash in 1945.
+  k: [Subhas Bose, Netaji, Bose@freedom|modern-sea]
+  w: [southeast-asia]
+bhagat-singh:
+  n: Bhagat Singh
+  y: 1907–1931
+  r: Revolutionary
+  a: A young socialist revolutionary who threw harmless bombs into the Delhi assembly to be arrested, and was hanged at 23.
+  k: [Bhagat Singh]
+azad:
+  n: Maulana Abul Kalam Azad
+  y: 1888–1958
+  r: Congress leader
+  a: A Muslim scholar who opposed partition, led the Congress during the war and became India's first education minister.
+  k: [Abul Kalam Azad, Maulana Azad]
+dyer:
+  n: Reginald Dyer
+  y: 1864–1927
+  r: British general
+  a: The officer who ordered his troops to fire on an unarmed crowd at Jallianwala Bagh in Amritsar in 1919.
+  k: [Dyer, General Dyer]
+irwin:
+  n: Lord Irwin
+  y: 1881–1959
+  r: Viceroy of India
+  a: The viceroy who negotiated with Gandhi in 1931 after the Salt March.
+  k: [Irwin]
+mountbatten:
+  n: Lord Mountbatten
+  y: 1900–1979
+  r: Last viceroy
+  a: Sent to hand over power, he brought partition forward to August 1947 and stayed as independent India's first Governor-General.
+  c: {nehru: friend}
+  k: [Mountbatten]
+  w: [britain]
+radcliffe:
+  n: Cyril Radcliffe
+  y: 1899–1977
+  r: British lawyer
+  a: A judge who had never been to India and was given five weeks to draw the borders of partition.
+  k: [Radcliffe]
+godse:
+  n: Nathuram Godse
+  y: 1910–1949
+  r: Gandhi's assassin
+  a: A Hindu nationalist from Pune who shot Gandhi on 30 January 1948 and was hanged.
+  c: {gandhi: his victim}
+  k: [Godse]
+savarkar:
+  n: V. D. Savarkar
+  y: 1883–1966
+  r: Hindu nationalist
+  a: A revolutionary who called 1857 India's first war of independence, was jailed in the Andamans and later shaped Hindutva ideology.
+  k: [Savarkar]
+
+# ---- Independent India
+krishna-menon:
+  n: V. K. Krishna Menon
+  y: 1896–1974
+  r: Defence minister
+  a: Nehru's close friend and defence minister, blamed for India's unreadiness in the 1962 war with China.
+  c: {nehru: friend}
+  k: [Krishna Menon]
+sheikh-abdullah:
+  n: Sheikh Abdullah
+  y: 1905–1982
+  r: Kashmiri leader
+  a: The ‘Lion of Kashmir’, who led the state's people against the maharaja, backed accession to India, and was later jailed for years.
+shastri:
+  n: Lal Bahadur Shastri
+  y: 1904–1966
+  r: Prime minister of India
+  a: A modest, firm prime minister who led India through the 1965 war with Pakistan and coined ‘Jai Jawan Jai Kisan’. He died at Tashkent.
+  k: [Shastri]
+indira:
+  n: Indira Gandhi
+  y: 1917–1984
+  r: Prime minister of India
+  a: Nehru's daughter, who won the 1971 war that created Bangladesh, ruled by decree in the Emergency of 1975–77, returned to power and was killed by her Sikh bodyguards.
+  c: {nehru: father, sanjay: son, rajiv: son, jp-narayan: her great opponent}
+  k: [Indira, Mrs Gandhi]
+sanjay:
+  n: Sanjay Gandhi
+  y: 1946–1980
+  r: Politician
+  a: Indira's younger son and the force behind the Emergency's slum clearances and forced sterilisations. He died flying a stunt plane.
+  c: {indira: mother, rajiv: brother}
+  k: [Sanjay@indira|coalitions]
+jp-narayan:
+  n: Jayaprakash Narayan
+  y: 1902–1979
+  r: Opposition leader
+  a: A veteran of the freedom movement, ‘JP’, who led the protests against Indira in 1974–75 and united the opposition that beat her in 1977.
+  c: {indira: his opponent}
+  k: [JP, Narayan@indira]
+morarji:
+  n: Morarji Desai
+  y: 1896–1995
+  r: Prime minister of India
+  a: A stern Gujarati Congress veteran who became the first non-Congress prime minister in 1977, leading the Janata government.
+rajiv:
+  n: Rajiv Gandhi
+  y: 1944–1991
+  r: Prime minister of India
+  a: Indira's elder son, an airline pilot who became prime minister after her murder, pushed computers and telecoms, and was killed by a Tamil Tiger suicide bomber.
+  c: {indira: mother, sonia: wife}
+  k: [Rajiv]
+vp-singh:
+  n: V. P. Singh
+  y: 1931–2008
+  r: Prime minister of India
+  a: He led the 1989 coalition and extended job reservations to the ‘other backward classes’ under the Mandal report.
+  k: [V. P. Singh]
+narasimha-rao:
+  n: P. V. Narasimha Rao
+  y: 1921–2004
+  r: Prime minister of India
+  a: A scholarly prime minister who in 1991, facing bankruptcy, opened the economy with his finance minister Manmohan Singh.
+  c: {manmohan: finance minister}
+  k: [Narasimha Rao]
+manmohan:
+  n: Manmohan Singh
+  y: 1932–2024
+  r: Prime minister of India
+  a: The economist who as finance minister began India's reforms in 1991 and was prime minister from 2004 to 2014.
+  c: {narasimha-rao: his prime minister, sonia: party leader}
+vajpayee:
+  n: Atal Bihari Vajpayee
+  y: 1924–2018
+  r: Prime minister of India
+  a: A BJP leader and poet who led a coalition government from 1998 to 2004, tested nuclear weapons and took a bus to Lahore for peace.
+  k: [Vajpayee]
+advani:
+  n: L. K. Advani
+  y: born 1927
+  r: BJP leader
+  a: The organiser of the BJP's rise, whose chariot procession of 1990 for a temple at Ayodhya made the party a national force.
+  k: [Advani]
+sonia:
+  n: Sonia Gandhi
+  y: born 1946
+  r: Congress president
+  a: Rajiv's Italian-born widow, who led the Congress back to power in 2004 and chose Manmohan Singh as prime minister.
+  c: {rajiv: husband, manmohan: her choice as prime minister}
+  k: [Sonia]
+modi:
+  n: Narendra Modi
+  y: born 1950
+  r: Prime minister of India
+  a: A former chief minister of Gujarat who led the BJP to a majority in 2014 and has been prime minister since.
+  k: [Modi]
+hazare:
+  n: Anna Hazare
+  y: born 1937
+  r: Activist
+  a: A Gandhian activist whose hunger strike against corruption in 2011 drew huge crowds.
+  k: [Hazare]
+
+# ---- more people of India
+sudas:
+  n: Sudas
+  y: Rigvedic age
+  r: Rigvedic king
+  a: A king of the Bharata tribe who, in a Rigveda hymn, defeated a coalition of ten tribes on the Ravi river, the Battle of the Ten Kings.
+uddalaka:
+  n: Uddalaka Aruni
+  y: c. 8th–7th century BCE
+  r: Upanishadic sage
+  a: A teacher of the Chandogya Upanishad who told his son Shvetaketu that the hidden essence of everything is the self, ‘you are that’, tat tvam asi.
+  c: {yajnavalkya: his student in tradition}
+john-marshall:
+  n: John Marshall
+  y: 1876–1958
+  r: Archaeologist
+  a: The head of the Archaeological Survey of India who announced the discovery of the Indus civilisation in 1924.
+  c: {sahni: dug Harappa under him}
+  w: [britain]
+sahni:
+  n: Daya Ram Sahni
+  y: 1879–1939
+  r: Archaeologist
+  a: The Indian archaeologist who began digging at Harappa in 1920–21.
+  c: {john-marshall: his chief}
+wheeler:
+  n: Mortimer Wheeler
+  y: 1890–1976
+  r: Archaeologist
+  a: A British archaeologist who dug at Harappa and Mohenjo-daro in the 1940s and blamed invading Aryans for the end of the cities, an idea now rejected.
+  w: [britain]
+prinsep:
+  n: James Prinsep
+  y: 1799–1840
+  r: Scholar
+  a: An assay master at the Calcutta mint who deciphered the Brahmi script in 1837, making Ashoka's edicts readable again.
+  k: [Prinsep]
+romila-thapar:
+  n: Romila Thapar
+  y: born 1931
+  r: Historian
+  a: A leading historian of ancient India, known for her studies of Ashoka.
+kujula:
+  n: Kujula Kadphises
+  y: r. c. 30–80
+  r: Founder of the Kushan Empire
+  a: A Yuezhi chief who united the Kushan tribes and conquered Gandhara.
+  c: {kanishka: later successor}
+gautamiputra:
+  n: Gautamiputra Satakarni
+  y: r. c. 106–130
+  r: Satavahana king
+  a: The Deccan king who beat the Saka satraps of western India, celebrated in an inscription by his mother at Nashik.
+bakhtiyar:
+  n: Bakhtiyar Khalji
+  y: died 1206
+  r: Turkic general
+  a: A general of Muhammad of Ghor who took Bihar and Bengal around 1200. The great monastery of Nalanda was destroyed in his campaigns.
+  c: {muhammad-ghor: his lord}
+jalaluddin-khalji:
+  n: Jalal-ud-din Khalji
+  y: r. 1290–1296
+  r: Sultan of Delhi
+  a: The founder of the Khalji dynasty, murdered by his nephew Alauddin.
+  c: {alauddin: nephew and killer}
+ghiyasuddin-tughlaq:
+  n: Ghiyas-ud-din Tughlaq
+  y: r. 1320–1325
+  r: Sultan of Delhi
+  a: The founder of the Tughlaq dynasty, who built the fortress of Tughlaqabad and died when a pavilion collapsed on him.
+  c: {tughlaq: son}
+sikandar-lodi:
+  n: Sikandar Lodi
+  y: r. 1489–1517
+  r: Sultan of Delhi
+  a: The Lodi sultan who founded the city of Agra in 1504.
+  c: {ibrahim-lodi: son}
+kumara-kampana:
+  n: Kumara Kampana
+  y: 14th century
+  r: Vijayanagara prince
+  a: Bukka's son, who conquered the Madurai sultanate around 1371. His wife Gangadevi wrote a Sanskrit poem about the campaign.
+  c: {bukka: father}
+deva-raya:
+  n: Deva Raya II
+  y: r. 1424–1446
+  r: King of Vijayanagara
+  a: A strong king who hired Muslim archers and horsemen and was visited by the Persian envoy Abdur Razzaq.
+  c: {abdur-razzaq: Persian visitor}
+  k: [Deva Raya]
+abdur-razzaq:
+  n: Abdur Razzaq
+  y: 1413–1482
+  r: Persian envoy
+  a: An envoy of the Timurid ruler Shah Rukh who visited Vijayanagara in 1443 and wrote that its like had never been seen.
+  c: {shah-rukh: sent him, deva-raya: the king he visited}
+  w: [central-asia]
+nunes:
+  n: Fernão Nunes
+  y: 16th century
+  r: Portuguese chronicler
+  a: A Portuguese horse trader who lived in Vijayanagara in the 1530s and wrote a chronicle of its kings.
+rama-raya:
+  n: Rama Raya
+  y: died 1565
+  r: Regent of Vijayanagara
+  a: Krishnadevaraya's son-in-law, who ruled for the young king and played the Deccan sultans off against each other until they united and killed him at Talikota in 1565.
+  c: {krishnadevaraya: father-in-law}
+bharmal:
+  n: Raja Bharmal
+  y: died 1574
+  r: Raja of Amber
+  a: The Kachhwaha Rajput king who in 1562 gave his daughter in marriage to Akbar, the first great Rajput-Mughal alliance.
+  c: {akbar: son-in-law, man-singh: grandson}
+  k: [Bharmal]
+man-singh:
+  n: Man Singh I
+  y: 1550–1614
+  r: Raja of Amber and Mughal general
+  a: Bharmal's grandson and one of Akbar's greatest generals, who led the Mughal army at Haldighati and governed Bengal and Kabul.
+  c: {akbar: his emperor, bharmal: grandfather, maharana-pratap: fought him at Haldighati}
+  k: [Man Singh@mughals-rise]
+arjan:
+  n: Guru Arjan
+  y: 1563–1606
+  r: Fifth Sikh Guru
+  a: The Guru who compiled the Sikh scripture, the Adi Granth, and built the Harmandir Sahib at Amritsar. He was executed under Jahangir.
+  c: {jahangir: had him executed}
+  k: [Arjan Dev, Guru Arjan Dev]
+tegh-bahadur:
+  n: Guru Tegh Bahadur
+  y: 1621–1675
+  r: Ninth Sikh Guru
+  a: The Guru executed in Delhi on Aurangzeb's orders in 1675, remembered for defending others' freedom of faith.
+  c: {aurangzeb: had him executed, gobind-singh: son}
+  k: [Tegh Bahadur]
+gobind-singh:
+  n: Guru Gobind Singh
+  y: 1666–1708
+  r: Tenth Sikh Guru
+  a: Tegh Bahadur's son, a poet and warrior who founded the Khalsa in 1699 and fought the Mughals and hill rajas.
+  c: {tegh-bahadur: father}
+  k: [Gobind Singh]
+durgadas:
+  n: Durgadas Rathore
+  y: 1638–1718
+  r: Rajput general
+  a: The Rathore noble who for decades defended the rights of Marwar's infant heir against Aurangzeb.
+  c: {aurangzeb: his opponent}
+  k: [Durgadas]
+lachit:
+  n: Lachit Borphukan
+  y: 1622–1672
+  r: Ahom general
+  a: The Assamese commander who beat the Mughal fleet at Saraighat on the Brahmaputra in 1671.
+mahabat-khan:
+  n: Mahabat Khan
+  y: died 1634
+  r: Mughal general
+  a: The general who in 1626 briefly took Jahangir prisoner, in a struggle with Nur Jahan.
+  c: {jahangir: his emperor and captive, nur-jahan: his enemy}
+asaf-khan:
+  n: Asaf Khan
+  y: died 1641
+  r: Mughal minister
+  a: Nur Jahan's brother and Mumtaz Mahal's father, who helped Shah Jahan to the throne.
+  c: {nur-jahan: sister, mumtaz-mahal: daughter, shah-jahan: son-in-law}
+lahauri:
+  n: Ustad Ahmad Lahauri
+  y: died 1649
+  r: Architect
+  a: The master builder traditionally credited with designing the Taj Mahal and the Red Fort.
+  c: {shah-jahan: patron}
+  k: [Ustad Ahmad Lahauri]
+chishti:
+  n: Muinuddin Chishti
+  y: 1143–1236
+  r: Sufi saint
+  a: The Sufi of Ajmer who brought the Chishti order to India. Akbar walked there on pilgrimage in thanks for the birth of his son.
+  k: [Khwaja Muinuddin Chishti]
+bernier:
+  n: François Bernier
+  y: 1620–1688
+  r: French physician and traveller
+  a: A doctor who spent twelve years at the Mughal court and wrote a sharp eyewitness account of Aurangzeb's war of succession.
+  k: [Bernier@mughal-zenith]
+  w: [france]
+tavernier:
+  n: Jean-Baptiste Tavernier
+  y: 1605–1689
+  r: French gem merchant
+  a: A jeweller who travelled six times to India and described the Peacock Throne and great diamonds he saw.
+  k: [Tavernier]
+  w: [france]
+manucci:
+  n: Niccolò Manucci
+  y: 1638–c. 1717
+  r: Venetian adventurer
+  a: A runaway who became a gunner in Dara Shikoh's army and later a self-taught doctor, writing a gossipy history of the Mughals.
+  c: {dara-shikoh: served in his army}
+  k: [Manucci]
+  w: [rome]
+malik-ambar:
+  n: Malik Ambar
+  y: 1548–1626
+  r: Regent of Ahmadnagar
+  a: An Ethiopian-born former slave who led the sultanate of Ahmadnagar against the Mughals with light Maratha cavalry and guerrilla tactics.
+  w: [ethiopia]
+dadoji:
+  n: Dadoji Konddev
+  y: died 1647
+  r: Administrator
+  a: The official who managed Shahaji's Pune estate and, by tradition, guided the young Shivaji.
+  c: {shivaji: his ward, shahaji: his master}
+siddi-jauhar:
+  n: Siddi Jauhar
+  y: 17th century
+  r: Bijapur general
+  a: The commander who besieged Shivaji in Panhala in 1660, the siege Shivaji escaped by night.
+  c: {shivaji: escaped him}
+gaga-bhatta:
+  n: Gaga Bhatta
+  y: 17th century
+  r: Pandit of Varanasi
+  a: The learned Brahmin who performed Shivaji's coronation at Raigad in 1674.
+  c: {shivaji: crowned him}
+hiroji:
+  n: Hiroji Farzand
+  y: 17th century
+  r: Shivaji's follower
+  a: In the story of the escape from Agra, he lay in Shivaji's bed so the guards would not notice he had gone.
+  c: {shivaji: his king, madari: fellow in the escape}
+madari:
+  n: Madari Mehtar
+  y: 17th century
+  r: Shivaji's servant
+  a: A young servant who, in the tradition of the escape from Agra, stayed behind with Hiroji to keep up the pretence.
+  c: {shivaji: his master, hiroji: fellow in the escape}
+santaji:
+  n: Santaji Ghorpade
+  y: died 1697
+  r: Maratha general
+  a: A cavalry commander whose raids wore down the Mughal armies after Sambhaji's death.
+  c: {dhanaji: fellow general}
+dhanaji:
+  n: Dhanaji Jadhav
+  y: died 1708
+  r: Maratha general
+  a: Santaji's partner in the long war against Aurangzeb in the 1690s.
+  c: {santaji: fellow general}
+khafi-khan:
+  n: Khafi Khan
+  y: c. 1664–1732
+  r: Mughal historian
+  a: A Mughal official whose history, though hostile, praises Shivaji's respect for mosques, the Quran and women.
+chimaji:
+  n: Chimaji Appa
+  y: 1707–1740
+  r: Maratha general
+  a: Bajirao's younger brother, who took Bassein from the Portuguese in 1739.
+  c: {bajirao: brother}
+mahadji:
+  n: Mahadji Sindhia
+  y: c. 1730–1794
+  r: Maratha general
+  a: A survivor of Panipat who rebuilt Maratha power in the north and controlled the Mughal emperor in Delhi.
+dattaji:
+  n: Dattaji Sindhia
+  y: died 1760
+  r: Maratha general
+  a: A commander killed fighting Abdali's army at Buradi Ghat near Delhi in January 1760.
+  c: {ahmad-shah: his enemy}
+murshid-quli:
+  n: Murshid Quli Khan
+  y: c. 1660–1727
+  r: Nawab of Bengal
+  a: The first independent nawab of Bengal, who moved its capital to Murshidabad.
+asaf-jah:
+  n: Asaf Jah I
+  y: 1671–1748
+  r: Nizam of Hyderabad
+  a: Nizam-ul-Mulk, a Mughal noble who founded the state of Hyderabad and was outmanoeuvred by Bajirao at Palkhed in 1728.
+  c: {bajirao: beat him at Palkhed}
+  k: [Asaf Jah, Nizam-ul-Mulk]
+saadat-khan:
+  n: Saadat Khan
+  y: died 1739
+  r: Nawab of Awadh
+  a: A Persian noble who founded the line of the nawabs of Awadh.
+najib:
+  n: Najib-ud-Daula
+  y: died 1770
+  r: Rohilla chief
+  a: An Afghan chief of Rohilkhand who brought Abdali into India and was his key ally at Panipat.
+  c: {ahmad-shah: ally}
+shuja-ud-daula:
+  n: Shuja-ud-Daula
+  y: 1732–1775
+  r: Nawab of Awadh
+  a: The nawab who sided with Abdali at Panipat and later lost to the British at Buxar in 1764.
+  c: {ahmad-shah: ally at Panipat}
+tatya-tope:
+  n: Tatya Tope
+  y: 1814–1859
+  r: Leader in 1857
+  a: Nana Sahib's general, who fought alongside Rani Lakshmibai and kept up a guerrilla war until he was betrayed and hanged.
+  c: {nana-sahib: his leader, lakshmibai: ally}
+bakht-khan:
+  n: Bakht Khan
+  y: died 1859
+  r: Rebel commander
+  a: A sepoy artillery officer who led the rebel forces in Delhi in 1857.
+  c: {bahadur-shah: his emperor}
+mirza-mughal:
+  n: Mirza Mughal
+  y: 1817–1857
+  r: Mughal prince
+  a: Bahadur Shah's son and the rebels' commander-in-chief, shot by Hodson at the Khooni Darwaza.
+  c: {bahadur-shah: father, hodson: shot him}
+zinat-mahal:
+  n: Zinat Mahal
+  y: 1823–1886
+  r: Mughal empress
+  a: Bahadur Shah's favourite wife, who went with him into exile in Rangoon.
+  c: {bahadur-shah: husband}
+hodson:
+  n: William Hodson
+  y: 1821–1858
+  r: British cavalry officer
+  a: The officer who captured Bahadur Shah and shot three Mughal princes at Delhi in 1857.
+  c: {mirza-mughal: shot him, bahadur-shah: took him prisoner}
+  k: [Hodson]
+  w: [britain]
+nicholson:
+  n: John Nicholson
+  y: 1822–1857
+  r: British general
+  a: A fierce officer, worshipped by some of his soldiers, killed leading the storm of Delhi.
+  w: [britain]
+hugh-rose:
+  n: Hugh Rose
+  y: 1801–1885
+  r: British general
+  a: The general whose army took Jhansi and beat Rani Lakshmibai near Gwalior in 1858.
+  c: {lakshmibai: his enemy}
+colin-campbell:
+  n: Colin Campbell
+  y: 1792–1863
+  r: British commander
+  a: The commander-in-chief who relieved Lucknow in November 1857.
+lajpat-rai:
+  n: Lala Lajpat Rai
+  y: 1865–1928
+  r: Nationalist leader
+  a: The ‘Lion of Punjab’, one of the trio Lal-Bal-Pal, who died after a police beating at a protest against the Simon Commission.
+  c: {tilak: ally, bipin-pal: ally, bhagat-singh: avenged him}
+  k: [Lajpat Rai]
+bipin-pal:
+  n: Bipin Chandra Pal
+  y: 1858–1932
+  r: Nationalist leader
+  a: A Bengali radical, one of the trio Lal-Bal-Pal of the swadeshi movement.
+  c: {lajpat-rai: ally, tilak: ally}
+khudiram:
+  n: Khudiram Bose
+  y: 1889–1908
+  r: Revolutionary
+  a: A Bengali youth of eighteen hanged for a bombing at Muzaffarpur that killed two British women by mistake.
+vivekananda:
+  n: Swami Vivekananda
+  y: 1863–1902
+  r: Monk and teacher
+  a: A disciple of Ramakrishna who spoke for Hinduism at the Chicago Parliament of Religions in 1893.
+  k: [Vivekananda]
+dayanand:
+  n: Dayanand Saraswati
+  y: 1824–1883
+  r: Reformer
+  a: The founder of the Arya Samaj, who called Hindus back to the Vedas and against idol worship and caste by birth.
+  k: [Swami Dayanand Saraswati]
+pandita-ramabai:
+  n: Pandita Ramabai
+  y: 1858–1922
+  r: Scholar and reformer
+  a: A Sanskrit scholar who campaigned for widows and girls' education and founded a mission for women near Pune.
+bankim:
+  n: Bankim Chandra Chatterjee
+  y: 1838–1894
+  r: Novelist
+  a: The Bengali novelist who wrote the hymn Vande Mataram.
+  k: [Bankim]
+jamsetji-tata:
+  n: Jamsetji Tata
+  y: 1839–1904
+  r: Industrialist
+  a: A Parsi entrepreneur who built cotton mills, planned India's first steel works and built the Taj hotel in Bombay.
+syed-ahmad:
+  n: Syed Ahmad Khan
+  y: 1817–1898
+  r: Reformer
+  a: The founder of the college at Aligarh, who urged Muslims to take up modern Western education.
+lutyens:
+  n: Edwin Lutyens
+  y: 1869–1944
+  r: Architect
+  a: The British architect who planned New Delhi with Herbert Baker.
+  c: {herbert-baker: partner}
+  k: [Lutyens]
+  w: [britain]
+herbert-baker:
+  n: Herbert Baker
+  y: 1862–1946
+  r: Architect
+  a: Lutyens's partner in New Delhi, who designed the Secretariat buildings.
+  c: {lutyens: partner}
+  w: [britain]
+richard-temple:
+  n: Richard Temple
+  y: 1826–1902
+  r: British official
+  a: The official whose meagre famine ration of 1877, the ‘Temple wage’, left labourers on relief works starving.
+rajguru:
+  n: Shivaram Rajguru
+  y: 1908–1931
+  r: Revolutionary
+  a: A young revolutionary from Maharashtra hanged with Bhagat Singh and Sukhdev.
+  c: {bhagat-singh: comrade, sukhdev: comrade}
+  k: [Rajguru]
+sukhdev:
+  n: Sukhdev Thapar
+  y: 1907–1931
+  r: Revolutionary
+  a: A revolutionary from Ludhiana hanged with Bhagat Singh and Rajguru.
+  c: {bhagat-singh: comrade, rajguru: comrade}
+  k: [Sukhdev]
+batukeshwar:
+  n: Batukeshwar Dutt
+  y: 1910–1965
+  r: Revolutionary
+  a: Bhagat Singh's companion in throwing harmless bombs into the Delhi assembly in 1929. He spent years in the Andaman jail.
+  c: {bhagat-singh: comrade}
+cripps:
+  n: Stafford Cripps
+  y: 1889–1952
+  r: British minister
+  a: The Labour politician sent in 1942 with an offer of postwar dominion status, which the Congress rejected.
+  k: [Cripps]
+  w: [britain]
+webb-miller:
+  n: Webb Miller
+  y: 1891–1940
+  r: American journalist
+  a: The reporter whose account of police beating the non-violent marchers at Dharasana in 1930 went round the world.
+abbas-tyabji:
+  n: Abbas Tyabji
+  y: 1854–1936
+  r: Freedom fighter
+  a: A retired judge who led the first march on the Dharasana salt works at 76 and was arrested.
+  c: {gandhi: his leader, sarojini: took over after his arrest}
+tara-singh:
+  n: Master Tara Singh
+  y: 1885–1967
+  r: Akali leader
+  a: The leader of the Sikhs' Akali movement at partition.
+hari-singh:
+  n: Maharaja Hari Singh
+  y: 1895–1961
+  r: Maharaja of Jammu and Kashmir
+  a: The ruler who hesitated over joining India or Pakistan and signed the accession to India in October 1947 as tribal raiders advanced.
+  k: [Hari Singh]
+homi-bhabha:
+  n: Homi Bhabha
+  y: 1909–1966
+  r: Physicist
+  a: The founder of India's atomic energy programme.
+sukumar-sen:
+  n: Sukumar Sen
+  y: 1898–1963
+  r: Chief Election Commissioner
+  a: The civil servant who organised India's first general election in 1951–52, with 173 million voters.
+shyam-saran-negi:
+  n: Shyam Saran Negi
+  y: 1917–2022
+  r: Schoolteacher
+  a: A teacher from Kalpa in Himachal Pradesh, remembered as independent India's first voter.
+dalai-lama:
+  n: Dalai Lama
+  y: born 1935
+  r: Tibetan Buddhist leader
+  a: Tenzin Gyatso, the fourteenth Dalai Lama, who fled Tibet to India in 1959 and lives at Dharamsala.
+  w: [china]
+tito:
+  n: Josip Broz Tito
+  y: 1892–1980
+  r: Leader of Yugoslavia
+  a: The communist leader who broke with Stalin and with Nehru and Nasser led the non-aligned movement.
+  c: {nehru: partner, nasser: partner}
+  k: [Tito]
+mujib:
+  n: Sheikh Mujibur Rahman
+  y: 1920–1975
+  r: Founder of Bangladesh
+  a: The Awami League leader whose election victory Pakistan refused to honour in 1970, leading to the war that created Bangladesh. He was assassinated in 1975.
+niazi:
+  n: A. A. K. Niazi
+  y: 1915–2004
+  r: Pakistani general
+  a: The commander who surrendered with some 93,000 troops at Dhaka on 16 December 1971.
+  k: [General Niazi]
+nixon:
+  n: Richard Nixon
+  y: 1913–1994
+  r: President of the United States
+  a: The president who backed Pakistan in 1971 and sent an aircraft carrier into the Bay of Bengal.
+  k: [Nixon]
+borlaug:
+  n: Norman Borlaug
+  y: 1914–2009
+  r: Plant scientist
+  a: The American scientist whose high-yielding wheat drove the Green Revolution in India and Mexico.
+  k: [Borlaug]
+  w: [mexico]
+bhutto:
+  n: Zulfikar Ali Bhutto
+  y: 1928–1979
+  r: Prime minister of Pakistan
+  a: The Pakistani leader who signed the Simla Agreement with Indira in 1972. He was overthrown and hanged.
+  k: [Bhutto]
+ayub-khan:
+  n: Ayub Khan
+  y: 1907–1974
+  r: President of Pakistan
+  a: The military ruler of Pakistan during the 1965 war.
+kamaraj:
+  n: K. Kamaraj
+  y: 1903–1975
+  r: Congress leader
+  a: The Tamil ‘kingmaker’ who chose Shastri and then Indira as prime minister.
+  k: [Kamaraj]
+fakhruddin:
+  n: Fakhruddin Ali Ahmed
+  y: 1905–1977
+  r: President of India
+  a: The president who signed the proclamation of the Emergency in June 1975.
+charan-singh:
+  n: Charan Singh
+  y: 1902–1987
+  r: Prime minister of India
+  a: A farmers' leader from Uttar Pradesh, briefly prime minister in 1979–80.
+bhindranwale:
+  n: Jarnail Singh Bhindranwale
+  y: 1947–1984
+  r: Sikh preacher
+  a: A militant preacher who fortified the Golden Temple and was killed when the army stormed it in June 1984.
+  c: {indira: ordered the assault}
+  k: [Bhindranwale]
+shah-bano:
+  n: Shah Bano
+  y: c. 1916–1992
+  r: Litigant
+  a: A Muslim divorcee whose Supreme Court win on maintenance in 1985 was overturned by a law passed under Rajiv Gandhi.
+  c: {rajiv: his government reversed her case}
+sam-pitroda:
+  n: Sam Pitroda
+  y: born 1942
+  r: Engineer
+  a: The telecom engineer who spread public phone booths across India under Rajiv Gandhi.
+  c: {rajiv: his patron}
+kanshi-ram:
+  n: Kanshi Ram
+  y: 1934–2006
+  r: Dalit leader
+  a: The founder of the Bahujan Samaj Party.
+  c: {mayawati: protégée}
+mayawati:
+  n: Mayawati
+  y: born 1956
+  r: Chief minister of Uttar Pradesh
+  a: Kanshi Ram's protégée, the first Dalit woman to lead an Indian state.
+  c: {kanshi-ram: mentor}
+mulayam:
+  n: Mulayam Singh Yadav
+  y: 1939–2022
+  r: Politician
+  a: The founder of the Samajwadi Party in Uttar Pradesh.
+lalu:
+  n: Lalu Prasad Yadav
+  y: born 1948
+  r: Politician
+  a: A populist leader of Bihar's lower castes.
+nawaz-sharif:
+  n: Nawaz Sharif
+  y: born 1949
+  r: Prime minister of Pakistan
+  a: The Pakistani leader who welcomed Vajpayee to Lahore in 1999, weeks before the Kargil war.
+  c: {vajpayee: his guest}
+kejriwal:
+  n: Arvind Kejriwal
+  y: born 1968
+  r: Politician
+  a: An anti-corruption campaigner who founded the Aam Aadmi Party and became chief minister of Delhi.
+  k: [Kejriwal]
+mamata:
+  n: Mamata Banerjee
+  y: born 1955
+  r: Chief minister of West Bengal
+  a: The Trinamool Congress leader who ended the Left's long rule in West Bengal in 2011.
+rahul:
+  n: Rahul Gandhi
+  y: born 1970
+  r: Congress leader
+  a: Rajiv and Sonia's son, leader of the Congress.
+  c: {rajiv: father, sonia: mother}
+tharoor:
+  n: Shashi Tharoor
+  y: born 1956
+  r: Politician and writer
+  a: A Congress MP and author whose book An Era of Darkness argues that British rule impoverished India.

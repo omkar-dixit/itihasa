@@ -1,0 +1,96 @@
+# Extra facts for places, keyed by an id. Each entry:
+#   n: the place's name as it appears on the maps (this joins it to the map pin)
+#   now: what and where it is today, when the automatic answer (province, country) is not enough
+#   k: other names that should also link to it
+#   at: [longitude, latitude] for a place that has no map pin
+#   g: 1 lets a short name link even in another country's story
+#   a: a line about the place, for places with no pin text
+
+# ---- renamed cities
+constantinople: {n: Constantinople, now: "Istanbul, Turkey", g: 1}
+smyrna: {n: Smyrna, now: "İzmir, Turkey"}
+adrianople: {n: Adrianople, now: "Edirne, Turkey"}
+edo: {n: Edo, now: "Tokyo, Japan"}
+heian-kyo: {n: Heian-kyo, now: "Kyoto, Japan", k: [Heian-kyō]}
+khanbaliq: {n: Khanbaliq, now: "Beijing, China", k: [Dadu@yuan]}
+chang-an: {n: Chang'an, now: "Xi'an, Shaanxi, China"}
+jiankang: {n: Jiankang, now: "Nanjing, Jiangsu, China"}
+canton: {n: Canton, now: "Guangzhou, Guangdong, China"}
+thang-long: {n: Thang Long, now: "Hanoi, Vietnam"}
+saigon: {n: Saigon, now: "Ho Chi Minh City, Vietnam"}
+batavia: {n: Batavia, now: "Jakarta, Indonesia"}
+pataliputra: {n: Pataliputra, now: "Patna, Bihar, India", g: 1}
+purushapura: {n: Purushapura, now: "Peshawar, Khyber Pakhtunkhwa, Pakistan"}
+kashi: {n: Kashi, now: "Varanasi, Uttar Pradesh, India", k: [Benares, Banaras]}
+bombay: {n: Bombay, now: "Mumbai, Maharashtra, India", k: [Mumbai]}
+madras: {n: Madras, now: "Chennai, Tamil Nadu, India", k: [Chennai]}
+calcutta: {n: Calcutta, now: "Kolkata, West Bengal, India", k: [Kolkata]}
+kanpur: {n: Kanpur, now: "Kanpur, Uttar Pradesh, India"}
+seringapatam: {n: Seringapatam, now: "Srirangapatna, near Mysuru, Karnataka, India"}
+plassey: {n: Plassey, now: "Palashi, West Bengal, India"}
+st-petersburg: {n: St Petersburg, now: "Saint Petersburg, Russia (called Petrograd 1914–24 and Leningrad 1924–91)", k: [Petrograd, Leningrad]}
+stalingrad: {n: Stalingrad, now: "Volgograd, Russia"}
+konigsberg: {n: Königsberg, now: "Kaliningrad, Russia"}
+tenochtitlan: {n: Tenochtitlan, now: "The centre of Mexico City, Mexico"}
+yathrib: {n: Medina, k: [Yathrib@prophet|arabia-ancient]}
+mecca: {n: Mecca, now: "Makkah, Saudi Arabia"}
+jerusalem: {n: Jerusalem, now: "Jerusalem, claimed as capital by both Israel and Palestine", g: 1}
+gadir: {n: Gadir, now: "Cádiz, Andalusia, Spain"}
+carthago-nova: {n: Carthago Nova, now: "Cartagena, Murcia, Spain"}
+emerita-augusta: {n: Emerita Augusta, now: "Mérida, Extremadura, Spain"}
+italica: {n: Italica, now: "Ruins at Santiponce, near Seville, Spain"}
+aquae-sulis: {n: Bath, now: "Bath, Somerset, England"}
+camulodunum: {n: Colchester, now: "Colchester, Essex, England"}
+jorvik: {n: York, now: "York, England"}
+candia: {n: Candia, now: "Heraklion, Crete, Greece"}
+thessaloniki: {n: Thessaloniki, k: [Thessalonica, Salonica]}
+pegu: {n: Pegu, now: "Bago, Myanmar"}
+rangoon: {n: Yangon, k: [Rangoon]}
+haojing: {n: Haojing, now: "Near Xi'an, Shaanxi, China"}
+xianyang: {n: Xianyang, now: "Xianyang, near Xi'an, Shaanxi, China"}
+merv: {n: Merv, now: "Ruins near Mary, Turkmenistan"}
+hecatompylos: {n: Hecatompylos, now: "Ruins near Damghan, Semnan, Iran"}
+ecbatana: {n: Ecbatana, now: "Hamadan, Iran"}
+susa: {n: Susa, now: "Shush, Khuzestan, Iran", g: 1}
+ctesiphon: {n: Ctesiphon, now: "Ruins at Salman Pak, south of Baghdad, Iraq"}
+seleucia: {n: Seleucia on the Tigris, now: "Ruins south of Baghdad, Iraq", k: [Seleucia]}
+nineveh: {n: Nineveh, now: "Ruins in Mosul, Iraq"}
+babylon: {n: Babylon, now: "Ruins near Hillah, Babil, Iraq"}
+ur: {n: Ur, now: "Ruins near Nasiriyah, Dhi Qar, Iraq", g: 1}
+uruk: {n: Uruk, now: "Ruins at Warka, Al-Muthanna, Iraq"}
+hattusa: {n: Hattusa, now: "Ruins at Boğazkale, Çorum, Turkey"}
+kanesh: {n: Kanesh, now: "Kültepe, near Kayseri, Turkey"}
+troy: {n: Troy, now: "Ruins at Hisarlık, Çanakkale, Turkey", g: 1}
+thebes: {n: Thebes, now: "Luxor, Egypt"}
+memphis: {n: Memphis, now: "Mit Rahina, south of Cairo, Egypt"}
+avaris: {n: Avaris, now: "Tell el-Dab'a, Sharqia, Egypt"}
+napata: {n: Napata, now: "Karima, Northern State, Sudan"}
+fustat: {n: Fustat, now: "Old Cairo, Egypt"}
+muziris: {n: Muziris, now: "Probably Pattanam, near Kochi, Kerala, India"}
+kalinga: {n: Kalinga, now: "Dhauli, near Bhubaneswar, Odisha, India"}
+hampi: {n: Hampi, now: "Hampi, Karnataka, India"}
+rajagriha: {n: Rajagriha, now: "Rajgir, Bihar, India"}
+dunhuang: {n: Dunhuang, now: "Dunhuang, Gansu, China"}
+dejima: {n: Dejima, now: "Nagasaki, Japan"}
+hong-kong: {n: Hong Kong, now: "Hong Kong, China"}
+macau: {n: Macau, now: "Macau, China"}
+kyrenia: {n: Kyrenia, now: "Kyrenia, in the north of Cyprus, run by Turkish Cypriots since 1974"}
+simferopol: {n: Simferopol, now: "Crimea, Ukraine (occupied by Russia since 2014)"}
+sevastopol: {n: Sevastopol, now: "Crimea, Ukraine (occupied by Russia since 2014)"}
+balaclava: {n: Balaclava, now: "Near Sevastopol, Crimea, Ukraine (occupied by Russia since 2014)"}
+gibraltar: {n: Gibraltar, now: "Gibraltar, a British overseas territory"}
+
+# ---- short names that should link anywhere
+rome: {n: Rome, g: 1}
+agra: {n: Agra, g: 1}
+goa: {n: Goa, g: 1}
+kyiv: {n: Kyiv, g: 1, k: [Kiev]}
+lima: {n: Lima, g: 1}
+aden: {n: Aden, g: 1}
+pune: {n: Pune, g: 1, k: [Poona]}
+acre: {n: Acre, g: 1}
+bonn: {n: Bonn, g: 1}
+doha: {n: Doha, g: 1}
+
+# ---- places with no map pin
+xiaogang: {n: Xiaogang, at: [117.57, 32.80], now: "Xiaogang village, Fengyang County, Anhui, China", a: "A poor village where 18 farmers secretly divided the collective land into family plots in 1978, sealing their pact with thumbprints. Their success led to reform across China."}

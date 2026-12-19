@@ -1,0 +1,305 @@
+# People of Anatolia / Turkey (see india.yaml for the format)
+suppiluliuma:
+  n: Suppiluliuma I
+  y: r. c. 1350–1322 BCE
+  r: Hittite king
+  a: The king who made the Hittites a great power, conquering Mitanni and northern Syria. An Egyptian queen, widow of Tutankhamun, asked him for a son to marry.
+  k: [Suppiluliuma]
+muwatalli:
+  n: Muwatalli II
+  y: r. c. 1295–1272 BCE
+  r: Hittite king
+  a: The king who faced Ramesses II at the battle of Kadesh in 1274 BCE, a battle both sides claimed.
+  c: {ramesses: his enemy at Kadesh, hattusili: brother}
+  k: [Muwatalli]
+hattusili:
+  n: Hattusili III
+  y: r. c. 1267–1237 BCE
+  r: Hittite king
+  a: Muwatalli's brother, who seized the throne from his nephew and made the world's first known peace treaty with Ramesses II.
+  c: {puduhepa: wife, ramesses: made peace with him, muwatalli: brother}
+  k: [Hattusili]
+puduhepa:
+  n: Puduhepa
+  y: 13th century BCE
+  r: Hittite queen
+  a: A priestess's daughter and one of the most powerful women of the ancient world, who sealed treaties, wrote to Ramesses II and arranged her daughter's marriage to him.
+  c: {hattusili: husband, ramesses: her correspondent and son-in-law}
+justinian:
+  n: Justinian I
+  y: r. 527–565
+  r: Eastern Roman emperor
+  a: The emperor who rebuilt Hagia Sophia, had Roman law collected into one code and reconquered Italy and North Africa, at a terrible cost.
+  c: {theodora: wife, belisarius: general}
+  k: [Justinian]
+  w: [rome, greece, persia]
+theodora:
+  n: Theodora
+  y: c. 497–548
+  r: Byzantine empress
+  a: A former actress who married Justinian and is said to have stopped him fleeing during the Nika riots of 532 with the words ‘royalty is a fine burial shroud’.
+  c: {justinian: husband}
+  k: [Theodora@byzantium|italy-medieval]
+  w: [rome]
+belisarius:
+  n: Belisarius
+  y: c. 500–565
+  r: Byzantine general
+  a: Justinian's great general, who retook North Africa from the Vandals and Rome from the Goths.
+  c: {justinian: his emperor}
+  w: [rome]
+heraclius:
+  n: Heraclius
+  y: r. 610–641
+  r: Byzantine emperor
+  a: He saved the empire from the Persians, carrying the war into Iran, only to lose Syria and Egypt to the Arabs in his last years.
+  c: {khosrow-ii: his great enemy}
+  w: [persia, egypt]
+basil-ii:
+  n: Basil II
+  y: r. 976–1025
+  r: Byzantine emperor
+  a: The ‘Bulgar-slayer’, who destroyed the Bulgarian empire and sent his sister Anna to marry Volodymyr of Kyiv.
+  c: {volodymyr: brother-in-law}
+  w: [greece, russia]
+romanos:
+  n: Romanos IV Diogenes
+  y: r. 1068–1071
+  r: Byzantine emperor
+  a: The emperor captured by Alp Arslan at Manzikert in 1071. The sultan treated him kindly and let him go, but he was blinded by his rivals at home.
+  c: {alp-arslan: captured him}
+  k: [Romanos@byzantium|seljuks-anatolia]
+alexios:
+  n: Alexios I Komnenos
+  y: r. 1081–1118
+  r: Byzantine emperor
+  a: He rebuilt the empire after Manzikert and appealed to the West for help, setting off the First Crusade.
+  k: [Alexios@byzantium|seljuks-anatolia, Alexios I]
+constantine:
+  n: Constantine the Great
+  y: r. 306–337
+  r: Roman emperor
+  a: Proclaimed emperor at York, he won at the Milvian Bridge under a Christian sign, legalised Christianity and founded Constantinople in 330.
+  k: [Constantine@britain-early|roman-greece|germania|rome-late|byzantium|renaissance|ancien-regime|modern-ethiopia]
+  w: [rome, britain, germany, greece]
+constantine-xi:
+  n: Constantine XI
+  y: 1404–1453
+  r: Last Byzantine emperor
+  a: The last emperor of Constantinople, who refused to surrender the city to Mehmed II and died fighting on 29 May 1453.
+  c: {mehmed-ii: his enemy, giustiniani: Genoese commander of the walls}
+  k: [Constantine XI Palaiologos]
+  w: [greece]
+giustiniani:
+  n: Giovanni Giustiniani
+  y: died 1453
+  r: Genoese soldier
+  a: The commander who led the defence of Constantinople's land walls in 1453. His wounding on the last day broke the defenders' spirit.
+  c: {constantine-xi: the emperor he served}
+  k: [Giustiniani]
+alp-arslan:
+  n: Alp Arslan
+  y: r. 1063–1072
+  r: Seljuk sultan
+  a: The sultan who beat and captured Emperor Romanos IV at Manzikert in 1071, opening Anatolia to the Turks.
+  c: {romanos: captured him, tughril: uncle, nizam-al-mulk: vizier}
+  w: [persia]
+kayqubad:
+  n: Kayqubad I
+  y: r. 1220–1237
+  r: Seljuk sultan of Rum
+  a: The sultan under whom the Seljuk state of Anatolia was at its height, with caravanserais on its trade roads and a brilliant court at Konya.
+  k: [Kayqubad, Ala al-Din Kayqubad]
+rumi:
+  n: Rumi
+  y: 1207–1273
+  r: Poet and mystic
+  a: Jalal al-Din Rumi, a scholar of Konya whose friendship with the wandering mystic Shams turned him into the great poet of divine love, author of the Masnavi.
+  c: {shams: his beloved teacher, sultan-walad: son, kira-khatun: wife}
+  k: [Jalal al-Din Rumi, Mevlana]
+  w: [persia, central-asia]
+shams:
+  n: Shams of Tabriz
+  y: died c. 1248
+  r: Wandering mystic
+  a: A dervish who met Rumi in Konya in 1244. Their intense friendship scandalised Rumi's disciples, and Shams vanished, perhaps murdered.
+  c: {rumi: friend and disciple}
+  k: [Shams@seljuks-anatolia, Shams-i Tabrizi]
+sultan-walad:
+  n: Sultan Walad
+  y: 1226–1312
+  r: Rumi's son
+  a: Rumi's eldest son, who organised his father's followers into the Mevlevi order of whirling dervishes.
+  c: {rumi: father}
+kira-khatun:
+  n: Kira Khatun
+  y: died 1292
+  r: Rumi's wife
+  a: Rumi's second wife, a widow of Konya, perhaps from a Christian family.
+  c: {rumi: husband}
+osman:
+  n: Osman I
+  y: died c. 1324
+  r: Founder of the Ottoman dynasty
+  a: A Turkish frontier chief in north-west Anatolia whose small state, near Byzantine Bursa, grew into the Ottoman Empire.
+  c: {orhan: son}
+  k: [Osman@seljuks-anatolia|ottoman-rise, Osman Gazi]
+orhan:
+  n: Orhan
+  y: r. 1324–1362
+  r: Ottoman sultan
+  a: Osman's son, who took Bursa and made it his capital, and first crossed into Europe.
+  c: {osman: father, murad-i: son}
+  k: [Orhan@ottoman-rise]
+murad-i:
+  n: Murad I
+  y: r. 1362–1389
+  r: Ottoman sultan
+  a: The sultan who made Edirne his capital, created the Janissaries and died at the battle of Kosovo in 1389.
+  c: {orhan: father, bayezid-i: son}
+bayezid-i:
+  n: Bayezid I
+  y: r. 1389–1402
+  r: Ottoman sultan
+  a: ‘The Thunderbolt’, who besieged Constantinople and was captured by Timur at Ankara in 1402, dying in captivity.
+  c: {murad-i: father, timur: captured him}
+  k: [Bayezid@timurids]
+  w: [central-asia]
+mehmed-ii:
+  n: Mehmed II
+  y: 1432–1481
+  r: Ottoman sultan
+  a: The Conqueror, who took Constantinople at 21 with giant cannon and made it his capital, Istanbul, styling himself Caesar of Rome.
+  c: {constantine-xi: his enemy, bayezid-ii: son}
+  k: [Mehmed the Conqueror, Mehmed@byzantium|ottoman-rise|timurids|ottoman-greece]
+  w: [greece, central-asia]
+bayezid-ii:
+  n: Bayezid II
+  y: r. 1481–1512
+  r: Ottoman sultan
+  a: Mehmed's son, who consolidated the empire and welcomed the Jews expelled from Spain in 1492. His son Selim forced him to abdicate.
+  c: {mehmed-ii: father, selim: son}
+selim:
+  n: Selim I
+  y: r. 1512–1520
+  r: Ottoman sultan
+  a: ‘The Grim’, who beat Shah Ismail at Chaldiran in 1514 and conquered the Mamluks in 1516–17, doubling the empire and taking Egypt, Syria and the holy cities.
+  c: {bayezid-ii: father, suleiman: son, ismail: beaten at Chaldiran}
+  k: [Selim the Grim, Selim@mamluks|ottoman-rise|safavids|ottoman-arabia|arabia-caliphates|ottoman-egypt|ottoman-zenith]
+  w: [egypt, persia, arabia]
+suleiman:
+  n: Suleiman the Magnificent
+  y: 1494–1566
+  r: Ottoman sultan
+  a: Suleiman I, the ‘Lawgiver’, who took Belgrade, Rhodes and Baghdad, won at Mohács, besieged Vienna and built the Süleymaniye with his architect Sinan.
+  c: {selim: father, hurrem: wife, sinan: architect, ibrahim-pargali: grand vizier and friend}
+  k: [Suleiman I, Suleiman@ottoman-zenith|ottoman-iraq|ottoman-rise|ancien-regime]
+  w: [mesopotamia]
+hurrem:
+  n: Hürrem Sultan
+  y: c. 1502–1558
+  r: Ottoman empress
+  a: A captive from Ruthenia, known in Europe as Roxelana, who became Suleiman's wife and adviser.
+  c: {suleiman: husband}
+  k: [Hürrem, Roxelana]
+ibrahim-pargali:
+  n: Pargalı Ibrahim Pasha
+  y: c. 1495–1536
+  r: Grand vizier
+  a: Suleiman's childhood friend and grand vizier, who was executed on the sultan's orders.
+  c: {suleiman: friend and sultan}
+  k: [Ibrahim Pasha@ottoman-zenith]
+sinan:
+  n: Mimar Sinan
+  y: c. 1490–1588
+  r: Architect
+  a: A Janissary engineer who became chief royal architect and built over 300 works, including the Süleymaniye in Istanbul and the Selimiye in Edirne.
+  c: {suleiman: patron}
+  k: [Sinan@ottoman-zenith]
+hayreddin:
+  n: Hayreddin Barbarossa
+  y: c. 1478–1546
+  r: Ottoman admiral
+  a: A corsair of Algiers who became Suleiman's grand admiral and ruled the Mediterranean.
+  k: [Barbarossa@ottoman-zenith, Hayreddin]
+kara-mustafa:
+  n: Kara Mustafa Pasha
+  y: 1634–1683
+  r: Grand vizier
+  a: The grand vizier who led the second siege of Vienna in 1683 and was executed after its failure.
+  k: [Kara Mustafa]
+murad-iv:
+  n: Murad IV
+  y: r. 1623–1640
+  r: Ottoman sultan
+  a: A fierce sultan who banned coffee and tobacco and retook Baghdad from the Safavids in 1638.
+  w: [mesopotamia]
+selim-iii:
+  n: Selim III
+  y: r. 1789–1807
+  r: Ottoman sultan
+  a: A reforming sultan who built a new European-style army and was overthrown and killed by the Janissaries.
+mahmud-ii:
+  n: Mahmud II
+  y: r. 1808–1839
+  r: Ottoman sultan
+  a: He destroyed the Janissaries in 1826 and began modernising the state, though Greece broke away in his reign.
+  w: [mesopotamia]
+midhat:
+  n: Midhat Pasha
+  y: 1822–1884
+  r: Reformer
+  a: A reforming governor of Baghdad and grand vizier who wrote the first Ottoman constitution of 1876. He was exiled and murdered.
+  c: {abdulhamid: exiled him}
+  w: [mesopotamia]
+abdulhamid:
+  n: Abdülhamid II
+  y: r. 1876–1909
+  r: Ottoman sultan
+  a: He suspended the constitution, ruled through spies and railways, and was overthrown by the Young Turks.
+  k: [Abdülhamid, Abdulhamid]
+enver:
+  n: Enver Pasha
+  y: 1881–1922
+  r: Young Turk leader
+  a: A war minister who took the empire into the First World War on Germany's side.
+  k: [Enver]
+talat:
+  n: Talat Pasha
+  y: 1874–1921
+  r: Young Turk leader
+  a: The interior minister who directed the deportations and massacres of the Armenians in 1915.
+  k: [Talat]
+ataturk:
+  n: Mustafa Kemal Atatürk
+  y: 1881–1938
+  r: Founder of the Republic of Turkey
+  a: The officer who held Gallipoli in 1915, won the war of independence and in 1923 founded the Turkish Republic, which he remade with a new alphabet, laws and dress.
+  c: {inonu: his deputy and successor}
+  k: [Atatürk, Mustafa Kemal, Kemal@ottoman-decline|greek-independence|ataturk|modern-turkey]
+  w: [greece]
+inonu:
+  n: İsmet İnönü
+  y: 1884–1973
+  r: President of Turkey
+  a: Atatürk's right-hand man, who succeeded him in 1938, kept Turkey out of the Second World War and allowed free elections in 1950.
+  c: {ataturk: leader}
+  k: [İnönü]
+menderes:
+  n: Adnan Menderes
+  y: 1899–1961
+  r: Prime minister of Turkey
+  a: The first freely elected prime minister, from 1950, overthrown by the army in 1960 and hanged.
+  k: [Menderes]
+ozal:
+  n: Turgut Özal
+  y: 1927–1993
+  r: Prime minister and president
+  a: The economist who opened Turkey's economy in the 1980s.
+  k: [Özal]
+erdogan:
+  n: Recep Tayyip Erdoğan
+  y: born 1954
+  r: President of Turkey
+  a: Prime minister from 2003 and president from 2014, who has ruled longer than anyone since Atatürk.
+  k: [Erdoğan]

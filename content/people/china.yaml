@@ -1,0 +1,400 @@
+# People of China (see india.yaml for the format)
+wu-ding:
+  n: Wu Ding
+  y: r. c. 1250–1192 BCE
+  r: King of Shang
+  a: The Shang king whose questions to his ancestors, cut into thousands of oracle bones, are the oldest Chinese writing.
+  c: {fu-hao: wife}
+fu-hao:
+  n: Fu Hao
+  y: died c. 1200 BCE
+  r: Queen and general
+  a: Lady Hao, one of Wu Ding's wives, who led armies and conducted rituals. Her untouched tomb, found in 1976, held over 1,600 objects.
+  c: {wu-ding: husband}
+  k: [Lady Hao]
+king-wu:
+  n: King Wu of Zhou
+  y: died c. 1043 BCE
+  r: Founder of the Zhou dynasty
+  a: The king who overthrew the last Shang ruler around 1046 BCE, claiming the Mandate of Heaven.
+  c: {duke-of-zhou: brother}
+  k: [King Wu@shang-zhou]
+duke-of-zhou:
+  n: Duke of Zhou
+  y: 11th century BCE
+  r: Regent
+  a: King Wu's brother, who ruled for his young nephew and handed back power, Confucius's model of a loyal minister.
+  c: {king-wu: brother}
+confucius:
+  n: Confucius
+  y: 551–479 BCE
+  r: Teacher and thinker
+  a: Kong Qiu of Lu, a minor official and teacher whose sayings, collected as the Analects, made duty, learning and proper conduct the core of Chinese culture.
+  w: [korea, southeast-asia]
+laozi:
+  n: Laozi
+  y: date uncertain
+  r: Daoist sage
+  a: The legendary author of the Daodejing, the founding book of Daoism, which teaches following the Way by not forcing things.
+sunzi:
+  n: Sunzi
+  y: c. 5th century BCE
+  r: Military thinker
+  a: The general credited with The Art of War, which teaches that the best victory is won without fighting.
+  k: [Sun Tzu]
+mencius:
+  n: Mencius
+  y: c. 372–289 BCE
+  r: Confucian thinker
+  a: The philosopher who argued that human nature is good and that the people may overthrow a cruel ruler.
+first-emperor:
+  n: Qin Shi Huang
+  y: 259–210 BCE
+  r: First Emperor of China
+  a: Ying Zheng, king of Qin, who conquered the other six states by 221 BCE, standardised writing, weights and coins, burned books and was buried with the terracotta army.
+  c: {li-si: chancellor, jing-ke: tried to kill him}
+  k: [First Emperor, Ying Zheng, King of Qin@warring-states]
+jing-ke:
+  n: Jing Ke
+  y: died 227 BCE
+  r: Assassin
+  a: A wandering swordsman sent by Crown Prince Dan of Yan to kill the king of Qin. He got within reach with a dagger hidden in a map, but failed and was killed.
+  c: {prince-dan: sent him, gao-jianli: friend, first-emperor: his target}
+gao-jianli:
+  n: Gao Jianli
+  y: died c. 221 BCE
+  r: Musician
+  a: Jing Ke's friend, a player of the zhu, who played as he left for Qin. Later blinded and kept as a musician, he tried to kill the emperor with his lead-weighted instrument.
+  c: {jing-ke: friend, first-emperor: his target}
+prince-dan:
+  n: Crown Prince Dan of Yan
+  y: died 226 BCE
+  r: Prince of Yan
+  a: A prince who had been a hostage in Qin and sent Jing Ke to kill its king. His father later had him killed to appease Qin.
+  c: {jing-ke: his assassin}
+  k: [Prince Dan, Crown Prince Dan]
+li-si:
+  n: Li Si
+  y: c. 280–208 BCE
+  r: Chancellor of Qin
+  a: The Legalist minister who helped the First Emperor unify China, standardised the script and supported the burning of books. He was executed after the emperor's death.
+  c: {first-emperor: his ruler}
+sima-qian:
+  n: Sima Qian
+  y: c. 145–86 BCE
+  r: Historian
+  a: The grand historian of the Han, who chose castration over death to finish his Records of the Grand Historian, China's first great history.
+liu-bang:
+  n: Liu Bang
+  y: 256–195 BCE
+  r: Founder of the Han dynasty
+  a: A village official who rose in the revolts against Qin and founded the Han dynasty in 202 BCE.
+han-wudi:
+  n: Emperor Wu of Han
+  y: 156–87 BCE
+  r: Han emperor
+  a: The emperor who made Confucian learning the state creed, fought the Xiongnu and sent Zhang Qian west.
+  c: {zhang-qian: his envoy}
+  k: [Emperor Wu@qin-han]
+zhang-qian:
+  n: Zhang Qian
+  y: died 113 BCE
+  r: Envoy and explorer
+  a: An envoy sent west to find allies, held by the Xiongnu for ten years, whose reports opened the Silk Road.
+  c: {han-wudi: his emperor}
+wang-mang:
+  n: Wang Mang
+  y: 45 BCE–23 CE
+  r: Usurper
+  a: A Han minister who seized the throne and tried radical land reforms before he was killed.
+cao-cao:
+  n: Cao Cao
+  y: 155–220
+  r: Warlord
+  a: The brilliant, ruthless general of the late Han whose son founded the Wei kingdom. He lost at the Red Cliffs in 208.
+  c: {liu-bei: rival}
+liu-bei:
+  n: Liu Bei
+  y: 161–223
+  r: Founder of Shu Han
+  a: A distant Han relative who founded the Shu kingdom, the hero of the Romance of the Three Kingdoms.
+  c: {cao-cao: rival, zhuge-liang: his strategist}
+zhuge-liang:
+  n: Zhuge Liang
+  y: 181–234
+  r: Strategist
+  a: Liu Bei's chief minister, whose cleverness became legendary.
+  c: {liu-bei: his lord}
+wang-xizhi:
+  n: Wang Xizhi
+  y: 303–361
+  r: Calligrapher
+  a: The ‘sage of calligraphy’, whose Preface to the Orchid Pavilion Poems, written after a drinking party in 353, became the most famous piece of Chinese writing.
+  c: {taizong: later collected his work}
+taizong:
+  n: Emperor Taizong
+  y: 598–649
+  r: Tang emperor
+  a: Li Shimin, who helped his father found the Tang dynasty, seized power and became a model emperor. He so loved Wang Xizhi's Orchid Pavilion Preface that it was buried with him.
+  c: {xuanzang: welcomed him home, wang-xizhi: whose calligraphy he collected, wu-zetian: once his concubine}
+  k: [Taizong, Li Shimin]
+xuanzang:
+  n: Xuanzang
+  y: c. 602–664
+  r: Buddhist monk and traveller
+  a: A monk who left China illegally in 629, walked to India, studied at Nalanda and came home in 645 with over 600 texts, which he spent his life translating.
+  c: {harsha: his host in India, taizong: welcomed him home}
+  w: [india]
+wu-zetian:
+  n: Wu Zetian
+  y: 624–705
+  r: Empress of China
+  a: A concubine of Taizong who became empress and in 690 the only woman to rule China as emperor in her own name.
+xuanzong:
+  n: Emperor Xuanzong
+  y: 685–762
+  r: Tang emperor
+  a: The emperor of the Tang golden age, whose love for Yang Guifei ended in the An Lushan rebellion.
+  c: {yang-guifei: consort}
+  k: [Xuanzong]
+yang-guifei:
+  n: Yang Guifei
+  y: 719–756
+  r: Imperial consort
+  a: Xuanzong's beloved consort, blamed for the rebellion and strangled at the demand of his soldiers.
+  c: {xuanzong: her emperor, an-lushan: her protégé}
+an-lushan:
+  n: An Lushan
+  y: 703–757
+  r: General and rebel
+  a: A frontier general whose rebellion of 755 nearly destroyed the Tang.
+li-bai:
+  n: Li Bai
+  y: 701–762
+  r: Poet
+  a: The wine-loving, free-spirited poet of the Tang, still learned by every Chinese child.
+  c: {du-fu: friend}
+du-fu:
+  n: Du Fu
+  y: 712–770
+  r: Poet
+  a: The great Tang poet of war, hardship and compassion.
+  c: {li-bai: friend}
+ouyang-xiu:
+  n: Ouyang Xiu
+  y: 1007–1072
+  r: Scholar-official
+  a: The examiner of 1057, who passed Su Shi and pushed for plain, clear writing.
+  c: {su-shi: protégé, zeng-gong: protégé}
+su-shi:
+  n: Su Shi
+  y: 1037–1101
+  r: Poet and official
+  a: Su Dongpo, who came top in the 1057 exams and became the great all-rounder of the Song, a poet, painter, calligrapher and official who was often in exile.
+  c: {ouyang-xiu: his examiner, wang-anshi: political opponent}
+zeng-gong:
+  n: Zeng Gong
+  y: 1019–1083
+  r: Scholar-official
+  a: An essayist who passed the 1057 examination with Su Shi.
+  c: {ouyang-xiu: examiner}
+wang-anshi:
+  n: Wang Anshi
+  y: 1021–1086
+  r: Reformer
+  a: The chancellor whose bold reforms split the Song court.
+zhu-xi:
+  n: Zhu Xi
+  y: 1130–1200
+  r: Philosopher
+  a: The thinker whose version of Confucianism became the basis of the exams for 600 years.
+yue-fei:
+  n: Yue Fei
+  y: 1103–1142
+  r: General
+  a: A Song general who fought the Jurchen invaders and was executed on false charges, a hero of loyalty.
+kublai:
+  n: Kublai Khan
+  y: 1215–1294
+  r: Mongol emperor of China
+  a: Genghis Khan's grandson, who founded the Yuan dynasty, built Dadu, today's Beijing, conquered the Song and twice failed to invade Japan.
+  c: {genghis: grandfather, hulegu: brother, marco-polo: guest}
+  k: [Kublai, Khubilai]
+  w: [japan, korea, southeast-asia]
+marco-polo:
+  n: Marco Polo
+  y: 1254–1324
+  r: Venetian traveller
+  a: A merchant who said he served Kublai Khan for 17 years. His book of travels made China famous in Europe.
+  c: {kublai: his host}
+  w: [rome]
+lu-wenhuan:
+  n: Lü Wenhuan
+  y: died c. 1298
+  r: Song general
+  a: The commander who held Xiangyang against the Mongols for five years before surrendering in 1273.
+zhang-shun:
+  n: Zhang Shun
+  y: died 1272
+  r: Song officer
+  a: One of two officers who broke through the Mongol blockade to bring supplies to Xiangyang and was killed.
+  c: {zhang-gui: fellow officer}
+zhang-gui:
+  n: Zhang Gui
+  y: died 1272
+  r: Song officer
+  a: With Zhang Shun, he ran supplies into besieged Xiangyang and was captured trying to get out.
+  c: {zhang-shun: fellow officer}
+zhu-yuanzhang:
+  n: Zhu Yuanzhang
+  y: 1328–1398
+  r: Founder of the Ming dynasty
+  a: An orphan beggar-monk who led rebels against the Mongols and founded the Ming in 1368 as the Hongwu emperor.
+  c: {yongle: son}
+  k: [Hongwu]
+yongle:
+  n: Yongle Emperor
+  y: 1360–1424
+  r: Ming emperor
+  a: Zhu Yuanzhang's son, who seized the throne, moved the capital to Beijing, built the Forbidden City and sent Zheng He's treasure fleets.
+  c: {zhu-yuanzhang: father, zheng-he: admiral}
+  k: [Yongle]
+zheng-he:
+  n: Zheng He
+  y: 1371–1433
+  r: Admiral
+  a: A Muslim eunuch from Yunnan who led seven great voyages of the treasure fleet between 1405 and 1433, reaching Arabia and East Africa.
+  c: {yongle: his emperor}
+  w: [southeast-asia, arabia]
+matteo-ricci:
+  n: Matteo Ricci
+  y: 1552–1610
+  r: Jesuit missionary
+  a: An Italian Jesuit who learned Chinese, dressed as a scholar and brought European maps and mathematics to the Ming court.
+  k: [Ricci]
+  w: [rome]
+wu-sangui:
+  n: Wu Sangui
+  y: 1612–1678
+  r: General
+  a: The Ming general who opened the Great Wall to the Manchus in 1644, later rebelled against them.
+kangxi:
+  n: Kangxi Emperor
+  y: 1654–1722
+  r: Qing emperor
+  a: The emperor who ruled for 61 years and secured Qing rule over China.
+  k: [Kangxi]
+qianlong:
+  n: Qianlong Emperor
+  y: 1711–1799
+  r: Qing emperor
+  a: The emperor at the height of Qing power, who told Lord Macartney in 1793 that China had no need of British goods.
+  c: {macartney: British envoy, george-iii: wrote to him}
+  k: [Qianlong]
+macartney:
+  n: Lord Macartney
+  y: 1737–1806
+  r: British envoy
+  a: The diplomat who led Britain's first embassy to China in 1793 and refused to kowtow.
+  c: {qianlong: the emperor he met, george-iii: his king}
+  k: [Macartney]
+  w: [britain]
+lin-zexu:
+  n: Lin Zexu
+  y: 1785–1850
+  r: Imperial commissioner
+  a: The official who destroyed 20,000 chests of British opium at Humen in 1839, setting off the First Opium War.
+hong-xiuquan:
+  n: Hong Xiuquan
+  y: 1814–1864
+  r: Taiping leader
+  a: A failed exam candidate who believed he was Jesus's younger brother and led the Taiping rebellion, in which some 20 million died.
+cixi:
+  n: Empress Dowager Cixi
+  y: 1835–1908
+  r: Ruler of China
+  a: A concubine who became the power behind the throne for nearly fifty years in the last decades of the Qing.
+  k: [Cixi]
+puyi:
+  n: Puyi
+  y: 1906–1967
+  r: Last emperor of China
+  a: Made emperor at two, he abdicated in 1912, became Japan's puppet ruler of Manchukuo and ended his life as a gardener in Beijing.
+  w: [japan]
+sun-yat-sen:
+  n: Sun Yat-sen
+  y: 1866–1925
+  r: Founder of the Republic of China
+  a: A doctor and revolutionary who led the movement that overthrew the Qing and founded the Nationalist party.
+  c: {chiang: successor}
+yuan-shikai:
+  n: Yuan Shikai
+  y: 1859–1916
+  r: President of China
+  a: A general who forced the last emperor out, became president and tried to make himself emperor.
+lu-xun:
+  n: Lu Xun
+  y: 1881–1936
+  r: Writer
+  a: The writer whose stories, such as A Madman's Diary, attacked old China in the new vernacular.
+chen-duxiu:
+  n: Chen Duxiu
+  y: 1879–1942
+  r: Editor and revolutionary
+  a: The editor of New Youth and a founder of the Communist Party.
+chiang:
+  n: Chiang Kai-shek
+  y: 1887–1975
+  r: Nationalist leader
+  a: Sun Yat-sen's successor, who ruled the republic, fought the Communists and Japan, and retreated to Taiwan in 1949.
+  c: {sun-yat-sen: predecessor, mao: his enemy}
+  k: [Chiang@republic-china|mao]
+mao:
+  n: Mao Zedong
+  y: 1893–1976
+  r: Founder of the People's Republic of China
+  a: A peasant's son who led the Communists through the Long March to victory in 1949. His Great Leap Forward caused a famine that killed tens of millions, and his Cultural Revolution tore the country apart.
+  c: {chiang: enemy, zhou-enlai: premier, deng: comrade he purged twice, liu-shaoqi: rival he destroyed}
+  k: [Mao@republic-china|mao|reform-china|korea-colony-war|qin-han|modern-france, Chairman Mao]
+  w: [korea, france]
+zhou-enlai:
+  n: Zhou Enlai
+  y: 1898–1976
+  r: Premier of China
+  a: Mao's suave premier for 27 years, who led China's delegation at Bandung in 1955.
+  c: {mao: his leader}
+  w: [southeast-asia]
+liu-shaoqi:
+  n: Liu Shaoqi
+  y: 1898–1969
+  r: Head of state
+  a: Mao's designated successor, purged in the Cultural Revolution and left to die without care.
+  c: {mao: destroyed him}
+lin-biao:
+  n: Lin Biao
+  y: 1907–1971
+  r: Marshal
+  a: Mao's chosen heir, who died in a plane crash fleeing China after an alleged plot.
+jiang-qing:
+  n: Jiang Qing
+  y: 1914–1991
+  r: Mao's wife
+  a: A former actress who led the Cultural Revolution's radicals and was tried as one of the Gang of Four.
+  c: {mao: husband}
+deng:
+  n: Deng Xiaoping
+  y: 1904–1997
+  r: Leader of China
+  a: A veteran twice purged by Mao who from 1978 opened China's economy to markets and the world, and ordered the army into Tiananmen Square in 1989.
+  c: {mao: purged him}
+  k: [Deng@reform-china]
+jiang-zemin:
+  n: Jiang Zemin
+  y: 1926–2022
+  r: Leader of China
+  a: The leader who took China into the World Trade Organization.
+xi:
+  n: Xi Jinping
+  y: born 1953
+  r: Leader of China
+  a: The leader since 2012, who has concentrated power as no one has since Mao.

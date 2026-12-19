@@ -1,0 +1,256 @@
+# People of Spain (see india.yaml for the format)
+hamilcar:
+  n: Hamilcar Barca
+  y: died 228 BCE
+  r: Carthaginian general
+  a: Hannibal's father, who built a Carthaginian empire in southern Spain after Carthage lost Sicily.
+  c: {hannibal: son}
+  k: [Hamilcar]
+viriathus:
+  n: Viriathus
+  y: died 139 BCE
+  r: Lusitanian leader
+  a: A shepherd who led the Lusitanians against Rome for eight years, until Rome bribed his envoys to murder him.
+seneca:
+  n: Seneca
+  y: c. 4 BCE–65 CE
+  r: Philosopher
+  a: A Stoic writer from Córdoba who was Nero's tutor and was forced to kill himself.
+  c: {nero: pupil}
+  w: [rome]
+martial:
+  n: Martial
+  y: c. 40–104
+  r: Poet
+  a: A poet from Hispania whose short, witty epigrams mock life in Rome.
+  k: [Martial@hispania]
+theodosius:
+  n: Theodosius I
+  y: 347–395
+  r: Roman emperor
+  a: An emperor from Spain who made Christianity the state religion and was the last to rule both halves of the empire.
+  k: [Theodosius@hispania|roman-greece|rome-late|byzantium]
+  w: [rome, greece, turkey]
+isidore:
+  n: Isidore of Seville
+  y: c. 560–636
+  r: Bishop and scholar
+  a: The bishop whose Etymologies gathered the learning of the ancient world into one book for the Visigothic kingdom.
+  k: [Isidore]
+roderic:
+  n: Roderic
+  y: died 711
+  r: Last Visigothic king
+  a: The king killed in battle against Tariq's army in 711.
+  c: {tariq: beat him}
+tariq:
+  n: Tariq ibn Ziyad
+  y: died c. 720
+  r: Berber general
+  a: The commander who crossed into Spain in 711 and gave his name to Gibraltar, Jabal Tariq, 'Tariq's mountain'.
+  c: {roderic: his enemy}
+  k: [Tariq]
+pelayo:
+  n: Pelayo
+  y: died 737
+  r: King of Asturias
+  a: A Visigothic noble who beat a Muslim force at Covadonga around 722, later seen as the start of the Reconquista.
+abd-al-rahman-iii:
+  n: Abd al-Rahman III
+  y: 891–961
+  r: Caliph of Córdoba
+  a: The ruler who declared himself caliph in 929 and built the palace city of Madinat al-Zahra, when Córdoba was the greatest city in Europe.
+  c: {hakam-ii: son}
+hakam-ii:
+  n: al-Hakam II
+  y: 915–976
+  r: Caliph of Córdoba
+  a: A scholarly caliph who built a library said to hold 400,000 books and enlarged the Great Mosque.
+  c: {abd-al-rahman-iii: father, hisham-ii: son, almanzor: his chamberlain}
+  k: [al-Hakam, Hakam@al-andalus]
+hisham-ii:
+  n: Hisham II
+  y: 966–1013
+  r: Caliph of Córdoba
+  a: Al-Hakam's son, who came to the throne as a boy while Almanzor held real power.
+  c: {hakam-ii: father, almanzor: ruled in his name}
+almanzor:
+  n: Almanzor
+  y: c. 938–1002
+  r: Ruler of al-Andalus
+  a: Muhammad ibn Abi Amir, al-Mansur ‘the Victorious’, who ruled for the boy caliph Hisham II, led over fifty raids on the Christian north and burned books of philosophy to please the clerics.
+  c: {hisham-ii: his puppet caliph, hakam-ii: his former master}
+  k: [al-Mansur@al-andalus, Mansur@al-andalus]
+el-cid:
+  n: El Cid
+  y: c. 1043–1099
+  r: Castilian warrior
+  a: Rodrigo Díaz, a knight who fought for Christian and Muslim lords alike and ended up ruling Valencia, hero of Spain's great epic poem.
+  c: {alfonso-vi: his king}
+  k: [Rodrigo Díaz]
+alfonso-vi:
+  n: Alfonso VI
+  y: c. 1040–1109
+  r: King of León and Castile
+  a: The king who took Toledo in 1085, which brought the Almoravids into Spain.
+  c: {el-cid: his vassal}
+alfonso-x:
+  n: Alfonso X
+  y: 1221–1284
+  r: King of Castile
+  a: ‘The Wise’, who had laws, histories and astronomical tables written in Castilian with Christian, Jewish and Muslim scholars.
+averroes:
+  n: Averroes
+  y: 1126–1198
+  r: Philosopher
+  a: Ibn Rushd of Córdoba, a judge and doctor whose commentaries on Aristotle shaped European philosophy.
+  c: {maimonides: fellow Córdoban}
+  k: [Ibn Rushd]
+maimonides:
+  n: Maimonides
+  y: 1138–1204
+  r: Jewish philosopher
+  a: A rabbi and doctor born in Córdoba who fled the Almohads and became court physician in Cairo, the greatest Jewish thinker of the Middle Ages.
+  w: [egypt]
+ferdinand:
+  n: Ferdinand II of Aragon
+  y: 1452–1516
+  r: King of Aragon and Spain
+  a: Isabella's husband, a shrewd king who with her took Granada, backed Columbus and expelled Spain's Jews in 1492. Machiavelli admired him.
+  c: {isabella: wife, catherine-aragon: daughter, charles-v: grandson}
+  k: [Ferdinand@reconquista|spanish-empire, Ferdinand of Aragon]
+isabella:
+  n: Isabella I of Castile
+  y: 1451–1504
+  r: Queen of Castile
+  a: The queen who united Spain with her husband Ferdinand, set up the Inquisition, conquered Granada and paid for Columbus's voyage.
+  c: {ferdinand: husband, columbus: whose voyage she backed, catherine-aragon: daughter}
+  k: [Isabella@reconquista|spanish-empire, Isabella of Castile]
+boabdil:
+  n: Boabdil
+  y: c. 1460–1533
+  r: Last sultan of Granada
+  a: Muhammad XII, who handed over the keys of Granada in January 1492. Legend says his mother scolded him for weeping ‘like a woman for what you could not defend like a man’.
+  c: {ferdinand: received his surrender, isabella: received his surrender}
+  k: [Muhammad XII]
+columbus:
+  n: Christopher Columbus
+  y: 1451–1506
+  r: Navigator
+  a: A Genoese sailor who, backed by Isabella, crossed the Atlantic in 1492 thinking he had reached Asia.
+  c: {isabella: his patron}
+  k: [Columbus]
+  w: [mexico, china]
+charles-v:
+  n: Charles V
+  y: 1500–1558
+  r: King of Spain and Holy Roman Emperor
+  a: Ferdinand and Isabella's grandson, who inherited Spain, the Netherlands, Austria and the Americas. He faced Luther at Worms and abdicated, worn out, in 1556.
+  c: {ferdinand: grandfather, philip-ii-spain: son, luther: whom he condemned, francis-i: rival, suleiman: rival}
+  k: [Charles V@renaissance|tudors|spanish-empire|ancien-regime|reformation|ottoman-zenith, Charles I of Spain]
+  w: [germany, rome, france, turkey, mexico]
+philip-ii-spain:
+  n: Philip II of Spain
+  y: 1527–1598
+  r: King of Spain
+  a: Charles V's son, a hard-working, pious king who ruled from the Escorial, sent the Armada against England in 1588 and gave his name to the Philippines.
+  c: {charles-v: father, mary-i: wife, elizabeth-i: enemy}
+  k: [Philip II@tudors|spanish-empire|sengoku, Philip@spanish-empire|tudors]
+  w: [britain, southeast-asia]
+las-casas:
+  n: Bartolomé de las Casas
+  y: 1484–1566
+  r: Friar and campaigner
+  a: A former settler and slave-owner who became a Dominican friar and spent fifty years exposing the cruelty of the conquest. He debated Sepúlveda at Valladolid in 1550.
+  c: {sepulveda: his opponent}
+  k: [Las Casas]
+  w: [mexico]
+sepulveda:
+  n: Juan Ginés de Sepúlveda
+  y: 1494–1573
+  r: Scholar
+  a: A humanist who argued at Valladolid that the conquest was just, citing Aristotle on ‘natural slaves’.
+  c: {las-casas: his opponent}
+  k: [Sepúlveda]
+cervantes:
+  n: Miguel de Cervantes
+  y: 1547–1616
+  r: Writer
+  a: A soldier wounded at Lepanto and captive in Algiers who wrote Don Quixote, often called the first modern novel.
+  k: [Cervantes]
+teresa:
+  n: Teresa of Ávila
+  y: 1515–1582
+  r: Mystic and reformer
+  a: A nun who reformed the Carmelite order and wrote vividly of her visions.
+  k: [Teresa@spanish-empire|italy-baroque]
+ignatius:
+  n: Ignatius of Loyola
+  y: 1491–1556
+  r: Founder of the Jesuits
+  a: A Basque soldier who, recovering from a wound, turned to God and founded the Society of Jesus.
+  c: {francis-xavier: companion}
+  k: [Ignatius]
+  w: [rome]
+francis-xavier:
+  n: Francis Xavier
+  y: 1506–1552
+  r: Jesuit missionary
+  a: A founding Jesuit who preached in Goa, Malacca and Japan and died trying to reach China.
+  c: {ignatius: friend}
+  w: [japan, portugal, india]
+velazquez:
+  n: Diego Velázquez
+  y: 1599–1660
+  r: Painter
+  a: Philip IV's court painter, whose Las Meninas is one of the most studied paintings in the world.
+  k: [Velázquez]
+el-greco:
+  n: El Greco
+  y: 1541–1614
+  r: Painter
+  a: A Cretan painter who settled in Toledo, famous for his long, flame-like figures.
+goya:
+  n: Francisco Goya
+  y: 1746–1828
+  r: Painter
+  a: The court painter who recorded the horrors of the war against Napoleon in The Third of May 1808.
+  k: [Goya]
+ferdinand-vii:
+  n: Ferdinand VII
+  y: 1784–1833
+  r: King of Spain
+  a: The king Napoleon forced to abdicate in 1808, who on his return tore up the liberal constitution.
+alfonso-xiii:
+  n: Alfonso XIII
+  y: 1886–1941
+  r: King of Spain
+  a: The king who backed Primo de Rivera's dictatorship and left Spain when the Republic was declared in 1931.
+franco:
+  n: Francisco Franco
+  y: 1892–1975
+  r: Dictator of Spain
+  a: The general who led the rising of 1936, won the civil war with German and Italian help and ruled Spain until his death.
+  c: {hitler: helped him, mussolini: helped him, juan-carlos: his chosen successor}
+  k: [Franco@modern-spain|fascist-italy]
+  w: [rome]
+picasso:
+  n: Pablo Picasso
+  y: 1881–1973
+  r: Painter
+  a: The Spanish painter who answered the bombing of Guernica with a huge black-and-white painting.
+  k: [Picasso]
+  w: [france]
+juan-carlos:
+  n: Juan Carlos I
+  y: born 1938
+  r: King of Spain
+  a: Franco's chosen heir, who instead led Spain to democracy and stopped the coup attempt of 1981.
+  c: {franco: chose him, suarez: his prime minister}
+  k: [Juan Carlos]
+suarez:
+  n: Adolfo Suárez
+  y: 1932–2014
+  r: Prime minister of Spain
+  a: The prime minister who steered the transition from Franco's regime to democracy.
+  k: [Suárez]
