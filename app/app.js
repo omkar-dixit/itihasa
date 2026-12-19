@@ -205,7 +205,9 @@ function renderGlobeSoon() {
 function globeCentre() { return [-G.rot[0], -G.rot[1]]; }
 function facing(ll, margin = 0.08) { return !G.on || d3.geoDistance(ll, globeCentre()) < Math.PI / 2 - margin; }
 function globeArea() {
-  const top = topH() + 24, bottom = timeH() + tabH() + 16, avail = Math.max(160, H - top - bottom);
+  // the world view has no title box, so the globe can use the space up to the top edge
+  const st = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--st')) || 0;
+  const top = st + 18, bottom = timeH() + tabH() + 16, avail = Math.max(160, H - top - bottom);
   return { cx: W / 2, cy: top + avail / 2, r: Math.max(90, Math.min(W - 30, avail) / 2) };
 }
 function fitGlobe() {
