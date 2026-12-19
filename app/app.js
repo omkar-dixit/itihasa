@@ -565,10 +565,14 @@ function drawMarks() {
     g.append('circle').attr('class', 'hit').attr('r', 22).attr('fill', 'transparent');
     g.filter(d => d.c.kind === 'main').append('circle').attr('class', 'ring').attr('r', 10).attr('stroke-width', 2);
     g.append('circle').attr('class', 'core').attr('r', d => d.c.kind === 'main' ? 8 : 5.5).attr('stroke-width', 1.5);
+    g.filter(d => d.c.kind === 'main').append('path').attr('class', 'done');
     g.append('text').attr('y', d => d.c.kind === 'main' ? -16 : -11).attr('font-size', d => d.c.kind === 'main' ? 22 : 16).attr('stroke-width', 4).text(d => d.c.name);
     return g;
   });
   g.on('click', (ev, d) => { ev.stopPropagation(); onMark(d.c); });
+  // a gold arc round each country's marker shows how much of its history has been read
+  const arc = d3.arc().innerRadius(11.5).outerRadius(14.5).startAngle(0);
+  g.select('path.done').attr('d', d => { const n = d.c.eras.filter(id => isRead(ERA[id])).length; return n ? arc.endAngle(2 * Math.PI * n / d.c.eras.length)() : null; });
   g.style('display', d => d.vis === false ? 'none' : null);
   deco(); placeLabels();
 }
@@ -627,7 +631,7 @@ function buildRibbon(cid) {
   for (const id of c.eras) {
     const e = ERA[id];
     if (e.age !== age) { age = e.age; html += `<span class="agehead">${esc(age)}</span>`; }
-    html += `<button class="chip" data-chip="${esc(id)}"><b>${esc(e.title)}</b><span>${esc(fmtSpan(e.span))}${e.hasStory ? ' · story' : ''}</span></button>`;
+    html += `<button class="chip${isRead(e) ? ' read' : ''}" data-chip="${esc(id)}"><b>${esc(e.title)}</b><span>${esc(fmtSpan(e.span))}${e.hasStory ? ' · story' : ''}</span></button>`;
   }
   $('#ribbon').innerHTML = html;
 }
@@ -637,6 +641,7 @@ async function enterCountry(cid, eraId) {
   const c = COUNTRY[cid];
   const first = state.mode !== 'country' || state.country !== cid;
   const fromGlobe = G.on;
+  stopPlay();
   if (fromGlobe) {
     closeSheet();
     await flyGlobe([-c.at[0], -c.at[1], 0], Math.max(3.4, G.k), 850);
@@ -649,6 +654,8 @@ async function enterCountry(cid, eraId) {
   if (first) { buildRibbon(cid); state.landUrl = null; }
   await selectEra(eraId || store.get('era:' + cid, c.start || c.eras[0]), first);
   if (fromGlobe) svg.transition().duration(320).style('opacity', 1);
+  markRibbon();
+  if (first) setTimeout(() => showTips('country'), 1300);
 }
 
 async function selectEra(id, zoomIn = true) {
@@ -762,7 +769,7 @@ function openSheet(html) { $('#sheetBody').innerHTML = html; const s = $('#sheet
 function closeSheet() { $('#sheet').classList.remove('open'); gPol.selectAll('path').classed('sel', false); gPins.selectAll('g.pin').classed('on', false); }
 $('#sheetX').onclick = closeSheet;
 function updateTabs() {
-  const on = $('#lib').classList.contains('open') ? 'library' : $('#reader').classList.contains('open') ? 'reading' : 'map';
+  const on = $('#lib').classList.contains('open') ? 'library' : ($('#shelf').classList.contains('open') || $('#reader').classList.contains('open')) ? 'reading' : 'map';
   document.querySelectorAll('#tabbar button').forEach(b => b.classList.toggle('on', b.dataset.nav === on));
 }
 
@@ -776,7 +783,7 @@ $('#fsDown').onclick = () => { fsi = Math.max(0, fsi - 1); applyFs(); };
 applyFs();
 function applyTheme() {
   const t = store.get('theme', 'auto');
-  for (const el of [$('#reader'), $('#lib')]) { if (t === 'auto') el.removeAttribute('data-read'); else el.setAttribute('data-read', t); }
+  for (const el of [$('#reader'), $('#lib'), $('#shelf')]) { if (t === 'auto') el.removeAttribute('data-read'); else el.setAttribute('data-read', t); }
   document.querySelectorAll('#themeRow button').forEach(b => b.classList.toggle('on', b.dataset.themeSet === t));
 }
 applyTheme();
@@ -797,8 +804,10 @@ async function openReader(id, tab, ch) {
   if (tab === 'story' && !e.hasStory) tab = e.hasDeep ? 'deep' : 'quick';
   const chN = (full.story?.chapters || []).length;
   ch = Math.max(0, Math.min(chN - 1, ch ?? store.get('ch:' + id, 0)));
+  ttsStop();
   cur = { e, full, tab, ch };
   store.set('tab:' + id, tab);
+  pushHist(id); updateRSave();
   $('#rCrumb').textContent = `${COUNTRY[e.country].name} · ${fmtSpan(e.span)}`;
   $('#rTitle').textContent = e.title;
   $('#tabs').innerHTML = [['quick', 'Quick', e.quickWords, true], ['deep', 'Deep', e.deepWords, e.hasDeep], ['story', 'Story', e.storyWords, e.hasStory]]
@@ -828,6 +837,7 @@ function renderBody() {
   const later = tab === 'story' && ch > 0;
   let h = hero && !later ? pic(hero, true) : '';
   if (!later) h += `<h1>${esc(e.title)}</h1><p class="dates">${esc(c.name)} · ${esc(fmtSpan(e.span))}</p>`;
+  if (synth) h += `<div class="listen"><button class="btn" data-listen="1"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 9.5h3.5L12 5v14l-4.5-4.5H4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Listen</button></div>`;
   if (tab === 'quick') {
     h += `<p class="tagline">${esc(e.tagline)}</p>` + leadPara(md(e.quick));
     h += rest.slice(0, 2).map(im => pic(im)).join('') + mini;
@@ -862,6 +872,7 @@ function renderBody() {
   const list = c.eras, i = list.indexOf(e.id);
   const prev = ERA[list[i - 1]], next = ERA[list[i + 1]];
   h += `<div class="pager">${prev ? `<button class="btn" data-era="${esc(prev.id)}" data-tab="${tab}">‹ Previous era<small>${esc(prev.title)}</small></button>` : ''}${next ? `<button class="btn nx" data-era="${esc(next.id)}" data-tab="${tab}">Next era ›<small>${esc(next.title)}</small></button>` : ''}</div>`;
+  if (!TTS.keep) ttsStop();
   $('#rbody').innerHTML = h;
   if ($('#mini')) miniMap(e).then(s => { const m = $('#mini'); if (m && cur?.e === e) m.insertAdjacentHTML('afterbegin', s); }).catch(() => {});
 }
@@ -909,15 +920,18 @@ function onReaderScroll() {
 }
 $('#reader').addEventListener('scroll', onReaderScroll, { passive: true });
 
-function closeReader() {
+function closeReader(toMap) {
+  ttsStop();
   $('#reader').classList.remove('open');
   const e = cur?.e;
   cur = null;
-  if (e && COUNTRY[e.country].kind === 'main') { if (location.hash.slice(1) !== e.country) go(e.country); else updateTabs(); }
+  markRibbon();
+  if (!toMap && readerFrom) { const f = readerFrom; readerFrom = null; go(f); return; }
+  if (e && COUNTRY[e.country].kind === 'main') { if (location.hash.slice(1) !== e.country) go(e.country); else { updateTabs(); markRibbon(); } }
   else go('');
 }
-$('#rBack').onclick = closeReader;
-$('#rMap').onclick = () => { if (cur) { const e = cur.e; if (COUNTRY[e.country].kind === 'main') { pendingSelect = e.id; closeReader(); } else closeReader(); } };
+$('#rBack').onclick = () => closeReader(false);
+$('#rMap').onclick = () => { if (cur) { const e = cur.e; if (COUNTRY[e.country].kind === 'main') pendingSelect = e.id; closeReader(true); } };
 
 // ---------- library ----------
 let libFilter = 'all', SEARCH = [];
@@ -931,7 +945,7 @@ function buildSearch() {
 }
 function doneMarks(e) {
   const d = t => store.get(`done:${e.id}:${t}`, false);
-  return [e.hasStory ? `<i class="s${d('story') ? ' done' : ''}">Story${d('story') ? ' ✓' : ''}</i>` : '', e.hasDeep ? `<i class="${d('deep') ? 'done' : ''}">Deep${d('deep') ? ' ✓' : ''}</i>` : '', `<i class="${d('quick') ? 'done' : ''}">Quick${d('quick') ? ' ✓' : ''}</i>`].join('');
+  return [isSaved(e.id) ? '<i class="sv">★ Saved</i>' : '', e.hasStory ? `<i class="s${d('story') ? ' done' : ''}">Story${d('story') ? ' ✓' : ''}</i>` : '', e.hasDeep ? `<i class="${d('deep') ? 'done' : ''}">Deep${d('deep') ? ' ✓' : ''}</i>` : '', `<i class="${d('quick') ? 'done' : ''}">Quick${d('quick') ? ' ✓' : ''}</i>`].join('');
 }
 function isRead(e) { return ['quick', 'deep', 'story'].some(t => store.get(`done:${e.id}:${t}`, false)); }
 // ---------- dismissing "continue reading" ----------
@@ -1037,7 +1051,7 @@ document.addEventListener('click', ev => {
   if (b.dataset.goto) { ev.preventDefault(); document.getElementById(b.dataset.goto)?.scrollIntoView({ behavior: 'smooth' }); return; }
   if (b.dataset.ch != null && cur) { ev.preventDefault(); cur.ch = +b.dataset.ch; store.set('ch:' + cur.e.id, cur.ch); renderBody(); $('#reader').scrollTop = 0; saveLast(); onReaderScroll(); return; }
   if (b.dataset.tabSwitch) { if (cur) openReader(cur.e.id, b.dataset.tabSwitch); return; }
-  if (b.dataset.onmap) { pendingSelect = b.dataset.onmap; closeReader(); return; }
+  if (b.dataset.onmap) { pendingSelect = b.dataset.onmap; closeReader(true); return; }
   if (b.dataset.place) { const [id, i] = b.dataset.place.split('|'); const e = ERA[id]; closeLib(); pendingPin = +i; if (state.mode === 'country' && state.country === e.country && state.era === id) { pendingPin = null; go(e.country); setTimeout(() => openPin(+i), 200); } else { pendingSelect = id; go(e.country); } return; }
   if (b.dataset.explore) { closeSheet(); pendingSelect = b.dataset.eraPick; go(b.dataset.explore); return; }
   if (b.dataset.chip) { selectEra(b.dataset.chip); return; }
@@ -1045,12 +1059,7 @@ document.addEventListener('click', ev => {
 });
 function nav(where) {
   if (where === 'library') { go('library'); return; }
-  if (where === 'reading') {
-    const last = store.get('last', null);
-    if (last && ERA[last.id]) { pendingTab = last.tab; pendingCh = last.ch; if (location.hash.slice(1) === last.id) route(); else go(last.id); }
-    else go('library');
-    return;
-  }
+  if (where === 'reading') { go('reading'); return; }
   if ($('#reader').classList.contains('open')) { closeReader(); return; }
   go(state.mode === 'country' ? state.country : '');
 }
@@ -1109,9 +1118,9 @@ $('#yr').addEventListener('input', ev => { state.snap = +ev.target.value; closeS
 function closeToast() { const t = $('#toast'); if (!t.classList.contains('up')) hideCont(); t.hidden = true; t.style.transform = t.style.opacity = t.style.transition = ''; }
 $('#toastNo').onclick = closeToast;
 swipeAway($('#toast'), closeToast);
-$('#toastGo').onclick = () => { $('#toast').hidden = true; nav('reading'); };
+$('#toastGo').onclick = () => { $('#toast').hidden = true; openLast(); };
 addEventListener('keydown', ev => {
-  if (ev.key === 'Escape') { if ($('#reader').classList.contains('open')) closeReader(); else if ($('#lib').classList.contains('open')) go(state.country || ''); else goBack(); }
+  if (ev.key === 'Escape') { if (!$('#viewer').hidden) closeViewer(); else if ($('#reader').classList.contains('open')) closeReader(false); else if ($('#lib').classList.contains('open') || $('#shelf').classList.contains('open')) go(state.country || ''); else goBack(); }
   if (state.mode === 'world' && !$('#reader').classList.contains('open') && !$('#lib').classList.contains('open') && (ev.key === 'ArrowLeft' || ev.key === 'ArrowRight') && document.activeElement !== $('#yr')) {
     state.snap = Math.max(0, Math.min(IDX.snapshots.length - 1, state.snap + (ev.key === 'ArrowRight' ? 1 : -1)));
     $('#yr').value = state.snap; showWorldYear();
@@ -1135,11 +1144,19 @@ if ('ResizeObserver' in window) new ResizeObserver(checkSize).observe($('#map'))
 
 // ---------- router ----------
 function go(h) { if (location.hash.slice(1) === h) route(); else location.hash = h; }
+let curHash = '', readerFrom = null;
 async function route() {
   const h = decodeURIComponent(location.hash.slice(1));
-  if (h === 'library') { if ($('#reader').classList.contains('open')) { $('#reader').classList.remove('open'); cur = null; } openLib(); return; }
+  const prev = curHash; curHash = h;
+  if (h !== 'reading') closeShelf();
+  if (h === 'library' || h === 'reading') {
+    if ($('#reader').classList.contains('open')) { ttsStop(); $('#reader').classList.remove('open'); cur = null; }
+    if (h === 'library') openLib(); else { closeLib(); openShelf(); }
+    return;
+  }
   closeLib();
-  if (ERA[h]) { const t = pendingTab, c = pendingCh; pendingTab = null; pendingCh = null; await openReader(h, t, c); return; }
+  if (ERA[h]) {
+    if (prev === 'library' || prev === 'reading') readerFrom = prev; else if (!ERA[prev]) readerFrom = null; const t = pendingTab, c = pendingCh; pendingTab = null; pendingCh = null; await openReader(h, t, c); return; }
   if ($('#reader').classList.contains('open')) { $('#reader').classList.remove('open'); cur = null; }
   updateTabs();
   if (COUNTRY[h] && COUNTRY[h].kind === 'main') {
@@ -1152,6 +1169,276 @@ async function route() {
 }
 addEventListener('hashchange', route);
 
+// ---------- your reading: saved eras, history, progress ----------
+function saved() { return store.get('saved', []); }
+function isSaved(id) { return saved().includes(id); }
+function toggleSaved(id) { const s = saved(), i = s.indexOf(id); if (i >= 0) s.splice(i, 1); else s.unshift(id); store.set('saved', s); return i < 0; }
+function pushHist(id) { const h = store.get('hist', []).filter(x => x.id !== id); h.unshift({ id, t: Date.now() }); store.set('hist', h.slice(0, 40)); }
+function updateRSave() {
+  const on = !!cur && isSaved(cur.e.id);
+  $('#rSave').setAttribute('aria-pressed', String(on));
+  $('#rSave').setAttribute('aria-label', on ? 'Remove from saved' : 'Save this era');
+}
+$('#rSave').onclick = () => { if (!cur) return; toggleSaved(cur.e.id); updateRSave(); };
+function openLast() {
+  const last = store.get('last', null);
+  if (!last || !ERA[last.id]) { go('reading'); return; }
+  pendingTab = last.tab; pendingCh = last.ch;
+  if (location.hash.slice(1) === last.id) route(); else go(last.id);
+}
+function ago(t) {
+  const m = (Date.now() - t) / 60000;
+  if (m < 2) return 'just now'; if (m < 60) return `${Math.round(m)} minutes ago`;
+  const hr = m / 60; if (hr < 24) return `${Math.round(hr)} hour${Math.round(hr) === 1 ? '' : 's'} ago`;
+  const d = hr / 24; if (d < 2) return 'yesterday'; if (d < 31) return `${Math.round(d)} days ago`;
+  return new Date(t).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' });
+}
+function renderShelf() {
+  const last = store.get('last', null), all = IDX.eras;
+  const sv = saved().filter(id => ERA[id]);
+  let hist = store.get('hist', []).filter(x => ERA[x.id]);
+  if (!hist.length && last && ERA[last.id]) hist = [{ id: last.id, t: last.t || Date.now() }];
+  const where = e => `${COUNTRY[e.country].name} · ${fmtSpan(e.span)}`;
+  let h = '';
+  if (last && ERA[last.id]) {
+    const e = ERA[last.id], c = COUNTRY[e.country], i = c.eras.indexOf(e.id), nx = ERA[c.eras[i + 1]];
+    const lbl = `Continue · ${TABNAME[last.tab] || 'Quick read'}${last.tab === 'story' ? `, chapter ${(last.ch || 0) + 1}` : ''}`;
+    h += `<h2>Continue</h2><div class="cards">${eraCardHtml(e, lbl, last.tab, last.ch)}${nx ? eraCardHtml(nx, 'Up next') : ''}</div>`;
+  } else {
+    h += `<div class="note"><b class="h">Nothing read yet</b><p>Open any era from the map or the Library and it will appear here, with your place kept. Tap the star at the top of a read to save it for later.</p></div>`;
+    const starts = ['mughals-rise', 'prophet', 'angkor', 'revolution'].map(id => ERA[id]).filter(Boolean);
+    h += `<h2>Good places to start</h2><div class="cards">${starts.map(e => eraCardHtml(e, where(e))).join('')}</div>`;
+  }
+  h += `<h2>Saved</h2>` + (sv.length ? `<div class="cards">${sv.map(id => eraCardHtml(ERA[id], where(ERA[id]))).join('')}</div>` : `<p class="empty">Tap the star at the top of any read to keep it here.</p>`);
+  const recent = hist.filter(x => !last || x.id !== last.id).slice(0, 12);
+  if (recent.length) h += `<h2>Recently read</h2><div class="cards">${recent.map(x => eraCardHtml(ERA[x.id], `${COUNTRY[ERA[x.id].country].name} · ${ago(x.t)}`)).join('')}</div>`;
+  const readN = all.filter(isRead).length, stories = all.filter(e => store.get(`done:${e.id}:story`, false)).length;
+  h += `<h2>Your progress</h2><div class="tally"><div><b>${readN}</b><span>of ${all.length} eras read</span></div><div><b>${stories}</b><span>stories finished</span></div><div><b>${sv.length}</b><span>saved</span></div></div>`;
+  const rows = IDX.countries.filter(c => c.kind === 'main').map((c, k) => { const n = c.eras.filter(id => isRead(ERA[id])).length; return { c, n, f: n / c.eras.length, k }; })
+    .sort((a, b) => (b.f - a.f) || (a.k - b.k));
+  h += rows.map(({ c, n }) => `<button class="prog-row" data-libcountry="${esc(c.id)}"><b>${esc(c.name)}</b><span>${n} of ${c.eras.length}</span><span class="bar"><i style="width:${Math.round(100 * n / c.eras.length)}%"></i></span></button>`).join('');
+  $('#shelfList').innerHTML = h;
+}
+function openShelf() { renderShelf(); $('#shelf').classList.add('open'); $('#shelf').scrollTop = 0; updateTabs(); }
+function closeShelf() { if ($('#shelf').classList.contains('open')) { $('#shelf').classList.remove('open'); updateTabs(); } }
+function markRibbon() { document.querySelectorAll('#ribbon .chip').forEach(ch => ch.classList.toggle('read', !!ERA[ch.dataset.chip] && isRead(ERA[ch.dataset.chip]))); }
+document.addEventListener('click', ev => {
+  const b = ev.target.closest('[data-libcountry]');
+  if (!b) return;
+  const id = b.dataset.libcountry;
+  go('library');
+  setTimeout(() => document.getElementById('lib-' + id)?.scrollIntoView({ behavior: 'smooth' }), 380);
+});
+
+// ---------- read aloud ----------
+// Uses the device's own voices, which work offline. Paragraphs are spoken one at a time and
+// highlighted; a story carries straight on into its next chapter.
+const synth = 'speechSynthesis' in window ? window.speechSynthesis : null;
+const TTS = { on: false, blocks: [], i: 0, gen: 0, keep: false, rate: store.get('ttsRate', 1) };
+const RATES = [0.85, 1, 1.15, 1.3];
+function voices() { return synth ? synth.getVoices().filter(v => /^en(-|_|$)/i.test(v.lang)) : []; }
+function ttsVoice() {
+  const vs = voices(), want = store.get('ttsVoice', '');
+  return vs.find(v => v.voiceURI === want) || vs.find(v => /en.IN/i.test(v.lang) && v.localService) || vs.find(v => /en.GB/i.test(v.lang) && v.localService) || vs.find(v => v.default) || vs[0] || null;
+}
+function fillVoices() {
+  const sel = $('#voiceSel'); if (!sel) return;
+  const vs = voices(), curV = ttsVoice();
+  sel.hidden = !vs.length; sel.previousElementSibling.hidden = !vs.length;
+  sel.innerHTML = vs.map(v => `<option value="${esc(v.voiceURI)}"${curV && v.voiceURI === curV.voiceURI ? ' selected' : ''}>${esc(v.name)} (${esc(v.lang.replace('_', '-'))})</option>`).join('');
+}
+if (synth) { fillVoices(); synth.addEventListener?.('voiceschanged', fillVoices); }
+$('#voiceSel').onchange = ev => { store.set('ttsVoice', ev.target.value); if (TTS.on) { const i = TTS.i; ttsHalt(); TTS.on = true; TTS.i = i; ttsSpeak(); } };
+$('#aaBtn').addEventListener('click', fillVoices);
+function ttsBlocks() {
+  return [...$('#rbody').querySelectorAll('h1, h2, p, li, blockquote')]
+    .filter(el => !el.closest('nav.contents, .links, .chapnav, .pager, figure, .btns, .listen') && el.textContent.trim());
+}
+function ttsUI() {
+  $('#tts').hidden = !TTS.on;
+  if (!cur) return;
+  const t = cur.tab === 'story' ? `Chapter ${cur.ch + 1}` : TABNAME[cur.tab];
+  $('#ttsT').textContent = `Listening · ${t}`;
+  $('#ttsRate').textContent = (TTS.rate === 1 ? '1' : String(TTS.rate)) + '×';
+}
+function ttsHalt() { TTS.gen++; TTS.on = false; try { synth && synth.cancel(); } catch (_) {} document.querySelectorAll('#rbody .speaking').forEach(x => x.classList.remove('speaking')); }
+function ttsIcon(playing) { $('#ttsIco').setAttribute('d', playing ? 'M7 5h3.5v14H7zM13.5 5H17v14h-3.5z' : 'M8 5.5v13l10.5-6.5z'); $('#ttsPlay').setAttribute('aria-label', playing ? 'Pause' : 'Play'); }
+function ttsStop() { if (!TTS.on && $('#tts').hidden) return; ttsHalt(); TTS.paused = false; ttsIcon(true); ttsUI(); }
+function ttsStart(fromTop) {
+  if (!synth || !cur) return;
+  ttsHalt();
+  const bl = ttsBlocks(); if (!bl.length) return;
+  let i = 0;
+  if (!fromTop) { const top = $('#reader').getBoundingClientRect().top + 70; i = Math.max(0, bl.findIndex(el => el.getBoundingClientRect().bottom > top)); }
+  Object.assign(TTS, { on: true, paused: false, blocks: bl, i, errors: 0 });
+  ttsIcon(true); ttsUI(); ttsSpeak();
+}
+function ttsSpeak() {
+  if (!TTS.on) return;
+  const el = TTS.blocks[TTS.i];
+  if (!el) { ttsFinished(); return; }
+  document.querySelectorAll('#rbody .speaking').forEach(x => x.classList.remove('speaking'));
+  el.classList.add('speaking');
+  el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  const u = new SpeechSynthesisUtterance(el.textContent.replace(/\s+/g, ' ').trim());
+  const v = ttsVoice(); if (v) { u.voice = v; u.lang = v.lang; }
+  u.rate = TTS.rate;
+  const gen = TTS.gen;
+  u.onstart = () => { TTS.errors = 0; };
+  u.onend = () => { if (gen !== TTS.gen || !TTS.on) return; TTS.i++; ttsSpeak(); };
+  u.onerror = ev => {
+    if (gen !== TTS.gen || ev.error === 'interrupted' || ev.error === 'canceled') return;
+    TTS.errors = (TTS.errors || 0) + 1;
+    if (TTS.errors > 2) { ttsHalt(); TTS.paused = false; $('#tts').hidden = false; $('#ttsT').textContent = 'Read aloud is not available on this device'; return; }
+    TTS.i++; ttsSpeak();
+  };
+  synth.speak(u);
+}
+function ttsFinished() {
+  const chs = cur?.full.story?.chapters || [];
+  if (cur && cur.tab === 'story' && cur.ch < chs.length - 1) {
+    cur.ch++; store.set('ch:' + cur.e.id, cur.ch);
+    TTS.keep = true; renderBody(); TTS.keep = false;
+    $('#reader').scrollTop = 0; saveLast(); onReaderScroll();
+    setTimeout(() => ttsStart(true), 700);
+    return;
+  }
+  ttsStop();
+}
+$('#ttsStop').onclick = ttsStop;
+$('#ttsPlay').onclick = () => { // pause = stop speaking but keep the place; play = carry on from it
+  if (TTS.on) { const i = TTS.i; ttsHalt(); TTS.i = i; TTS.paused = true; $('#tts').hidden = false; ttsIcon(false); }
+  else if (TTS.paused) { TTS.paused = false; TTS.on = true; TTS.gen++; ttsIcon(true); ttsSpeak(); }
+};
+$('#ttsRate').onclick = () => { TTS.rate = RATES[(RATES.indexOf(TTS.rate) + 1) % RATES.length] || 1; store.set('ttsRate', TTS.rate); ttsUI(); if (TTS.on) { const i = TTS.i; ttsHalt(); TTS.on = true; TTS.i = i; ttsSpeak(); } };
+document.addEventListener('click', ev => { if (ev.target.closest('[data-listen]')) ttsStart(false); });
+
+// ---------- full-screen pictures ----------
+const VW = { k: 1, x: 0, y: 0, pts: new Map(), start: null, lastTap: 0, base: null };
+function vApply(anim) { const im = $('#vimg'); im.style.transition = anim ? 'transform .2s ease' : 'none'; im.style.transform = `translate(${VW.x}px,${VW.y}px) scale(${VW.k})`; }
+function vClamp() {
+  const im = $('#vimg'), st = $('#vstage').getBoundingClientRect();
+  const w = im.offsetWidth * VW.k, h = im.offsetHeight * VW.k, ox = im.offsetLeft, oy = im.offsetTop;
+  if (VW.k <= 1) { VW.k = 1; VW.x = 0; VW.y = 0; return; }
+  const minX = Math.min(0, st.width - w - ox), maxX = Math.max(0, -ox), minY = Math.min(0, st.height - h - oy), maxY = Math.max(0, -oy);
+  VW.x = Math.max(minX, Math.min(maxX, VW.x)); VW.y = Math.max(minY, Math.min(maxY, VW.y));
+}
+function zoomAt(k, cx, cy) {
+  const im = $('#vimg'), r = im.getBoundingClientRect();
+  const px = (cx - r.left) / VW.k, py = (cy - r.top) / VW.k;   // point on the unscaled picture
+  const nk = Math.max(1, Math.min(5, k));
+  VW.x += (VW.k - nk) * px; VW.y += (VW.k - nk) * py; VW.k = nk;
+}
+function openViewer(img) {
+  const fig = img.closest('figure');
+  $('#vimg').src = img.currentSrc || img.src; $('#vimg').alt = img.alt;
+  const cap = fig?.querySelector('figcaption');
+  $('#vcap').innerHTML = cap ? cap.innerHTML : '';
+  Object.assign(VW, { k: 1, x: 0, y: 0 }); vApply(false);
+  $('#viewer').hidden = false;
+}
+function closeViewer() { $('#viewer').hidden = true; VW.pts.clear(); }
+$('#viewerX').onclick = closeViewer;
+$('#rbody').addEventListener('click', ev => { const img = ev.target.closest('figure.pic img'); if (img) openViewer(img); });
+(() => {
+  const st = $('#vstage');
+  st.addEventListener('pointerdown', ev => {
+    st.setPointerCapture?.(ev.pointerId);
+    VW.pts.set(ev.pointerId, [ev.clientX, ev.clientY]);
+    VW.base = { k: VW.k, x: VW.x, y: VW.y, pts: new Map(VW.pts) };
+    if (VW.pts.size === 1) {
+      const now = Date.now();
+      if (now - VW.lastTap < 300) { if (VW.k > 1.05) { VW.k = 1; VW.x = 0; VW.y = 0; } else zoomAt(2.5, ev.clientX, ev.clientY); vClamp(); vApply(true); VW.lastTap = 0; }
+      else VW.lastTap = now;
+    }
+  });
+  st.addEventListener('pointermove', ev => {
+    if (!VW.pts.has(ev.pointerId) || !VW.base) return;
+    VW.pts.set(ev.pointerId, [ev.clientX, ev.clientY]);
+    const b = VW.base, ids = [...VW.pts.keys()];
+    if (ids.length >= 2 && b.pts.size >= 2) {
+      const [a1, a2] = ids.slice(0, 2).map(id => b.pts.get(id) || VW.pts.get(id)), [c1, c2] = ids.slice(0, 2).map(id => VW.pts.get(id));
+      const d0 = Math.hypot(a1[0] - a2[0], a1[1] - a2[1]) || 1, d1 = Math.hypot(c1[0] - c2[0], c1[1] - c2[1]);
+      const m0 = [(a1[0] + a2[0]) / 2, (a1[1] + a2[1]) / 2], m1 = [(c1[0] + c2[0]) / 2, (c1[1] + c2[1]) / 2];
+      Object.assign(VW, { k: b.k, x: b.x, y: b.y });
+      zoomAt(b.k * d1 / d0, m0[0], m0[1]);
+      VW.x += m1[0] - m0[0]; VW.y += m1[1] - m0[1];
+      vApply(false);
+    } else if (ids.length === 1) {
+      const p0 = b.pts.get(ev.pointerId); if (!p0) return;
+      const dx = ev.clientX - p0[0], dy = ev.clientY - p0[1];
+      if (VW.k > 1) { VW.x = b.x + dx; VW.y = b.y + dy; vClamp(); vApply(false); }
+      else { $('#vimg').style.transform = `translate(0px,${Math.max(0, dy)}px)`; $('#viewer').style.background = `rgba(13,10,6,${Math.max(.3, .95 - Math.max(0, dy) / 400)})`; }
+    }
+  });
+  const up = ev => {
+    if (!VW.pts.has(ev.pointerId)) return;
+    const b = VW.base, p0 = b?.pts.get(ev.pointerId);
+    VW.pts.delete(ev.pointerId);
+    $('#viewer').style.background = '';
+    if (VW.k <= 1 && p0 && VW.pts.size === 0 && ev.clientY - p0[1] > 110) { closeViewer(); return; }
+    vClamp(); vApply(true);
+    VW.base = { k: VW.k, x: VW.x, y: VW.y, pts: new Map(VW.pts) };
+  };
+  st.addEventListener('pointerup', up); st.addEventListener('pointercancel', up);
+  st.addEventListener('wheel', ev => { ev.preventDefault(); zoomAt(VW.k * Math.exp(-ev.deltaY / 300), ev.clientX, ev.clientY); vClamp(); vApply(false); }, { passive: false });
+})();
+
+// ---------- map key ----------
+function keyIcon(kind) { const c = ICON[kind]; return `<svg viewBox="-12 -10 24 20"><path d="${c.d}" stroke="#f4ead0" stroke-width="5" fill="none" stroke-linejoin="round"/><path d="${c.d}" stroke="${c.stroke}" fill="${c.fill}" stroke-width="${c.w}" fill-rule="${c.rule || 'nonzero'}" stroke-linejoin="round"/></svg>`; }
+function keyHtml() {
+  if (state.mode === 'world') return `<h2>Map key</h2><ul class="keyl">
+    <li><svg viewBox="-17 -17 34 34"><circle r="10" fill="none" stroke="#8a1e14" stroke-width="2"/><circle r="8" fill="#8a1e14" stroke="#f6eed6" stroke-width="1.5"/><path d="M0,-14.5A14.5,14.5 0 0 1 13.8,4.5L10.9,3.5A11.5,11.5 0 0 0 0,-11.5Z" fill="#c9962f" stroke="#5a4628" stroke-width=".6"/></svg><span><b>Red marker</b>: a country with its full history. Tap to open it. The gold arc shows how much of it you have read.</span></li>
+    <li><svg viewBox="-17 -17 34 34"><circle r="5.5" fill="#3b2d18" stroke="#f6eed6" stroke-width="1.5"/></svg><span><b>Small dark dot</b>: a land linked to the main stories, with a few eras of its own.</span></li>
+    <li><svg viewBox="0 0 34 20"><path d="M2,15 Q17,0 32,15" fill="none" stroke="#8a1e14" stroke-width="2" stroke-dasharray="2 4" stroke-linecap="round"/></svg><span><b>Dotted red line</b>: a connection between two histories at the date on the slider.</span></li>
+    <li><svg viewBox="0 0 34 20"><rect x="2" y="3" width="30" height="14" fill="#c7a46a" fill-opacity=".45" stroke="#5a4628" stroke-dasharray="1.5 2.5"/></svg><span><b>Coloured lands</b>: the states and empires of the year shown. Slide the year, or press play, to watch them change.</span></li></ul>`;
+  return `<h2>Map key</h2><ul class="keyl">
+    ${['city', 'battle', 'fort', 'culture', 'politics'].map(k => `<li>${keyIcon(k)}<span><b>${KINDS[k]}</b>${{ city: ': a city or capital', battle: ': a battle or siege', fort: ': a fort or castle', culture: ': a temple, monument, book or work of art', politics: ': a treaty, revolt or turning point' }[k]}. Tap it for its story.</span></li>`).join('')}
+    <li><svg viewBox="0 0 34 20"><rect x="2" y="3" width="30" height="14" fill="#5f8f4e" fill-opacity=".4" stroke="#3f7a35" stroke-width="2.5"/></svg><span><b>Bold border</b>: the main power of the era you are reading.</span></li>
+    <li><svg viewBox="0 0 34 20"><rect x="2" y="3" width="30" height="14" fill="#c7a46a" fill-opacity=".25" stroke="#5a4628" stroke-dasharray="1.5 2.5"/></svg><span><b>Dotted border</b>: neighbouring states at the same date.</span></li></ul>`;
+}
+$('#keyBtn').onclick = ev => { ev.stopPropagation(); openSheet(keyHtml()); };
+
+// ---------- first-time tips ----------
+function showTips(where) {
+  if (store.get('tips:' + where, false)) return;
+  if ($('#reader').classList.contains('open') || $('#lib').classList.contains('open') || $('#shelf').classList.contains('open')) return;
+  if ((where === 'world') !== (state.mode === 'world')) return;
+  const items = where === 'world'
+    ? ['Drag to spin the globe. Pinch to zoom in on a region.', 'Tap a red marker to open a country and its eras.', 'Slide the year bar to see borders change, or press ▶ to play through time.', 'Your place, saved eras and progress are under Reading.']
+    : ['The ribbon at the bottom lists the eras. Tap one to read it.', 'Tap a symbol on the map for the story of that place. Key explains the symbols.', 'Tap a coloured land to see who ruled it.'];
+  $('#tipCard').innerHTML = `<h2>${where === 'world' ? 'Welcome to Itihasa' : 'Exploring a country'}</h2><ul>${items.map((t, i) => `<li><b>${i + 1}</b><span>${esc(t)}</span></li>`).join('')}</ul><button class="btn main" id="tipsOk">${where === 'world' ? 'Start exploring' : 'Got it'}</button>`;
+  $('#tips').hidden = false;
+  const done = () => { store.set('tips:' + where, true); $('#tips').hidden = true; };
+  $('#tipsOk').onclick = done;
+  $('#tips').onclick = ev => { if (ev.target === $('#tips')) done(); };
+}
+
+// ---------- play through time ----------
+let playing = false, playT = 0;
+function setPlayUI() {
+  $('#playBtn').classList.toggle('on', playing);
+  $('#playIco').setAttribute('d', playing ? 'M7 5h3.5v14H7zM13.5 5H17v14h-3.5z' : 'M8 5.5v13l10.5-6.5z');
+  $('#playBtn').setAttribute('aria-label', playing ? 'Pause' : 'Play through time');
+}
+async function playStep() {
+  if (!playing) return;
+  if (state.snap >= IDX.snapshots.length - 1 || state.mode !== 'world') { stopPlay(); return; }
+  state.snap++; $('#yr').value = state.snap;
+  await showWorldYear();
+  if (playing) playT = setTimeout(playStep, 1100);
+}
+function startPlay() {
+  if (state.mode !== 'world') return;
+  closeSheet();
+  if (state.snap >= IDX.snapshots.length - 1) { state.snap = 0; $('#yr').value = 0; }
+  playing = true; setPlayUI();
+  showWorldYear().then(() => { if (playing) playT = setTimeout(playStep, 900); });
+}
+function stopPlay() { playing = false; clearTimeout(playT); setPlayUI(); }
+$('#playBtn').onclick = () => (playing ? stopPlay() : startPlay());
+$('#yr').addEventListener('input', () => { if (playing) stopPlay(); });
+
 // ---------- boot ----------
 async function boot() {
   IDX = await getJSON('content/index.json');
@@ -1163,7 +1450,7 @@ async function boot() {
   state.snap = Math.min(n - 1, store.get('snap', IDX.snapshots.indexOf('1783')));
   $('#yr').value = state.snap;
   const ticks = ['bc3000', '1000', '1500', '1800', '2010'];
-  $('#ticks').innerHTML = ticks.map(t => { const i = IDX.snapshots.indexOf(t); return i < 0 ? '' : `<span style="left:${(i / (n - 1)) * 100}%">${esc(fmtYear(snapNum(t)))}</span>`; }).join('');
+  $('#ticks').innerHTML = ticks.map(t => { const i = IDX.snapshots.indexOf(t); return i < 0 ? '' : `<span class="t${esc(t)}" style="left:${(i / (n - 1)) * 100}%">${esc(fmtYear(snapNum(t)))}</span>`; }).join('');
   foldTime(store.get('timeFolded', false), false);
   await sizeReady();
   fitProj();
@@ -1175,6 +1462,7 @@ async function boot() {
   fitProj(); fitGlobe(); renderGlobe(false);
   $('#load').classList.add('done');
   setTimeout(checkSize, 1000); setTimeout(checkSize, 3000);
+  if (!location.hash.slice(1)) setTimeout(() => showTips('world'), 900);
   if (location.hash.length > 1) route();
   else {
     const last = store.get('last', null);
